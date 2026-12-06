@@ -310,7 +310,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 **Why still do an X-ray KUB?**
 - It gives the **morphology of the whole stone on a static film**, which ultrasound (one slice at a time) and CT (without good reconstruction) do not.
-- It shows whether the stone is radio-opaque for **follow-up**: an X-ray is easier and lower-dose than repeat CT.
+- It shows whether the stone is radio-opaque for **follow-up**: an X-ray is easier and lower-dose than repeat CT. Taught as "the density is seen in about 30–35% of cases" (Correct: plain KUB detects roughly half to two-thirds of stones; about 80% of stones are radio-opaque). If pain settles and the density can no longer be seen, confirm passage with ultrasound.
 - It shows **stone vs bone density**.
 - **Count the ribs** for puncture planning (supracostal access).
 - **The counter-view:** once ultrasound shows a stone with hydronephrosis and you are going to CT, an X-ray adds radiation without changing management. Every investigation must change management. Use it for following a radio-opaque stone on MET or before stent removal (low-dose CT is now an alternative).
@@ -608,7 +608,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Say "tortuous", not "kinked".**
 
 **Tight ureter: calibration and pre-stenting**
-- **Never fight a tight ureter.** If the scope will not pass, **place a DJ and come back in 1–2 weeks** (passive dilatation). This is needed in about 2–5% of primary cases. **Counsel it beforehand:** about 95% access success; 4–5% need a stent and a second sitting.
+- **Never fight a tight ureter.** If the scope will not pass, **place a DJ and come back in 1–2 weeks** (passive dilatation: the ureteric lumen increases by about **1.4 Fr after 7 days** of stenting). This is needed in about 2–5% of primary cases. **Counsel it beforehand:** about 95% access success; 4–5% need a stent and a second sitting.
 - **No routine pre-stenting** now: miniaturised scopes and better sheaths are available. **Calibrate the ureter** and proceed if the sheath goes.
 - **A good ureter is predicted by:** female sex, older age, previous URS, a previous stent, a lower ureteric stone (dilated ureter).
 - Young men have thick ureteric muscle and tighter ureters.
