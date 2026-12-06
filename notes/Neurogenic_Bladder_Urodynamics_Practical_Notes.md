@@ -200,28 +200,31 @@ Compiled from the class transcripts (the case-discussion classes that dealt with
 |---|---|
 | **Voided volume** | ≥150 mL for interpretation |
 | **Qmax (peak flow)** | Highest **sustained** flow (ignore spikes/artefacts) |
-| **Qave (average flow)** | Voided volume ÷ flow time |
+| **Qave (average flow)** | Voided volume ÷ flow time (with an interrupted pattern voiding time and flow time differ, so say which you used) |
 | **Voiding time** | Total time including interruptions |
 | **Flow time** | Time when flow actually occurs; **voiding time > flow time = interrupted flow** |
-| **Time to Qmax** | Normally within the first third of the void |
+| **Time to Qmax** | Normally within the first third of the void; **delayed TQmax → underactive detrusor or bladder neck obstruction** (urodynamics class) |
 | **Hesitancy** | Delay before flow starts |
 | **PVR** | Measured immediately after |
 
+- **Children (urodynamics class):** Qmax should be at least the **square root of the voided volume** (100 mL voided → Qmax about 10 mL/s); judge the voided volume against the expected capacity for age (class rule of thumb ≈ 30 mL per year of age up to 14 years, so a 10-year-old girl ≈ 280–330 mL; 100 mL voided = small). **(Correct: by Koff, (age + 2) × 30 = 360 mL at 10 years.)**
 - **Normal Qmax:** the class said "more than 20 is normal for a male". **(Correct: in men Qmax >15 mL/s with ≥150 mL voided is generally normal; 10–15 equivocal; <10 suggests BOO (or a weak detrusor); women void faster, Qmax >20 is common; Qmax falls with age.)**
 
 ### Patterns
 | Pattern | Shape | Typical cause |
 |---|---|---|
 | **Normal** | Bell-shaped, rapid rise, Qmax early | — |
-| **Plateau / box (flat)** | Low, flat, prolonged, constant flow | **Urethral stricture** (fixed narrow outlet) |
+| **Plateau / box (flat)** | Low, flat, prolonged, constant flow; the flow stays the same till the end and then **drops suddenly** | **Urethral stricture** (fixed narrow outlet, fibrotic/rigid urethra); a small fibrotic prostate, BPH with a median lobe (ball-valve) or **bladder neck stenosis/contracture after bladder neck incision** can give the same curve |
 | **Compressive (obstructed)** | Low Qmax, slow tail, prolonged | BPH / BOO |
-| **Intermittent / interrupted** | Several humps, flow **touching the baseline** between waves | **Abdominal straining with an underactive detrusor**, or dysfunctional voiding |
+| **Intermittent / interrupted** | Several humps, flow **touching the baseline** between waves | **Abdominal straining with an underactive detrusor**, or dysfunctional voiding; also **detrusor overactivity with sphincter dyssynergia** (phasic contractions rise and fall back to baseline, urine leaks out in the relaxation phases) |
 | **Staccato** | Fluctuating but **not touching the baseline** | Dysfunctional voiding (sphincter contractions) |
 | **Superflow / tower** | Very high, short | Overactive bladder, low-resistance outlet (women) |
 
 - **Teaching from the 31-year-old case:** an interrupted pattern whose waves touch the baseline (hesitancy, intermittency, long voiding time 46 s, Qmax 12.3 not sustained) points to **underactive detrusor / straining or dysfunctional voiding**, **not stricture** — a stricture gives a box pattern. A very tight stricture with heavy straining can also give an irregular trace. The final teaching: in a young man with this flow and suspected voiding dysfunction, **UDS first** — if the urodynamic catheter will not pass, the study stops and an RUG is done (little is wasted); indication is not decided by cost or availability. (RUG first is accepted as the "diplomatic" answer; in this patient, investigated elsewhere, the RUG showed a two-segment bulbar stricture.)
 - **Teaching from the 37-year-old case:** **Qmax 20.9 with an interrupted graph** — the Qmax looks normal because a single spike from abdominal straining lifts it; read the shape, the Qave, hesitancy, intermittency and the long duration, not the Qmax alone.
 - **Does the stream improve on straining?** Improves → stricture-type fixed narrowing (pushing more urine through a small hole); doesn't improve → prostate (ball-valve) or bladder neck. Also seen with dysfunctional voiding and an underactive bladder (abdominal straining).
+- **Uroflow alone cannot comment on the detrusor:** say "the probable causes are …" (e.g. underactive detrusor with straining, or overactivity with dyssynergia), then do the pressure–flow study. In women the uroflow is only suggestive; the **pressure–flow study is conclusive** for outlet obstruction.
+- **BPH vs stricture on uroflow:** in prostatic obstruction the peak is reached early but is lower than normal and the flow then tails off; in a stricture the low peak is held steady until the end (box).
 - **In a child, a parent's video of the child voiding is a visual uroflow** — don't call it "UFR".
 
 ---
@@ -238,7 +241,23 @@ Compiled from the class transcripts (the case-discussion classes that dealt with
 | **Voiding** | **Contractility** (pdet at Qmax, sustained?) |
 | **Voiding** | **Flow** (Qmax, pattern, PVR; sphincter EMG) |
 
+- **Reading the trace (urodynamics class):** blue = Pves (total bladder pressure), red = Pabd (rectal), green = **Pdet = Pves − Pabd**. **Abdominal straining** shows as irregular zigzag spikes on the red line (each spike rises and comes down); small regular waves on Pabd are rectal contractions or a crying child, not straining. Periodic coughs during filling check that the pressure is transmitted equally to both lines. Do not ask a patient to strain when the detrusor is contracting; straining/Credé is how a patient with an acontractile bladder and a weak sphincter voids.
+- **Read the results table, not only the graph:** first desire, cystometric capacity, leak (volume and pressure), Pdet at opening, Pdet at Qmax, Qmax, voided volume and PVR are all printed below the trace.
+- **Before any cystometry:** urine routine (sterile urine for an invasive test), serum creatinine and ultrasound — never wrong in the exam. If available, video-urodynamics (to see the bladder neck as well).
+- **Cough stress test:** a spike at the start of the trace with leakage when the patient coughs (asked not to void) = **stress urinary incontinence**; a urethral pressure profile with closure pressure **<20 cm H₂O** = SUI due to an incompetent sphincter (intrinsic sphincter deficiency). **Mixed incontinence** needs both urge (involuntary detrusor contraction) and stress (leak on raised abdominal pressure without a detrusor contraction) — do not call SUI with a low UPP "mixed". Types of incontinence: urge, stress, mixed, overflow, total (and congenital causes such as an ectopic ureter, and fistula).
 - **Conclusion:** one line for storage, one for voiding (e.g. "a small, poorly compliant, overactive bladder with DESD and a weak detrusor" or "normal storage; underactive detrusor voiding by straining").
+
+### Uroflow and urodynamic traces shown in the urodynamics class
+- **10-year-old girl, lumbosacral myelomeningocele operated at 4 years:** voided 100 mL (small for age), Qmax 12.3 mL/s, interrupted flow. Probable causes: hypocontractile detrusor with abdominal straining (± sphincter deficiency) or overactivity with dyssynergia — confirm on (video-)urodynamics.
+  - **Treatment principles:** keep a **low-pressure bladder** so that pressure is not transmitted to the upper tracts (save the kidneys — say this as a clear message); the **PVR and the leakage** decide the treatment more than the pressure figures; prevent breakthrough UTI by emptying (**CIC 4–6 times a day**, according to the PVR and the volume drained), antimuscarinic for overactivity, alpha-blocker, treat constipation, antibiotic prophylaxis; indwelling catheter only if CIC is refused.
+  - **Totally incontinent child (sphincter denervated):** a sling in a 10-year-old will not hold as she grows; the options depend on whether she is ambulatory/paralysed — some form of diversion may be needed.
+- **72-year-old man, poor stream:** voided 120 mL, flow time 22 s, hesitancy, Qmax 10 mL/s reached late (delayed TQmax), Qave 5.4 mL/s → **BOO or underactive detrusor** — uroflow cannot separate them.
+- **65-year-old man, slow stream:** hesitancy ≈1 min, box curve, Qmax 5.6 mL/s, voided 171 mL, Qave 4.6 mL/s → stricture (or a fibrotic prostate/BPH with a median lobe; both can coexist).
+- **57-year-old woman, slow stream after repeated optical urethrotomies and a bladder neck incision:** hesitancy 1.5 min, interrupted flow, Qmax 7.2 mL/s (very low for a woman), voided 171 mL → with this history call it **bladder neck stenosis/contracture**, not simply a female stricture.
+- **Woman with stress leakage:** normal flow with a cough spike and leak at the start (cough stress test) → SUI; UPP closure pressure <20 cm H₂O → incompetent sphincter (ISD).
+- **57-year-old man, acute retention 1 month earlier (slow stream and straining for 1–2 months):** regional neurological examination normal (S2–4 saddle sensation, anal tone, voluntary anal squeeze, **bulbocavernosus reflex — "the knee jerk of the urologist"**); delayed sensation, cystometric capacity ≈251–254 mL, **terminal detrusor overactivity with leak** (Pdet rises before the command to void); Pdet at opening **95**, Pdet at Qmax **89 cm H₂O**, **Qmax 3.8 mL/s**, voided 127 mL (PVR ≈124 mL) → **high-pressure bladder outlet obstruction with detrusor overactivity**.
+- **Man with an obstructive uroflow before and a better flow after the study:** pre-study Qmax 5.1 mL/s (217 mL); pressure–flow study Qmax 6 mL/s at 240 mL with straining and a high Pdet (stable detrusor); first desire delayed (>200 mL); capacity ≈440 mL with end-filling pressure 24 → compliance "≈20, not low" (class; class normal "20–30"). Post-study uroflow **Qmax 14.6 mL/s** and a lower PVR — the **dilatation effect of the urodynamic catheters/feeding tubes → a soft stricture** (a stricture improves with dilatation; the prostate and bladder neck stenosis do not, or only for ≈24 hours). **(Correct: there is no single normal value for compliance; in adults it is usually well above 40 mL/cm H₂O, and values below 20 (some use 10–12.5) are considered low — 440/24 ≈ 18 is borderline-low.)**
+- **10-year-old girl, spinal dysraphism, solitary functioning left kidney (other an ectopic non-functioning kidney):** **phasic detrusor overactivity** from 30–40 mL with leaks coinciding; maximum pressure **162 cm H₂O** (should be <40 in a girl/child); EMG normal (no DESD) but high-pressure voiding — over years the overactive bladder wall hypertrophies and a **secondary bladder neck obstruction** sets in (also in idiopathic overactivity with bedwetting). Pabd flat (no straining). She empties, so the aim is to **lower the pressure and increase the capacity** — a high-pressure system with a solitary kidney needs great care.
 
 ### Female BOO (as taught)
 - If Qmax <15 and pdetQmax above about 50 → high-pressure obstruction; below → low-pressure obstruction. Video-UDS is the gold standard for female BOO, once meatal stenosis is excluded by passing a catheter.

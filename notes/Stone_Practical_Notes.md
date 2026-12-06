@@ -1124,7 +1124,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **Pain.**
   - **Haematuria.**
   - **Hypertension (renin).**
-  - Stones; reflux; suspicion of malignancy; mass effect.
+  - Stones; reflux; suspicion of malignancy; **suspected TB**; mass effect.
+  - Leaving an infected non-functioning kidney can seed the opposite kidney and end in ESRD.
 - **Observe:** a small, contracted, scarred, non-obstructed, asymptomatic kidney.
 - **Extra lower ureteric stone in a kidney to be removed:**
   - Laparoscopic nephroureterectomy down to the stone.
@@ -1340,6 +1341,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 **Management**
 - Resuscitation, antibiotics, correct hyperkalaemia.
 - **Bilateral drainage: DJ, or PCN if the DJ fails** (PCN is best in sepsis with a steinstrasse). Then **URS of the leading fragments** once infection settles.
+- **Reading the NCCT (coronal):** don't call the kidneys "normal": both are **hydronephrotic**. Right: **multiple fragments in the mid and lower ureter**; left: a single fragment in the **upper ureter** (look carefully before calling it PUJ). Also say whether the bladder is full or empty.
+- **Exam answer for drainage:** "I will attempt bilateral DJ; if it fails, PCN." Drainage results of PCN and DJ are nearly the same even with infection, and this case is obstructive uropathy without significant infection. A high creatinine alone does not mandate PCN.
 - **Bilateral ESWL on the same day on an ultrasound report is negligence.** ESWL needs an NCCT (HU, SSD, location, burden, anatomy).
 - **ESWL selection:** SSD about 9–10 cm, HU about 1000. A 1.5 cm pelvic stone with 1100 HU and SSD 9 cm is acceptable for ESWL after excluding distal obstruction.
 
@@ -1802,6 +1805,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Left: RGP showed extravasation, but a DJ was placed.
   - Right: the wire curled in the pelvis and a 6 Fr catheter wouldn't pass (extravasation at the PUJ). A 5 Fr catheter, a Zebra wire and a 5 Fr DJ were used.
 - **After 72 hours:** creatinine 2.5, TLC 9800.
+- **Diuretic renogram protocols:** F+20 (commonest), F0 and F−15 (furosemide 15 min before the tracer).
 - **Later: nephrectomy** of the obstructed, symptomatic, infected non-functioning right kidney. A DJ won't drain a tight PUJ, and pyonephrosis recurs.
 
 ---
@@ -1837,6 +1841,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Right ureteric stones 11 mm, 948 HU at L3–L4 beside the upper end of the stent (the proximal coil was in the proximal ureter: migrated or short stent).
   - Left calyceal stones and a 5 mm proximal ureteric stone, 860 HU, with mild HDN.
 - **DTPA after stabilisation.**
+- **A stent is in situ: is the right side still obstructed?** Before advising PCN, show that the stent is not draining: **moderate to gross HDN with parenchymal thinning and a dilated ureter**, or internal echoes/debris (pyonephrosis). If the stent is decompressing the system, a PCN adds little. Encrustation on a stent is usually seen **all around** it on CT.
 - **Why did creatinine rise?** Long-standing right obstruction, with an acute left obstruction on top, so bilateral obstruction.
 
 **Management**
@@ -1955,12 +1960,17 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Cystoscopy first** (outlet, mucosa, orifices, capacity; the dependent mucosa under the stone is a blind spot). Abnormal mucosa: biopsy and stop.
 - **Selection** by size, HU, access and volume:
   - 3.5 cm stone with normal mucosa: PCCL with ultrasonic + pneumatic + suction (ShockPulse, Trilogy), or laser.
+  - During PCCL, a **cystoscope sheath (≈25 Fr) per urethra** makes washes and fragment evacuation easier.
   - **8.3 cm: open cystolithotomy** (PCCL was tried and failed: hard stone). Robotic cystolithotomy has been reported.
 
 **What was found**
 - **A growth in the bladder:** biopsy or frozen section. The bladder was closed; an SPC could have been avoided (catheter + drain).
 - **Histology: invasive SCC.** Stage it (CECT chest, abdomen and pelvis; MRI if the wall has been opened). **Radical cystectomy + LND + excision of the scar and SPC tract**; neobladder vs conduit.
 - If he refuses: TURBT + chemoradiation, and document the refusal.
+- **Unexpected growth at open surgery:** consent was only for stone removal, so **never proceed to a mutilating surgery (cystectomy) in the same sitting**; take a good biopsy (frozen section plus a sample for routine histology), close the bladder, then counsel.
+- **Imaging after the bladder was opened:** if the opening is away from the tumour, CT can be done at about 10 days; if the tumour site was opened, wait ≈4 weeks, or get an **MRI at 2–3 weeks**. If the biopsy already shows muscle invasion, stage straight away.
+- **Second histopathology opinion / re-biopsy:** needed only if the report does not match the findings (e.g. a solid mass fixed to the wall reported as low grade).
+- **Examiner's view on the differentials:** in a young man with storage LUTS, haematuria and normal findings, keep **GU TB** high on the list (Indian setting), ahead of a bladder tumour. Serum PSA can be skipped in a young man with a normal DRE.
 
 **Bladder stone classification and metabolic work-up:** section 16. For a first-time former, the basic set (serum calcium, uric acid, phosphate, stone analysis). Extended work-up if high risk or the patient is keen.
 
@@ -1996,7 +2006,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Creatinine fell from 6.48 to 4.28 with the catheter.**
 - Then bilateral URS + DJ were done. **A better answer: bilateral PCN** (high creatinine and potassium, anaesthesia risk, a large burden that will need PCNL tracts later).
 - **Cystoscopy:** high median lobe, trabeculated mucosa; biopsy any suspicious area.
-- **UDS timing after chronic retention:** wait for signs of detrusor recovery (sensation of voiding, bladder spasms, pericatheter leak), not day 4–6. **Stents cause spasms and make UDS fallacious.**
+- **UDS timing after chronic retention:** wait for signs of detrusor recovery (sensation of voiding, bladder spasms, pericatheter leak), not day 4–6; **with no clinical signs of recovery, wait at least ≈2 weeks**. **Stents cause spasms and make UDS fallacious.**
+- **Thick-walled, smaller-looking bladder with thick ureters:** if GU TB is suspected, send urine for AFB.
 - **Scenarios:**
   - BOO with benign histology: TURP, then the stones (same or separate sitting).
   - Hypocontractile bladder: TURP may still help, plus CIC.
