@@ -1,6 +1,6 @@
 # Carcinoma Prostate – Practical Exam Notes
 
-Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensitive disease (two versions), CRPC, MRI/PI-RADS, ADT side effects and medical oncology, plus about 20 long and short cases covering raised PSA, localised, locally advanced, metastatic, post-prostatectomy and castration-resistant disease. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensitive disease (two versions), CRPC, MRI/PI-RADS, ADT side effects and medical oncology, plus about 20 long and short cases covering raised PSA, localised, locally advanced, metastatic, post-prostatectomy and castration-resistant disease. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. This edition adds the PSMA/theranostics lecture (nuclear medicine), the ward-class and stone-class prostate cases, post-TURP and post-radiotherapy cases and the radical prostatectomy OSCE station. **Every case now opens with an ideal case-sheet block** (template in section 2; all class cases in section 27); points from the handwritten case-sheet notebook are marked **[case sheet]**.
 
 1. The oncology case flow
 2. History
@@ -26,9 +26,12 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 22. Acute presentations: cord compression, retention, haematuria, hydronephrosis, pain
 23. Side effects of ADT and their management
 24. Castration-resistant disease (CRPC)
-25. All the cases at a glance
-26. Rapid-fire viva questions
-27. Exam technique
+25. Nuclear medicine in prostate cancer: bone scan, FDG, PSMA PET and theranostics
+26. Special scenarios: incidental cancer after TURP, obstruction after radiotherapy, bone lesion of unknown primary, oligometastasis, double malignancy, the RP specimen
+27. The class cases: ideal case sheets and write-ups
+28. All the cases at a glance
+29. Rapid-fire viva questions
+30. Exam technique
 
 ---
 
@@ -41,12 +44,36 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - After stratification: **metastatic work-up** (except low risk), then **counselling**.
 - Where **two equally effective treatments** exist (localised disease: surgery vs radiotherapy), counselling must be **detailed and unbiased**, not two lines. Where only one treatment applies, counselling is directed to that treatment.
 - After definitive treatment the examiner will **always** move to **biochemical recurrence, local recurrence and distant metastasis**. Prostate and testis are the two urological cancers with a reliable tumour marker, so this discussion is expected.
-- Know the **landmark trials** for each step (list in section 26).
+- Know the **landmark trials** for each step (list in section 29).
 - In metastatic cases the flow is: history → examination → investigations → **low volume vs high volume** → treatment options.
 
 ---
 
 ## 2. History
+
+### The ideal case sheet for a prostate cancer case (template)
+
+> **Ideal case sheet — template for any LUTS / raised PSA / suspected or known prostate cancer case [case sheet]**
+>
+> **Chief complaint:** *"Mr [name], a [age]-year-old male from [place], a [job] by occupation, has come with complaints of [voiding/storage LUTS, retention with or without catheter, raised PSA on testing, bone/back pain, haematuria] × [duration]."* Give the complaints in chronological order with their duration.
+>
+> **History of presenting illness:** each complaint as **onset, duration, progression**; LUTS split into **voiding** (hesitancy, poor/intermittent stream, straining, post-void dribble, incomplete emptying) and **storage** (frequency, urgency, nocturia, urge incontinence); **IPSS as a fraction with the voiding and storage sub-scores and the QoL (bother) score**; medicines taken for LUTS and the response (alpha-blocker, **5-ARI: PSA halves**); any **known PSA values with dates**; any previous **retention, catheter, biopsy, TURP** (date, histopathology), RP or radiotherapy, and **ADT/other drugs already given**; **sexual history** (erections, SHIM/IIEF-5 if relevant).
+>
+> **Negative history (grouped by what it rules out):** no burning micturition, fever, pyuria (UTI/prostatitis/abscess); no haematuria, clots, lithuria (bladder tumour, stone); no flank pain, facial puffiness, pedal oedema, oliguria, nausea/vomiting, breathlessness (obstructive uropathy/renal failure); no bone pain, backache, **lower-limb weakness, numbness, bowel or bladder control change** (bone metastasis, cord compression); no weight loss, loss of appetite, jaundice, cough, chest pain (metastatic disease); no urethral instrumentation, catheterisation, trauma, STD (stricture); no spinal trauma/surgery, long-standing diabetes with neuropathy (neurogenic bladder); no stone disease. **[case sheet]**
+>
+> **Past / surgical / drug history:** similar episodes; **DM, HTN, IHD/CABG/stent (antiplatelets), COPD, TB** — each changes life expectancy and fitness; previous pelvic/abdominal surgery, TURP, RT; drugs for LUTS, **antiplatelets/anticoagulants** (biopsy, surgery), metformin, SGLT2 inhibitors, drugs that precipitate retention, any injections/tablets for suspected cancer; drug allergy. **[case sheet]**
+>
+> **Personal / family history:** diet, **smoking (pack-years), alcohol**, bowel habit (**constipation**), sleep (nocturia); marital and sexual history; **father/brother with prostate cancer <60 or dying of it; breast/ovarian/pancreatic cancer in the family (BRCA)**; parents' and siblings' longevity (life expectancy). **[case sheet]**
+>
+> **General & systemic examination:** conscious, oriented; **ECOG/KPS**; build, weight/BMI; pulse, BP, temperature, RR; **pallor** (bleeding, marrow infiltration, ADT anaemia), icterus, **lymph nodes (left supraclavicular, inguinal)**, **pedal oedema** (nodal/venous obstruction, renal failure), facial puffiness, **signs of CKD**; **oral/dental examination if zoledronic acid is planned**; spine tenderness/deformity; **focused neurological examination** (power, tone, reflexes, sensory level, saddle sensation, anal tone) in anyone with back pain; CVS, RS, CNS. **[case sheet]**
+>
+> **Local examination:** abdomen (palpable bladder, ballotable kidney, liver, nodal mass, scars, hernial orifices); external genitalia (phimosis, meatus, testes — post-orchiectomy?); **DRE**: perianal skin, anal tone, perianal sensation, rectum loaded/empty; prostate **size/grade, consistency (firm vs hard), surface (smooth vs nodular), nodule (side, lobe, size in cm), median sulcus, upper border reached, tenderness, mobility of rectal mucosa over the prostate, seminal vesicles, blood on the glove**. **[case sheet]**
+>
+> **Provisional diagnosis & differentials (commonest first):** history alone → *"bladder outlet obstruction, most probably prostatic, benign or malignant"*; after DRE, e.g. *"BOO due to a clinically malignant prostate (cT3a), with no clinical evidence of metastasis or obstructive uropathy"*. Differentials: BPH → carcinoma prostate → chronic/granulomatous/TB prostatitis, prostatic calculi → stricture, neurogenic/underactive bladder, bladder stone or tumour (only with supporting features).
+
+- **IPSS has three parts; say all three:** the total (/35), split as **voiding (incomplete emptying, intermittency, weak stream, straining: questions 1, 3, 5, 6)** and **storage (frequency, urgency, nocturia: questions 2, 4, 7)** sub-scores, plus the **QoL/bother score (0–6)**. E.g. *"IPSS 18/35, predominantly voiding (13 voiding, 5 storage), QoL 4."* Calculate it mentally while the history is given; examiners expect it in every LUTS case.
+- **Give every complaint a timeline.** "No haematuria over the last 6 months" invites "and before that?"; say simply "no history of haematuria".
+- **Ask every question for a reason**: the PSA, antibiotics already taken (which drug, how many days), recurrent UTI, any instrumentation **before the PSA was drawn** (instrumentation after the PSA does not explain it).
 
 ### Presenting the history
 - Get through history **fast** and push the examiner on to investigations. *"Don't get stuck in the basics. Investigations are an easier playing field than history and basics."*
@@ -112,6 +139,8 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Anal tone** (at rest and voluntary squeeze), perianal sensation, fissure/haemorrhoids.
 - **Size/grade, consistency (firm vs hard), surface (smooth vs nodular), nodule (side, lobe, size in cm), median sulcus (palpable / obliterated), upper border (reached or not), tenderness, rectal mucosa (mobile or fixed), seminal vesicles, blood/mucus on the glove.**
 - Always **name the side and size** of a nodule (e.g. "1 × 1 cm hard nodule in the left lobe").
+- **Nodule or no nodule — never "suspicious nodule".** If you feel a hard nodule, say so and investigate it irrespective of PSA; calling it "suspicious" tells the examiner you are unsure of your own examination.
+- **[case sheet] DRE sequence:** inspection (haemorrhoids, skin tags, fissure) → anal tone, perianal sensation → rectum loaded/empty → prostate grade, tenderness, median and lateral sulci, upper border (get above it?), consistency, nodule (unilateral/bilateral), mucosa over the prostate free or fixed → examining finger: blood/stain. Then back and spine, long bones.
 - **Rectal mucosa mobility matters only when you suspect cancer.** Fixed mucosa = rectal involvement (cT4).
 - **Don't write "faecal staining on the glove".** It means nothing (there will always be some), and it sends the examiner in a different direction. Record **loaded rectum / hard stool** only if present.
 
@@ -243,7 +272,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ### Biopsy decision with MRI
 - PI-RADS **4–5 → biopsy** (targeted + systematic).
-- PI-RADS **3 → decide on PSA density** (EAU: biopsy if PSAD >0.15–0.20) and risk factors.
+- PI-RADS **3 → decide on PSA density** (EAU: biopsy if PSAD >0.15–0.20) and risk factors. (Correct: one class quoted the PSAD threshold for PI-RADS 3 as "0.8"; it is **0.15**.) **A palpable nodule on the side of a PI-RADS 3 lesion → biopsy** (case 19). The zone (PZ or TZ) does not change the rule.
 - PI-RADS **1–2** with low PSAD, normal kinetics and no family history → **biopsy may be omitted**; repeat PSA (e.g. PSA 10.1 → 9.8 with PI-RADS 2: follow up).
 
 ### EPE and SV invasion on MRI
@@ -283,6 +312,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ### PSMA PET before biopsy?
 - Tata data (AUA 2018): with high PSA and unequivocal PSMA uptake in the prostate and metastases, every patient had cancer on biopsy, so PSMA "has the potential to obviate biopsy". **PRIMARY trial**: PSMA + MRI improves csPCa detection.
+- **A PI-RADS 4 lesion is biopsied, not "cleared" with a PSMA scan**, even when the patient asks for PSMA instead of biopsy (case 20: the biopsy showed chronic prostatitis, which can also be PSMA-avid).
 - **But in the exam: no PSMA PET before histological proof.** Biopsy first, then PSMA as the metastatic work-up. Reasons: medicolegal; chronic prostatitis can be PSMA-avid; you need histology for neuroendocrine variants. In a very old frail patient, discuss whether biopsy will change treatment.
 - **Biopsy of a metastatic site** (supraclavicular node, pelvic node, bone) is acceptable when prostate biopsy is undesirable (catheter, UTI). Gleason score cannot be given from a metastasis, but it doesn't matter in metastatic disease. A **frozen section of a spinal decompression specimen** may say only "poorly differentiated carcinoma"; a **prostate biopsy** is better, and frozen section of the prostate core will confirm prostatic origin.
 
@@ -544,6 +574,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Obturator, external iliac, internal iliac** nodes on both sides, ideally up to where the **ureter crosses the common iliac** (some go to the common iliac bifurcation). **Presacral nodes** matter more in bladder cancer. Send each side separately.
 - Count should be **≥10–14**; fewer means an inadequate dissection (or an inadequate pathologist).
 - Indication: risk of node involvement >5% on nomogram (Briganti / MSKCC); not in low risk.
+- **Boundaries and templates** (superior common iliac bifurcation/ureteric crossing, lateral genitofemoral nerve, inferior deep circumflex iliac vein/node of Cloquet, floor obturator nerve; limited → standard → extended → super-extended), **no frozen section of nodes**, and the RP-specimen OSCE: section 26.
 
 ### Nerve sparing
 - **Pre-operative SHIM (IIEF-5)** score: documents potency; if he is not sexually active, nerve sparing is unnecessary (some literature says it also helps continence; the faculty doubts it).
@@ -622,7 +653,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ### Definitions
 - **PSA persistence:** PSA **≥0.1 ng/mL at 4–8 weeks** after RP (never became undetectable). Means **residual local disease or occult metastases already present**. (Correct: one student added "benign residual tissue"; benign tissue gives a negligible PSA, well below 0.1.)
-- **BCR after RP:** PSA **>0.2 ng/mL confirmed on a second rising value** (EAU). (Correct: the faculty said AUA uses 0.4; the AUA definition is also ≥0.2 confirmed; 0.4 and rising is a threshold that best predicts later metastasis.) BCR is due to **microscopic local disease left behind or micrometastasis**; persistence may mean gross residual disease or established metastasis.
+- **BCR after RP:** PSA **≥0.2 ng/mL confirmed by a second rising value** (EAU). (Correct: another class said "more than 0.25"; the threshold is 0.2.) (Correct: the faculty said AUA uses 0.4; the AUA definition is also ≥0.2 confirmed; 0.4 and rising is a threshold that best predicts later metastasis.) BCR is due to **microscopic local disease left behind or micrometastasis**; persistence may mean gross residual disease or established metastasis.
 - **BCR after RT:** **Phoenix (RTOG-ASTRO 2005) = nadir + 2 ng/mL**. The older **ASTRO 1997** definition = **three consecutive rises** (backdated to midway between nadir and first rise). (Correct: a student said two consecutive rises.)
 - **Use "biochemical recurrence" only after definitive treatment (RP or RT).** A PSA rise on ADT for metastatic disease is **progression / castration resistance**, not BCR.
 - **EAU BCR risk groups:** **high risk after RP = PSA-DT <1 year or pathological ISUP 4–5**; after RT = interval to failure <18 months or biopsy ISUP 4–5. (The class remembered "BCR within 12 months" and "PSA-DT 10 months".)
@@ -758,6 +789,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 - Unless there is a compelling indication, **offer all three options with pros and cons**. Remember ADT is just one of many expensive treatments over years; patients need money for the rest.
 - All methods share the **side effects of low testosterone** (section 23).
+- **Orchiectomy vs medical castration, agonist vs antagonist** as debated in the ward class (irreversibility, cost, speed, flare, compliance, financial toxicity): section 26.
 
 ### Other / old options
 - **Bicalutamide 150 mg monotherapy:** not recommended for M1 disease now. **Ketoconazole, Honvan (fosfestrol), oral oestrogens:** old; oral oestrogen causes **thromboembolism** (first-pass hepatic effect).
@@ -979,7 +1011,661 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ---
 
-## 25. All the cases at a glance
+## 25. Nuclear medicine in prostate cancer: bone scan, FDG, PSMA PET and theranostics
+
+> Compiled from the nuclear medicine lecture. The examiner at the "imaging/recent advances" table expects the mechanism of each tracer, why it does or does not work in prostate cancer, and what theranostics means.
+
+### Where each modality fits
+| Modality | Role in prostate cancer |
+|---|---|
+| **TRUS** | Prostate volume, guides biopsy; alone it has low specificity for cancer |
+| **CT** | No role in primary T staging; used for nodes (size criterion ~1 cm), inferior to bone scan for bone and to MRI locally |
+| **mpMRI** | **Modality of choice for local staging** (zone, EPE, SV, NVB, rectum, bladder neck); limited for nodes; useful for local recurrence |
+| **Bone scan (Tc-99m MDP)** | Bone metastases (osteoblastic) |
+| **FDG PET** | Very limited (see below) |
+| **PSMA PET-CT** | One-stop staging: prostate, nodes, SV, bone, marrow, viscera; also restaging at BCR |
+
+### Bone scan
+- **Tc-99m MDP (methylene diphosphonate)** is a **bisphosphonate/hydroxyapatite analogue**: it is incorporated into hydroxyapatite crystals and the collagen matrix where there is **osteoblastic activity**. Imaging starts **about 2.5–3 hours after injection** so that MDP fixes to bone and the soft-tissue background clears (compare DMSA at ~2 hours).
+- Prostate cancer metastases are **predominantly osteoblastic**, so the bone scan works well and is **more sensitive than CT** for bone metastases. Anterior and posterior whole-body images are taken.
+- **Low specificity:** any osteoblastic activity lights up — **healing fractures, trauma, degenerative disease, Paget's**. Ask about trauma.
+- **False negatives:** **purely lytic metastases without an osteoblastic rim (e.g. RCC, myeloma)** and **early marrow-only deposits**. So in RCC the bone scan may be falsely negative; always ask which type of metastasis the primary produces.
+- **Super scan:** diffuse intense skeletal uptake with faint/absent kidneys (extensive osteoblastic metastases) **(standard answer)**. Example from the lecture: 75-year-old with known cancer, 2 months of worsening chest and back pain, bone tenderness, **PSA >100** → extensive osteoblastic metastases on the bone scan.
+
+### Why FDG PET fails in prostate cancer (two reasons)
+1. **Low glucose metabolism** of most (slow-growing) prostate cancers (taught in the clinical classes, section 10).
+2. **FDG is excreted in urine**; the prostate sits under the bladder and the **prostatic urethra carries FDG-laden urine**, and with the limited spatial resolution of PET it is hard to tell urethral urine from a prostatic lesion. Before PSMA, FDG was used and sometimes showed the focus; now nobody uses it routinely. (FDG has a limited role in RCC for the same reason — renal excretion — **(standard answer)** plus variable uptake.)
+
+### PSMA: the biology (asked)
+- **Prostate-specific membrane antigen** is a **type II transmembrane glycoprotein** with **extracellular, transmembrane and intracellular** portions, **over-expressed by prostate cancer cells** (100–1000×) **(standard answer for the fold figure)**.
+- The tracer (Ga-68 PSMA-11) **binds the extracellular domain, is internalised** and is trapped in the cell (not metabolised further), so the lesion is imaged.
+- **Advantages:** highly specific; **expressed at all stages** (well to poorly differentiated); **expression rises with progression, correlates with Gleason score and with PSA**; regulated by the androgen receptor (ADT can up-regulate it — **(standard answer)**: interpret scans soon after starting ADT with care).
+- **Not absolutely prostate-specific:** expressed in the neovasculature of other cancers (RCC, HCC, glioma, thyroid, breast) and in some benign lesions (fractures, Paget's, ganglia, sarcoidosis) **(standard answer for the list)**.
+- **Normal (physiological) distribution:** **lacrimal and salivary glands, liver, spleen, small bowel, kidneys and bladder** (urinary excretion). Despite urinary excretion, a prostatic lesion is easily distinguished from bladder activity by its intensity and position. **F-18 PSMA-1007 has mainly hepatobiliary excretion, so less bladder activity (standard answer).**
+
+### What PSMA PET adds (with the examples shown)
+- **Primary:** a focal PSMA-avid lesion in a man with raised PSA is highly suspicious → **direct the targeted biopsy to it** (a biopsy elsewhere may be negative). (In the clinical classes: in the exam, biopsy is still done first and PSMA used for staging; section 7.)
+- **Nodes: PSMA is not size-based.** A **3 mm left external iliac node** and a **2 mm node** that CT would call normal lit up on PSMA → **staging changed from N0 to N1**. CT has low sensitivity for nodes (size criterion); MRI low sensitivity with reasonable specificity; **PSMA has good sensitivity with comparable specificity**, which is why it is now the modality of choice.
+- **SV involvement, skeletal, soft-tissue, lung and liver** metastases are all seen in one scan: **"one-stop shop"** for prostate cancer.
+
+### Theranostics
+- **Definition:** **thera**peutics + diag**nostics** with the **same targeting molecule**: the agent that shows where the disease is (diagnosis, biodistribution) is used, labelled with a therapeutic isotope, to **treat only the cells that express the target**, sparing normal tissue (unlike external beam RT, which damages everything in the field), and then to **monitor the response**.
+- **Diagnosis:** **Ga-68 PSMA** (positron emitter, imaging). **Therapy:** **Lu-177 PSMA (lutetium; beta emitter)**, which delivers a high local radiation dose after binding and internalisation → cell death. A **post-treatment Lu-177 scan** confirms the drug went to all lesions seen on the diagnostic scan.
+- **Indication:** mainly **metastatic castration-resistant prostate cancer** with PSMA-avid disease (VISION, TheraP; PSMAfore before taxane — section 24).
+- **Response:** shown cases had **marked fall in skeletal, nodal (supraclavicular, mediastinal) and pelvic disease after 1, 2 and 3 cycles**; extensive skeletal disease responds slowly, so **counsel for at least 4 cycles** before judging response.
+- **Actinium-225 PSMA** (alpha emitter) is now available in India: **one cycle of Ac-225 PSMA gives roughly the effect of four cycles of Lu-177**; in one patient PSA fell from **1301 to 6.1 after a single cycle**. PSA reflects disease burden.
+- **(standard answer)** Lu-177-PSMA-617: **7.4 GBq every 6 weeks for up to 6 cycles** (VISION); eligibility requires PSMA-positive disease without PSMA-negative (FDG-positive) lesions in TheraP-type selection; main toxicities **xerostomia (salivary uptake), fatigue, nausea, marrow suppression (thrombocytopenia, anaemia), renal**. Ac-225 causes more severe xerostomia.
+
+### Renal function without contrast (side question in the same lecture)
+- When creatinine is raised and contrast CT is not possible: a **Tc-99m EC (ethylenedicysteine) or MAG3 renogram** (tubular agents; better than DTPA at creatinine levels of 5–6) for **obstruction and urine leak**, and **DMSA** for **pyelonephritis, abscess and scars**. (Contrast CT shows vascularity/enhancement, not function; split function needs a renogram.)
+
+---
+
+## 26. Special scenarios: incidental cancer after TURP, obstruction after radiotherapy, bone lesion of unknown primary, oligometastasis, double malignancy, the RP specimen
+
+### Cancer found incidentally on TURP chips
+- **Stage by the amount of tissue involved:** **T1a ≤5%, T1b >5%** of resected tissue (Gleason does not decide T1a vs T1b). Ask the pathologist for the % of chips involved if the report does not give it.
+- **Would you have done anything differently before TURP?** A man of 62 with **PSA 7.9 and a 50 g gland has a PSA density of 0.16 (>0.15)** and should have had **mpMRI (± biopsy) before TURP**; free/total PSA is only useful in the 4–10 grey zone with a benign DRE.
+- **After the report:** risk-stratify (Gleason 4+4 = GG4 = **high risk** whatever the T1 substage); **mpMRI after about 4 weeks** (class answer: wait 3–4 weeks for post-TURP changes to settle; the TURP removes only the transition zone, so the MRI looks at the peripheral zone and the residual gland) for local staging; **PSMA PET-CT** for metastases (it can be done straight away if the patient does not want to wait); **cardiac fitness** (2D echo) in a diabetic hypertensive.
+- **T1a, GG1, life expectancy <10 years: watchful waiting** (83-year-old case). **T1a in a young man / T1b / any GG ≥2:** treat as for localised disease (RP or RT ± ADT) after MRI and PSMA.
+- **RP after TURP:** wait about **3 months** (some say 4–12 weeks); expect **adhesions, a wide bladder neck, difficult planes, and ureteric orifices close to the resected bladder neck** (cystoscopy on table). Robotic RP was favoured in class for the small, adherent post-TURP gland (better vision and suturing) — a preference, not proven superiority.
+- **RT after TURP:** wait ~8 weeks; **LDR brachytherapy is unsuitable after TURP**.
+- **Should ADT be started on seeing the biopsy/TURP report while waiting for RP?** **No**, if definitive treatment is planned within the usual 4–6 weeks. Some centres give one injection when surgery will be delayed, but an **agonist makes the planes fibrotic** (degarelix less so) — avoid.
+- **Counselling a high-grade (GG4) organ-confined patient before RP:** "MRI and PSMA show the disease confined to the prostate, and surgery aims to remove it; but with a high Gleason score there is a chance of **microscopic spread already present**, so you may need **adjuvant/salvage RT ± ADT** later." Survival predictions come from **nomograms (MSKCC, Partin tables, CAPRA)**, not from memory.
+
+### Retention or obstruction after radiotherapy (± ADT)
+- **Causes:** **local recurrence** (rising PSA), **benign residual obstruction**, **radiation-induced bladder neck contracture or urethral stricture**, **contracted/fibrosed bladder**, **detrusor underactivity**. Don't diagnose a stricture in a patient who is merely on a catheter.
+- **PSA after RT:** **BCR = Phoenix, nadir + 2 ng/mL.** A rise from 0.78 to 2.3 does not yet meet it (nadir 0.78 → threshold 2.78), and a **long-term catheter with E. coli bacteriuria can raise the PSA** falsely. In a man still on ADT a rising PSA is **castration-resistance/progression**, not "recurrence".
+- **Imaging:** **PSMA PET-CT** (local recurrence vs metastases); CT if PSMA unavailable.
+- **Drainage:** **suprapubic catheter** is preferred over a long-term urethral catheter (less infection, urethral damage).
+- **TURP after RT is hazardous:** **rigid irradiated urethra** (large resectoscope may not pass), **lost landmarks**, **high risk of sphincter injury and incontinence**, poor healing, **necrosis/fistula** **(standard answer for the last two)**; and if the obstruction is local recurrence it will come back. So: SPC, investigate, treat the cause (salvage options only in selected patients).
+- **The rule:** if the gland must be resected, **do the channel TURP before RT, not after** (section 14).
+
+### Localised cancer with retention, RT planned
+- **ADT (orchiectomy or medical) + alpha-blocker → trial without catheter after about 4–6 weeks** (ADT relieves obstruction in about half); **if TWOC fails → channel TURP → wait ~8 weeks → RT** (section 14).
+- Debate: in a **low-risk** man for whom ADT is not otherwise indicated, a single ADT dose may not shrink the gland enough; **intermediate/high-risk patients receive ADT with RT anyway**, so start it first and then decide on TURP.
+- **RP vs RT in localised disease:** outcomes of ADT, RT and RP are similar for the first 6–10 years, so **RP only if life expectancy is >10 years**; otherwise RT + ADT (ADT potentiates RT; duration 0 / 6 months / 18–36 months by risk group).
+
+### Bone lesion of unknown primary (X-ray pelvis with a lytic lesion in the pubic ramus)
+- **Describe the film:** X-ray pelvis, centred, adequately exposed; iliac bones, femoral heads, pubic rami; **lytic lesion in the right inferior pubic ramus**.
+- **Primaries that metastasise to bone:** **prostate, kidney** (urology), **breast, bronchus (lung), thyroid** (± myeloma). (Correct: **prostate metastases are typically osteoblastic (sclerotic)**; a purely lytic lesion favours **RCC, myeloma, thyroid, lung**, although lytic or mixed prostate deposits occur.)
+- **Work-up:** age; **DRE** (hard nodular prostate); abdominal examination (renal mass); **neurological examination of the lower limbs/spine**; **PSA, ALP**, CBC, creatinine, calcium; USG abdomen; then bone scan/CT for other sites.
+- **PSA high + hard prostate → prostate biopsy (limited cores)**, then **PSMA PET-CT**; if PET is not available, **CT chest-abdomen-pelvis + bone scan**.
+- **PSA and prostate normal, no primary found → FDG PET-CT** to look for another primary → **biopsy the most accessible lesion (the bone metastasis)** with **IHC** (PSA, PSAP, NKX3.1 for prostate; PAX8/CAIX for RCC; TTF-1, GATA3, etc.) **(standard answer for the markers)**.
+- **Single bone metastasis from prostate cancer:** M1b, **low volume** → ADT + ARPI (± RT to the prostate) — see castration choice below and section 21.
+
+### Choosing castration in this patient (class debate)
+- **Agonist:** cheaper, 3-monthly, less painful injection, injection-site reaction ~1%; but **flare** (needs anti-androgen cover: bicalutamide, not enzalutamide) and **3–4 weeks to castration**. Most urologists still use agonists, mainly for cost.
+- **Antagonist (degarelix):** **castrate in 72–96 hours, no flare**, monthly injection, injection-site reaction ~40%; costly. Use it when there are **metastases in the spine or weight-bearing bones, impending cord compression, or impending retention**. (The class quoted PSA failure 14% with agonists vs 8–9% with antagonists, and "CVS-wise both similar"; correct the last point: **fewer cardiac events with antagonists in men with pre-existing cardiovascular disease** — section 19.)
+- **Orchiectomy:** **irreversible, low (one-time) cost, castrate within hours, no flare, no anti-androgen cover, ideal for emergencies (impending pathological fracture, cord compression)**; psychologically less acceptable. **Medical castration:** reversible, but recurrent cost, flare (agonist) and compliance.
+- **Decide by economics, urgency and compliance:** a patient from a small village who may not return for injections → **orchiectomy**. Remember **financial toxicity** in every cancer.
+
+### Oligometastatic disease: split into synchronous and metachronous
+- **Synchronous (de novo) low-volume/oligometastatic** (e.g. 62-year-old with a single bone metastasis, otherwise organ-confined): **systemic therapy (ADT + ARPI) + RT to the primary** (STAMPEDE arm H); RP + RT is investigational (cytoreductive RP, no level-1 evidence). A student answer of "ADT for 6–12 months and monitor PSA" was not enough. (Correct: ADT alone is no longer adequate; add an ARPI and prostate RT in low volume — sections 20–21.)
+- **Metachronous (oligorecurrent after RP/RT):** **ADT ± metastasis-directed therapy (SBRT/surgery to the lesions; STOMP, ORIOLE)**; salvage RT to the bed if local.
+
+### Double malignancy: NMIBC and prostate cancer in an 82-year-old (see case 27)
+- **Watchful waiting vs active surveillance must be defined clearly** (section 11): WW = no tests, symptom-driven palliative treatment; AS = protocol of PSA, DRE, MRI, biopsy with conversion to radical treatment on progression. In ProtecT the PSA-based arm was called **"active monitoring"**.
+- **Life expectancy, not age, decides:** an athletic 82-year-old with no comorbidity may live 10 years; then AS (or RT, or even radical cystoprostatectomy if the bladder cancer progresses) becomes reasonable. **There is no book answer: give a customised, documented counselling of both cancers** — which one threatens life first (a T1 high-grade bladder tumour is a "dirty" tumour with high progression; a low-volume 3+3 prostate cancer is indolent).
+
+### The radical prostatectomy specimen (OSCE station)
+- **Describe it fully without waiting for the next question:** a roughly **triangular/conical specimen with the apex downwards** (apex on one side in the lateral view), **paired tubular structures at the base (seminal vesicles ± vasa)**, and separately labelled **fibrofatty tissue with nodes** → **radical prostatectomy with bilateral extended pelvic lymph node dissection**.
+- **Indication:** clinically **localised (and selected locally advanced) prostate cancer in a man with life expectancy >10 years** — intermediate and high risk (any NCCN subgroup); low risk usually AS. ePLND is not needed in low risk.
+- **ePLND boundaries:** **superior** — bifurcation of the common iliac artery / ureteric crossing; **lateral** — **genitofemoral nerve**; **inferior** — **deep circumflex iliac vein / node of Cloquet** (Correct: the class said "deep circumflex femoral vein"); **medial** — bladder wall; **floor/posterior** — **obturator fossa down to the obturator nerve and internal iliac vessels** (internal iliac nodes included).
+- **Templates:** limited (obturator only, obsolete) → standard (obturator + external iliac) → **extended (+ internal iliac; the standard whenever PLND is done)** → **super-extended (+ common iliac and presacral) (standard answer)**. "Standard PLND for low/intermediate risk" was corrected: **if a PLND is done, it should be extended**.
+- **Frozen section of nodes during RP? No.** The PLND is **diagnostic and prognostic (staging)**, not a reason to abandon the RP. (In the past a positive frozen node meant abandoning RP and giving ADT; today you complete the RP and ePLND, and node-positive patients get adjuvant therapy as indicated.)
+- **pT3a pN1 on the final report:** class answer was "adjuvant EBRT ± brachytherapy boost + long-term ADT (2–3 years)". (Correct: **EAU pN1 options are observation (≤2 microscopic nodes and PSA <0.1), adjuvant ADT, or adjuvant RT to bed/pelvis + ADT**; there is no brachytherapy boost after RP. Long-term ADT ≈ 18–36 months, short-term = 6 months.) **pN0** with adverse features → observation with early salvage RT on PSA rise (section 16).
+- **Timing of post-op RT:** after **continence returns** (bladder must hold urine for planning): **adjuvant at ~3–6 months**; **RADICALS-RT and RAVES/GETUG-AFU 17 (and ARTISTIC)**: early salvage ≈ adjuvant, so most men are observed and treated at PSA ≥0.1–0.2.
+- **Practice-changing trial for localised disease: ProtecT** (active monitoring vs RP vs RT; equal prostate-cancer mortality).
+- **Testosterone therapy after cured prostate cancer** (asked in a testis class): no proven link between TRT and developing prostate cancer; Morgentaler's **saturation model** (androgen receptor saturated at low testosterone levels) supports cautious TRT in selected men after successful treatment with close PSA monitoring **(standard answer)**.
+
+---
+
+## 27. The class cases: ideal case sheets and write-ups
+
+> Each case opens with the ideal case-sheet block. Details presented in class are used as given; where the class did not record a point, the standard history/examination item is filled in and marked **(standard answer)**. Durations not stated in class are shown as [duration not stated]. Management points already explained in earlier sections are cross-referenced rather than repeated.
+
+### Case 1: 71-year-old, PSA 254, low-volume (nodal) metastatic disease
+
+> **Ideal case sheet — Case 1: metastatic hormone-sensitive prostate cancer (M1a, low volume)**
+>
+> **Chief complaint:** 71-year-old male with urinary complaints (voiding LUTS) × [duration not stated], **catheterised for retention 2 weeks ago**.
+>
+> **History of presenting illness:** voiding LUTS progressing to retention; catheter in situ; IPSS and QoL to be stated before the catheter; no haematuria; ask bone pain, weight loss and appetite (none recorded) **(standard answer)**.
+>
+> **Negative history:** no fever, burning, pyuria (UTI from the catheter); no flank pain, puffiness, oedema, oliguria (obstructive uropathy); no back pain, limb weakness, numbness, bowel/bladder change (cord compression); no weight loss, anorexia, cough, jaundice (visceral metastases) **(standard answer)**.
+>
+> **Past / personal / family history:** **no comorbid illness**; **no significant family history** (always state both in a metastatic case, even a short one: they decide how intensively you treat and whether genetic testing matters); smoking/alcohol to be stated **(standard answer)**.
+>
+> **General & systemic examination:** **ECOG 1**; no pallor, no supraclavicular nodes, no oedema, spine non-tender, **no neurological deficit** **(standard answer for the negatives)**.
+>
+> **Local examination:** catheter in situ; DRE **grade 3, hard, nodular prostate**, median sulcus obliterated, rectal mucosa to be commented on.
+>
+> **Provisional diagnosis & differentials:** clinically **carcinoma prostate, probably metastatic** (PSA in hundreds); differential for the hard gland: chronic/granulomatous prostatitis, prostatic calculi (section 3) — but PSA 254 settles it.
+
+- **Investigations:** routine bloods normal; **PSA 254**. **No pre-biopsy MRI** (it cannot avoid the biopsy, cannot guide it, and local staging is irrelevant) → **limited biopsy, a few cores from each lobe** → adenocarcinoma, **Gleason 9 (4+5)** → **PSMA PET-CT**: PSMA-avid **pelvic nodes (N1) and retroperitoneal nodes (M1a)**, **no bone or visceral metastases** → **low volume** by CHAARTED (nodes don't count).
+- **Treatment given:** **bilateral orchiectomy + abiraterone/prednisolone**; **RT to the prostate at 3–6 months** once PSA responds (low volume, STAMPEDE arm H); **alpha-blocker, TWOC 3–4 weeks after ADT** (channel TURP only if it fails); DEXA, calcium/vitamin D; discuss genetic testing.
+- **If PSMA showed many bone metastases (variant):** high volume → **triplet (ADT + docetaxel + abiraterone or darolutamide) if fit**; no prostate RT.
+- **Lessons:** biopsy first, PSMA after; nodes never count towards volume; state ECOG, comorbidity and family history even in a short case.
+
+### Case 2: 64-year-old, PSA 13.3 → 10.1, PI-RADS 4, unfavourable intermediate risk
+
+> **Ideal case sheet — Case 2: localised unfavourable intermediate-risk prostate cancer**
+>
+> **Chief complaint:** 64-year-old male with LUTS × [duration not stated], found to have a raised PSA.
+>
+> **History of presenting illness:** voiding and storage LUTS with IPSS and QoL; PSA **13.3 → 10.1** on repeat (after excluding UTI); sexual function (**SHIM** score needed for nerve-sparing decisions) **(standard answer for SHIM)**.
+>
+> **Negative history:** no haematuria, fever, retention; no bone pain, weight loss; no flank pain or features of renal failure **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities and fitness for anaesthesia; family history of prostate/breast cancer; smoking **(standard answer)**.
+>
+> **General & systemic examination:** ECOG 0–1, no pallor or lymphadenopathy, spine normal **(standard answer)**.
+>
+> **Local examination:** DRE — gland about 42 cc, firm, no definite nodule (cT stage by DRE) **(standard answer for the DRE wording)**.
+>
+> **Provisional diagnosis & differentials:** BOO due to BPE vs carcinoma prostate; raised PSA from BPH, prostatitis, UTI.
+
+- **Work-up:** f/t PSA 0.16 (grey zone use only); USG 42 cc with IPP; **mpMRI: bilateral PZ apical PI-RADS 4** → **targeted + systematic biopsy**: **4+3 on the right, >60% cores positive** → **EAU intermediate / NCCN unfavourable intermediate**.
+- **Staging:** PSMA PET-CT; a node with **SUV 2.9** was judged by **size and shape**, not SUV alone (section 10).
+- **Counselling:** RP and RT (+ 4–6 months ADT) presented as equal (ProtecT); patient chose **RARP**: SHIM, Kegel exercises, nerve sparing decided by MRI (EPE) and PNI side; follow-up PSA at 6 weeks; margins, adjuvant vs early salvage (RAVES/RADICALS).
+
+### Case 3: 74-year-old, PSA 31, hard nodular gland in both lobes
+
+> **Ideal case sheet — Case 3: suspected locally advanced prostate cancer**
+>
+> **Chief complaint:** 74-year-old male with LUTS × [duration not stated] and a raised PSA (31).
+>
+> **History of presenting illness:** voiding LUTS with IPSS/QoL; any retention; PSA value and date; no prior biopsy.
+>
+> **Negative history:** no bone pain, cord symptoms; no weight loss, cough; no flank pain/renal failure symptoms (**right hydroureteronephrosis was found on imaging later**) **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, life expectancy, smoking **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, pallor, supraclavicular nodes, spine, neurology **(standard answer)**.
+>
+> **Local examination:** DRE **hard, nodular gland involving both lobes; rectal mucosa free** (cT3 clinically suspected).
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate, clinically locally advanced; DD chronic/granulomatous prostatitis, calculi.
+
+- **Debate:** MRI then biopsy (defensible: may still be localised at PSA 31; local staging, targeting) vs biopsy first. **No PSMA before biopsy.**
+- **Result:** **4+5**; PSMA showed lung nodules **not PSMA-avid** → review CT with the radiologist (non-avid nodules can still be metastases; reassess after 3 months of ADT). **Right HUN** → castration first, PCN/DJ if creatinine rises or infection.
+- **Treatment:** high-risk locally advanced → **ADT + abiraterone + RT**, or **RP in a selected fit patient** as part of multimodal therapy (section 17).
+
+### Case 4: 72–75-year-old, TURP 10 years ago, PSA 34, left hard nodule, cT3b
+
+> **Ideal case sheet — Case 4: high-risk (NCCN very high) localised/locally advanced cancer after previous TURP**
+>
+> **Chief complaint:** 72–75-year-old male with recurrent voiding LUTS × [duration not stated]; **TURP 10 years ago**.
+>
+> **History of presenting illness:** LUTS returning years after TURP; IPSS/QoL; **TURP histology (benign)**; PSA 34.
+>
+> **Negative history:** no haematuria, retention; no bone pain, weight loss; no features of obstructive uropathy; no urethral stricture symptoms after TURP **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, fitness, family history **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, nodes, spine, neurology **(standard answer)**.
+>
+> **Local examination:** DRE **hard nodule in the left lobe** (give size), rectal mucosa mobile **(standard answer for mucosa)**.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate arising in the peripheral zone left after TURP; DD post-TURP fibrosis, calculi, granulomatous prostatitis.
+
+- **Key teaching:** TURP removes only the transition zone, so cancer can arise later in the residual gland. **MRI here is for local staging, not to decide on biopsy** (the nodule mandates biopsy): **PI-RADS 5 with left SV invasion (T3b)**; fusion biopsy not needed. Biopsy **4+4 left** → **high risk (NCCN very high: T3b)**.
+- **Treatment:** RP as part of multimodal therapy vs **RT + long-term ADT (+ abiraterone)**; if obstructed and RT chosen → **alpha-blocker + ADT → uroflow → channel TURP → wait 8 weeks → RT** (cystoscopy to exclude stricture); SPCG-15 for the RP-vs-RT question.
+
+### Case 5: 68-year-old, back and hip pain, PSA 25, low-volume M1b
+
+> **Ideal case sheet — Case 5: low-volume bone-metastatic hormone-sensitive disease**
+>
+> **Chief complaint:** 68-year-old male with **back and hip pain** × [duration not stated] and LUTS.
+>
+> **History of presenting illness:** pain — site, onset, character, radiation, night pain, analgesic need; **no limb weakness, numbness, bowel/bladder change**; LUTS with IPSS; **diabetes** (relevant to drug choice).
+>
+> **Negative history:** no fever, weight loss, cough, jaundice; no trauma (fracture as cause of bone pain/bone-scan uptake) **(standard answer)**.
+>
+> **Past / personal / family history:** **diabetic**; other comorbidities; family history **(standard answer for the rest)**.
+>
+> **General & systemic examination:** ECOG; **spine and hip tenderness, focused neurological examination: no deficit (state it)**.
+>
+> **Local examination:** DRE **hard nodule in the right lobe**.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate with probable bone metastases; DD degenerative spine/hip disease with a benign prostate.
+
+- **MRI: PI-RADS 5 with NVB and SV involvement; biopsy 4+4 with PNI; PSMA: acetabulum and pubis** → **M1b, low volume** (<4 bone lesions / none outside axial skeleton and pelvis).
+- **Treatment:** ADT (offer all three options) + **ARPI — enzalutamide preferred in a diabetic** (no prednisolone); prostate RT for low volume; **palliative RT only if analgesics fail**; DEXA, calcium/vitamin D.
+
+### Case 6: 78-year-old, PSA 21, hard gland, cT3b N1
+
+> **Ideal case sheet — Case 6: very high-risk locally advanced, node-positive disease in a 78-year-old**
+>
+> **Chief complaint:** 78-year-old male with LUTS × [duration not stated]; PSA 21.
+>
+> **History of presenting illness:** LUTS with IPSS/QoL; **urine showed WBCs** (treat UTI, repeat PSA if needed); life expectancy questions (family longevity, comorbidity).
+>
+> **Negative history:** no bone pain, cord symptoms, weight loss; no renal failure symptoms **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, G8/CGA for an elderly man **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, nodes, spine, neurology **(standard answer)**.
+>
+> **Local examination:** DRE **hard gland**.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate; prostatitis (WBC in urine) as a cause of PSA rise.
+
+- **MRI:** extracapsular extension with **bilateral SV invasion** ("T3c" was said; there is no T3c — **cT3b**); biopsy **4+3 / 5+3**; PSMA: **subcentimetric pelvic and mesorectal nodes** → **cT3b N1 M0, very high risk**.
+- **Treatment by life expectancy:** >5 years → **ADT (18–36 months) + EBRT ± brachy boost ± abiraterone**, or multimodal RP in a selected fit man; <5 years → observation, ADT alone or RT. At 78, favour **ADT + RT**. Know the WW definition.
+
+### Case 7: 84-year-old, PSA 60, right hydronephrosis from nodes encasing the ureter
+
+> **Ideal case sheet — Case 7: locally advanced/node-positive disease in an 84-year-old with obstructive uropathy**
+>
+> **Chief complaint:** 84-year-old male with LUTS × [duration not stated]; PSA 60; **right hydroureteronephrosis** on USG.
+>
+> **History of presenting illness:** LUTS; right flank pain (stent was later placed for pain); urine output; prior PSA testing (**in an 84-year-old, PSA only after shared decision**).
+>
+> **Negative history:** no fever (infected obstruction), no puffiness/oedema/oliguria (renal failure), no bone pain, cord symptoms, weight loss **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, life expectancy **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, pallor, oedema, renal angle, neurology **(standard answer)**.
+>
+> **Local examination:** DRE **firm gland** (not hard); rectal mucosa **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate with nodal/periureteric spread causing right HUN; DD BPH with bilateral back-pressure (but unilateral HUN points to a ureteric cause).
+
+- **f/t PSA 11.9% is useless at PSA 60.** With high suspicion of metastases, **PSMA PET was preferred over MRI**; biopsy **5+4 (4+5 in another version)**, **diffuse pelvic nodes encasing the right ureter**.
+- **Treatment:** **bilateral orchiectomy + abiraterone**; HUN persisted → **DJ stent for pain**, later resolved and stent removed; **repeat PSMA** to assess nodes.
+
+### Case 8: 80-year-old, LUTS 1 month, benign DRE, PSA 14.8, PI-RADS 4
+
+> **Ideal case sheet — Case 8: raised PSA in an octogenarian with a benign DRE**
+>
+> **Chief complaint:** 80-year-old male with **LUTS × 1 month**.
+>
+> **History of presenting illness:** new-onset LUTS (voiding/storage split, IPSS, QoL); **burning/pyuria (pus cells were found)**; PSA 14.8.
+>
+> **Negative history:** no fever, haematuria, retention; no bone pain, weight loss; no stricture history **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, **life expectancy estimation** (family longevity, Charlson, G8) before PSA/biopsy **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, neurology **(standard answer)**.
+>
+> **Local examination:** **DRE benign** (firm, smooth).
+>
+> **Provisional diagnosis & differentials:** **BOO due to BPE first** (commonest even at 80 with new LUTS), carcinoma prostate second; UTI/prostatitis raising PSA.
+
+- **Teaching:** keep BPH first; PSA at 80 needs a life-expectancy discussion (USPSTF ≥70 grade D); **culture and treat UTI before biopsy**. MRI PI-RADS 4 PZ → biopsy **3+4 (or 4+3) left = unfavourable intermediate**; PNI significance (EPE, nerve sparing); LVI on biopsy not useful; staging PSMA (or CT + bone scan).
+
+### Case 9: 77-year-old (from Dubai), PSA 13.3, hard nodular gland, 4+3 with PNI
+
+> **Ideal case sheet — Case 9: unfavourable intermediate-risk cancer in a fit 77-year-old with poor flow**
+>
+> **Chief complaint:** 77-year-old male with LUTS × [duration not stated]; PSA 13.3.
+>
+> **History of presenting illness:** voiding LUTS, IPSS/QoL; **uroflow Qmax 4.9 mL/s**; prior PSA values.
+>
+> **Negative history:** no retention, haematuria, UTI; no bone pain, weight loss **(standard answer)**.
+>
+> **Past / personal / family history:** fit for his age; comorbidities, life expectancy **(standard answer)**.
+>
+> **General & systemic examination:** ECOG 0–1 **(standard answer)**.
+>
+> **Local examination:** DRE **hard nodular gland**.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate; DD granulomatous prostatitis, calculi.
+
+- **MRI right PZ lesion; biopsy 4+3 (70% pattern 4) with PNI.** **Primary pattern 4 → metastatic work-up.** ASAP/HGPIN rules and TP vs TRUS were asked.
+- **Options at 77 (fit):** RARP vs **RT + 6 months ADT** vs WW; with Qmax 4.9 mL/s, **relieve obstruction before RT** (section 14).
+
+### Case 10: 61-year-old, haematuria, PSA 8.7 rising, left staghorn, GG1
+
+> **Ideal case sheet — Case 10: low-risk prostate cancer with a left staghorn calculus**
+>
+> **Chief complaint:** 61-year-old male with **haematuria** × [duration not stated]; PSA 8.7 and rising.
+>
+> **History of presenting illness:** haematuria (painless/painful, clots, stone colic, lithuria); left flank pain; UTI episodes; LUTS with IPSS.
+>
+> **Negative history:** no fever, pyuria (infected stone); no bone pain, weight loss; no renal failure symptoms **(standard answer)**.
+>
+> **Past / personal / family history:** previous stone disease and surgery; family history of prostate cancer **(standard answer)**.
+>
+> **General & systemic examination:** ECOG 0, renal angle **(standard answer)**.
+>
+> **Local examination:** DRE — no hard nodule recorded **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** haematuria from the staghorn (most likely) vs bladder/upper-tract tumour vs prostatic bleeding; raised PSA under evaluation.
+
+- **Biopsy 3+3; single lesion on PSMA.** **Treat the stone first (PCNL)**: the stone can damage the kidney or get infected during catheterisation after RP; GG1 cancer will not progress in weeks.
+- **AS was ideal at 61 if criteria were met** (genomic tests: Decipher, Oncotype, Prolaris); the patient wanted surgery → **RP after PCNL**.
+
+### Case 11: 70-year-old, LUTS, 15-year diabetic, hard grade 3 gland, PSA 29
+
+> **Ideal case sheet — Case 11: unfavourable intermediate-risk cancer in a long-standing diabetic**
+>
+> **Chief complaint:** 70-year-old male with LUTS × [duration not stated].
+>
+> **History of presenting illness:** LUTS (voiding vs storage; **hesitancy, poor stream vs urgency**), IPSS; **diabetes for 15 years** (neuropathy, underactive bladder).
+>
+> **Negative history:** no numbness/burning of feet, no bowel symptoms (autonomic neuropathy) **(standard answer)**; no haematuria, bone pain, weight loss.
+>
+> **Past / personal / family history:** diabetes control, other comorbidities **(standard answer)**.
+>
+> **General & systemic examination:** ECOG; **peripheral neuropathy, saddle sensation, anal tone, bulbocavernosus reflex** **(standard answer)**.
+>
+> **Local examination:** DRE **grade 3, hard gland**.
+>
+> **Provisional diagnosis & differentials:** BOO due to carcinoma prostate vs BPE; **neurogenic (diabetic) underactive bladder**; stricture only with history.
+
+- **MRI PI-RADS 4 anterior apex; 18-core biopsy: 4/6 sites 3+3** → **T2c + >50% cores = unfavourable intermediate**; PSMA for staging; a coexisting stone handled in the post-biopsy gap or after definitive treatment.
+
+### Case 12: 52-year-old doctor, PSA 11.5 rising, small nodule, PI-RADS 3, one core 3+3
+
+> **Ideal case sheet — Case 12: low-risk cancer suitable for active surveillance**
+>
+> **Chief complaint:** 52-year-old male (a doctor) referred with a **rising PSA (11.5)**; asymptomatic or minimal LUTS **(standard answer for symptoms)**.
+>
+> **History of presenting illness:** PSA trend; LUTS if any; sexual function; anxiety about the diagnosis.
+>
+> **Negative history:** no haematuria, UTI, bone pain, weight loss **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, **family history (brother/father <60?)**, BRCA-related cancers **(standard answer)**.
+>
+> **General & systemic examination:** fit, ECOG 0 **(standard answer)**.
+>
+> **Local examination:** DRE **small nodule** (give side and size).
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate (early) vs prostatitis/nodular BPH.
+
+- **MRI PI-RADS 3; biopsy one core 3+3 <5%** → low risk → **active surveillance** with the full protocol and counselling script (section 11); ProtecT.
+
+### Case 13: 83-year-old, phimosis, TURP + circumcision, 1% Gleason 3+3 (T1a)
+
+> **Ideal case sheet — Case 13: incidental T1a cancer in an 83-year-old**
+>
+> **Chief complaint:** 83-year-old male with voiding LUTS and **phimosis** × [duration not stated].
+>
+> **History of presenting illness:** LUTS with IPSS; ballooning, balanoposthitis; diabetes (phimosis in diabetics) **(standard answer)**.
+>
+> **Negative history:** no haematuria, retention, UTI; no bone pain **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, life expectancy **(standard answer)**.
+>
+> **General & systemic examination:** ECOG **(standard answer)**.
+>
+> **Local examination:** **phimosis**; DRE benign **(standard answer for DRE)**.
+>
+> **Provisional diagnosis & differentials:** BOO due to BPE ± phimosis.
+
+- **TURP + circumcision: 1% Gleason 3+3 = T1a** → **watchful waiting** (life expectancy <10 years). No PSMA, no MRI needed.
+
+### Case 14: 62-year-old, retention, 110 g gland, PSA 8
+
+> **Ideal case sheet — Case 14: large benign-feeling gland with a raised PSA**
+>
+> **Chief complaint:** 62-year-old male with **acute urinary retention**; catheterised.
+>
+> **History of presenting illness:** LUTS before retention (IPSS), precipitating factors, TWOC attempts.
+>
+> **Negative history:** no haematuria, fever, bone pain; no renal failure symptoms **(standard answer)**.
+>
+> **Past / personal / family history:** **5-ARI use** (PSA would be halved) **(standard answer)**.
+>
+> **General & systemic examination:** ECOG **(standard answer)**.
+>
+> **Local examination:** DRE large (110 g) firm smooth gland **(standard answer for the description)**.
+>
+> **Provisional diagnosis & differentials:** BPE with retention; PSA 8 raised by retention/catheter/large gland (**PSA density 8/110 ≈ 0.07, low**).
+
+- **Biopsy: 6 cores per side** were too few for the size, but with **low PSA density** manage as **BPH + AS** for any small cancer; **no LHRH agonist**; no "capsule-only" TURP — do a proper TURP/enucleation for the BPH.
+
+### Case 15: 72-year-old, high-volume mHSPC, CABG, creatinine 1.57, cord compression
+
+> **Ideal case sheet — Case 15: high-volume mHSPC presenting with metastatic spinal cord compression**
+>
+> **Chief complaint:** 72-year-old male brought on a stretcher with **weakness of both lower limbs** × [hours/days — duration decides prognosis] and back pain.
+>
+> **History of presenting illness:** back pain (site, night pain); **true loss of power vs pain-limited movement**; sensory level, **bowel and bladder control**; LUTS.
+>
+> **Negative history:** no trauma; no fever (infective spondylitis); no prior prostate treatment **(standard answer)**.
+>
+> **Past / surgical history:** **CABG**, **hypertension**, **creatinine 1.57**; antiplatelets **(standard answer for antiplatelets)**.
+>
+> **Personal / family history:** to be stated **(standard answer)**.
+>
+> **General & systemic examination:** ECOG (bed-bound); **neurological examination: power, tone, reflexes, sensory level, saddle anaesthesia, anal tone**; spine tenderness.
+>
+> **Local examination:** DRE hard prostate (state findings) **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **metastatic spinal cord compression from carcinoma prostate**; DD other primaries (lung, kidney, myeloma), infective spondylitis.
+
+- **Immediately:** **dexamethasone, urgent MRI whole spine, spine surgeon**; **orchiectomy** with **prostate biopsy and frozen section** under the same anaesthesia (or degarelix if no histology); never an agonist alone. PSMA: **bone, liver, nodes = high volume**.
+- **Systemic:** fitness/CGA → **ADT + abiraterone (not triplet: unfit; creatinine is not itself a docetaxel contraindication)**; zoledronic acid after dental check.
+- **Course:** PSA nadir **0.346** at 6 months; abiraterone stopped after a year for **LV dysfunction → enzalutamide**; **PSA 3.11 at 2 years with liver progression → mCRPC** (section 24: docetaxel if fit, Lu-PSMA if avid, PARP if mutated, palliative care).
+
+### Case 16: 67-year-old, LUTS + low back pain, PSA 47, 5+5, high volume
+
+> **Ideal case sheet — Case 16: high-volume mHSPC (short case)**
+>
+> **Chief complaint:** 67-year-old male with **nocturia, poor stream and incomplete voiding** with **low-grade back pain** × [duration not stated].
+>
+> **History of presenting illness:** LUTS elaborated (frequency, urgency, nocturia, poor flow, intermittency, incomplete emptying; IPSS, bother, sexual activity); back pain (site, onset, character, radiation, aggravating/relieving factors); weight loss, breathlessness, pedal oedema. In a short case, keep the history brief and present it already pointing to the diagnosis.
+>
+> **Negative history:** **no limb weakness or sensory/bowel/bladder change (say "no neurological deficit")**; no haematuria, retention, catheter; no fever **(standard answer for some negatives)**.
+>
+> **Past / personal / family history:** **hypertension** only; **no family history**.
+>
+> **General & systemic examination:** **mild tenderness over the spine**; ECOG; no neurological deficit.
+>
+> **Local examination:** DRE **grade 3, hard, with palpable nodules in both lobes**, median sulcus obliterated, mucosa mobile, rectum empty, no blood on the glove, anal tone normal, no fissure.
+>
+> **Provisional diagnosis & differentials:** **BOO due to an enlarged prostate, most likely malignant**, with possible spinal metastases.
+
+- **Investigations:** CBC, RFT, PSA, urine routine and culture (**culture negative, so the PSA 47 is trusted**), USG, uroflow. **MRI is justified only for local staging** (PSA not in hundreds), not "to find PI-RADS 4–5 to biopsy" — the hard nodules mandate biopsy anyway. MRI: 44 cc, median lobe, **PI-RADS 4 with SV involvement**; note **prostate volume (PSA density for PI-RADS 3 decisions: biopsy if >0.15; RT planning)**.
+- **Biopsy:** **systematic 12-core** (targeted unnecessary): **10/12 cores 5+5 (GG5), PNI, 90% volume**; ask the pathologist to comment on NE/variant components in GG5 with low PSA (here PSA matches). **PSMA PET: multiple skeletal metastases** (skull, clavicle, scapula, D6, D7, D10, L-spine, sternum) → **high-volume mHSPC**.
+- **Treatment:** counsel with empathy; **ADT (all three options, pros/cons; any acceptable here because no cord threat)** + **docetaxel + abiraterone (triplet) if fit** (assess fitness first); DEXA, dental check, calcium/vitamin D, later bone agent; **alpha-blocker, channel TURP only if no response at 3–4 weeks** (or in the same sitting as orchiectomy if catheterised); **genetic testing** if the family could afford a PARP inhibitor later (or germline testing in a young patient with family history to guide relatives). **No dexamethasone or spine referral without signs of cord compression.** G8/CGA is mostly the medical oncologist's job.
+
+### Case 17: 71-year-old, hard fixed gland, rectal mucosa fixed (cT4), PSA 41, low-volume M1a
+
+> **Ideal case sheet — Case 17: cT4 disease with non-regional nodes only**
+>
+> **Chief complaint:** 71-year-old male with LUTS × [duration not stated]; PSA 41.
+>
+> **History of presenting illness:** LUTS; **rectal symptoms** (tenesmus, bleeding, altered bowel habit) **(standard answer)**.
+>
+> **Negative history:** no bone pain, cord symptoms, weight loss; no renal failure symptoms **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, nodes **(standard answer)**.
+>
+> **Local examination:** DRE **hard, fixed gland with fixed rectal mucosa (cT4)**.
+>
+> **Provisional diagnosis & differentials:** locally advanced carcinoma prostate invading the rectum; DD primary rectal carcinoma invading the prostate (PSA, biopsy and IHC decide).
+
+- **Skip MRI** (RP out of question); **biopsy → 5+5**; **baseline PSMA** to classify volume and judge response: **non-regional nodes only → low-volume M1a** → **ADT + abiraterone**; **RT to the prostate only if the rectum is free** (fistula risk).
+
+### Case 18: 68-year-old, high-risk 4+5, pT3b, non-focal margins, pN0 (11 nodes)
+
+> **Ideal case sheet — Case 18: post-RP follow-up with adverse pathology**
+>
+> **Chief complaint:** 68-year-old male, **post radical prostatectomy + ePLND** for high-risk 4+5 cancer, for follow-up [interval not stated].
+>
+> **History of presenting illness:** date of surgery; **pre-op agonist doses (hence "yp")**; **continence (pads/day)**, erectile function; PSA at 6 weeks.
+>
+> **Negative history:** no bone pain, weight loss; no urinary retention/thin stream (bladder neck contracture) **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, wound, lymphocele/hernia **(standard answer)**.
+>
+> **Local examination:** DRE of the prostatic bed (rarely useful) **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **ypT3b pN0 (0/11), non-focal margins ≥3 mm** — high risk of BCR.
+
+- **Discussion:** PSA at 6 weeks; **PSA persistence (≥0.1 at 4–8 weeks) vs BCR (≥0.2 confirmed)**; **adjuvant RT (pT3b with extensive margins is the group where it is still considered) vs early salvage RT (RAVES, RADICALS-RT, GETUG-AFU 17)**; EAU pN1 options for comparison; EMBARK for high-risk BCR.
+
+### Case 19: 74-year-old, LUTS, right nodule, PSA 4.5 → 7.2, PI-RADS 3 transition zone, benign biopsy → TURP
+
+> **Ideal case sheet — Case 19: rising PSA with a nodule and an equivocal MRI**
+>
+> **Chief complaint:** 74-year-old male with **frequency, urgency and nocturia** × [give a timeline, e.g. 6 months — the class insisted every complaint must have one], improved initially on medication.
+>
+> **History of presenting illness:** storage-predominant LUTS with partial response to an alpha-blocker; **IPSS split into voiding and storage sub-scores plus QoL**; **antibiotics already given for the raised PSA (drug and duration)**; PSA **4.5 → 7.2 in about 3 months** (nearly doubled); no recurrent UTI; **no instrumentation before the PSA**.
+>
+> **Negative history:** **no haematuria** (say it plainly, not "over the last 6 months"); no instrumentation/catheterisation (stricture, PSA rise); no facial oedema, breathlessness, lower-limb oedema (renal failure); no bone pain, weight loss **(standard answer for the last)**.
+>
+> **Past / personal / family history:** **no comorbidities**; family history and smoking to be stated **(standard answer)**.
+>
+> **General & systemic examination:** conscious, oriented, vitals stable; per abdomen no lump, no organomegaly, bladder not palpable.
+>
+> **Local examination:** no fissure/fistula; DRE **grade 3 prostatomegaly, firm, non-tender, mucosa mobile, no blood on the finger, one nodule palpable on the right side** — **give its size and consistency**. Know both the **finger (DRE) grading and the sonographic grading**.
+>
+> **Provisional diagnosis & differentials:** BOO due to BPE vs carcinoma prostate (nodule + rising PSA); DD for a nodule: **chronic (granulomatous) prostatitis, prostatic calculus**.
+
+- **Investigations:** Hb 11.8, TLC 7450, creatinine 0.6; **PSA 4.5 → 7.2**; urine routine (culture only if pus cells/bacteria); **uroflow: Qmax 12.6 mL/s, prolonged voiding** (obstruction vs detrusor underactivity — can't distinguish without pressure-flow); **PVR was not recorded (a gap)**; USG volume about 90 g.
+- **"Suspicious nodule" is not a clinical finding.** **There is a nodule or there is no nodule.** A hard nodule must be investigated, irrespective of PSA. (Examiner's words: if you say "suspicious", you are not sure of your own examination.)
+- **With a nodule + rising PSA after antibiotics → mpMRI directly** (most faculty); f/t PSA and PSA density are not needed when there is a nodule. **Without a nodule** (clinically benign 90 g gland, PSA rising after antibiotics): repeat PSA in **4–6 weeks** (no fixed rule; 2–3 weeks to 3 months were all suggested) or f/t PSA; in the exam two PSA values ~3 months apart, rising >80% after antibiotics, already justify MRI. Rule out infection and other causes before ordering an MRI just because it is available.
+- **MRI report:** prostate 92 g; **1.1 × 1.0 × 1.2 cm T2-hypointense lesion in the right anterior transition zone at the base, mild high-b-value signal with low ADC, early enhancement and wash-out**; PZ normal; capsule intact, NVB and SV normal → **PI-RADS 3 (equivocal)**.
+- **PI-RADS 3 decision:** use **PSA density** — **biopsy if PSAD >0.15** (EAU risk-calculator approach) (Correct: the class quoted a PSAD threshold of **0.8**; the cut-off is **0.15**; here PSAD = 7.2/92 ≈ 0.08). **But with a palpable nodule corresponding to the lesion side, biopsy** (older teaching: palpable nodule = biopsy, which many examiners still hold). Without a nodule, a safe answer is repeat PSA at 4–6 weeks and biopsy if it stays up; either is defensible with counselling. **Zone does not change the PI-RADS 3 rule.**
+- **Outcome:** biopsy **benign** → symptomatic with suboptimal flow → **TURP** (cancer reasonably excluded, so "nobody is wrong in doing a TURP"); HPE awaited. If no surgery: **repeat PSA at 3 (–6) months** for an anxious patient; if it rises (e.g. to 12) → **MRI-targeted (fusion) repeat biopsy**.
+- **Size and surgery (BPH):** for a gland **>80 g**, TURP should not be the first choice in the exam — **enucleation (HoLEP/ThuLEP/bipolar) or open/robotic simple prostatectomy**; >200 g → open/robotic simple prostatectomy; refer to an enucleation centre if not trained. Laser choice matters on antiplatelets/bleeding tendency; **holmium enucleates; thulium (contact) laser cuts/vaporises and is poorer for enucleation; thulium fibre laser is a different laser**. (Many centres still do monopolar TURP up to 160–180 g — practice, not the exam answer.)
+- **Lessons:** say "nodule" or "no nodule"; give timelines; IPSS with sub-scores; PSAD 0.15 for PI-RADS 3.
+
+### Case 20: 67-year-old, retention, 136 g gland, PSA 3.2 on dutasteride, PI-RADS 4 → biopsy (not PSMA) → chronic prostatitis → TURP
+
+> **Ideal case sheet — Case 20: large gland in retention with an MRI lesion**
+>
+> **Chief complaint:** 67-year-old male with **frequency, urgency and nocturia**, now in **urinary retention**; repeated failed trials without catheter (two to three).
+>
+> **History of presenting illness:** LUTS before retention (IPSS); **nature of retention (acute/chronic, volume drained)**, precipitating factors; **medications — long-term dutasteride** (so PSA 3.2 ≈ **6.4 corrected**) and alpha-blocker; previous bother.
+>
+> **Negative history:** no haematuria or dysuria; no instrumentation; no facial oedema, breathlessness, lower-limb oedema; no bone pain, weight loss **(standard answer for the last)**.
+>
+> **Past / personal / family history:** **no comorbidities**.
+>
+> **General & systemic examination:** stable vitals; abdomen no lump or organomegaly.
+>
+> **Local examination:** no fissure; DRE **grade 3 prostatomegaly, non-tender, mucosa mobile, no blood on the finger**, no nodule.
+>
+> **Provisional diagnosis & differentials:** **BPE with urinary retention**; carcinoma prostate to be excluded only if there is a reason (corrected PSA, DRE).
+
+- **Investigations:** Hb 13, TLC 9000, creatinine 1.1, **PSA 3.2 (on dutasteride → double it)**; USG **7 × 6 × 5.6 cm, 136 cc**.
+- **TWOC or surgery?** Decide on IPP, retention volume, previous symptoms and medication; at least one TWOC on an alpha-blocker (silodosin 8 mg) is reasonable; after repeated failures → surgery.
+- **Should an MRI be done before open prostatectomy?** The panel's view: **no** — with a benign DRE and a corrected PSA of ~6.4 in a 136 g gland (low PSA density), there is no suspicion of cancer; open/enucleation specimens are examined anyway; USG suffices to plan (median lobe → transvesical vs retropubic). **MRI only if something points to cancer** (nodule, nodes on USG, PSA out of proportion). The MRI was done anyway and showed an **18 × 12 mm hypointense left PZ nodule with heterogeneous enhancement, PI-RADS 4**.
+- **PI-RADS 4 → biopsy, not PSMA PET.** PSMA is a staging test after histology; it does not replace biopsy (chronic prostatitis can be PSMA-avid). If the patient refuses biopsy and asks for "PSMA and surgery if negative", explain that it is against the recommendation, document it, and in the exam **stick to the guideline answer: biopsy**. Examiners deliberately tempt you with such shortcuts.
+- **Biopsy: chronic prostatitis** (a cause of a PI-RADS 4 lesion and PSA rise).
+- **Definitive treatment for a 136 g gland in retention:** counsel for **open (transvesical/retropubic) prostatectomy** after cystoscopy, or **enucleation (HoLEP/ThuLEP)**, laparoscopic/robotic simple prostatectomy; refer to a higher centre if not available. In the class he had a **TURP**; after catheter removal he went into retention from **clots**, passed them and then voided well. (Correct: TURP is not the exam answer above ~80 g.)
+- **MISTs for large glands (theoretical question):** Rezum and UroLift are for **<80 g** (Rezum can be used in larger glands with more injections, longer catheterisation, more dysuria); **Aquablation** (water jet; two passes for >150 g) and **prostatic artery embolisation** (slow, erratic shrinkage over ~3 months) are the only MISTs for large glands; **iTind** (temporary implantable nitinol device, 5–7 days, pressure necrosis at 12, 5 and 7 o'clock; for glands <60 g; ~70% response at 5 years).
+- **Lessons:** correct the PSA for 5-ARIs; MRI only when cancer is suspected; PI-RADS 4 → biopsy; don't let the examiner talk you out of the guideline.
+
+### Case 21: 62-year-old, incidental Gleason 4+4 on TURP chips
+
+> **Ideal case sheet — Case 21: high-grade cancer found incidentally after TURP**
+>
+> **Chief complaint:** 62-year-old male with LUTS (**IPSS: frequency 2, urgency 3, nocturia 3, intermittency 2, straining 2, incomplete emptying 3**) who **underwent TURP elsewhere** and has come with the histopathology report **1 week after TURP**.
+>
+> **History of presenting illness:** pre-TURP **PSA 7.9, 50 g prostate, pre-void 350 mL, PVR 110 mL, uroflow voided volume 290 mL, Qmax 7.2, Qave 3 mL/s**; post-TURP voiding, continence, haematuria.
+>
+> **Negative history:** no bone pain, cord symptoms, weight loss; no post-TURP retention, incontinence or clot retention **(standard answer)**.
+>
+> **Past / personal / family history:** **diabetic and hypertensive on medication**; no major cardiac event; life expectancy >10 years.
+>
+> **General & systemic examination:** ECOG 0–1; **cardiac fitness work-up (2D echo)** in a diabetic hypertensive.
+>
+> **Local examination:** pre-TURP DRE **grade 2, non-tender, mucosa mobile** (no nodule).
+>
+> **Provisional diagnosis & differentials:** **carcinoma prostate, Gleason 4+4 (GG4), detected on TURP chips (cT1a/T1b by % of chips)** — high risk.
+
+- **What should have been done before TURP:** PSA 7.9 with PSAD ~0.16 → **mpMRI (± f/t PSA)** before surgery.
+- **Now:** high risk → **mpMRI after 3–4 weeks** (local staging of the residual gland: margins, SV, fat planes, candidacy for RP) + **PSMA PET-CT** (can be done immediately). MRI: PZ bilateral mid-gland T2 hypointensity without restriction = PI-RADS 1; **TZ lesion at base/mid gland adjacent to the TURP defect with low ADC and early enhancement = PI-RADS 5**. No metastases.
+- **Options:** **RP + ePLND** (life expectancy >10 years, fit) or **RT (IMRT/IGRT; VMAT is a delivery technique) + ADT (18–36 months)**; survival similar, side-effect profiles differ. After RP, **salvage RT is easy**; after RT, **salvage RP is difficult**. BCR definitions: **after RT nadir + 2; after RP PSA ≥0.2 confirmed** (Correct: the class said "more than 0.25").
+- **ADT while waiting?** Not if RP/RT follows in 3–4 weeks (fibrosis with agonists).
+- **Counselling:** organ-confined on imaging, but GG4 → risk of micrometastasis → possible adjuvant/salvage therapy; prognosis from nomograms.
+- **Approach:** robotic RP favoured after TURP (small, adherent gland; better vision and suturing).
+
+### Case 22: 58-year-old, failed TWOC on a catheter, 1 year after RT + LHRH agonist, PSA 0.78 → 2.3
+
+> **Ideal case sheet — Case 22: retention and rising PSA after radiotherapy + ADT**
+>
+> **Chief complaint:** 58-year-old male, a known case of adenocarcinoma prostate treated with **radiotherapy + long-term LHRH agonist 1 year ago**, with **recurrent failed trials without catheter**, presently on a **14 Fr silicone catheter (for 6 months; last changed 1 month ago)**.
+>
+> **History of presenting illness:** voiding before retention; catheter changes; haematuria; fever; **PSA trend: 0.78 seven months ago → 2.3 now**; any recent imaging (PSMA).
+>
+> **Negative history:** **no fever**; no haematuria **(as presented)**; no bone pain, cord symptoms, weight loss; no bowel symptoms (radiation proctitis) **(standard answer for the last)**.
+>
+> **Past / personal / family history:** original stage/risk group, RT dose, ADT duration; comorbidities (a young man may still have received RT for cardiac reasons) **(standard answer)**.
+>
+> **General & systemic examination:** **haemodynamically stable**, afebrile; ECOG **(standard answer)**.
+>
+> **Local examination:** catheter in situ; DRE of the irradiated gland (hard, fibrotic) **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **BOO after RT**: local recurrence (rising PSA) vs benign obstruction vs radiation bladder neck contracture/stricture vs contracted/underactive bladder; rising PSA on ADT → **progression towards castration resistance (not "recurrence")**; catheter-related E. coli bacteriuria may raise PSA.
+
+- **Investigations:** Hb 14, **TLC 14,440**, creatinine 1.2, **PSA 2.3**, urine **WBC 8200/hpf**, culture **E. coli** (catheter colonisation; treat if symptomatic or before instrumentation). Phoenix not yet met (nadir 0.78 + 2 = 2.78). Check **testosterone** (castrate?) **(standard answer)**.
+- **Imaging:** **PSMA PET-CT** (CT if not available).
+- **Bladder drainage:** **suprapubic catheter** (less infection, avoids urethral damage) rather than channel TURP: **irradiated rigid urethra may not take a large resectoscope; landmarks lost; high risk of sphincter injury and incontinence; recurrence will re-obstruct**.
+- **Side question — localised cancer, RT chosen, in retention:** ADT + alpha-blocker → TWOC at 4–6 weeks (ADT relieves ~50%); if it fails → **channel TURP before RT** → RT after healing (section 26).
+- **Lessons:** biochemical "recurrence" only after definitive therapy with the correct definition; in a man on ADT a rising PSA is progression; do surgery before RT, not after.
+
+### Case 23: Ward class — X-ray pelvis with a lytic pubic lesion; single synchronous metastasis
+
+> **Ideal case sheet — Case 23: bone lesion as the presenting feature of prostate cancer (ward class)**
+>
+> **Chief complaint:** elderly male (age to be elicited; scenario continued as a **62-year-old**) with pain over the right pubic/hip region × [duration not stated]; an X-ray pelvis shows a **lytic lesion in the right inferior pubic ramus**.
+>
+> **History of presenting illness:** bone pain (site, night pain, trauma), LUTS, haematuria, weight loss; symptoms of other primaries (cough/haemoptysis, breast lump, neck swelling, flank mass) **(standard answer)**.
+>
+> **Negative history:** no limb weakness or sphincter disturbance (cord compression); no impending fracture symptoms (pain on weight-bearing) **(standard answer)**.
+>
+> **Past / personal / family history:** smoking (lung, kidney, bladder); family history **(standard answer)**.
+>
+> **General & systemic examination:** **spine examination and lower-limb neurology**, lymph nodes, thyroid, breasts, chest **(standard answer for the last three)**.
+>
+> **Local examination:** **DRE (nodular hard prostate?)**, abdominal examination for a renal mass.
+>
+> **Provisional diagnosis & differentials:** bone metastasis — **prostate, kidney** (urology), breast, bronchus, thyroid; myeloma.
+
+- **Work-up and treatment:** section 26 (PSA, ALP, biopsy, PSMA PET or CT + bone scan; FDG PET and biopsy of the lesion if the primary is not found; castration choice; synchronous vs metachronous oligometastasis).
+
+### Case 24: 82-year-old fit PT teacher, NMIBC on BCG, Gleason 3+3 prostate cancer found at 9-month cystoscopy
+
+> **Ideal case sheet — Case 24: double malignancy (bladder + prostate) in a fit octogenarian**
+>
+> **Chief complaint:** 82-year-old male (a physical-training teacher, walks 4–5 km daily, no comorbidity) on follow-up for **Ta low-grade intermediate-risk NMIBC treated with TURBT + SI MMC + BCG** (presented with painless haematuria; full case in the CA bladder notes), in whom a **growth in the prostatic urethra was biopsied at the 9-month cystoscopy**.
+>
+> **History of presenting illness:** bladder history (three negative check cystoscopies, biopsies negative, no CIS); LUTS (on alpha-blocker for BPH for 2 years; flow later decreased); **PSA 2.1** at diagnosis, **later 15 and then 20**; anxiety ("I don't want to live with the fear of cancer").
+>
+> **Negative history:** no bone pain, weight loss; no recurrence of haematuria **(standard answer for the first)**.
+>
+> **Past / personal / family history:** **no comorbidity**, no addictions, no family history of malignancy.
+>
+> **General & systemic examination:** fit, ECOG 0.
+>
+> **Local examination:** DRE grade 2, mobile prostate.
+>
+> **Provisional diagnosis & differentials:** **adenocarcinoma prostate Gleason 3+3 (10% of one of two bits; basal cells absent on IHC, AMACR/PSA/NKX3.1 support prostatic origin)** coexisting with intermediate-risk NMIBC.
+
+- **MRI: PI-RADS 2**, PSA 2.1 → **PSA density very low** → class answer: **watchful waiting** (life expectancy <10 years assumed). When PSA rose to 15–20 with poorer flow: channel TURP for symptoms; ADT (orchiectomy or agonist) only if he insists or symptoms arise.
+- **Faculty refinement:** **estimate life expectancy, not age** — a fit athlete of 82 may live 10 years → **AS** (MRI, PSA, peripheral-zone biopsy) becomes reasonable; RT (± TURP) if treatment is wanted; if the bladder cancer progresses, **radical cystoprostatectomy** treats both. **Customised counselling of both cancers**; no guideline dictates the sequence.
+- **Bladder follow-up for intermediate risk** and re-TURBT indications were asked in the same case (see the CA bladder notes).
+
+### Case 25: OSCE — radical prostatectomy specimen, pT3a pN1
+
+> **Ideal case sheet — Case 25: the RP specimen station (no patient)**
+>
+> **Chief complaint:** not applicable — spot station with photographs of a **radical prostatectomy specimen with seminal vesicles and separately submitted pelvic nodes**; the report later given is **pT3a N1**.
+>
+> **History of presenting illness / negative history / past history:** the station tests the operation, not the history; in a matching long case, take the standard prostate history (section 2 template).
+>
+> **General & local examination:** not applicable; describe the specimen fully (shape, apex, base, SVs, nodes).
+>
+> **Provisional diagnosis & differentials:** RP + bilateral ePLND for clinically localised prostate cancer.
+
+- **Answers expected:** indications, ePLND boundaries and templates, frozen section (no), ProtecT, AS protocol, adjuvant therapy for pN1 and timing of post-op RT — all in section 26.
+
+---
+
+## 28. All the cases at a glance
 
 | Case | Key findings | Teaching / management |
 |---|---|---|
@@ -1003,17 +1689,25 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 | 67 M, PSA 47, hard nodular grade 3, MRI PI-RADS 4 + SV | 5+5, 10/12 cores; PSMA multiple bone mets | High-volume mHSPC; MRI justified only for local staging (PSA not in hundreds); systematic 12-core enough; triplet if fit; genetics if affordable |
 | 71 M, hard fixed gland, rectal mucosa fixed (T4), PSA 41 | 5+5; non-regional nodes only | Skip MRI; biopsy; baseline PSMA to judge response; low-volume M1a: ADT + abiraterone; RT to prostate only if rectum is free |
 | 68 M, high-risk 4+5, pT3b, non-focal margins ≥3 mm, pN0 (11 nodes) | ypT3b (prior agonist doses) | Adjuvant vs early salvage RT; PSA at 6 weeks; EAU pN1 options; BCR and PSA persistence definitions; EMBARK |
+| 74 M, frequency/urgency/nocturia, right nodule, PSA 4.5 → 7.2 after antibiotics (case 19) | MRI PI-RADS 3 right anterior TZ, 92 g (PSAD ~0.08); uroflow Qmax 12.6 | "Nodule or no nodule"; IPSS with sub-scores; PI-RADS 3 → biopsy if PSAD >0.15 (Correct: class said 0.8) or a nodule; biopsy benign → TURP; >80 g → enucleation/open in the exam |
+| 67 M, retention, 136 g gland, PSA 3.2 on dutasteride (case 20) | MRI (not needed) PI-RADS 4 left PZ | Double PSA on 5-ARI; MRI only if cancer suspected; **PI-RADS 4 → biopsy, not PSMA**; chronic prostatitis; TURP done; MISTs for large glands (Aquablation, PAE, iTind) |
+| 62 M, DM/HTN, TURP elsewhere (PSA 7.9, 50 g) (case 21) | Gleason 4+4 on chips; MRI TZ PI-RADS 5 beside TURP defect; PSMA negative | MRI should have preceded TURP (PSAD 0.16); MRI at 3–4 weeks + PSMA; RP + ePLND (robotic) vs RT + ADT; no ADT while waiting; BCR ≥0.2 (Correct: class said 0.25) |
+| 58 M, 1 year after RT + LHRH agonist, catheter for 6 months (case 22) | PSA 0.78 → 2.3; E. coli; TLC 14,440 | Phoenix not met (2.78); rising PSA on ADT = progression; PSMA PET; **SPC rather than TURP after RT**; channel TURP before RT |
+| Ward class: lytic right inferior pubic ramus lesion; scenario 62 M with a single synchronous metastasis (case 23) | Unknown primary | Bone-metastasis primaries; prostate mets blastic (Correct); PSA/DRE → biopsy → PSMA; FDG PET + lesion biopsy if no primary; orchiectomy vs agonist vs antagonist; synchronous vs metachronous oligometastasis |
+| 82 M fit PT teacher, NMIBC + Gleason 3+3 on prostatic urethral biopsy (case 24) | PSA 2.1 → 15 → 20; PI-RADS 2 | WW vs AS defined; life expectancy, not age; customised counselling of double malignancy |
+| OSCE: RP specimen, pT3a N1 (case 25) | — | Describe specimen; ePLND boundaries/templates; no frozen section; pN1 options; post-op RT timing; ProtecT |
+| 75 M (nuclear medicine lecture), PSA >100, chest and back pain | Extensive osteoblastic metastases on bone scan | MDP mechanism and pitfalls; why FDG fails; PSMA "one-stop shop"; theranostics (Lu-177, Ac-225) |
 
 ---
 
-## 26. Rapid-fire viva questions
+## 29. Rapid-fire viva questions
 
 | Question | Answer |
 |---|---|
 | PSA half-life | **2–3 days** |
 | When to check PSA after RP | **6 weeks** (undetectable) |
 | PSA persistence | ≥0.1 ng/mL at 4–8 weeks after RP |
-| BCR after RP | >0.2 ng/mL, confirmed rising (EAU; AUA ≥0.2 confirmed) |
+| BCR after RP | **≥0.2 ng/mL**, confirmed rising (EAU and AUA) |
 | BCR after RT | **Phoenix: nadir + 2 ng/mL**; old ASTRO = 3 consecutive rises |
 | Castrate testosterone | **<50 ng/dL (1.7 nmol/L)**, ideally <20 |
 | PSA density cut-off | **0.15 ng/mL/cc** (use in PI-RADS 3) |
@@ -1085,10 +1779,35 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 | SWOG 9346 7-month PSA | ≤0.2 → OS ~75 mo; 0.2–4 → 44; >4 → 13 |
 | Cord compression drugs | Dexamethasone; orchiectomy or degarelix, never agonist alone |
 | Palliative RT dose for bone pain | 8 Gy single fraction |
+| PSA density threshold in PI-RADS 3 | **>0.15** (not 0.8) |
+| IPSS components | Total /35 = voiding (Q1, 3, 5, 6) + storage (Q2, 4, 7); QoL score 0–6 |
+| PSA in a man on a 5-ARI | Double the measured value |
+| PI-RADS 4 in a benign-feeling gland | Biopsy, not PSMA PET |
+| "Suspicious nodule" | Not a finding: nodule or no nodule |
+| Cancer on TURP chips | T1a ≤5%, T1b >5% of resected tissue |
+| MRI after TURP / RP after TURP | ~4 weeks / ~3 months |
+| MDP bone scan mechanism | Hydroxyapatite (bisphosphonate) analogue taken up at osteoblastic activity; image at 2.5–3 h |
+| False-negative bone scan | Purely lytic deposits (RCC, myeloma), early marrow disease |
+| False-positive bone scan | Fractures, trauma, degenerative disease, Paget's |
+| Why FDG PET fails in prostate cancer | Low glucose metabolism; urinary FDG in the prostatic urethra masks the gland |
+| PSMA | Type II transmembrane glycoprotein; tracer binds the extracellular domain and is internalised |
+| Physiological PSMA uptake | Lacrimal and salivary glands, liver, spleen, small bowel, kidneys, bladder |
+| Theranostics | Same target for diagnosis (Ga-68 PSMA) and therapy (Lu-177 or Ac-225 PSMA) |
+| Lu-177-PSMA-617 regimen (VISION) | 7.4 GBq 6-weekly, up to 6 cycles |
+| Ac-225 vs Lu-177 PSMA | One Ac cycle ≈ four Lu cycles (as taught); more xerostomia |
+| Lytic vs blastic metastases | Prostate blastic; RCC, myeloma, thyroid, lung lytic |
+| Orchiectomy: advantages | Irreversible, cheap (one-time), castrate in hours, no flare, no anti-androgen cover |
+| Synchronous low-volume/oligometastatic | ADT + ARPI + RT to prostate |
+| Metachronous oligorecurrence | ADT ± metastasis-directed therapy (STOMP, ORIOLE) |
+| ePLND boundaries | Common iliac bifurcation; genitofemoral nerve; deep circumflex iliac vein/Cloquet; bladder; obturator nerve |
+| Frozen section of nodes at RP | Not done; PLND is staging/prognostic |
+| TURP after RT | Avoid (rigid urethra, lost landmarks, incontinence); SPC; resect before RT |
+| MISTs for glands >80 g | Aquablation, prostatic artery embolisation |
+| iTind | Temporary nitinol device, 5–7 days, glands <60 g |
 
 ---
 
-## 27. Exam technique
+## 30. Exam technique
 
 - **History fast, investigations in one go, then stratify risk, then counsel, then treat, then follow up.** Don't get stuck in history and basics.
 - **Diagnosis from history:** "BOO, probably prostatic, benign or malignant". Don't say "BPH" (histological) or "BPO" on history alone.
@@ -1106,4 +1825,10 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **When uncertain, fall back on institutional practice:** *"In our institute we do…"*. It is a safe exit for TRUS vs TP, PSMA for low risk, open vs robotic.
 - **Elderly patients:** always estimate life expectancy (family longevity, comorbidity, G8/CGA) before advising PSA, biopsy or radical treatment; know AS vs WW clearly.
 - **Know whole-number doses** of ADT drugs, ARPIs, docetaxel, zoledronic acid and denosumab, and the cost range in India; affordability decides many choices.
+- **Say "nodule" or "no nodule"**, with side, size and consistency; never "suspicious nodule".
+- **Give every complaint a timeline and state negatives plainly** ("no haematuria", not "no haematuria in the last 6 months").
+- **IPSS = total + voiding and storage sub-scores + QoL.** Calculate it while the history is read out.
+- **When the examiner offers a shortcut** ("he refuses biopsy — why not PSMA and operate if negative?"), stick to the guideline answer (biopsy), and say you would document the patient's informed refusal.
+- **In back pain with spinal metastases, volunteer "no neurological deficit"**; dexamethasone and spine referral only when the cord is at risk.
+- **At an OSCE specimen or film, describe everything in one go** (shape, orientation, structures, nodes; or film type, centring, exposure, all bones) before naming it.
 - **Attend and answer live**, and write down the model answers taught (e.g. the RP-vs-RT justification, the channel-TURP sentence, the MRI defence) and use them word for word.
