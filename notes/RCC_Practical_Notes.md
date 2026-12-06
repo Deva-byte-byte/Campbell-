@@ -1,6 +1,6 @@
 # Renal Cell Carcinoma and Renal Masses – Practical Exam Notes
 
-Compiled from the RCC case-discussion classes: localized disease and the small renal mass, partial nephrectomy, renal vein and IVC thrombus, bilateral RCC, metastatic RCC and systemic therapy, angiomyolipoma, and the radiology lecture on renal masses and Bosniak cysts. The renal-mass cases from the pyeloplasty/stone ward classes and the pathology specimen class are also included. The standard history, negative history and examination come from the Pratik Shah ward notes (Part 2, RCC chapter, p. 660–676) and the case-sheet notebooks. Every point taught or asked is included, arranged by topic, with repeated points merged. Points taken from the Pratik Shah notes are marked **[Pratik Shah]** (these are textbook standard answers, not class teaching), and points from the case-sheet PDFs are marked **[case sheet]**. Where a question was asked but the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. UTUC and the approach to haematuria are in a separate file, as are adrenal masses.
+Compiled from the RCC case-discussion classes: localized disease and the small renal mass, partial nephrectomy, renal vein and IVC thrombus, bilateral RCC, metastatic RCC and systemic therapy, angiomyolipoma, and the radiology lecture on renal masses and Bosniak cysts. The renal-mass cases from the pyeloplasty/stone ward classes and the pathology specimen class are also included. The standard history, negative history and examination come from the Pratik Shah ward notes (Part 2, RCC chapter, p. 660–676) and the case-sheet notebooks. Every point taught or asked is included, arranged by topic, with repeated points merged. Textbook points are marked **(standard answer)**. Where a question was asked but the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. UTUC and the approach to haematuria are in a separate file, as are adrenal masses.
 
 1. The case flow for a renal mass case
 2. The standard case sheet: history
@@ -97,7 +97,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - In stone disease, the family history points to primary hyperoxaluria, cystinuria, RTA or hypercalciuria.
   - Ask organ by organ: kidney, ureter, bladder, prostate, testis.
 - **Scars** (e.g. hysterectomy, cholecystectomy) matter because adhesions affect a transperitoneal, laparoscopic or robotic approach.
-- **(standard answer) Why a palpable mass is rare in RCC:** the kidney is well protected in the retroperitoneum, cushioned by perinephric fat and covered posteriorly by thick paraspinal muscles. **[Pratik Shah]**
+- **(standard answer) Why a palpable mass is rare in RCC:** the kidney is well protected in the retroperitoneum, cushioned by perinephric fat and covered posteriorly by thick paraspinal muscles. **(standard answer)**
 
 ---
 
@@ -129,9 +129,9 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - A non-reducing left varicocele suggests a left renal mass or left renal vein thrombus.
   - A right-sided varicocele is rare, because an IVC thrombus extends upwards. It is seen only if the thrombus blocks the right gonadal vein; it can also be idiopathic.
   - In the exam say "any pathology obstructing the left renal vein or IVC". Do not jump to RCC.
-- **Lower limb oedema:** IVC thrombus, nodal compression, DVT, CKD, or hypoproteinaemia from liver metastases. **[Pratik Shah]**
+- **Lower limb oedema:** IVC thrombus, nodal compression, DVT, CKD, or hypoproteinaemia from liver metastases. **(standard answer)**
 - **Dilated abdominal wall veins:** collaterals of IVC block (unlikely in a 2-month history).
-- **(standard answer) Features suggesting IVC involvement:** lower limb oedema, caput medusae, isolated right varicocele, non-reducing varicocele, proteinuria, right atrial mass, non-function of the ipsilateral kidney. **[Pratik Shah]**
+- **(standard answer) Features suggesting IVC involvement:** lower limb oedema, caput medusae, isolated right varicocele, non-reducing varicocele, proteinuria, right atrial mass, non-function of the ipsilateral kidney. **(standard answer)**
 - **Pain without tenderness** means the clot colic has passed. There is no pyonephrosis, no tense hydronephrosis, no large mass and no extravasation.
 
 ---
@@ -156,8 +156,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **(standard answer) Blood and the urinary stream:**
   - Initial haematuria: urethra or meatus.
   - Terminal haematuria: bladder neck or prostatic urethra.
-  - Total haematuria: bladder or upper tract.
-  - **[Pratik Shah]**
+  - Total haematuria: bladder or upper tract. **(standard answer)**
 
 ### The classic triad
 - Flank pain, haematuria and a palpable mass. Seen in about 10–15% of patients, and it means advanced disease.
@@ -166,7 +165,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 | Syndrome | Mechanism / notes |
 |---|---|
-| Hypertension | Renin secretion, compression of the renal artery, AV shunting; ~80% resolve after nephrectomy if due to the mass |
+| Hypertension | Renin secretion, compression of the renal artery, AV shunting; ≈80% resolve after nephrectomy if due to the mass |
 | Anaemia | Haematuria, cachexia, marrow depression, chronic disease; poor prognosis |
 | Polycythaemia | Erythropoietin |
 | Hypercalcaemia | PTH-related peptide, calcitriol, bone metastasis |
@@ -206,7 +205,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - RCC (paraneoplastic renin).
   - Adrenal tumours (phaeochromocytoma, Conn's, Cushing's).
   - CKD caused by hypertension.
-- **(standard answer) Why other symptoms occur in RCC [Pratik Shah]:**
+- **(standard answer) Why other symptoms occur in RCC (standard answer):**
   - Cough or breathlessness: effusion, lung metastases, pulmonary embolism (more often with bland thrombus).
   - Seizures: vascular brain metastases with perilesional oedema or haemorrhage. Clear cell RCC is more prone to brain metastases.
   - Abnormal gait: spinal metastasis.
@@ -342,7 +341,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | Clinical | Lump, flank pain; haematuria less often | Haematuria early and frequent, cytology positive |
 
 - **(Correct:** the class said that RCC does not distort the renal shape and TCC does. It is the other way round: UTUC infiltrates while preserving the reniform shape (bean), and RCC deforms the contour (ball).**)**
-- Calcification is said to be central in RCC and peripheral in UTUC, but this is unreliable. **[Pratik Shah]**
+- Calcification is said to be central in RCC and peripheral in UTUC, but this is unreliable. **(standard answer)**
 - **When the features overlap (T3, central masses):** use cytology, cystoscopy, ureteroscopy with biopsy, or percutaneous biopsy. If the cytology or biopsy shows urothelial carcinoma, cystoscopy is needed (bladder). Cystoscopy has no role in RCC.
 
 ### Solid renal masses: the differential (radiology lecture)
@@ -381,7 +380,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | IV | T4 any N M0, or any T any N M1 |
 
 - **Say "T3b, Mayo level II", not "T2",** for an IVC thrombus below the liver.
-- **(standard answer) Changes from the 6th to 7th TNM edition [Pratik Shah]:**
+- **(standard answer) Changes from the 6th to 7th TNM edition (standard answer):**
   - T2 was split into T2a and T2b.
   - Contiguous adrenal involvement moved to T4 and non-contiguous adrenal involvement to M1.
   - Renal vein involvement moved from T3b to T3a.
@@ -400,12 +399,12 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | Translocation (Xp11/TFE3) RCC | — | Young patients, nodal disease |
 
 - **Infiltrative variants of RCC:** collecting duct, sarcomatoid, medullary. Most other RCCs have a pseudocapsule.
-- **Cystic degeneration** occurs in 10–20% and carries a better prognosis than solid RCC. **[Pratik Shah]**
+- **Cystic degeneration** occurs in 10–20% and carries a better prognosis than solid RCC. **(standard answer)**
 - **Multilocular cystic RCC** is now called *multilocular cystic renal neoplasm of low malignant potential*. It looks like Bosniak III/IV.
 - **Sarcomatoid differentiation:** distinguish pure renal sarcoma from sarcomatoid RCC. Sarcomatoid RCC carries a poor prognosis; immunotherapy works particularly well.
 - **IHC for a metastatic deposit of unknown origin:** PAX8, CA-IX, CD10, RCC marker. For an oncocytic tumour: CK7, CD117, Hale's colloidal iron (to exclude chromophobe).
 
-### Prognostic factors (standard answer, Pratik Shah)
+### Prognostic factors (standard answer)
 - **Clinical:**
   - Symptomatic (classic triad) presentation versus incidental detection.
   - Cachexia, paraneoplastic syndrome.
@@ -565,11 +564,11 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 | Class | Features (2019 version, simplified) | Malignancy risk | Management |
 |---|---|---|---|
-| I | Simple cyst: thin (≤2 mm) smooth wall, water density, no septa, calcification or enhancement | ~0% | None |
-| II | Minimally complex: few thin (≤2 mm) septa, fine calcification, non-enhancing high-attenuation cyst <3 cm (hyperdense) | ~0% | None |
-| IIF | Multiple hairline smooth septa, or minimally thickened smooth wall/septa; may have thick or nodular calcification; no measurable enhancing soft tissue | ~5–10% | Surveillance: CT/MRI at 6 and 12 months, then yearly for 5 years |
-| III | Thick or irregular enhancing wall or septa | ~50% (class: 35–50%) | Surgery (partial nephrectomy) or active surveillance after shared decision (EAU 2019+) |
-| IV | Enhancing soft-tissue nodule or component | ~90% (class: 70–90%) | Surgery (partial nephrectomy) |
+| I | Simple cyst: thin (≤2 mm) smooth wall, water density, no septa, calcification or enhancement | ≈0% | None |
+| II | Minimally complex: few thin (≤2 mm) septa, fine calcification, non-enhancing high-attenuation cyst <3 cm (hyperdense) | ≈0% | None |
+| IIF | Multiple hairline smooth septa, or minimally thickened smooth wall/septa; may have thick or nodular calcification; no measurable enhancing soft tissue | ≈5–10% | Surveillance: CT/MRI at 6 and 12 months, then yearly for 5 years |
+| III | Thick or irregular enhancing wall or septa | ≈50% (class: 35–50%) | Surgery (partial nephrectomy) or active surveillance after shared decision (EAU 2019+) |
+| IV | Enhancing soft-tissue nodule or component | ≈90% (class: 70–90%) | Surgery (partial nephrectomy) |
 
 - **Malignant features:** thick irregular septa or wall, thick irregular calcification, enhancing solid components or nodularity.
 - **Central cystic change inside a solid mass is usually necrosis, not a Bosniak IV cyst.** In Bosniak IV the solid element sits inside a cyst.
@@ -605,7 +604,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - A simulation study of a "biopsy-all" strategy suggested biopsy before treating masses under 4 cm. This is not yet a guideline.
 - **Safety (radiology lecture):** in a series of 5228 biopsies, complications were under 1%, and no tract seeding was found on histology of the perinephric fat. The fear of seeding is unfounded with a coaxial technique.
 
-### Technique and limitations (standard answer, Pratik Shah)
+### Technique and limitations (standard answer)
 - CT- or ultrasound-guided, coaxial, at least 2 cores, avoiding necrotic areas.
 - Sensitivity and specificity are about 90%.
 - **Limitations:**
@@ -637,7 +636,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | Imaging | Strict serial imaging | Minimal/none |
 
 - **AS aims** to avoid treatment complications without compromising cancer outcomes.
-- **Ideal AS candidate:** mass ≤3–4 cm (cT1a), solid, homogeneous, well defined, in an elderly or comorbid patient. Biopsy is recommended first to exclude aggressive histology. A young fit patient is a contraindication. **[Pratik Shah]**
+- **Ideal AS candidate:** mass ≤3–4 cm (cT1a), solid, homogeneous, well defined, in an elderly or comorbid patient. Biopsy is recommended first to exclude aggressive histology. A young fit patient is a contraindication. **(standard answer)**
 - **Guidelines:**
   - EAU: AS for cT1a in comorbid or elderly patients.
   - AUA: AS is an option for all patients with masses under 2 cm, and for masses under 4 cm in comorbid patients.
@@ -725,10 +724,10 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - On axial images, scroll up from below the 12th rib, then the 11th, then the 10th.
   - Upper pole or large tumour: higher rib (10th/11th) or a thoracoabdominal incision.
   - Lower pole tumour: 12th rib.
-- **Muscles cut in a flank incision:** latissimus dorsi, serratus posterior inferior, external oblique, internal oblique, transversus abdominis. **[Pratik Shah]**
+- **Muscles cut in a flank incision:** latissimus dorsi, serratus posterior inferior, external oblique, internal oblique, transversus abdominis. **(standard answer)**
 - **Never use a subcostal incision for a renal malignancy:** you need hilar control.
 - **Large tumours:** midline, Chevron, Makuuchi (J-shaped) or thoracoabdominal incision. Oncological surgeons often use midline or Chevron.
-- **Disadvantages of the flank position (standard answer, Pratik Shah):**
+- **Disadvantages of the flank position (standard answer):**
   - Reduced cardiac output and pulmonary reserve.
   - Intercostal nerve injury (flank bulge).
   - Familiar to urologists, and keeps outside the peritoneum.
@@ -916,7 +915,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - ISUP grade.
   - Sarcomatoid or rhabdoid features.
   - Necrosis, histotype, LVI.
-- **Impact:** a positive margin increases the risk of local recurrence but has no proven effect on cancer-specific or overall survival. Most local recurrences after PN are microsatellite or de novo lesions away from the resection margin. **[Pratik Shah]**
+- **Impact:** a positive margin increases the risk of local recurrence but has no proven effect on cancer-specific or overall survival. Most local recurrences after PN are microsatellite or de novo lesions away from the resection margin. **(standard answer)**
   - **(Correct/nuance:** the EAU does not recommend immediate re-surgery for a focal positive margin. Gross or high-risk margins need revision or radical nephrectomy.**)**
 - **Management:**
   - Low grade or focal margin: surveillance, which depends on patient anxiety.
@@ -968,7 +967,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   2. Suction and packing.
   3. Do not clamp blindly.
   4. Clamp the aorta or IVC if needed.
-- **Vascular injuries (standard answer, Pratik Shah):**
+- **Vascular injuries (standard answer):**
   - IMA: can be ligated (marginal artery of Drummond).
   - SMA: cannot be ligated and must be repaired.
   - IMV: can be ligated.
@@ -1001,7 +1000,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **Drainage figures (class):** the right kidney drains substantially to interaortocaval nodes (about 13–14%); the left kidney drains to para-aortic and pre-aortic nodes, with few interaortocaval (about 3–5%).
 - **LND in cytoreductive nephrectomy:** no survival benefit. Remove enlarged nodes.
 
-### Ipsilateral adrenalectomy (standard answer, Pratik Shah)
+### Ipsilateral adrenalectomy (standard answer)
 - **Indications:**
   - Upper pole tumour with radiological involvement of the adrenal.
   - Locally advanced (T3/T4) tumour.
@@ -1009,7 +1008,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - An abnormal adrenal on CT.
 - **Otherwise, preserve the adrenal.**
 
-### Angioembolisation before nephrectomy (standard answer, Pratik Shah)
+### Angioembolisation before nephrectomy (standard answer)
 - **Indications:**
   - Selected IVC thrombus.
   - Hilar mass or hilar nodes making hilar ligation difficult.
@@ -1040,7 +1039,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - Filling defect.
   - Enhancing thrombus.
   - Collaterals.
-- **False positive on the right:** the right renal vein is short, and mass effect can mimic involvement. **[Pratik Shah]**
+- **False positive on the right:** the right renal vein is short, and mass effect can mimic involvement. **(standard answer)**
 
 ### Mayo (Neves–Zincke) classification of tumour thrombus
 
@@ -1070,9 +1069,9 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - Thrombus expanding the IVC (large AP diameter at the ostium).
   - Complete occlusion.
   - When these are present, keep a graft (PTFE/Dacron) and a vascular surgeon ready. It is an injustice to the patient to find a grossly infiltrated IVC with no graft available.
-- **Supradiaphragmatic thrombus:** do a coronary angiogram as well, because CABG can be done at the same sitting while the patient is on cardiopulmonary bypass. **[Pratik Shah]**
+- **Supradiaphragmatic thrombus:** do a coronary angiogram as well, because CABG can be done at the same sitting while the patient is on cardiopulmonary bypass. **(standard answer)**
 
-### Peri-operative points (standard answer, Pratik Shah)
+### Peri-operative points (standard answer)
 - **LMWH from diagnosis:** reduces the risk of PE and may shrink bland thrombus.
 - **IVC filter is not routine:** it can cause contralateral renal vein thrombosis and makes thrombectomy difficult.
 - **Neoadjuvant systemic therapy to shrink the thrombus:** no guideline support.
@@ -1102,7 +1101,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **Unclamping order:**
   - The class gave two versions: suprarenal first, then contralateral renal vein, then infrarenal; and infrarenal first.
   - **(Correct:** textbooks differ. A common sequence is infrarenal IVC first, to back-bleed and de-air, then the contralateral renal vein, then the suprarenal IVC (and porta) last. The key points are de-airing before the final knot and restoring flow promptly. Pratik Shah's clamping order is: infrarenal IVC, contralateral renal vein, porta hepatis, suprarenal IVC.**)**
-- **Left-sided RCC with IVC thrombus is harder (standard answer, Pratik Shah):**
+- **Left-sided RCC with IVC thrombus is harder (standard answer):**
   - The IVC is difficult to reach from the left; both colons must be mobilised.
   - Clamping the right renal vein congests the right kidney, because the right renal vein has no collaterals. Clamp the right renal artery too, or keep the clamping time short.
   - The left renal vein has collaterals (gonadal, adrenal, lumbar), so clamping it for a right-sided tumour is well tolerated.
@@ -1179,7 +1178,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - Syndromic features.
   - Specific histology (FH-deficient, SDH-deficient, BHD-type hybrid tumours, papillary type 2).
   - Not needed for an older patient with a unilateral, unifocal tumour and no family history.
-- **(standard answer) Screening for RCC (Pratik Shah):**
+- **(standard answer) Screening for RCC (standard answer):**
   - Not for the general population.
   - High-risk groups:
     - Acquired cystic kidney disease on dialysis: start screening after 3 years of haemodialysis.
@@ -1219,9 +1218,9 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 | Risk group | Factors | Median survival (TKI era, approximate) |
 |---|---|---|
-| Favourable | 0 | ~43 months |
-| Intermediate | 1–2 | ~23 months |
-| Poor | 3–6 | ~8 months |
+| Favourable | 0 | ≈43 months |
+| Intermediate | 1–2 | ≈23 months |
+| Poor | 3–6 | ≈8 months |
 
 - The MSKCC (Motzer) model uses KPS, the diagnosis-to-treatment interval, Hb, calcium and LDH.
 - **Surgeons say "investigations according to IMDC":** CBC, corrected calcium, LDH, LFT. Use MDCalc.
@@ -1271,7 +1270,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 ### Metastasectomy
 - **A solitary metastasis has different biology.** Aim for complete resection (R0), to reach "no evidence of disease" (NED): CN + metastasectomy.
   - A few lung nodules in one lobe: nephrectomy + lobectomy or wedge resection.
-- **(standard answer) Favourable features (Pratik Shah):**
+- **(standard answer) Favourable features (standard answer):**
   - Solitary lesion.
   - In the lung.
   - Under 4 cm.
@@ -1286,7 +1285,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - Adjuvant pembrolizumab (KEYNOTE-564), or observation.
   - The class view was that there is no strong evidence for systemic therapy (RCC is immunogenic with spontaneous regression, immediate TKI gives no OS benefit, and toxicity is avoided).
   - **(Correct/update:** KEYNOTE-564 included M1 NED patients resected within 1 year. Adjuvant pembrolizumab for 1 year is now an option, with a weak EAU recommendation.**)**
-- **Brain metastases:** bevacizumab is relatively contraindicated (vascular leak, oedema). **[Pratik Shah]**
+- **Brain metastases:** bevacizumab is relatively contraindicated (vascular leak, oedema). **(standard answer)**
 - **Liver metastases** carry a very poor prognosis.
 
 ---
@@ -1302,7 +1301,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 3. Later lines: cabozantinib (MET/AXL/VEGFR), lenvatinib.
 4. Nivolumab after TKI (CheckMate 025: OS 25 versus 19.6 months compared with everolimus).
 5. **IO-based combinations, now the standard first line.**
-- Earlier immunotherapy approaches (adoptive cell therapy, vaccines, allogeneic stem cell transplant) are of historical interest. **[Pratik Shah]**
+- Earlier immunotherapy approaches (adoptive cell therapy, vaccines, allogeneic stem cell transplant) are of historical interest. **(standard answer)**
 
 ### First-line options for clear cell RCC (standard answer, updated)
 
@@ -1334,7 +1333,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **Toxicity:**
   - TKI: hypertension, hand–foot syndrome, diarrhoea, hypothyroidism, fatigue, mucositis.
   - IO: immune-related colitis, hepatitis, pneumonitis, thyroiditis and nephritis. IO can be nephrotoxic, so involve nephrology in a patient with a solitary kidney or CKD.
-- **(standard answer) Sorafenib (Pratik Shah):** 400 mg BD without food. Side effects: rash, hand–foot syndrome, hypertension. TARGET trial: PFS 5.5 months versus placebo.
+- **(standard answer) Sorafenib (standard answer):** 400 mg BD without food. Side effects: rash, hand–foot syndrome, hypertension. TARGET trial: PFS 5.5 months versus placebo.
 - **Bone metastases:**
   - Analgesics, calcium and vitamin D.
   - Bone-targeted agents (denosumab or zoledronic acid).
@@ -1356,7 +1355,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | PROTECT | Pazopanib | Negative |
 | ATLAS | Axitinib | Negative |
 | EVEREST | Everolimus | Negative |
-| **KEYNOTE-564** | **Pembrolizumab 200 mg 3-weekly × 17 cycles (~1 year)** | **DFS benefit (HR ~0.68) and OS benefit (HR ~0.62; 4-year OS ~91% vs ~86%)** |
+| **KEYNOTE-564** | **Pembrolizumab 200 mg 3-weekly × 17 cycles (≈1 year)** | **DFS benefit (HR ≈0.68) and OS benefit (HR ≈0.62; 4-year OS ≈91% vs ≈86%)** |
 | IMmotion010, CheckMate 914, PROSPER | Atezolizumab, nivolumab ± ipilimumab, perioperative nivolumab | Negative |
 
 - **KEYNOTE-564 eligibility (clear cell histology):**
@@ -1399,7 +1398,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **(Correct:** the class schedules are reasonable. The EAU high-risk schedule is CT at 3–6 months, then 6-monthly up to 3 years, then yearly to 5 years, then every 2 years.**)**
 - **Each visit:** history, examination, creatinine/eGFR (CKD), CBC, LFT/ALP, calcium. Look for paraneoplastic recurrence.
 
-### Local recurrence after radical nephrectomy (standard answer, Pratik Shah)
+### Local recurrence after radical nephrectomy (standard answer)
 - **Rate:** about 2%. Sites: renal fossa, ipsilateral adrenal, ipsilateral nodes.
 - **Predictors:** high grade, node positivity, advanced T stage.
 - **More than 50% have metastases as well,** so do a full metastatic work-up.
@@ -1621,7 +1620,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 ### Case 4 – A 63-year-old woman: right partial nephrectomy with a positive margin
 
-> **Ideal case sheet — Case 4: right renal mass (~4 cm) treated by partial nephrectomy; HPE margin positive**
+> **Ideal case sheet — Case 4: right renal mass (≈4 cm) treated by partial nephrectomy; HPE margin positive**
 >
 > **Chief complaint:** 63-year-old woman with c/o mild right flank pain; also a swelling in the neck (thyroid mass under evaluation).
 >
@@ -2156,7 +2155,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 ### Case 14 – A man with bilateral flank pain and haematuria: bilateral 8 cm solid-cystic renal masses
 
-> **Ideal case sheet — Case 14: synchronous bilateral renal masses (~8 cm each)**
+> **Ideal case sheet — Case 14: synchronous bilateral renal masses (≈8 cm each)**
 >
 > **Chief complaint:** adult man with c/o bilateral dull flank pain × 1 month and on-and-off painless total haematuria with clots.
 >
@@ -2642,7 +2641,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | 1 | 68M, L flank pain, 1 episode haematuria | 4.8 cm L lower pole anterior exophytic mass, central necrosis | cT1b, RENAL 7a | Robotic PN; papillary RCC grade 3 | RENAL score not for RN vs PN; margin discussion |
 | 2 | 45F, incidental | 3.9 × 5 cm R interpolar hilar mass; bariatric surgery, HTN | cT1b, RENAL 9ah | Open PN, consent for RN | 3D reconstruction; hilar = high complexity |
 | 3 | 78F, R flank pain, HTN, scars | 3 cm endophytic R lower/mid pole mass; PVR 314 ml | cT1a | Robotic radical (individualised) | Don't miss PVR; default for T1a is PN |
-| 4 | 63F, R flank pain + thyroid mass | ~4 cm R mass | cT1a | PN; positive margin | Frozen section optional; positive margin – local recurrence, not survival |
+| 4 | 63F, R flank pain + thyroid mass | ≈4 cm R mass | cT1a | PN; positive margin | Frozen section optional; positive margin – local recurrence, not survival |
 | 5 | 60M, L flank pain + haematuria, HTN | L lower pole mass with calcification near PCS | RENAL 9a | Open PN | PSA in haematuria; complications of PN |
 | 6 | 62F, flank pain + vermiform clots | 3 cm endophytic L midpole mass | cT1a, RENAL 8–9x | PN (open), consent RN | USG vs CT; AS/ablation/SBRT options |
 | 7 | 70M, L flank pain | 2 cm exophytic L mass | cT1a | NSS vs ablation vs AS; "suggestive of oncocytoma" | Zero ischaemia; demand IHC |
@@ -2697,10 +2696,10 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | Indications for MRI in RCC? | CKD, contrast allergy, pregnancy, thrombus level/wall invasion, indeterminate small or cystic lesions |
 | Best test for IVC wall invasion? | MRI |
 | Bosniak IIF management? | Surveillance CT/MRI at 6, 12 months, then yearly for 5 years |
-| Malignancy risk Bosniak III / IV? | ~50% / ~90% |
+| Malignancy risk Bosniak III / IV? | ≈50% / ≈90% |
 | Indications for renal mass biopsy? | Before AS or ablation, metastatic before systemic therapy, suspected lymphoma/abscess/metastasis, indeterminate imaging |
 | Is tract seeding a real risk after renal biopsy? | Very rare (no seeding in a 5228-biopsy series; complications <1%) |
-| Growth rate of a small renal mass? | ~0.2–0.3 cm/year |
+| Growth rate of a small renal mass? | ≈0.2–0.3 cm/year |
 | Metastatic risk of a mass under 3 cm? | <1% |
 | Active surveillance versus watchful waiting? | AS = curative-intent intervention on progression; WW = no intended intervention, comorbid patients |
 | Triggers to intervene on AS? | Growth >5 mm/year, size >3–4 cm, symptoms, patient choice |
@@ -2721,7 +2720,7 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 | Delayed haematuria after PN? | Pseudoaneurysm/AV fistula (usually 1–3 weeks) – angioembolisation |
 | Impact of a positive margin after PN? | Higher local recurrence, no proven effect on CSS/OS; focal low-grade – surveillance |
 | Is frozen section mandatory in PN? | No; optional if in doubt |
-| Why remove the specimen outside Gerota's fascia? | ~25% have microscopic perinephric fat involvement |
+| Why remove the specimen outside Gerota's fascia? | ≈25% have microscopic perinephric fat involvement |
 | Which trial showed no benefit of LND in cN0 RCC? | EORTC 30881 |
 | Blute criteria for LND? | Grade 3/4, sarcomatoid, ≥10 cm, pT3/pT4, necrosis (≥2 → LND) |
 | Indications for ipsilateral adrenalectomy? | Radiological adrenal involvement, upper pole large/locally advanced tumour |
