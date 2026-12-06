@@ -1,6 +1,6 @@
 # Urolithiasis – Practical Exam Notes
 
-Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, bilateral stone, urosepsis, emphysematous pyelonephritis, forgotten stent, bladder stone and urethral stone cases, the PCNL complication discussions, the OSCE spotters, and the stone parts of the instrument classes (URS, access sheath, PCNL, lasers, guide wires). These are merged with the stone chapter of Dr Pratik Shah's ward-clinic notes. Every point taught or asked is included, arranged by topic, with repeated points merged. Points taken from the case-sheet notes are marked **[case sheet]**. Where a question was asked but the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as (Correct: …). BPH-only, renal-mass and primary PUJO material belongs to the other topic notes and appears here only where it was part of a stone case.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**. Where something taught in class or written in the notebooks was wrong or outdated, the **correct version follows in brackets** as (Correct: …). BPH-only, renal-mass and primary PUJO material belongs to the other topic notes and appears here only where it was part of a stone case.
 
 1. The case flow for a stone case
 2. The standard case sheet: history
@@ -19,9 +19,9 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 15. Staghorn and bilateral stones
 16. Bladder stones
 17. Urethral stones
-18. Special kidneys: duplex, CKD and solitary kidney, horseshoe, ectopic, diverticulum, transplant
+18. Special kidneys: duplex, CKD and the solitary kidney
 19. The forgotten (retained, encrusted) DJ stent
-20. Metabolic work-up and prevention
+20. Stone prevention
 21. The non-functioning kidney: when to remove it
 22. Ureteric stone cases (Cases 1–6)
 23. Renal and complex stone cases (Cases 7–14)
@@ -66,7 +66,7 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 **Chief complaint.** Write it in the patient's words with duration, e.g. "pain in the right flank × 2 months, burning micturition × 1 month".
 
-**History of presenting illness (standard answer and class points)**
+**History of presenting illness**
 
 | Symptom | What to ask |
 |---|---|
@@ -97,7 +97,30 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 **Family history** of stones (cystinuria, primary hyperoxaluria, RTA, early-onset disease).
 
-> **[case sheet]** High-risk stone former (standard answer): early onset; strong family history; infection stones; uric acid stones; hyperparathyroidism; metabolic syndrome; PKD; nephrocalcinosis; RTA; cystinuria; primary hyperoxaluria; anatomical abnormality (PUJO, horseshoe kidney, calyceal diverticulum, medullary sponge kidney); solitary kidney; bilateral or recurrent stones.
+**Notebook template: history for a stone case (stone with CKD) [case sheet]**
+- **Opening line:** Mr/Mrs [name], a [age]-year-old man/woman, a [occupation] by occupation, from [place], has come with chief complaints of … Record age, sex, address, occupation and religion.
+- **Chief complaints (stone):** flank pain, fullness, lithuria, pyuria, fever, LUTS, haematuria; **nocturia** (important in CKD: reduced concentrating ability).
+- **Chief complaints (CKD / AKD):**
+  1. Decreased output (oliguria or anuria), or polyuria (post-operative diuresis).
+  2. Pedal oedema, facial puffiness.
+  3. Easy fatiguability, lethargy, anorexia, loss of weight and appetite.
+  4. Nausea, vomiting, intractable hiccups, uraemic fetor.
+  5. Breathing difficulty (exertional breathlessness), itching, pruritus.
+  6. Raised BP; or asymptomatic.
+- **Pain:** nature (colicky or dull aching), onset, duration, progression (ODP), radiating or not, association, aggravating and relieving factors. Elaborate the flank pain: type, onset, progression, duration, severity, intermittent or continuous, relief with medications, able to carry out normal activity.
+- **CKD history in detail:** decreased output (explain: oliguria, anuria); pedal oedema, facial puffiness, easy fatiguability, lethargy, anorexia, loss of weight and appetite, nausea, vomiting, breathing difficulty, itching, pruritus, intractable hiccups, uraemic fetor; **bleeding tendency** (spontaneous bleeding is less common; increased bleeding after a procedure); **sleep apnoea** (volume overload).
+- **Way of presentation:** e.g. anuria or oliguria, then what was done; how the diagnosis was made (X-ray, ultrasound, CT); intervention (PCN, DJ, stone removal); any dialysis; pre-operative and present creatinine reports (if the patient is educated).
+- **Dialysis history:** number, duration, type; whether output increased after dialysis and intervention; access (permanent or temporary); on dialysis now or not; last dialysis.
+- **If a PCN or DJ was placed:** has the output increased; with a PCN, the daily output from the PCN and per urethra; any PCN- or DJ-related complaints.
+- Previous history of stone disease or any intervention before.
+- **Children:** height, weight, bone deformity (rickets), growth pattern, feeding, milestones, failure to thrive.
+- **Adults:** erectile dysfunction, loss of libido, reduced sexual activity, infertility (these correlate with CKD).
+- **Past history:** stone disease, similar complaints; any surgical intervention; DM, HTN, asthma, COPD, TB or TB contact (in detail: duration, control with medication, insulin for DM); drug allergies.
+- **Personal history:** diet; appetite; bowel and bladder habits; smoking, alcohol, tobacco, other addictions.
+- **Family history:** married, children, sexual activity, any problem in the children; similar complaints in the family; familial conditions: **hyperoxaluria, gout, primary hypercalciuria, RTA, cystinuria**; similar dietary habits and similar environmental factors.
+- **Menstrual history (women), in detail:** cycles (e.g. 3/30 days), regular or irregular, clots, excessive bleeding. CKD can cause oligomenorrhoea and amenorrhoea.
+- **Drug history:** analgesic abuse; anticoagulants; drug allergy. **Nephrotoxic drugs:** NSAIDs, aminoglycosides (amikacin, kanamycin, streptomycin). **Drugs causing stones: know them all.**
+- Summarise the history before the examination.
 
 ---
 
@@ -112,11 +135,38 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - **Stricture:** no instrumentation, catheterisation, urethritis or perineal trauma.
 - **Jaundice and biliary pain:** complete the abdominal differentials, then move on.
 - Don't ask questions that lead nowhere. Stay with the diagnosis and lead towards investigations.
+- **Notebook negative list for a stone case [case sheet]:**
+  1. LUTS.
+  2. Burning micturition.
+  3. History of passage of stones or gravel.
+  4. CKD or AKI symptoms.
+  5. Fever, nausea, vomiting.
+  6. Flank lump or abdominal lump.
+  7. Trauma.
+  8. Constipation.
+- **Notebook negative history (stone with CKD) [case sheet]:** fullness of the flank or renal angle, haematuria; lithuria, pyuria, fever, LUTS.
 
 **General examination**
 - Build, BMI (matters for ESWL skin-to-stone distance and for PCNL), pallor, icterus, oedema, lymph nodes.
 - **Pulse, BP (the most important: obstruction, CKD, sepsis), temperature, respiratory rate, SpO₂.** Record actual values, not "vitals stable".
 - Signs of uraemia, dehydration, and spine and skeletal deformity (positioning for PCNL and ESWL).
+
+**Notebook examination for stone with CKD [case sheet]**
+- **General:** conscious, oriented (time, place, person), cooperative. Built and nourishment (important in CKD: **mid-arm circumference** is reduced); BMI in adults; height, weight and stunted growth in children. Temperature, pulse, **BP (important)**, respiratory rate, **JVP (important)**. **Pallor (important)**, cyanosis, jaundice, lymphadenopathy, pitting pedal oedema.
+- **Oral examination:** tongue oedema with indentation marks (volume overload).
+- **Signs of CKD:** facial puffiness, pedal oedema, raised JVP, hypertension (volume overload); pallor; dry skin, brittle nails, pruritus (scratch marks), sallow appearance, uraemic frost, hyperpigmentation; corneal deposits; sparse, brittle hair; half-and-half nails; if on dialysis, the access (IJV catheter, fistula).
+- **Systemic examination (very important):**
+  - CVS: **pericardial friction rub** (an indication for dialysis), CCF.
+  - RS: pleural effusion (decreased breath sounds), pulmonary oedema (basal crepitations).
+  - CNS: muscle twitches, cramps, restless legs; peripheral sensory and motor neuropathy; hyperreflexia; encephalopathy, coma, seizures (rare).
+- **Per abdomen:**
+  - Inspection: shape, umbilicus, fullness, quadrant movement, scars, sinuses; describe any fullness. **A PCN:** side, unilateral or bilateral, Foley or Malecot, number, draining urine or bloody fluid (amount at the time), the surrounding skin; if bandaged, mention the dressing.
+  - Palpation: flank and renal-angle tenderness, palpable lump, hepatosplenomegaly or other organomegaly; tenderness and induration at the PCN site.
+  - Percussion and auscultation: free fluid (ascites), bruit (renal artery stenosis).
+  - Hernial orifices free.
+- **External genitalia:** men: penis midline, prepuce, meatus, circumcised or not, scrotal rugosity, both testes normal; **scrotal oedema** (CKD). Women: labia majora and minora, vaginal mucosa (pink or atrophic), external urethral meatus, prolapse (cystocele, rectocele), SUI, tenderness, mass.
+- **DRE:** anal tone, rectum loaded or not; prostate in men.
+- **When a normal kidney is palpable:** children, thin patients, a low-lying (mobile) kidney.
 
 **Systemic examination**
 - Chest: pleural effusion or consolidation (the 73M had one on CT). Cardiovascular: fitness for anaesthesia.
@@ -139,10 +189,20 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 ## 4. Interpreting the history: colic, flank pain, differentials
 
-**Why colic is intermittent (standard answer)**
-- A stone entering the ureter raises intrapelvic pressure, which stretches the pelvis and capsule and causes pain.
-- Raised intraluminal pressure then makes peristalsis fail, the pressure falls and the pain eases.
-- When the stone moves down and impacts again, the cycle repeats.
+**Why obstruction hurts [case sheet]**
+- **Dilatation of the PCS stretches the renal capsule** (nerve endings are present only in the capsule).
+- **Increased peristalsis** trying to overcome the obstruction.
+- **Extravasation:** urine irritates the nerves.
+
+**Radiation of colic by level [case sheet]**
+- Upper ureter: to the umbilicus.
+- Mid ureter: to the iliac fossa.
+- Lower ureter: to the groin and genitalia.
+
+**Causes of colicky pain [case sheet]**
+1. Stone.
+2. Clots.
+3. Tissue bits: interstitial nephritis, pyelonephritis, papillary necrosis, malignancy.
 
 **Why a staghorn is often painless**
 - Renal parenchyma has no pain fibres. **Pain comes from acute stretching of the capsule or pelvis.**
@@ -170,10 +230,9 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 ## 5. Basic investigations: urine, culture, blood, ultrasound, uroflowmetry and PVR
 
 - **Nothing is "routine" in urology.** Don't say "routine investigations". Say what each test is for and what you expect, e.g. "CBC: leukocytosis if infected; creatinine: function; urine: pus cells and RBCs".
-- **Baseline set (standard answer):**
-  - Urine microscopy and **culture**, CBC, creatinine and electrolytes, blood sugar and **HbA1c**.
-  - **Serum calcium and uric acid**, **PT/INR before PCNL**.
-  - CRP in an infected case: **CRP >10 needs to be taken seriously**.
+- **Notebook investigation list [case sheet]:** urine routine and microscopy, urine culture, CBC, RFT, ultrasound.
+- CRP in an infected case: **CRP >10 needs to be taken seriously**.
+- **Don't forget a VBG** when creatinine is high or the electrolytes are deranged. **[case sheet]**
 - **Read the reports with an inference in one line:** "mild pyuria and microscopic haematuria", "Hb normal, TLC not raised (no infection), creatinine normal".
   - Don't mention proteinuria unless you want to discuss it.
   - Say "creatinine marginally elevated", not "alarming".
@@ -182,13 +241,19 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 **Urine**
 - **Normal urine despite infection:** complete obstruction (the urine below the stone comes from the other kidney) or antibiotics already given. This is a **closed** pyonephrosis. Don't jump to TB.
 - 4–6 pus cells in an asymptomatic, afebrile patient with normal TLC: culture is theoretically required. Either answer is defensible.
+- **Casts [case sheet]:**
+  - Granular cast: CKD.
+  - RBC cast: glomerulonephritis.
+  - Eosinophil cast: interstitial nephritis.
+  - Hyaline cast: "tubular disease" (Correct: hyaline casts are non-specific and may be normal, or seen with dehydration and diuretics).
+  - Waxy cast: "ATN" (Correct: waxy casts typically indicate advanced CKD; muddy-brown granular casts indicate ATN).
+  - WBC cast: pyelonephritis.
 
 **Culture**
 - ≥10⁵ CFU/mL is significant in voided urine. **10²–10⁴ is significant with a catheter or SPC, or on antibiotics.**
 - Common organisms: E. coli, Proteus, Klebsiella. Pseudomonas suggests instrumentation.
 - **Pelvic urine and bladder urine are often discordant.** Any growth in pelvic urine is significant.
 - **A sterile bladder culture in a completely obstructed kidney does not mean the kidney is sterile.**
-- **Sterile urine does not exclude post-PCNL sepsis** (standard answer): the stone harbours bacteria, bacteriuria is intermittent, and fragmentation releases preformed endotoxin. **Send stone and pelvic urine for culture.**
 - **Pan-resistant organism:** involve an infectious-diseases physician. Consider drugs not on the panel (fosfomycin, nitrofurantoin, doxycycline), dose-dependent efficacy, and re-culture on treatment.
 - **Colistin is nephrotoxic** (worse than amikacin). In a diabetic with raised creatinine prefer fosfomycin if sensitive.
 
@@ -216,7 +281,7 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - A valid flow needs a voided volume **≥150 mL**.
 - **Voiding time vs flow time:** voiding time is the total duration of micturition **including interruptions**; flow time is only the time during which measurable flow occurs. (In class this was confused with hesitancy.) **(Correct: hesitancy is the delay before flow starts and is part of neither measurement.)**
 - **Do a uroflow even in a stone case with LUTS:** it is a non-invasive baseline.
-- **PVR:** there is no agreed "significant" value **(standard answer: no universally accepted cut-off)**.
+- **PVR:** there is no agreed "significant" value.
   - 100–200 mL is variously quoted. >300 mL means chronic retention. A PVR >1/3 of the pre-void volume suggests poor emptying.
   - A single reading means little. Measure at normal desire. A catheter is the most accurate method.
   - A PVR of 17 mL with a pre-void volume of 56 mL means the bladder was not filled.
@@ -227,6 +292,12 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 ## 6. X-rays: how to read a KUB and a pelvis film
 
+**Notebook format for describing an X-ray KUB [case sheet]**
+- "This is an X-ray of the KUB region."
+- Well exposed or not; well centred or not; bowel preparation adequate or not.
+- Positive findings (radio-opaque shadows).
+- Soft tissue well seen or not; bony landmarks well seen or not.
+
 **System for reading any plain film (say it in this order)**
 1. Type of film (KUB, pelvis, IVU film with timing).
 2. Adequacy: centring, exposure, **bowel preparation**, whether the symphysis and both kidneys are included.
@@ -235,12 +306,7 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 5. **Densities:** site, size, shape, number, density compared with bone, relation to the vertebrae.
 
 - Say "radio-opaque density in the region of [site], probably a [stone]; I would confirm with CT". Don't over-commit.
-- **Ureteric segments** (standard answer):
-  - Upper: PUJ to the upper border of the sacroiliac joint.
-  - Mid: over the SI joint.
-  - Lower: below the SI joint to the VUJ.
-
-  Say "upper ureter" and let the examiner ask the definition.
+- Say "upper ureter" and let the examiner ask the definition of the segments.
 
 **Why still do an X-ray KUB?**
 - It gives the **morphology of the whole stone on a static film**, which ultrasound (one slice at a time) and CT (without good reconstruction) do not.
@@ -249,17 +315,6 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - **Count the ribs** for puncture planning (supracostal access).
 - **The counter-view:** once ultrasound shows a stone with hydronephrosis and you are going to CT, an X-ray adds radiation without changing management. Every investigation must change management. Use it for following a radio-opaque stone on MET or before stent removal (low-dose CT is now an alternative).
 - **X-ray is complementary, not a replacement:** a complex stone needs CT; ultrasound + X-ray is not enough.
-
-**Radiolucent and radio-opaque stones (standard answer)**
-
-| Appearance on X-ray | Stones |
-|---|---|
-| Dense radio-opaque | Calcium oxalate monohydrate and dihydrate, calcium phosphate (brushite, apatite) |
-| Moderately opaque | Struvite (magnesium ammonium phosphate), cystine (ground-glass) |
-| Radiolucent | Uric acid, xanthine, 2,8-dihydroxyadenine, matrix, drug stones (indinavir) |
-| Invisible even on CT | Indinavir, some matrix stones |
-
-- Minimum size visible on X-ray: calcium stones 2–3 mm, cystine 3–4 mm. X-ray KUB sensitivity 45–75%.
 
 **Common densities and their mimics**
 - **Upper ureteric stone vs calcified lymph node:** a stone lies **along the line of the tips of the transverse processes**. Nodes are speckled and mottled (ask a TB history).
@@ -284,8 +339,6 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 **IVU (when shown)**
 - An IVU nephrogram implies some function.
 - **Large pelvic stone in an extrarenal pelvis with contrast passing into the ureter = not PUJO.**
-- Papillary necrosis signs (standard answer): **ball-on-tee, ring shadow, lobster claw**, clubbed calyces, contrast tracking into the papillae.
-
 ---
 
 ## 7. CT: NCCT vs contrast CT, eGFR and contrast, measuring size and HU, function
@@ -339,6 +392,19 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - Class: N-acetylcysteine 600 mg BD for 3 days. **(Correct: NAC is not recommended by current guidelines — no proven benefit; isotonic IV hydration in eGFR <30 is the only recommended measure.)**
 - In borderline creatinine choose **NCCT** and get the anatomy from an on-table RGP.
 
+**Notebook reasons for NCCT KUB [case sheet]**
+1. Better anatomical assessment.
+2. Understanding the PCS anatomy.
+3. Assessment of the renal parenchyma.
+4. HU of the stone.
+5. Hydronephrosis.
+6. Shows radiolucent stones.
+7. Surrounding organs.
+8. **Pyonephrosis: fluid of 30–40 HU in the PCS**, which needs a PCN.
+- **HU tells you about fragmentation and the operating time.** The notebook wrote "the lower the HU, the lower the SFR of PCNL" (Correct: higher-HU stones are harder and have a lower stone-free rate, especially with ESWL).
+- **High HU, possible complications:** septicaemia, and PCS injury while breaking the stone with the lithoclast (a laser is better here).
+- AKI definition and CKD staging: to be read (see the table above).
+
 **Measuring a stone**
 - Measure **three dimensions on reconstructed images along the long axis**. **Volume matters:** 10 × 10 × 10 mm is very different from 10 × 8 × 2 mm. Stone volume (mm³) is used in the morphometric scores.
 - Rough ruler on a film: **a lumbar vertebral body is about 3.5 cm tall**.
@@ -348,6 +414,8 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 **Functional study (DTPA, MAG3, DMSA)**
 - **DTPA or MAG3 renogram gives split function and drainage. Cortical thickness is not function.**
+- **CKD with thinned-out parenchyma:** EC or MAG3 scan. DTPA is useful up to a creatinine of about 3; EC and MAG3 up to about 7. **[case sheet]**
+- **Full forms [case sheet]:** DTPA, diethylenetriamine pentaacetic acid; DMSA, dimercaptosuccinic acid; MAG3, mercaptoacetyltriglycine; EC, ethylenedicysteine.
 - **Get a DTPA before intervention when:**
   - Hydronephrosis is moderate to severe or the cortex is thin (<5–6 mm).
   - The kidney was previously operated, especially by someone else.
@@ -357,11 +425,7 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - **Why:** a baseline, for follow-up, and **medicolegally** ("the kidney was lost because of your surgery").
 - **If CT clearly shows function, a DTPA is not essential.** But in a grossly dilated, thin kidney many examiners still want it for your protection.
 - **Timing:** after the infection settles if the PCN is for pyonephrosis; once output and creatinine are stable if it is for obstruction.
-- **Assessing function through a PCN (standard answer):**
-  - 24-h output.
-  - **High-pressure jet on puncture** (good chance of recovery; long-standing obstruction opens pyelovenous and pyelolymphatic shunts, giving a low-pressure system with a poor chance of recovery).
-  - PCN urine creatinine clearance, specific gravity and pH, FENa, then DTPA.
-- **Nadir creatinine** (standard answer): the lowest stable value after relief of obstruction. Check daily for 2–3 days, then once stable (two near-identical values, around day 15). If it doesn't reach the expected nadir, look for an undrained calyx or the other kidney.
+- **Nadir creatinine (when to proceed) [case sheet]:** after drainage, repeat creatinine every 3–4 days. When two consecutive reports are the same, that is the nadir creatinine (there is no fixed time to reach it). Then get the NCCT and plan surgery.
 
 ---
 
@@ -397,16 +461,21 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 
 | | PCN | DJ stent |
 |---|---|---|
-| Anaesthesia | **Local, bedside, ultrasound-guided** | Needs anaesthesia (spinal or GA), cystoscopy |
-| Drainage | Larger bore, better; can be flushed if blocked; thick pus drains | Smaller lumen; can block; reflux |
-| Monitoring | **Output measurable** (function, specific gravity); nephrostogram possible; access for later PCNL | None |
+| Anaesthesia | **Local, bedside, ultrasound-guided** (preferred for an ICU or bed-ridden patient) **[case sheet]** | Needs anaesthesia (spinal or GA), cystoscopy |
+| Drainage | Larger (wide) bore, better; can be flushed if blocked; thick pus drains **[case sheet]** | Smaller lumen; can block; reflux. **80–90% of drainage is extraluminal, only 10–20% through the lumen [case sheet]** |
+| Monitoring | **Output measurable** (function, specific gravity); nephrostogram (PCN-gram, dye study) possible; same tract for later stone surgery **[case sheet]** | None |
 | Can it always be placed? | Needs a dilated system | **Complete obstruction or an impacted stone may block passage** |
 | Bleeding risk | Yes (avoid with low platelets or coagulopathy) | **Preferred with low platelets (dengue), coagulopathy, anticoagulants** |
 | Post-procedure sepsis | Less manipulation of a high-pressure system | More, when placed under pressure |
 | Problems | Bag, dislodgement, organ injury, nephron loss in a solitary kidney | Stent symptoms, encrustation, forgotten stent |
 | Pregnancy, solitary kidney | — | Often preferred |
 
-- **Efficacy is equal** (the randomised trial by Pearle et al., 1998) (standard answer). Choose according to the condition and justify.
+- **Efficacy is equal** (randomised trial). Choose according to the condition and justify.
+- **Coagulation profile in a CKD patient [case sheet]:** deranged, choose DJ; normal, choose PCN.
+- **Clinically stable patient [case sheet]:** DJ stenting; if it fails, PCN.
+- **Septicaemic patient (notebook plan) [case sheet]:** hydration (fluid correction), broad-spectrum IV antibiotics, urinary diversion (preferably ultrasound-guided PCN).
+- **After diversion [case sheet]:** monitor urine output; repeat CBC, RFT and serum electrolytes.
+- **Infected hydronephrosis vs pyonephrosis [case sheet]:** infected HDN is pus in a hydronephrotic kidney; pyonephrosis is pus in the PCS with destruction of the parenchyma.
 - **Sick (unstable, diabetic, high TLC, raised creatinine, poor EF):** PCN under local anaesthesia. It avoids GA in a cardiac patient.
 - **Not too sick:** DJ. If the wire or stent won't pass, place a PCN in the same sitting. **Consent for both.**
 - **Low platelets** (dengue, sepsis-induced thrombocytopenia): **DJ**, or PCN early while platelets are above about 1 lakh.
@@ -437,6 +506,14 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - Drain both sides. A common answer: **DJ on the acutely obstructed side (creatinine falls) + PCN on the high-burden infected side** (infection control and future antegrade access).
 - **Bilateral DJ caveat:** if one side is infected and the other clean, **stenting the clean side can carry infection across**. Don't stent the uninfected side, or put a PCN without a DJ on the infected side. If the second side is to be operated within 3–4 days anyway, skip its stent.
 - **Hyperkalaemia** with high creatinine: correct it first (calcium gluconate, insulin-dextrose, salbutamol nebulisation, bicarbonate, ECG; dialysis if refractory).
+  - **Notebook K⁺ plan [case sheet]:** refer to nephrology or cardiology; ECG (wide QRS); **salbutamol nebulisation**; **inj. calcium gluconate 10%, 10 mL slowly over 10 min**; IV 5% dextrose with 16 IU insulin as a slow drip over 8–12 h (Correct: the standard regimen is 10 units of regular insulin with 25–50 g dextrose, e.g. 50 mL of 50% dextrose, over 15–30 min).
+- **Indications for dialysis [case sheet]:**
+  1. Refractory fluid overload: pulmonary oedema, pericardial rub.
+  2. Hyperkalaemia, K⁺ >6.5.
+  3. Uraemic encephalopathy.
+  4. Anuria or oliguria.
+  5. Azotaemia.
+  - Mnemonic AEIOU, written in the notebook as A = anuria, E = electrolyte imbalance, I = intoxication, O = fluid overload, U = uraemia or azotaemia (Correct: the classic AEIOU is Acidosis, Electrolytes, Intoxication, Overload, Uraemia).
 
 ---
 
@@ -476,18 +553,9 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
   - Infection: culture-specific antibiotics.
   - Control diabetes and stop NSAIDs.
   - **RIRS extraction** of obstructing papillae.
-- Renal papillae: about 8–18 pyramids, with fewer papillae because compound papillae form at the poles; about 8–12 minor calyces (standard answer).
-
 ---
 
 ## 10. Ureteric stones: MET, choice of treatment, URS technique
-
-**Medical expulsive therapy (MET) (standard answer)**
-- **Indications:** well-informed patient, tolerable pain, no infection, normal function, **stone <10 mm** (best for distal stones 5–10 mm).
-- **Contraindications:** infection, solitary kidney, intractable pain, impaired function, bilateral obstruction, pregnancy (relative).
-- **Tamsulosin** (alpha-1A blocker) has the best evidence: fewer colics, more passage. Nifedipine and tadalafil are alternatives.
-- **Review within 4 weeks** with imaging. Intervene for failure, pain, infection or a rise in creatinine.
-- **Spontaneous passage:** <5 mm about 75%, >5 mm about 50%. Distal stones pass more often than proximal ones.
 
 **Choice of treatment for a ureteric stone (afebrile, normal counts and creatinine)**
 - **URS with laser lithotripsy** is the first answer for most stones >10 mm and for any failed MET. **Start with a semi-rigid scope with a flexible scope ready** ("flexible URS is also URS").
@@ -499,12 +567,10 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - **Counsel for all the options and take consent for all**: URS/RIRS, DJ, mini-PCNL, ESWL.
 - **Lead the examiner:** stop at "flexible URS" if that is what you want to be asked about.
 
-**URS steps (standard answer)**
-1. Antibiotic prophylaxis; sterile urine; lithotomy.
-2. Cystoscopy; **safety guidewire** (never say you'd go without one); RGP if needed for the road map. (Never say no to RGP or a safety wire in the exam.)
-3. Semi-rigid URS alongside the wire under vision, **with gravity or low-pressure irrigation**.
-4. Laser lithotripsy (dust or fragment) and basket extraction of fragments.
-5. Inspect the ureter on the way out; DJ if indicated.
+**URS: the safety wire**
+- **Safety guidewire** always (never say you'd go without one); RGP if needed for the road map. Never say no to RGP or a safety wire in the exam.
+- **Scope sizes [case sheet]:** semi-rigid Olympus 6.7/8.4 Fr with a 3.5 Fr working channel; others 6/7.5 Fr.
+- **Stone migration is commoner with upper ureteric stones**, which makes them more difficult than mid and lower ureteric stones. **[case sheet]**
 
 **Preventing retropulsion (anti-retropulsion measures)**
 - **Head-up (reverse Trendelenburg) on the stone side.**
@@ -513,9 +579,15 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - Devices:
   - Basket (a 1.7 Fr basket allows the laser alongside).
   - **Stone Cone** (Boston; nitinol coil, devised by Dretler).
-  - **N-Trap**, Accordion (standard answer).
   - **BackStop**: reverse-thermosensitive polymer gel, solid at body temperature, dissolved with ice-cold saline.
 - **Don't mention furosemide.** It increases dilatation of the upper tract.
+- **Notebook list to prevent stone or fragment migration during URSL [case sheet]:**
+  1. Preferred energy: **laser (TFL > holmium)**. TFL generates more heat, so the complication (stricture) risk may be higher (studies are ongoing). Thulium:YAG is associated with more strictures (established). The thulium fibre laser uses a diode source.
+  2. Elevation of the head end.
+  3. Low-flow irrigation.
+  4. Diuretics (listed in the notebook; in the exam don't mention furosemide, as above).
+  5. Stone Cone.
+  6. Low frequency and low energy with the pneumatic lithotripter.
 - **If the stone goes up:** follow it with a flexible ureteroscope (RIRS), or place a DJ and stage it (or ESWL).
 
 **Impacted stone, wire won't pass**
@@ -547,21 +619,8 @@ Compiled from the stone classes and ward rounds: the ureteric stone, staghorn, b
 - Minimal extravasation with a short procedure: proceed with low pressure.
 - **Large burden or long procedure:** place a wire or stent, let it settle, come back later. Give good antibiotics and use no pressure irrigation.
 
-**DJ stent after URS: indications (standard answer)**
-- **Solitary kidney.**
-- **Perforation or ureteric injury.**
-- Significant oedema or an impacted stone.
-- Residual fragments.
-- Infected system.
-- Pre-operative ureteric dilatation or use of an access sheath.
-- Planned second look.
-
-Usual duration: 1–3 weeks (4–6 after perforation).
-
-**Complications of URS (standard answer)**
-- **Perforation (0–4%):** stop, place a DJ for 4 weeks, stage the procedure.
+**Complications of URS**
 - **Lost stone outside the ureter:** don't chase it. Place a DJ, explain to the relatives, document it.
-- **Avulsion (0–0.5%):** proximal third (poor muscle backing); from blind basketing or force on a large impacted stone. Place a nephrostomy first, definitive repair later.
 - **Stuck basket:** with the correct (1.7 Fr) basket, laser the stone alongside. Otherwise disengage and break the basket, then lithotrips alongside. Never pull hard.
 - **Post-URS fever or pain:**
   - Pyelovenous or pyelolymphatic backflow under pressure.
@@ -571,7 +630,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
   - **Subcapsular haematoma** (Case 5).
 
   Ultrasound first, then contrast CT (if creatinine allows). A post-URS TLC rise is usually transient; >14,000 is significant (practice).
-- **Late stricture** after an impacted stone (post URS or ureterolithotomy): usually silent (gradual dilatation). **Follow up with regular ultrasound even without pain.**
+- **Late stricture** after an impacted stone (post URS or ureterolithotomy): usually silent (gradual dilatation). **Follow up with regular ultrasound even without pain.** Ureteric stricture after ureterolithotomy is listed in the notebook as a topic to read. **[case sheet]**
 
 ---
 
@@ -589,14 +648,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
   - 11 mm, 1456 HU upper ureteric: URS better.
 - **If you need a stent to do ESWL, ask whether ESWL is indicated at all.**
 
-**Contraindications (standard answer)**
-- **Pregnancy.**
-- Uncorrected coagulopathy or antiplatelets.
-- **Untreated UTI.**
-- **Distal obstruction.**
-- Aortic or renal artery aneurysm.
-- Severe skeletal deformity or morbid obesity.
-
 **Relative contraindications and poor-result situations**
 - An **impacted** stone (oedema).
 - **Grossly dilated, poorly functioning kidney** (poor diuresis to clear fragments).
@@ -606,13 +657,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **A large infected encrustation (forgotten stent):** high risk of post-ESWL sepsis.
 - In a diabetic, residual fragments mean infection: aim for complete clearance.
 
-**Technique for a better outcome (standard answer)**
-- **Slow rate (60–90 shocks/min)**: rest between shocks reduces cavitation injury and improves fragmentation.
-- **Ramping** (start at low energy and increase); good acoustic coupling (gel without air bubbles).
-- Fluoroscopic and/or ultrasound localisation; analgesia; monitoring.
-- **Tamsulosin after ESWL** for ureteric fragments.
-- **PDI (percussion, diuresis, inversion)** for lower-pole fragments.
-- A gap of about 2 weeks between sessions. No routine antibiotics if urine is sterile (single dose per protocol).
+**Technique points**
 - **Pre-stenting does not improve stone-free rates.** It reduces only the morbidity of steinstrasse.
 - **Never do bilateral ESWL on the same day on the basis of an ultrasound report** (Case 6). **NCCT before ESWL is mandatory.**
 - **Success rate vs stone-free rate:** success includes clinically insignificant residual fragments (<4 mm, asymptomatic, sterile, non-obstructing). Stone-free rate is lower. CT is the best test.
@@ -622,7 +667,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Subcapsular or perirenal haematoma** (higher with hypertension, diabetes, anticoagulants, a high number or voltage of shocks).
 - Infection and urosepsis.
 - Injury to adjacent organs (liver, spleen, pancreas, bowel); arrhythmias.
-- Long term (debated): hypertension, reduced function. **No proven long-term damage** (standard answer).
+- Long term (debated): hypertension, reduced function.
 
 **Post-ESWL anuria or AKI:** causes are bilateral steinstrasse or fragment obstruction, urosepsis, and subcapsular or perirenal haematoma. Get an NCCT.
 
@@ -651,12 +696,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 - **Benefits:** low intrarenal pressure and temperature (outflow), repeated passes, scope protection, better vision.
 - **Risk:** ureteric wall injury (Traxer grading), so **never push**.
-- **Traxer ureteric-injury grades (standard answer):**
-  - 0: no lesion or petechiae.
-  - 1: mucosal erosion or flap.
-  - 2: injury to the muscle with the adventitia spared.
-  - 3: full thickness with fat seen.
-  - 4: avulsion.
 - **FANS (flexible and navigable suction access sheath):** the tip bends with the scope beyond the PUJ and suction removes fragments.
   - **Still under evaluation:** radiation for positioning, unknown risk of PUJ stricture, suction control (too low gives no clearance, too high collapses the system), scope getting stuck.
 
@@ -684,7 +723,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 | Dusting | Good (best with Moses) | **Superior dusting**, especially in the kidney; less retropulsion |
 | Outcomes | — | **Stone-free rates similar**; operating time shorter with TFL or Moses |
 
-- **Moses technology (standard answer):** the first sub-pulse creates a vapour bubble and the second passes through it (the "vapour tunnel"). More energy reaches the stone, with less retropulsion. **Moses Ho is comparable to TFL.**
+- **Moses Ho is comparable to TFL.**
 - **Pneumatic (ballistic):** needs a straight rigid scope; cheap; more retropulsion; good for hard bladder stones together with the laser.
 - **Ultrasonic:** hollow probe with suction. **Combined ballistic + ultrasonic + suction** devices (LithoClast Trilogy, ShockPulse) give fast fragmentation and evacuation in PCNL and PCCL, and reduce migration of fragments into inaccessible calyces.
 
@@ -703,7 +742,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 ## 13. PCNL: counselling, antibiotics, steps, tract size, calyx choice, multiple tracts, ECIRS
 
-**Indications (standard answer):** renal stones >2 cm; staghorn; lower-pole stones >1–1.5 cm with unfavourable anatomy; failed ESWL or RIRS; large impacted upper ureteric stones (mini-PCNL); stones in a calyceal diverticulum; and as part of ECIRS.
+- **Types of PCNL: know them all.** Keep all the access options in mind: puncture, harpooning, flexible cystonephroscope, ECIRS. **[case sheet]**
 
 **PCNL sizes**
 
@@ -733,7 +772,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 6. **Alternatives:** RIRS (staged), open, laparoscopic or robotic pyelolithotomy (or nephrolithotomy).
 7. **Recurrence and metabolic work-up.**
 
-**Why remove an asymptomatic staghorn?** It causes recurrent infection, urosepsis and progressive loss of the kidney. Untreated staghorns led to loss of the kidney in up to about 50% and to death in a significant proportion in older series (standard answer). Exceptions are frail, high-risk patients and a non-functioning kidney (nephrectomy instead).
+**Why remove an asymptomatic staghorn?** It causes recurrent infection, urosepsis and progressive loss of the kidney. Exceptions are frail, high-risk patients and a non-functioning kidney (nephrectomy instead).
 
 **Antibiotics before PCNL**
 - **Positive culture:** culture-specific antibiotics for **5–7 days**. You don't need a repeat culture to prove clearance (infection in a stone may not clear) if the patient is afebrile with normal TLC and CRP. Don't wait for pus cells to clear.
@@ -741,13 +780,15 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Simple PCNL with sterile urine:** single-dose perioperative prophylaxis (AUA Best Practice Statement on antimicrobial prophylaxis, 2019).
 - **Culture the pelvic urine and the stone intra-operatively.**
 
-**Steps of prone PCNL (standard answer, class order)**
+**Steps of prone PCNL (class order)**
 1. GA. Lithotomy: cystoscopy. Treat a bladder stone first if present. **Ureteric catheter** (5–6 Fr) and **RGP**:
    - Take a **plain fluoroscopy image and save it on the second screen** (or a phone) before contrast, so you know where the stone is.
    - **Do the RGP in lithotomy with minimal contrast and record a video.** In the prone position contrast goes first to the dependent (anterior) calyces and may never fill the posterior calyces.
    - Some do the RGP only after the needle is in and the stone is marked.
 2. Turn prone; pad; check ventilation.
 3. **Puncture:** fluoroscopic (bull's-eye or triangulation) or **ultrasound-guided**, aimed **end-on through the papilla of a posterior calyx along Brödel's line** (avascular plane). Use a sharp fresh needle.
+   - **Supracostal puncture [case sheet]:** at the end of full expiration; go through the lateral half of the intercostal space. The notebook wrote "parietal pleura: at the 10th rib in expiration, at the 12th rib in inspiration" (Correct: the pleural reflection crosses the 8th rib in the mid-clavicular line, the 10th rib in the mid-axillary line and the 12th rib posteriorly).
+   - **To bring a high kidney down [case sheet]:** an additional puncture (middle- or lower-pole) and pull the kidney down.
    - **Parallax:** when the C-arm is rotated, a needle tip inside the PCS moves in unison with the calyx.
    - **Pelvic urine for culture.**
 4. Guidewire (and a **safety wire**) down the ureter if possible.
@@ -762,6 +803,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 - **Irrigation:** normal saline. Keep pelvic pressure low (about 30 cmH₂O, under 80 mmHg); the Amplatz sheath vents pressure.
 - **Operative time limit:** about **90 minutes** (class). If there is bleeding or haemodynamic instability, abandon and stage.
+- **Intra-operative bleeding is more [case sheet]** with a thick parenchyma (compared with a thin one) and after previous surgery on the same side.
 - **Anaesthesia:** GA is preferred. Spinal needs a T8 block (T6 for supracostal), gives no airway control and does not abolish vagal responses.
 
 **Choosing the calyx**
@@ -821,6 +863,8 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Tubeless PCNL:** no nephrostomy (DJ or ureteric catheter only). **Totally tubeless:** neither nephrostomy nor stent (some count a ureteric catheter removed next day as totally tubeless).
   - **Criteria: an uneventful procedure**, not stone size: no significant bleeding, no perforation, complete clearance with no second look planned, sterile urine.
   - **Advantages:** less pain, fewer analgesics, no post-tube leak, shorter stay.
+  - **Notebook version [case sheet]:** advantages: less post-operative pain, shorter hospital stay. Indications: a smooth procedure, no residual stone, no infection, no significant PCS injury.
+- **The nephrostomy tube is placed through the Amplatz sheath.** **[case sheet]**
 - **After PCNL call it a "nephrostomy tube", not a "PCN".**
 - **Remove the nephrostomy when** there is no bleeding, the patient is stable and afebrile, and no second look or pelvic injury needs it. **Not on a fixed day.** Remove the catheter when the urine is clear.
 
@@ -850,7 +894,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Arterial bleeding** (pulsatile, bright) or instability: tamponade, then **angioembolisation**.
 - **Mild post-operative haematuria:** hydration, bed rest, BP control, antibiotics, check coagulation and vitamin K. Irrigate the nephrostomy only if it is blocked by clot. Observe.
 - **A thin, dilated kidney** bleeds less from the parenchyma: decompression bleeding is self-limiting. But **raised creatinine causes uraemic platelet dysfunction**.
-- **Bleeding risk in CKD:** anaemia and platelet dysfunction. **Measures (standard answer):** ultrasound-guided puncture, a smaller tract (mini), balloon dilatation, staging, a prior nephrostomy.
+- **Bleeding risk in CKD:** anaemia and platelet dysfunction.
 - **Gross haematuria with clot retention and falling Hb** (e.g. 13, 11, 8, 7 g/dL on day 2): **conventional angiography + selective embolisation**. **Not CT angiography first:** angiography is both diagnostic and therapeutic, and it saves contrast, radiation, money and time in a compromised patient. **Exploration only if the haematoma is infected**, or if angiography fails or is unavailable.
 - **Minimum platelet count for surgery:** about 50,000 (1 lakh ideal).
 
@@ -885,15 +929,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
   - Fragments usually pass. Intervene (URS, restent) if the leak persists with fever.
 - **With no distal obstruction the tract always heals.**
 
-**Other complications (standard answer)**
-- **Pleural:** hydrothorax or pneumothorax (supracostal). Chest X-ray; aspiration or intercostal drain.
-- **Colon injury:** retroperitoneal perforation. Withdraw the nephrostomy into the colon as a colostomy tube, DJ plus catheter, antibiotics. Laparotomy if intraperitoneal or septic.
-- **Splenic or liver injury:** conservative vs embolisation or surgery.
-- **Hypothermia, fluid absorption, PE.**
-- **Sepsis** (see section 8).
-- **Retained fragments** (see the clearance section above).
-- **Infundibular stenosis** (late).
-- **Renal function:** many CKD patients stabilise or improve after stone clearance (removal of obstruction and infection). Poor prognosis: stone volume >1500 mm³, parenchyma <5 mm, recurrent UTI.
+- **Complications of PCNL: know them in detail.** **[case sheet]**
 
 ---
 
@@ -903,11 +939,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - Urine culture; CBC; creatinine; **serum calcium, uric acid, PTH** (if calcium is high); coagulation.
 - **NCCT** (contrast CT if creatinine permits, for anatomy: infundibular length and width, anomalies, the opposite kidney, colon). X-ray KUB for morphology and planning. **DTPA** when function is in doubt or bilateral.
 - **Complexity:**
-  - **Guy's stone score** (standard answer):
-    - I: solitary stone in the mid or lower pole or pelvis, normal anatomy.
-    - II: solitary upper-pole stone; multiple stones in a patient with simple anatomy; solitary stone with abnormal anatomy.
-    - III: multiple stones with abnormal anatomy; calyceal diverticulum stone; partial staghorn.
-    - IV: complete staghorn; any stone in spina bifida or spinal injury.
+  - **Guy's stone score.**
   - S.T.O.N.E. score: Size, Tract length (<10 or >10 cm), Obstruction, Number of calyces involved, Essence (HU <950 or >950).
   - CROES nomogram.
   - Morphometric volume and unfavourable-calyx percentage.
@@ -920,6 +952,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 **Bilateral stones: order and strategy**
 - **Order:** obstructed or infected side first (decompress), then symptomatic, then better-functioning or easier.
+  - **Notebook order [case sheet]:** the better-functioning kidney first; if both have equivalent function, the symptomatic side first. (Correct: decompress the obstructed or infected side first, as above; then, with equal function, the symptomatic or easier side.)
   - If both are non-obstructed and asymptomatic, do the **simple side first**. This is Hinman's counterbalance concept, from the open-surgery era: the simpler side clears one kidney safely.
 - **Advantages of clearing one kidney at a time** (the easier, lesser burden first): one kidney is saved; you then have the freedom to operate on the other at ease; your confidence and the patient's confidence in you both grow.
 - **Bilateral same-sitting procedures** are possible today: URS on one side + PCNL on the other, or bilateral PCNL a few days apart. Decide according to fitness, time and bleeding.
@@ -943,7 +976,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 **Presentation:** suprapubic pain, **pain referred to the tip of the penis**, strangury, **interrupted stream** (relieved by changing posture), terminal haematuria, storage LUTS, retention, recurrent UTI, obstructive uropathy.
 
 **Rules**
-- **A bladder stone in an elderly man is BOO until proven otherwise** (standard answer).
+- **A bladder stone in an elderly man is BOO until proven otherwise.**
 - Check bladder wall thickness: measured at 250–300 mL filling, averaged over 3 sites; **>3–5 mm in a distended bladder is abnormal**.
 - **Uroflow and UDS are fallacious while a large stone sits in the bladder.**
 - **With gross haematuria, a long-standing large stone or a thick bladder wall:** get a contrast CT, urine cytology and cystoscopy to exclude **malignancy (SCC)** before open surgery.
@@ -974,7 +1007,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
   - (2) **Cystolithotripsy + TURP under the same anaesthesia.** Justified when the prostate is enlarged with IPP, trabeculation, a flat flow curve and raised PVR.
   - **Haematuria doesn't decide TURP.** Either answer is fine if justified; some examiners prefer staging, because the stone itself causes symptoms and PVR.
   - Without a stone: behavioural treatment, alpha-blocker ± 5-ARI, reassess at 6–12 weeks.
-- **A large prostate + large stone:** open prostatectomy + cystolithotomy, or HoLEP + cystolithotripsy (standard answer).
 
 ---
 
@@ -996,10 +1028,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 ---
 
-## 18. Special kidneys: duplex, CKD and solitary kidney, horseshoe, ectopic, diverticulum, transplant
+## 18. Special kidneys: duplex, CKD and the solitary kidney
 
 **Duplex kidney**
-- **Complete duplication** = two ureters with two orifices. **Incomplete** = a bifid ureter joining above the bladder. In complete duplication the ureters cross (standard answer).
 - **Weigert–Meyer law:** the **upper-moiety ureter opens inferomedial** (ectopic, prone to obstruction or ureterocele); the **lower-moiety ureter opens superolateral** (prone to reflux). Class said the upper moiety opens "medial". **(Correct: inferomedial (caudal and medial) to the lower-moiety orifice.)** Exceptions occur (Stephens).
 - **Imaging:** contrast CT or urography shows duplication better than NCCT. Check the moiety function on DTPA (each moiety can have a different pattern).
 - **At URS, identify the correct ureter** (RGP of each orifice). A scope going up the wrong ureter is a known pitfall.
@@ -1021,20 +1052,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Solitary kidney:** DJ preferred over PCN for drainage (nephron loss). **Always stent after URS.** **Extreme caution after losing one kidney** (Case 7). Stage the procedures.
 - **Measures to reduce bleeding** (ultrasound puncture, smaller tract, balloon, staging, prior nephrostomy) **and infection** (culture-directed antibiotics, prior drainage, complete clearance, low pelvic pressure, nephrostomy).
 - **Use eGFR for contrast decisions** (section 7). Involve a nephrologist when creatinine is rising.
-
-**Other anomalies (standard answer)**
-- **Horseshoe kidney:**
-  - Stones in 15–20%: high pelvic insertion, anterior pelvis, the ureter crosses the isthmus, impaired drainage. **Exclude PUJO.**
-  - **PCNL is the best option** (posterior, more medial calyces; **upper-pole posterior calyx** sees most of the kidney; long tract; retrorenal colon risk).
-  - ESWL for <1.5 cm stones (poor clearance). RIRS is useful.
-- **Ectopic or pelvic kidney:** a tailored approach.
-  - RIRS is a good option.
-  - ESWL in the prone position.
-  - PCNL needs ultrasound, CT or laparoscopic assistance (bowel in front).
-  - Laparoscopic pyelolithotomy.
-- **Calyceal diverticulum stone:** RIRS for upper and middle calyx stones <2 cm. **PCNL with direct puncture onto the stone**, fulgurate the diverticular lining and dilate the neck. Laparoscopic surgery for anterior ones.
-- **Transplant kidney:** colic is absent (denervated); stones present as rising creatinine, fever or graft dysfunction. Use ultrasound-guided anterior PCN or PCNL; retrograde access is difficult (anterior orifice).
-- **Spinal deformity:** positioning, anaesthesia (PFT, echo), ultrasound- or CT-guided puncture; ESWL is poor.
 
 ---
 
@@ -1077,36 +1094,12 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 ---
 
-## 20. Metabolic work-up and prevention
-
-**Who needs it (standard answer)**
-- **Basic evaluation for every stone former:**
-  - **Stone analysis** (infrared spectroscopy or X-ray diffraction).
-  - Urine microscopy, pH, culture.
-  - Serum creatinine, calcium (with albumin), uric acid, phosphate, bicarbonate, sodium, potassium; PTH if calcium is high-normal or raised.
-- **Extended evaluation (two 24-hour urine collections)** for high-risk formers (section 2), recurrent stones, children, bilateral stones, a solitary kidney, or a keen patient.
-  - Measure volume, calcium, oxalate, citrate, uric acid, sodium, phosphate, magnesium, creatinine (± cystine).
-  - **Do it 2–3 weeks or more after the patient is stone-free**, on the normal home diet, not during infection or immediately after surgery.
-- **Repeat stone analysis:** recurrence on prevention, early recurrence after clearance, late recurrence.
-- **Metabolically active stone:** a new stone or documented passage of gravel within 1 year. **Surgically active stone:** one needing intervention for infection, colic or obstruction.
+## 20. Stone prevention
 
 **General prevention**
 - **Fluid** to give **>2–2.5 L of urine a day**.
 - **Normal dietary calcium** (1000–1200 mg/day). Don't restrict calcium: that raises oxalate absorption.
 - **Low salt** (<5 g/day). Moderate animal protein. Avoid excess oxalate-rich food. More fruit and vegetables (citrate). Weight control.
-
-**Specific treatment (standard answer)**
-
-| Abnormality | Treatment |
-|---|---|
-| Hypercalciuria | Thiazide (with potassium citrate); salt restriction |
-| Hypocitraturia | Potassium citrate |
-| Hyperoxaluria (enteric) | Calcium with meals, low-fat diet, fluids; primary hyperoxaluria: pyridoxine, lumasiran, transplant |
-| Hyperuricosuria / uric acid stones | Urine alkalinisation (potassium citrate, pH 6.5–7) — **uric acid stones can be dissolved**; allopurinol or febuxostat if hyperuricaemic |
-| Cystinuria | Fluids >3.5 L, alkalinisation to pH >7.5, tiopronin or D-penicillamine |
-| Infection (struvite) stones | Complete clearance, culture-directed antibiotics, acetohydroxamic acid (rarely) |
-| Primary hyperparathyroidism | Parathyroidectomy |
-| Distal RTA | Potassium citrate |
 
 ---
 
@@ -1149,10 +1142,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Sudden-onset, **colicky pain radiating from the loin to the groin**, with nausea; relieved by analgesics; several episodes.
 > - No haematuria, no fever, no LUTS, no passage of stones.
 >
-> **Negative history:** no fever or rigors (infection); no facial puffiness, pedal oedema or oliguria (renal failure); no weight loss, evening fever or cough (TB); no previous stone episodes or instrumentation (standard answer).
->
-> **Past / personal / family history:** no diabetes or hypertension; ask fluid intake, diet, occupation, stone belt, family history of stones (standard answer).
->
 > **General & systemic examination:** stable; afebrile; BP normal.
 >
 > **Local examination:** abdomen soft, **no renal-angle tenderness**, kidney not palpable; external genitalia normal.
@@ -1185,13 +1174,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Intermittent colicky left loin pain radiating to the groin, nausea.
 > - Voiding and storage LUTS (record IPSS); no retention.
 >
-> **Negative history:** no fever (infection); no haematuria or smoking (malignancy); no renal-failure symptoms; no instrumentation or urethritis (stricture) (standard answer).
->
 > **Past / personal / family history:** no previous stones; ask about TB contact (the X-ray density could be a calcified node).
 >
 > **General & systemic examination:** stable, afebrile, BP normal.
->
-> **Local examination:** left renal-angle tenderness may be present; bladder not palpable; DRE: prostate size and consistency (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **left upper ureteric calculus with BOO (BPE)**; differentials: PUJO with a stone, calcified lymph node, bladder dysfunction (large-capacity bladder).
 
@@ -1230,8 +1215,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Fever with chills; bilious vomiting; haematuria.
 > - IV antibiotics for 24 hours: now afebrile, but the pain persists.
 >
-> **Negative history:** no previous stones or instrumentation; no renal-failure symptoms; no TB symptoms (standard answer).
->
 > **Past / personal / family history:** diabetic (ask duration, drugs, SGLT2 inhibitor, HbA1c); LMP and pregnancy test.
 >
 > **General & systemic examination:** pulse, BP, temperature, hydration, sugar (ketosis).
@@ -1265,8 +1248,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Fever with chills and rigors; **treated in a nursing home with IV antibiotics** (ask which and for how long).
 > - Increased daytime frequency (storage LUTS).
 > - **Three problems: obstruction (pain), infection (fever), storage LUTS.** One pathology (VUJ stone) or two (stone + prostate)?
->
-> **Negative history:** renal failure (puffiness, nausea, vomiting, itching) — absent; TB (frequency, urgency, haematuria, pulmonary symptoms) — absent; haematuria and smoking — absent (standard answer).
 >
 > **Past / personal / family history:** **diabetes for 12 years, on insulin for 3 years**; cardiac history (later found EF 22%).
 >
@@ -1305,13 +1286,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Right loin-to-groin colic, 15 days.
 > - High fever with rigors, 7 days; **hypotension needing ICU admission and IV antibiotics** elsewhere.
 >
-> **Negative history:** no haematuria or weight loss (malignancy); no renal-failure symptoms; no TB symptoms (standard answer).
->
 > **Past / personal / family history:** hypertensive; **previous right URS**.
 >
 > **General & systemic examination:** after resuscitation BP 106/70, pulse 112/min, on oxygen.
->
-> **Local examination:** right renal-angle tenderness (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **right infected obstructive uropathy (urosepsis) due to a lower ureteric or VUJ calculus**; differentials: acute pyelonephritis with an evolving abscess, papillary necrosis, EPN.
 
@@ -1347,9 +1324,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - **ESWL to both kidneys on the same day, done on the basis of an ultrasound report** (right 15 mm pelvic stone; left 8 and 9 mm middle and upper calyceal stones).
 > - Bilateral colic, then fever with chills, then oliguria.
 >
-> **Negative history:** no haematuria with clots (haematoma), no previous renal disease (standard answer).
->
-> **Past / personal / family history:** ask previous stones, metabolic history (standard answer).
+> **CKD history (raised creatinine) [case sheet]:** output (oliguria, anuria, or polyuria); pedal oedema, facial puffiness; easy fatiguability, lethargy, anorexia, loss of weight and appetite; nausea, vomiting, intractable hiccups, uraemic fetor; breathlessness, itching; bleeding tendency; dialysis history (number, type, access, last dialysis); output after any PCN or DJ.
 >
 > **General & systemic examination:** sepsis and uraemia: pulse, BP, temperature, hydration, oedema, acidotic breathing.
 >
@@ -1382,7 +1357,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Haematuria: intermittent, total, no clots, 1 month. For haematuria ask: painful or painless, clot shape, episodes, present now, fever, trauma, recent endoscopy, antiplatelets.
 > - **Fever with chills 8 days ago, treated with IV antibiotics at a nursing home.**
 >
-> **Negative history:** no renal-failure symptoms; no TB symptoms; no weight loss (standard answer). Don't digress into irrelevant systems (jaundice, headache).
+> **Negative history:** don't digress into irrelevant systems (jaundice, headache).
 >
 > **Past / surgical history:**
 > - **Right URS + DJ 5 years ago** for a 5 mm impacted mid-ureteric stone.
@@ -1438,13 +1413,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Left colicky flank pain, 1 month.
 > - Dysuria and frequency, 20 days; fever (ask).
 >
-> **Negative history:** no haematuria or weight loss; no renal-failure symptoms; no TB symptoms (standard answer).
->
 > **Past / personal / family history:** **diabetes 12 years, hypertension 15 years**.
 >
 > **General & systemic examination:** pulse, BP, temperature, sugar.
->
-> **Local examination:** left renal-angle tenderness (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **left infected obstructive uropathy due to an upper ureteric calculus, with a right staghorn calculus**; differentials: left papillary necrosis, pyelonephritis, EPN.
 
@@ -1478,10 +1449,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Storage LUTS with dysuria, 1 month (points to a lower ureteric or VUJ stone, or UTI).
 > - Left flank pain, 1 month.
 > - No haematuria, fever or instrumentation.
->
-> **Negative history:** no renal-failure symptoms; no TB symptoms; no symptoms of hyperparathyroidism (bone pain, peptic ulcer) (standard answer).
->
-> **Past / personal / family history:** fluid intake, diet, stone belt, family history of stones (standard answer).
 >
 > **General & systemic examination:** normal; BP normal.
 >
@@ -1523,7 +1490,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Right flank pain, colicky, radiating to the back, on and off, 3 months; nausea and vomiting, 20 days.
 > - No haematuria, fever or LUTS.
 >
-> **Negative history:** renal failure, TB, malignancy and jaundice (to complete the history) — all negative. Catheter history is not needed here (standard answer).
+> **Negative history:** renal failure, TB, malignancy and jaundice (to complete the history) — all negative. Catheter history is not needed here.
 >
 > **Past / personal / family history:** **fluid intake, diet, geography (stone belt), family history of stones**.
 >
@@ -1581,13 +1548,12 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 >
 > **Negative history:**
 > - Flank pain causes classified as obstructive (stone, PUJO, stricture), infective (pyelonephritis, abscess, TB) and malignant (renal mass, UTUC), working from the kidney down.
-> - Renal-failure symptoms; TB symptoms; smoking (standard answer).
+>
+> **CKD history (raised creatinine) [case sheet]:** output (oliguria, anuria, or polyuria); pedal oedema, facial puffiness; easy fatiguability, lethargy, anorexia, loss of weight and appetite; nausea, vomiting, intractable hiccups, uraemic fetor; breathlessness, itching; bleeding tendency; dialysis history (number, type, access, last dialysis); output after any PCN or DJ.
 >
 > **Past / personal / family history:** **hypertensive; diabetic on glimepiride** (ask about **SGLT2 inhibitors**: glycosuria predisposes to UTI and pyelonephritis).
 >
 > **General & systemic examination:** pallor, BP, oedema; liver and spleen (relevant for puncture planning).
->
-> **Local examination:** right renal angle; DRE (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **bilateral renal calculi (right staghorn) with UTI**; differentials: renal mass or UTUC (painless haematuria), papillary necrosis, GU TB.
 
@@ -1626,15 +1592,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 >
 > **Chief complaint:** adult man with incidentally detected renal stones on a routine ultrasound (age unclear in the recording).
 >
-> **History of presenting illness:** asymptomatic; ask about pain, fever, haematuria and stone passage (standard answer).
->
-> **Negative history:** no fever (infection); no renal-failure symptoms; no symptoms of hyperparathyroidism (standard answer).
->
 > **Past / surgical history:** **hypertensive; multiple stone surgeries: right PCNL 2 years ago and 4 years ago** (recurrent stone former).
 >
 > **General & systemic examination:** BP; scars of previous surgery.
->
-> **Local examination:** flank scars; renal angles; kidney palpable? (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **bilateral recurrent urolithiasis with left obstructive uropathy**; differentials: left PUJO with secondary stones, metabolic stone disease (hyperparathyroidism, RTA).
 
@@ -1686,10 +1646,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Burning micturition and frequency.
 > - No fever, no haematuria.
 >
-> **Negative history:** no TB symptoms (storage LUTS: think GU TB); no renal-failure symptoms; no instrumentation (standard answer).
->
-> **Past / personal / family history:** non-contributory; fluid intake and diet (standard answer).
->
 > **General & systemic examination:** normal.
 >
 > **Local examination:** renal angles; **examine the external genitalia** (meatus, urethra) before any URS. Always examine before you investigate.
@@ -1732,13 +1688,9 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 >
 > **History of presenting illness:** intermittent right colicky flank pain, 3 months; no fever (ask), no haematuria.
 >
-> **Negative history:** no fever or rigors (infection); no tissue passage (papillary necrosis); no renal-failure symptoms; no weight loss (standard answer).
->
 > **Past / personal / family history:** **diabetes and hypertension for 10 years** (drugs, nephrotoxics, metformin).
 >
 > **General & systemic examination:** BP, pallor, oedema.
->
-> **Local examination:** right renal angle; kidney palpable? (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **right obstructive uropathy due to an upper ureteric calculus**; differentials: papillary necrosis (diabetic), UTUC, stricture.
 
@@ -1783,7 +1735,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - **A similar episode 2 months ago.**
 > - Ask about passing tissue bits, haematuria, NSAID use.
 >
-> **Negative history:** no haematuria or weight loss (malignancy); no renal-failure symptoms; no TB symptoms (standard answer). Don't digress to cervical malignancy unless asked.
+> **Negative history:** don't digress to cervical malignancy unless asked.
 >
 > **Past / personal / family history:** **diabetic for 10 years on insulin**; postmenopausal.
 >
@@ -1822,13 +1774,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 >
 > **History of presenting illness:** fever; bilateral loin pain, left more than right; urine output (ask); bleeding manifestations of dengue.
 >
-> **Negative history:** no haematuria, no previous stone episodes (ask), no renal-failure symptoms before this illness (standard answer).
->
-> **Past / personal / family history:** comorbidities (standard answer).
->
 > **General & systemic examination:** pulse, BP, petechiae, hydration.
->
-> **Local examination:** bilateral renal-angle tenderness; right kidney ballotable? (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **right infected obstructive uropathy (pyonephrosis) with AKI**; differentials: bilateral acute pyelonephritis, dengue-related AKI, sepsis-induced AKI.
 
@@ -1866,13 +1812,11 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Fever with chills, 7 days; dysuria.
 > - **Right endoscopic stone procedure 3 years ago; no documents.** Ask specifically whether a stent was placed and removed.
 >
-> **Negative history:** no oliguria or oedema (ask, given creatinine 2.1); no haematuria; no TB symptoms (standard answer).
+> **CKD history (raised creatinine) [case sheet]:** output (oliguria, anuria, or polyuria); pedal oedema, facial puffiness; easy fatiguability, lethargy, anorexia, loss of weight and appetite; nausea, vomiting, intractable hiccups, uraemic fetor; breathlessness, itching; bleeding tendency; dialysis history (number, type, access, last dialysis); output after any PCN or DJ.
 >
 > **Past / personal / family history:** hypertensive; occupation (dehydration).
 >
 > **General & systemic examination:** pulse, BP, temperature, pallor, oedema.
->
-> **Local examination:** right renal-angle tenderness (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):** **retained (forgotten) encrusted right DJ stent with stones and infection, plus a left obstructing ureteric calculus**; differentials: right pyonephrosis, bilateral obstructive uropathy with AKI.
 
@@ -1911,10 +1855,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > **History of presenting illness:**
 > - Left flank pain, 7 days; haematuria; fever (ask).
 > - **Left URS + DJ 2 years ago; no records; the stent was never removed.**
->
-> **Negative history:** no renal-failure symptoms; no TB symptoms (standard answer).
->
-> **Past / personal / family history:** previous stone; fluid intake (standard answer).
 >
 > **General & systemic examination:** pulse, BP, temperature.
 >
@@ -1961,11 +1901,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - **IPSS 13**.
 > - Ask about interrupted stream, pain at the tip of the penis, haematuria, retention.
 >
-> **Negative history:** no instrumentation, catheterisation, urethritis or trauma (stricture); no neurological symptoms or back injury (neurogenic bladder); no haematuria or smoking (bladder tumour) (standard answer).
->
 > **Past / personal / family history:** **diabetes 12 years, hypertension 10 years**.
->
-> **General & systemic examination:** BP; neurological examination of the lower limbs and perineum (standard answer).
 >
 > **Local examination:** bladder not palpable; **DRE (examine standing as well): grade 2, firm, smooth, median sulcus felt**.
 >
@@ -1995,10 +1931,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Haematuria on and off, 1 year.
 > - IPSS. Ask: stream (thick or thin), past stone treatment, **prolonged catheterisation**, retention (a small stone impacting in the urethra causes retention).
 >
-> **Negative history:** no instrumentation or urethritis (stricture); no TB symptoms; no weight loss (standard answer).
->
-> **Past / personal / family history:** childhood stones, diet, socioeconomic background (endemic stones), smoking (standard answer).
->
 > **General & systemic examination:** pallor, nodes, BP.
 >
 > **Local examination:** **bladder palpable?**; meatus; **palpate the urethra along the penis and perineum** (stone, stricture); DRE (bimanual if a mass is suspected).
@@ -2023,7 +1955,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Histology: invasive SCC.** Stage it (CECT chest, abdomen and pelvis; MRI if the wall has been opened). **Radical cystectomy + LND + excision of the scar and SPC tract**; neobladder vs conduit.
 - If he refuses: TURBT + chemoradiation, and document the refusal.
 
-**Bladder stone classification and metabolic work-up:** section 16 and section 20. For a first-time former, the basic set (serum calcium, uric acid, phosphate, stone analysis). Extended work-up if high risk or the patient is keen.
+**Bladder stone classification and metabolic work-up:** section 16. For a first-time former, the basic set (serum calcium, uric acid, phosphate, stone analysis). Extended work-up if high risk or the patient is keen.
 
 ### Case 21 – An elderly man: chronic retention with bilateral renal and lower ureteric stones, creatinine 6.48, hyperkalaemia
 
@@ -2037,9 +1969,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 > - Decreased output, 7 days: **differentiate true oliguria from retention with overflow** (dribbling, a palpable bladder).
 > - Supravesical bilateral obstruction vs infravesical obstruction.
 >
-> **Negative history:** neurological symptoms (neurogenic bladder), haematuria, weight loss, instrumentation (standard answer).
->
-> **Past / personal / family history:** diabetes, drugs (anticholinergics), previous stones (standard answer).
+> **CKD history (raised creatinine) [case sheet]:** output (oliguria, anuria, or polyuria); pedal oedema, facial puffiness; easy fatiguability, lethargy, anorexia, loss of weight and appetite; nausea, vomiting, intractable hiccups, uraemic fetor; breathlessness, itching; bleeding tendency; dialysis history (number, type, access, last dialysis); output after any PCN or DJ.
 >
 > **General & systemic examination:** uraemia, oedema, acidotic breathing, BP; ECG for hyperkalaemia.
 >
@@ -2069,18 +1999,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 > **Ideal case sheet — Case 22: impacted urethral calculus (migrant) causing acute urinary retention**
 >
-> **Chief complaint:** adult man with c/o inability to pass urine × [hours], preceded by poor, interrupted stream and pain in the perineum and penis (standard answer).
->
-> **History of presenting illness:** sudden retention; strangury; dysuria; haematuria; previous colic or stone passage (migrant stone); poor stream for years, recurrent UTI, post-void dribble (stricture, diverticulum) (standard answer).
->
-> **Negative history:** no trauma, instrumentation or urethritis; no neurological symptoms (standard answer).
->
-> **Past / personal / family history:** previous stones, catheterisation (standard answer).
->
-> **General & systemic examination:** pulse, BP, uraemia (chronic back pressure) (standard answer).
->
-> **Local examination:** **distended bladder**; **hard lump palpable along the urethra or in the perineum**; meatus; renal angles (standard answer).
->
 > **Provisional diagnosis & differentials (commonest first):** **AUR due to an impacted urethral calculus (migrant)**; differentials: native stone behind a stricture or in a diverticulum, stricture with retention, BPE with retention.
 
 **Film reading**
@@ -2098,17 +2016,7 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 
 > **Ideal case sheet — Case 23: left staghorn calculus (incidental or with dull ache), right renal pelvic density to be characterised**
 >
-> **Chief complaint:** adult with c/o dull aching left flank pain × [months], or detected incidentally (standard answer).
->
-> **History of presenting illness:** dull ache; episodes of fever or UTI; haematuria; stone passage; LUTS (standard answer).
->
-> **Negative history:** renal-failure symptoms; TB symptoms; symptoms of hyperparathyroidism (standard answer).
->
-> **Past / personal / family history:** previous stones, recurrent UTI, family history (standard answer).
->
-> **General & systemic examination:** BP, pallor; **spine (scoliosis)** (standard answer).
->
-> **Local examination:** renal angles; palpable kidney (standard answer).
+> **General & systemic examination:** **spine (scoliosis)**.
 >
 > **Provisional diagnosis & differentials (commonest first):** **left staghorn calculus**; right density: renal pelvic stone vs pancreatic calcification, gallstone, faecolith, calcified node.
 
@@ -2188,13 +2096,10 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 | First investigation for colic | Ultrasound (extension of the examination); NCCT is the gold standard |
 | Colic with a normal ultrasound | 15–20% still have a stone on CT |
 | Why is staghorn pain mild? | Parenchyma has no pain fibres; slow growth gives no acute capsular stretch |
-| Radiolucent stones | Uric acid, xanthine, 2,8-DHA, matrix, indinavir |
 | Stone invisible on CT | Indinavir (and some matrix) |
 | Vertebral body height and HU as references | About 3.5 cm; about 1000 HU |
 | HU measurement | Bone window, magnified, ROI in 2–3 places |
 | ESWL limits | ≤10 mm (ureter), HU <1000, SSD <10 cm |
-| ESWL absolute contraindications | Pregnancy, coagulopathy, untreated UTI, distal obstruction, aneurysm |
-| Optimal shock rate | 60–90 per minute; ramping |
 | Steinstrasse with fever | PCN, then URS |
 | Contrast CT and function | No function (vascularity only); split function needs DTPA or MAG3 |
 | Extravasation in acute obstruction | Forniceal rupture from high pressure, not infection |
@@ -2208,17 +2113,15 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 | Huang–Tseng class 4 | Bilateral EPN or EPN in a solitary kidney |
 | POSTCARDS | Pyelonephritis, Obstruction, Sickle cell, TB, Cirrhosis, Analgesics/alcohol, Renal transplant, Diabetes, Systemic vasculitis |
 | Commonest cause of obstruction in a diabetic | Papillary necrosis |
-| Anti-retropulsion devices | Stone Cone, N-Trap, Accordion, BackStop gel, basket |
+| Anti-retropulsion devices | Stone Cone, BackStop gel, basket |
 | BackStop | Reverse-thermosensitive gel, solid at body temperature, dissolved with ice-cold saline |
 | Sheath for a 6/7.5 Fr scope that passes | 9.5/11.5 Fr |
 | Sheath for an 8 Fr scope that passes | 10/12 or 12/14 Fr |
 | Tight ureter | DJ and come back in 1–2 weeks; never force |
 | Predictors of a good ureter | Female, elderly, previous URS or stent, lower ureteric stone |
-| Traxer grade 3 | Full-thickness injury with fat visible |
 | Dusting settings | Low energy, high frequency, long pulse |
 | Fragmenting settings | High energy, low frequency, short pulse |
 | TFL wavelength / Ho wavelength | 1940 nm / 2120 nm |
-| Moses effect | First sub-pulse makes a vapour bubble, second passes through it: less retropulsion |
 | Safe laser power in the kidney | Low (about 6–10 W), gravity irrigation, outflow via sheath, intermittent firing |
 | FANS | Flexible and navigable suction access sheath |
 | Mini-PCNL | <24 Fr |
@@ -2243,7 +2146,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 | Weigert–Meyer | Upper moiety inferomedial (obstructs, ureterocele); lower moiety superolateral (refluxes) |
 | Common-sheath reimplant | Duplex ureters share blood supply |
 | Partial vs complete staghorn | Pelvis + ≥2 calyces vs pelvis + all calyces (≥80%) |
-| Guy's score IV | Complete staghorn, or any stone with spina bifida |
 | S.T.O.N.E. | Size, Tract length, Obstruction, Number of calyces, Essence (HU) |
 | Bilateral stones: order | Obstructed or infected, then symptomatic, then easier or better-functioning |
 | Bladder stone in an elderly man | BOO until proven otherwise |
@@ -2255,9 +2157,6 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 | Forgotten stent grading | FECal, KUB, VGES |
 | Commonest cause of a forgotten stent | Patient not told |
 | Nephrectomy for a non-functioning kidney | DRF <10–15% with a thin cortex, symptoms or infection |
-| 24-hour urine timing | ≥2–3 weeks after stone-free, on the home diet |
-| Uric acid stones | Dissolve with potassium citrate (urine pH 6.5–7) |
-| Cystinuria urine pH target | >7.5, fluids >3.5 L |
 | Uroflow equivocal Qmax | 10–15 mL/s; voided volume ≥150 mL |
 | Sepsis bundle | Lactate, cultures, antibiotics within 1 h, 30 mL/kg crystalloid, vasopressors to MAP ≥65, source control |
 

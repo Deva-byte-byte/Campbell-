@@ -1,6 +1,6 @@
 # Carcinoma Testis and Torsion – Practical Exam Notes
 
-Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage II disease and post-chemotherapy RPLND; a bilateral Leydig cell tumour; a "lymphoma" twist; history and examination of a scrotal swelling in depth), the testicular tumour and torsion ward rounds, the torsion and orchidectomy-specimen OSCE stations, and the seminoma questions from the revision class. They are merged with the two general resources: the handwritten *urology case sheets* notebook and Dr Pratik Shah's ward/clinic notes (Part 2, Ca testis). Every point taught or asked is included and arranged by topic, with repeated points merged. Points from the case-sheet notebook are marked **[case sheet]**. Points added from textbooks/guidelines (EAU, NCCN, Campbell) or Pratik Shah notes that were not taught in class are marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+Compiled from the class transcripts (testicular tumour classes: stage I NSGCT and seminoma; stage II disease and post-chemotherapy RPLND; a bilateral Leydig cell tumour; a "lymphoma" twist; history and examination of a scrotal swelling in depth; the testicular tumour and torsion ward rounds; the torsion and orchidectomy-specimen OSCE stations; the seminoma questions from the revision class) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
 
 1. The case flow for a scrotal swelling / testicular tumour case
 2. The standard case sheet: history
@@ -23,7 +23,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 19. RPLND: types, templates, nerve sparing, complications
 20. Follow-up and survivorship (including TRT)
 21. Fertility: semen analysis, sperm banking, onco-TESE, after RPLND/chemotherapy
-22. Special situations: bilateral tumours, Leydig cell tumour, lymphoma, burnt-out primary, paediatric tumours
+22. Special situations: bilateral tumours, Leydig cell tumour, lymphoma, burnt-out primary
 23. Case 1: 32M left mixed GCT, para-aortic nodes, relapse with ureteric obstruction, PC-RPLND, urinoma
 24. Case 2: 35M right seminoma (rete testis, cord) with an inguinal node
 25. Case 3: 31M bilateral Leydig cell tumour referred from infertility clinic
@@ -99,31 +99,32 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **No swelling elsewhere** (lymphoma), **no TB contact or filariasis** (TB epididymo-orchitis, filarial hydrocele).
 - **No undescended testis or orchidopexy; no gynaecomastia; no infertility; no impotence or loss of libido** (Leydig cell tumour).
 - **No flank mass, haematuria, skin lesions, bowel disturbance** (secondaries to testis: prostate, lung, melanoma, colon, kidney) [case sheet].
+- **Ask the lymph node and metastatic negatives first** (abdominal pain/fullness, pedal oedema, supraclavicular swelling, chest pain, haemoptysis, breathing difficulty, jaundice) **[case sheet]**.
 - **Do not read out a long list of negatives in the exam**: ask them all, but say only the relevant ones.
 
 ### Past history [case sheet]
-- **Undescended testis / orchidopexy** (timing): 4–6× risk in the ipsilateral testis, 1–1.5× in the contralateral; risk falls to 2–3× after timely orchidopexy **(standard answer)**.
+- **Undescended testis / orchidopexy** (timing).
 - **Previous testicular tumour** (12× risk in the other testis), previous malignancy, chemotherapy/radiotherapy.
 - **Inguinal or scrotal surgery** (hernia, hydrocele, vasectomy, scrotal biopsy): **alters the lymphatic drainage** (inguinal/iliac nodes) **[case sheet]**.
 - DM, HTN, COPD, TB (fitness for chemotherapy; bleomycin and lungs).
 - **Past history of TB** (TB epididymo-orchitis) and **mumps**.
 
-### Childhood history (tumour-associated conditions) (standard answer)
-- Hypospadias, cryptorchidism at birth, ambiguous genitalia (testicular dysgenesis syndrome), maternal exposure to oestrogens/androgens, IVF; subfertility in youth.
+### Drug history [case sheet]
+- Drug allergy.
 
 ### Personal history [case sheet]
 - Diet, smoking, alcohol, addiction, bowel/bladder habits; **occupation** (say it in the opening line).
 - **Married, children, completion of family, sexual history** **[case sheet]**: decides sperm banking.
 
 ### Family history [case sheet]
-- **Testicular cancer in a brother (8–12×) or father (2–4×)** **(standard answer)**; the brother is more significant than the father or the children.
+- **Testicular cancer in a brother or father**; the brother is more significant than the father or the children.
 - Klinefelter syndrome, Down syndrome.
 - Malignancy in the family.
 
 ### Treatment history
 - Do **not** ask "any chemotherapy or radiotherapy?" in every scrotal case: it sounds as if you already know the diagnosis. Say *"no previous treatment other than …"* and, if the patient has had an operation elsewhere, ask for the operative and HPE details.
 
-### Summarise the history
+### Summarise the history [case sheet]
 - *"A [age]-year-old unmarried/married man with an insidious, painless, progressively enlarging left scrotal swelling of [n] months, with a heaviness/loss of testicular sensation, no features of inflammation, hernia or trauma, and no symptoms of metastasis. The family is not complete."*
 
 ---
@@ -135,7 +136,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - Pallor, cyanosis, jaundice, pedal oedema.
 - **Lymph nodes: left supraclavicular (Virchow's)** and generalised lymphadenopathy (lymphoma) **[case sheet]**.
 - **Gynaecomastia** (examine the chest) and **secondary sexual characters** **[case sheet]**.
-- Systemic: CVS, RS (pleural effusion, lung metastasis), CNS.
+- Systemic: CVS, RS (pleural effusion, lung metastasis), CNS → NAD.
 - **Do you expect anything in the general examination of an early tumour? No.** Say so honestly.
 
 ### Abdomen [case sheet]
@@ -168,9 +169,12 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 | Opposite testis: size, consistency, nodules | Bilateral tumour, atrophy |
 | Valsalva | Varicocele |
 
+- **Opposite (contralateral) testis:** do the same examination, but when presenting just say it is normal **[case sheet]**.
+
 - **Typical clinical picture of a testicular tumour:** painless, enlarged, **firm to hard, nodular, heavy testis**, testis not separately palpable from the swelling, **loss of testicular sensation**, epididymis may not be felt separately, sometimes a secondary hydrocele. Choriocarcinoma may present with a small primary and widespread metastases.
 
 ### DRE
+- NAD **[case sheet]**.
 - Done as completion of the examination (prostate in an older man; to rule out infective pathology such as prostatitis in a scrotal swelling). Not essential for a pure testicular swelling, but do not argue: *"as completion of my physical examination"*.
 
 ### Back and spine [case sheet]
@@ -195,9 +199,8 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ### Hydrocele types
 - **Primary (idiopathic)** — defective absorption/lymphatics — vs **secondary** (infection, tumour, trauma, torsion, filariasis).
-- **Congenital** (processus patent, communicates with the peritoneum; fills when the child is active, not easily reducible because of the narrow neck); **infantile** (processus closed at the deep ring, fluid up to the deep ring); **encysted hydrocele of the cord**; **tunica vaginalis hydrocele**; hydrocele en bisac **(standard answer)**.
+- **Congenital** (processus patent, communicates with the peritoneum; fills when the child is active, not easily reducible because of the narrow neck); **infantile** (processus closed at the deep ring, fluid up to the deep ring); **encysted hydrocele of the cord**; **tunica vaginalis hydrocele**.
 - **Encysted hydrocele of the cord vs epididymal cyst:** pull the testis down — an epididymal cyst moves down with the testis (it is attached to it, usually at the head/upper pole, may be behind the testis); an encysted hydrocele of the cord is separate from the testis, mobile, but becomes fixed when the cord is made taut (traction test).
-- **Primary hydrocele fluid vs hydrocele of a tumour:** amber, clear, SG 1.022–1.024 vs blood-stained fluid with an enlarged testis **(standard answer)**.
 
 ---
 
@@ -220,7 +223,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 - **A 32–35-year-old with a painless, firm, testicular swelling, transillumination negative, testis not separately felt:** the first diagnosis is a **testicular tumour**; the important differential is a **tense tunica vaginalis hydrocele** (or chronic epididymo-orchitis). Lymphoma is unlikely in this age; TB will usually have epididymal involvement and sinuses.
 - **A 52-year-old with a short history of a hard testicular mass:** tense hydrocele, chronic epididymo-orchitis, old haematocele/gumma, tumour — **and remember lymphoma** after 50 (see Case 4).
-- **Painless scrotal swelling in a child (standard answer):** Ca testis, hernia, hydrocele, haematocele, chronic epididymitis, epididymal cyst.
 
 ### Torsion vs epididymo-orchitis vs tumour
 | Feature | Torsion | Epididymo-orchitis | Tumour |
@@ -250,8 +252,8 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 ### The three markers
 | Marker | Normal | Half-life | Produced by / raised in | Notes |
 |---|---|---|---|---|
-| **AFP** | < 10 ng/mL (lab dependent) | **5–7 days** | Yolk sac elements, embryonal carcinoma; raised in 50–70% of NSGCT; **never in pure seminoma** | Raised AFP with "pure seminoma" on HPE = treat as NSGCT. Also raised in HCC, GI cancers, hepatitis, pregnancy **(standard answer)** |
-| **β-hCG** | < 5 mIU/mL | **24–36 hours** (EAU: 2–3 days) | Syncytiotrophoblast: choriocarcinoma (very high), embryonal carcinoma; **15% of seminomas** | Very high (>50,000) → choriocarcinoma, brain and lung metastasis. False positive: cross-reactivity with LH, marijuana, other cancers; measure the β-subunit because α is shared with LH/FSH/TSH **(standard answer)** |
+| **AFP** | < 10 ng/mL (lab dependent) | **5–7 days** | Yolk sac elements, embryonal carcinoma; raised in 50–70% of NSGCT; **never in pure seminoma** | Raised AFP with "pure seminoma" on HPE = treat as NSGCT |
+| **β-hCG** | < 5 mIU/mL | **24–36 hours** (EAU: 2–3 days) | Syncytiotrophoblast: choriocarcinoma (very high), embryonal carcinoma; **15% of seminomas** | Very high (>50,000) → choriocarcinoma, brain and lung metastasis |
 | **LDH** | Lab ULN | **24 hours** | Non-specific; reflects **tumour burden** (and 12p copy number) | **Prognostic, not diagnostic.** Raised in MI, haemolysis, muscle disease. Do not start with LDH when listing markers: start with AFP and hCG |
 
 - **Both AFP and hCG normal:** pure seminoma, teratoma, sometimes NSGCT, lymphoma, Leydig cell tumour, benign lesions.
@@ -265,8 +267,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
   - **Before chemotherapy** (for IGCCCG) — the ideal time if the patient is going for chemotherapy.
   - During/after chemotherapy, after RPLND, and during surveillance.
 - **Persistent or rising markers after orchidectomy = metastatic disease** (even if imaging is negative: "marker-only disease", stage IS) → chemotherapy.
-- **Markers falling slowly after orchidectomy (standard answer):** rule out medical causes (liver disease, hypogonadism raising LH), a second non-testicular malignancy, and follow closely with repeat CT.
-- **ITGCN alone does not raise markers (standard answer).**
 - **Newer marker:** **microRNA-371a-3p (miR-371)** — sensitive and specific for GCT (not teratoma); useful when markers are borderline; still investigational. A "gold-medal" answer if asked "what may replace the markers?".
 - **Hormones:** guidelines suggest **testosterone, LH and FSH** at baseline (fertility/hypogonadism baseline); high testosterone suggests a Leydig cell tumour (or adrenal tumour) (see Case 3).
 
@@ -289,8 +289,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
   - **Seminoma:** homogeneous, hypoechoic, well-defined.
   - **NSGCT:** heterogeneous, ill-defined, cystic spaces (teratoma), calcification, haemorrhage/necrosis.
   - **Lymphoma:** diffuse hypoechoic infiltration, often bilateral, older man.
-  - **Epidermoid cyst:** "onion-skin" concentric rings → testis-sparing excision **(standard answer)**.
-  - **Burnt-out primary:** scar/calcification in a testis with raised markers and retroperitoneal mass **(standard answer)**.
 - **Increased vascularity without pain or fever** argues for tumour over infection: in epididymo-orchitis the testis is not replaced by a large solid mass, it is painful and febrile.
 - **USG abdomen** may show para-aortic nodes, hydronephrosis, liver metastases — but CT is needed for staging.
 
@@ -302,7 +300,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ### Testicular microlithiasis
 - **Microscopic calcium deposits in the seminiferous tubules**; multiple tiny (<2–3 mm) non-shadowing echogenic foci (**"starry sky"**); mostly **benign and asymptomatic**.
-- **Grading (per ultrasound field):** 5–10 mild (I), 10–20 moderate (II), >20 severe (III); or limited (<5 per field) vs classic (≥5) **(standard answer)**.
+- **Grading (per ultrasound field):** 5–10 mild (I), 10–20 moderate (II), > 20 severe (III).
 - **Significance:** historically called a precursor of GCNIS; now **significant only with risk factors** — cryptorchidism, atrophic testis (<12 mL), age, infertility, previous/contralateral GCT, Klinefelter syndrome, previous Leydig cell tumour. In these, a contralateral biopsy may be considered. No proven link to infertility.
 - **Starry sky / snowstorm appearance**: dense microlithiasis (malignancy) or TB of the testis.
 
@@ -316,16 +314,10 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
   - **Markers raised or clinical suspicion high:** CT before (or simultaneously with) orchidectomy.
   - **Markers normal and diagnosis not certain:** CT can follow the HPE.
   - **Torsion of a tumour, or a patient needing urgent surgery:** orchidectomy first, staging after.
-  - **Bank sperm before CT** if the patient wants (radiation dose to the testes) **(standard answer)**.
 - **What to look for:** nodes in the **landing zones** (size, number, relation to great vessels, renal vein compression, hydronephrosis), retrocrural/supraclavicular disease, lung, liver, bone, IVC compression/thrombus (thrombus is uncommon; bulky nodes compress the IVC).
-- **Positive node on CT (standard answer):** short axis > 10 mm (some use > 8 mm) — or any node in the primary landing zone anterior to the great vessels, especially if multiple. CT **understages** the retroperitoneum: 25–35% of clinical stage I NSGCT have occult nodes.
-- **HU of retroperitoneal masses (standard answer):** seminoma > 30 HU; teratoma/mixed GCT < 30 HU; fibrosis low.
 
 ### Chest X-ray or CT chest?
 - CT chest is more sensitive: **about 10% of NSGCT patients have pulmonary nodules not seen on chest X-ray**, many subpleural. A chest X-ray alone is acceptable only for low-risk seminoma with a normal CT abdomen; give the reason if the examiner asks "why not an X-ray?".
-
-### Brain imaging (standard answer)
-- Symptoms; multiple lung metastases; **hCG > 50,000** (choriocarcinoma); poor-risk disease.
 
 ### PET-CT
 - **No role in initial staging** of seminoma or NSGCT.
@@ -342,7 +334,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **Why is the para-aortic node the commonest node involved on CT?** Because nodes from both sides eventually drain through the para-aortic/interaortocaval region.
 - **Spread:** predictable lymphatic spread without skip lesions → cisterna chyli → thoracic duct → **left supraclavicular node (Virchow's)**; haematogenous to **lung, liver, bone, brain** (choriocarcinoma has the highest propensity; NSGCT more than seminoma).
 - **Why pelvic (iliac) or inguinal nodes?** Retrograde spread from bulky retroperitoneal disease; previous scrotal/inguinal surgery or scrotal violation (aberrant drainage); tumour invading the epididymis/scrotal wall.
-- **Nodes above the renal hilum or left supraclavicular nodes = metastatic disease (standard answer).**
 
 ---
 
@@ -351,8 +342,8 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 ### Why no scrotal (trans-scrotal) biopsy or FNAC?
 - **The lymphatics of the scrotum (inguinal nodes) and of the testis (retroperitoneal) are different.** Breaching the tunica/scrotum opens a new drainage route to the inguinal/iliac nodes and risks tumour seeding along the track → **upstaging** and a need to treat the scrotum and groin.
 - Biopsy of a heterogeneous tumour may also be unrepresentative.
-- **Scrotal violation:** scrotal orchidectomy, trans-scrotal biopsy/FNAC, previous scrotal or hydrocele/hernia surgery, testicular biopsy for azoospermia. It raises local recurrence from about 0.3% to 3% (about 10×) without a difference in systemic relapse or survival **(standard answer)**.
-- **Management of a scrotal violation (standard answer):** excise the scrotal scar/hemiscrotum with the cord (hemiscrotectomy) when doing the radical orchidectomy; seminoma — include the area in the RT field if RT is used; NSGCT — wide excision of the cord remnant at RPLND; no additional measure if the patient receives chemotherapy.
+- **Scrotal violation:** scrotal orchidectomy, trans-scrotal biopsy/FNAC, previous scrotal or hydrocele/hernia surgery, testicular biopsy for azoospermia.
+- **Management of a scrotal violation:** remove the scrotal scar (hemiscrotectomy) with the specimen when doing the radical orchidectomy, or include it in the RT field.
 - **If the patient refuses orchidectomy and demands proof:** counsel with the evidence (markers, classic ultrasound). Only if he still refuses, a **coaxial (needle-in-needle) biopsy** can be done after explaining that it may upstage the disease; CT, MRI and PET cannot prove malignancy.
 - **Biopsy indications:**
   - **Contralateral testis** biopsy (2 cores, Bouin's solution) in young men (< 40) with a high risk of GCNIS: atrophic testis (< 12 mL), history of cryptorchidism, poor spermatogenesis, microlithiasis with risk factors, suspicious lesion on ultrasound.
@@ -365,10 +356,8 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
   - (Some send the cord margin.)
 - In a classic unilateral tumour with raised markers and a normal opposite testis, frozen section is not needed.
 
-### Chevassu manoeuvre (standard answer)
-- Through the inguinal incision, **soft (bulldog) clamp on the cord at the deep ring first**, then deliver the testis, isolate it with packs, open the tunica vaginalis and inspect/bisect the testis (or excise the lesion) and send for frozen section.
-- If malignant → complete the radical orchidectomy; if benign → close the albuginea and replace the testis.
-- Commonest complication: bleeding/haematoma.
+### Chevassu manoeuvre
+- Done through the inguinal approach when the diagnosis is in doubt: the cord is controlled at the deep ring first, the testis delivered and the lesion sent for frozen section (see Cases 3 and 4).
 
 ---
 
@@ -377,16 +366,14 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 ### Counsel before surgery
 - Diagnosis is clinical + markers + ultrasound; orchidectomy is diagnostic and therapeutic.
 - **Sperm banking** (semen analysis and cryopreservation) for any man who is unmarried or has not completed his family — and even when the family is complete, offer it and **document** if he declines (a second marriage or loss of a child can change his wish).
-- Option of a **testicular prosthesis** **(standard answer)**.
 - Bilateral tumours: possible need for lifelong testosterone replacement and loss of fertility.
-- Within about 2 weeks of diagnosis **(standard answer)**.
 
 ### Roles of radical orchidectomy
 1. **Diagnostic:** histology (seminoma vs NSGCT, components).
 2. **Staging:** pathological T stage, LVI, rete testis, size; with post-op markers, completes TNM-S.
 3. **Therapeutic:** curative in stage I (70–80% of CS I NSGCT and most CS I seminoma are cured by orchidectomy alone); curative for spermatocytic tumour, Leydig and Sertoli cell tumours; reduces tumour burden.
 
-### Steps [taught + Pratik Shah]
+### Steps
 1. GA/SA, supine; 5–7 cm **inguinal incision** in the line of the inguinal canal (2 fingers above the inguinal ligament, parallel to it).
 2. Camper's and Scarpa's fasciae; **open the external oblique aponeurosis** in the line of its fibres; preserve the **ilioinguinal nerve**.
 3. **Loop the cord at the external ring and control/clamp the cord at the deep ring before touching the testis** (to prevent tumour cells being squeezed into the veins/lymphatics). Never handle or deliver the tumour before cord control.
@@ -398,17 +385,15 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **How many clamps?** Two to three are enough (two proximal, cut between them leaving one or two on the specimen side). Six is unnecessary — a donor renal vein needs only two clamps. Some use three bulldog clamps if frozen section is planned and three artery forceps for a direct orchidectomy, cutting between the proximal and middle clamps.
 - **What is "the deep ring" anatomically?** There is no constant landmark beyond the point where the cord enters the abdominal wall; going beyond it with the transversalis fascia enters the retroperitoneum. If the cord margin is positive at the deep ring, the stump is excised later at RPLND (hence the marker suture).
 - **Why "high" (at the deep ring)?** The cord remnant can be easily removed at RPLND; micrometastases in the cord are dealt with.
-- **Hernia-preserving radical orchidectomy (standard answer):** subinguinal incision without opening the external ring (Urologic Clinics description) — less disruption of the canal.
+- **Hernia-preserving radical orchidectomy:** subinguinal incision without opening the external ring.
 - **Complications:** bleeding/haematoma (retroperitoneal bleed from a retracted cord), seroma, wound infection, ilioinguinal nerve injury.
 
 ### Testis-sparing (partial) orchidectomy
 - **Indications:** **synchronous bilateral tumours or a tumour in a solitary testis**, with normal preoperative testosterone, tumour **< 2 cm** (or < 30% of testicular volume), not involving the rete testis; **small non-palpable lesions** (mostly benign); **paediatric tumours** (teratoma, epidermoid cyst); benign lesions on frozen section.
-- **Requirements (standard answer):** frozen section of the lesion, **multiple biopsies of the tumour bed** (GCNIS present in up to 90% of adjacent parenchyma → **adjuvant RT 18–20 Gy** to the remnant if GCNIS, which causes Leydig dysfunction in some), close follow-up; the patient must accept these.
-- **Technique (standard answer):** inguinal approach, soft clamp, ice slush for 10 min (target 15–19 °C), open the tunica, excise the mass with a 2–3 mm rim, biopsies of the base, frozen section.
 - Bilateral tumours with a small atrophic opposite testis (e.g. 3 × 2 cm testis with a 1.8 cm tumour) — partial orchidectomy is not convincing; frozen section of the left lesion and decide on the table; counsel for bilateral orchidectomy, lifelong TRT and fertility loss (see Case 3).
 
 ### Chemotherapy before orchidectomy ("delayed orchidectomy")
-- **Life-threatening metastatic disease** with high markers (respiratory distress from lung metastases, SVC syndrome, extensive nodes, brain metastases), or **poor performance status**: start chemotherapy on the basis of raised markers without waiting for histology; **orchidectomy after stabilisation** is still mandatory (the testis is a sanctuary; 25% have viable GCT and 30% teratoma after chemotherapy) **(standard answer)**.
+- **Life-threatening advanced disease** (emergency) or **poor performance status**: chemotherapy can be started on the basis of raised markers without waiting for histology (medical oncologists sometimes start on markers alone).
 - **Extragonadal GCT / retroperitoneal mass with normal testes:** still examine and image the testes; orchidectomy if a burnt-out primary is found.
 
 ### Torsion of a tumour
@@ -418,6 +403,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ## 11. Describing the orchidectomy specimen
 
+- **Read Ca testis mainly for the specimen explanation** — this is how it usually comes in the practical **[case sheet]**.
 - **Identify first, then justify, then give the likely pathology** — in under a minute. A long description eats the time for the real questions.
 - *"This is a radical (high inguinal) orchidectomy specimen: an oval globular structure about 5 × 4 × 4 cm (the testis) with a tubular structure attached to its upper pole (the spermatic cord) of about [n] cm, removed en bloc. The testis is enlarged and the cut surface shows a homogeneous cream/grey lobulated tumour (seminoma) / a variegated tumour with haemorrhage, necrosis and cysts (NSGCT). The tunica appears intact; the cord appears free."*
 - Describe from outside in, distal to proximal: tunica, testis, epididymis, cord.
@@ -427,17 +413,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ## 12. Histopathology, classification and the HPE report
 
-### WHO classification (2016) (standard answer)
-| Germ cell tumours derived from GCNIS | Germ cell tumours not derived from GCNIS | Sex cord-stromal | Others |
-|---|---|---|---|
-| Seminoma | Spermatocytic tumour (old: spermatocytic seminoma) | Leydig cell tumour | Lymphoma (DLBCL), leukaemia |
-| Embryonal carcinoma | Prepubertal teratoma, dermoid, epidermoid cyst | Sertoli cell tumour | Metastasis (prostate, lung, melanoma, kidney, colon) |
-| Yolk sac tumour (postpubertal) | Prepubertal yolk sac tumour | Granulosa cell tumour | Paratesticular tumours (adenomatoid, rhabdomyosarcoma, liposarcoma, mesothelioma) |
-| Choriocarcinoma, trophoblastic tumours | | Mixed / unclassified | |
-| Teratoma (postpubertal) | | | |
-| Mixed germ cell tumours | | | |
-
-- Seminoma about 55%, NSGCT about 45% **(standard answer)**.
 - **Age peaks:** infancy (yolk sac, teratoma); 20–30 NSGCT; 30–40 seminoma; > 50–60 lymphoma and spermatocytic tumour.
 - **Mixed GCT:** technically a tumour with seminoma **and** non-seminoma elements. Combinations of non-seminoma elements (yolk sac + EC + teratoma) are usually just called NSGCT. **Any non-seminoma element → treat as NSGCT.** (A tumour reported as "70% classical seminoma + 30% yolk sac" with a normal AFP is still treated as NSGCT; the pathology is accepted after review.)
 
@@ -500,7 +475,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 | IIIC | S3, or M1b |
 
 - **Clinical stage I** = T any N0 M0 (on CT) — stage IA, IB or IS; you cannot call it stage I without CT of chest, abdomen and pelvis.
-- Other old staging systems: Skinner, Walter Reed, Boden–Gibb (Royal Marsden) **(standard answer)**.
 
 ---
 
@@ -512,8 +486,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ### Clinical stage I seminoma
 - Risk factors for relapse: **tumour size > 4 cm** (the most important; "size is more important than rete testis") and **stromal rete testis invasion**.
-- No factor: relapse about 6–12%; both factors: about 30% **(standard answer)**.
-- (Pratik Shah notes that some series no longer find these factors predictive; EAU still uses them.)
 
 ### Clinical stage I NSGCT
 - **Lymphovascular invasion** (the most important predictor of occult metastasis) and **embryonal carcinoma predominance** (> 50% in practice; older literature 40–45% or 70–90%).
@@ -544,14 +516,12 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **High-risk stage I seminoma (size > 4 cm and/or rete testis): surveillance, or one cycle of carboplatin AUC 7** (two cycles in some centres), or RT. **(Correct:** the class answers "3 BEP or 4 EP" and "one or two cycles of BEP" are the regimens for metastatic disease, not for stage I seminoma. Stage I seminoma is offered surveillance, single-agent carboplatin AUC 7 or 20 Gy para-aortic RT.**)**
 - Carboplatin can be given as one dose (some medical oncologists split it over two days); it is AUC 7 calculated for that patient. Know the dose — "you need friends in medical oncology".
 - **Why carboplatin rather than RT?** The long-term toxicity of RT: **second malignancies** (about 18% at 25 years after RT; risk rises with time, data beyond 30 years show continuing increase), GI toxicity, scatter dose to the remaining testis. Long-term carboplatin data are shorter, but late effects are thought to be fewer. RT is relatively contraindicated in **inflammatory bowel disease, horseshoe kidney, previous RT**.
-- **Why single-agent carboplatin here but cisplatin combinations in metastatic disease?** A trial (MRC TE19) showed one cycle of carboplatin equivalent to RT for stage I with less toxicity. Carboplatin has fewer side effects than cisplatin (less nephro-, oto- and neurotoxicity, less emesis), so **when a single drug is used it should be carboplatin; when a combination is needed (stage II–III), use cisplatin (EP/BEP)** — carboplatin-based combinations are inferior to cisplatin combinations for metastatic GCT **(standard answer)**.
 - **Poorly compliant patient on surveillance:** treat like high risk (carboplatin or RT) rather than rely on a surveillance protocol he will not follow.
 
 ### Seminoma stage IIA / IIB
 - **IIA (nodes ≤ 2 cm):** **RT 30 Gy** to the para-aortic and ipsilateral iliac nodes ("modified dog-leg" 20 Gy + cone-down boost), or **chemotherapy 3 × BEP / 4 × EP**.
 - **IIB (2–5 cm):** chemotherapy **3 × BEP or 4 × EP** preferred; RT 36 Gy is an alternative for non-bulky IIB.
 - **(Correct:** single-agent carboplatin is not recommended for stage II seminoma.**)**
-- Newer options: primary RPLND for low-volume IIA/IIB seminoma (SEMS, PRIMETEST) **(standard answer)**.
 
 ### Seminoma stage IIC / III
 - IGCCCG **good risk: 3 × BEP (or 4 × EP if bleomycin is contraindicated)**; **intermediate risk: 4 × BEP** (or 4 × VIP).
@@ -579,10 +549,9 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 - **Choice:** low risk → surveillance; high risk → **1 × BEP** (strongly recommended for LVI +) or surveillance, or nerve-sparing RPLND for those who want to avoid chemotherapy but cannot follow surveillance. Rarely an anxious low-risk patient wants therapy.
 - **(Correct:** a student answered "single dose carboplatin AUC 7" for stage I NSGCT. Carboplatin has no role in NSGCT; the adjuvant option is one cycle of BEP.**)**
-- **Pratik Shah surveillance protocol (standard answer):** markers 2-monthly (year 1), 3-monthly (year 2), 4–6-monthly (year 3), 6-monthly (year 4), then yearly; CT abdomen 4–6-monthly (year 1), 6-monthly (year 2), then yearly — trials show 2 CT scans in 2 years are non-inferior to 5. Relapse: non-bulky (< 3 cm) with normal markers → RPLND; bulky or raised markers → induction chemotherapy.
 
 ### Stage IS (markers persistently raised, imaging normal)
-- **Induction chemotherapy** as for metastatic disease (3 × BEP for good risk); Pratik Shah: BEP × 2 for "marker-only" NSGCT, carboplatin × 2 for seminoma. Look for occult disease.
+- **Induction chemotherapy** as for metastatic disease (3 × BEP for good risk). Look for occult disease.
 
 ### Stage IIA / IIB NSGCT
 - **Markers raised:** **induction chemotherapy** according to IGCCCG (good risk 3 × BEP or 4 × EP).
@@ -607,34 +576,25 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 | Intermediate | **4 × BEP** | 80% |
 | Poor | **4 × BEP** (or 4 × VIP if lung function poor) | 50–70% |
 
-- **BEP (standard answer):** bleomycin 30 units IV on days 1, 8, 15; etoposide 100 mg/m² days 1–5; cisplatin 20 mg/m² days 1–5; every 21 days. **EP:** etoposide 100 mg/m² D1–5 + cisplatin 20 mg/m² D1–5, every 21 days × 4.
 - **When you say "chemotherapy" always give the regimen and the number of cycles.**
 - **Before chemotherapy:** CBC, renal function (cisplatin), **PFT/DLCO** (bleomycin — pulmonary fibrosis; avoid in smokers, age > 40, poor renal function), audiometry if indicated, LFT, **tumour markers on the day before chemotherapy**, **sperm banking**.
 - **Toxicity:** bleomycin — pneumonitis/pulmonary fibrosis, Raynaud's; etoposide — marrow suppression, alopecia, emesis, secondary leukaemia; cisplatin — nephrotoxicity (hypomagnesaemia), ototoxicity, peripheral neuropathy, emesis; late: cardiovascular disease, metabolic syndrome, hypogonadism, infertility, second cancers.
-- **Response assessment:** markers after each cycle; **CT chest/abdomen/pelvis about 3–4 weeks after the last cycle** (Pratik Shah: at least 14 days after completion).
-
-### Relapse (standard answer)
-- **Chemotherapy-naive relapse** (after surveillance or RPLND): treat as primary metastatic disease (induction chemotherapy, or RPLND for small marker-negative retroperitoneal relapse).
-- **Relapse after chemotherapy:** second-line **TIP × 4** (paclitaxel, ifosfamide, cisplatin) or **VeIP × 4**, or **high-dose chemotherapy** (carboplatin + etoposide with autologous stem cell rescue).
-- **Late relapse (> 2 years):** often teratoma or chemo-resistant viable tumour, AFP more often raised → **surgical resection** of all disease where possible.
-- **Salvage RPLND:** after second-line chemotherapy with normal markers. **Desperation RPLND:** resection with rising markers after salvage chemotherapy when the disease is resectable at one site (5-year survival about 30%; 80% viable GCT in the specimen).
-- **Brain metastasis:** commonest with choriocarcinoma / hCG > 50,000; very vascular, bleed; induction chemotherapy (4 × BEP), resection of residual if possible, RT if unresectable.
-- **Palliative regimens:** gemcitabine + oxaliplatin (± paclitaxel), oral etoposide.
+- **Response assessment:** markers after each cycle; **CT chest/abdomen/pelvis about 3–4 weeks after the last cycle**.
 
 ---
 
 ## 18. Post-chemotherapy residual mass and growing teratoma syndrome
 
 ### NSGCT residual mass (normal or normalised markers)
-- **Any residual retroperitoneal mass > 1 cm after chemotherapy, with normal markers → post-chemotherapy RPLND (PC-RPLND)**, within 4–6 weeks of the last cycle (within about 10 days of the last CT and 7 days of the last markers) **(standard answer)**.
-- **Why operate when markers are normal?** Histology of the residual mass: **necrosis/fibrosis about 40–50%, teratoma about 35–40%, viable GCT about 10–15%** (Pratik Shah: 40/40/20). Teratoma is chemo- and radioresistant and can grow (growing teratoma syndrome), transform into a non-germ-cell malignancy (sarcoma — 6–8%) or relapse late. Imaging, PET and predictive models cannot reliably exclude teratoma (absence of teratoma in the primary does not exclude it in the retroperitoneum).
+- **Any residual retroperitoneal mass > 1 cm after chemotherapy, with normal markers → post-chemotherapy RPLND (PC-RPLND)**.
+- **Why operate when markers are normal?** Histology of the residual mass: **necrosis/fibrosis about 40–50%, teratoma about 35–40%, viable GCT about 10–15%**. Teratoma is chemo- and radioresistant and can grow (growing teratoma syndrome), transform into a non-germ-cell malignancy (sarcoma — 6–8%) or relapse late. Imaging, PET and predictive models cannot reliably exclude teratoma (absence of teratoma in the primary does not exclude it in the retroperitoneum).
 - **Why not more chemotherapy?** The mass enlarging with normal markers suggests teratoma (or growing teratoma), which chemotherapy will not shrink.
 - **Mass < 1 cm (complete response):** surveillance is reasonable (Ehrlich: 15-year RFS 90%, CSS 97%); some centres still resect.
 - **No role for biopsy or FDG-PET** in NSGCT residual masses.
 - **Multiple sites (RP + lung/mediastinum/neck):** resect all; do RPLND first; discordant histology between sites in 22–44% (up to 30%).
 
 ### Markers raised or rising after chemotherapy
-- **Second-line (salvage) chemotherapy**, not surgery (except desperation surgery for a single resectable site). **(Pratik Shah: a 10 × 10 cm RPLN mass with lung metastases, S3, treated with 4 × EP leaving a 9 × 9 cm mass with AFP still raised → second-line chemotherapy, e.g. VIP/TIP.)**
+- **Second-line (salvage) chemotherapy**, not surgery (except desperation surgery for a single resectable site).
 
 ### After PC-RPLND: what next by histology
 | Histology | Management |
@@ -659,12 +619,8 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 2. **By anatomical extent (template):** bilateral full (standard) template; modified (unilateral) template; nerve-sparing (either).
 3. **By approach:** open (transabdominal, thoracoabdominal for suprahilar/retrocrural disease), laparoscopic, robotic-assisted.
 
-### Templates (standard answer)
-- **Full bilateral template:** renal vessels above to the bifurcation of the common iliacs below, between both ureters.
-- **Modified templates (Narayan/Donohue):** ipsilateral side from renal vessels to the iliac bifurcation; contralateral side from the renal vessels to the IMA; lateral limits the ureters.
-  - **Right template:** paracaval, precaval, retrocaval, interaortocaval, pre-aortic to the IMA, right common iliac.
-  - **Left template:** para-aortic, pre-aortic, interaortocaval (above the IMA), left common iliac, left gonadal vein (down to the deep ring).
-- **Modified template:** clinical stage I or small IIA disease, and small residual masses after chemotherapy in selected patients; 20% of patients have extra-template disease **(standard answer)**. **Full bilateral template:** bulky disease, post-chemotherapy masses (standard), right-sided bulky nodes.
+### Templates
+- **Full bilateral template:** bulky disease, post-chemotherapy masses (Cases 5 and 6).
 - The remnant of the gonadal vein and cord (the Prolene marker at the deep ring) is removed.
 - **Case 1** (left, small residual mass, post-chemo): left modified template, laparoscopic: superiorly the renal vein, inferiorly the common iliac, laterally the ureter, medially the IVC/interaortocaval region.
 
@@ -674,17 +630,10 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **Technique:** prospective identification and looping of the fibres before removing the nodal tissue; split-and-roll on the aorta and IVC; **do not dissect the tissue below the IMA/in the inverted V** unless there is a node, in which case "cherry-pick" it while preserving the fibres.
 - **Oncological outcome must never be compromised for function**: sacrifice nerves running through tumour. Nerve sparing is difficult in bulky bilateral post-chemotherapy masses — say "I would still try to preserve as many nerves as possible".
 - **Results:** antegrade ejaculation in > 90% with nerve sparing (80% lose it without).
-- **Indications for nerve sparing (standard answer):** sexually active men wanting fertility; primary RPLND in CS I/IIA/IIB; selected PC-RPLND.
 
-### Open transabdominal approach (standard answer)
-- Incise the posterior peritoneum from the caecum along the root of the mesentery to the ligament of Treitz/IMV (extend to the foramen of Winslow for right-sided disease); plane between the mesentery and the retroperitoneum; preserve the SMA; the IMA can be sacrificed; split-and-roll (aorta first, then IVC; beware the right lower-pole artery); lumbar vessels divided as needed.
-- Adjunctive procedures in 20–30% of PC-RPLND: nephrectomy (large left masses), IVC resection (often no reconstruction needed — collaterals), aortic replacement, liver resection.
-
-### Complications of RPLND (standard answer + case)
+### Complications of RPLND
 - **Loss of antegrade ejaculation** (commonest functional complication).
-- Vascular injury (great vessels, renal artery), lymphatic: **chylous ascites**, lymphocele.
 - **Ureteric injury / urinoma** (Case 1): CT shows a fluid collection with contrast extravasation from the left ureter → **percutaneous drain into the collection + PCN** (or DJ stent), monitor creatinine; once drainage stops, clamp, check for leak, then remove PCN; most leaks seal; a DJ stent can be placed later. CT (or antegrade) nephrostogram to define the leak.
-- Ileus, pancreatitis, small-bowel obstruction, pulmonary complications (atelectasis, bleomycin lung — keep FiO₂ low and avoid fluid overload), DVT, wound problems, spinal cord ischaemia (rare).
 - **Commonest site of recurrence after RPLND:** left para-aortic region (technically demanding, needs mobilisation of pancreas and renal vessels).
 
 ---
@@ -715,21 +664,19 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ## 21. Fertility: semen analysis, sperm banking, onco-TESE, after RPLND/chemotherapy
 
-- **Fertility is impaired before treatment:** about 50% oligospermic and 10% azoospermic at diagnosis (local temperature, hormone changes from hCG, cytokines, GCNIS, psychological, autoimmune — breach of the blood–testis barrier) **(standard answer)**.
 - **Semen analysis and sperm banking are part of the work-up** of any patient who is unmarried, has no children or has not completed his family, **before orchidectomy** (and certainly before chemotherapy/RT). Document the counselling if he declines.
 - **Onco-TESE** (for azoospermic or severely oligospermic patients):
   - **In situ:** after controlling the cord at the deep ring (Chevassu), open the testis, identify tissue at least 2 cm from the tumour margin, do micro-TESE (pick dilated, opaque tubules under the microscope), the embryologist freezes any sperm; the same can be done on the opposite testis.
   - **Bench (ex vivo):** clamp, remove the testis and do micro-TESE on the specimen in an adjoining theatre (like a transplant bench surgery), on ice.
   - Sperm are used for ICSI; malignancy is not transmitted to the child through these sperm.
 - **After chemotherapy:** spermatogonia are most sensitive (Leydig cells relatively resistant), so counts fall to a nadir at about 14 months; recovery depends on the pre-chemotherapy semen quality — with normal pre-treatment counts 75–80% recover within 2 years (about 50% at 2 years, 80% at 5 years); 20–30% remain permanently infertile. Cisplatin effects are mostly reversible; cyclophosphamide damage is permanent.
-- **Pregnancy rates after treatment:** **(standard answer)** chemotherapy 15%, RT 30%, surveillance 70% (others report higher).
-- **Counselling a couple who want a child 2–3 years after chemotherapy:** they can go ahead; the risk of malformation in the child is not significantly increased (many advise waiting 6–12 months after chemotherapy because of sperm DNA damage) **(standard answer)**; but the **son has a higher (about 4–6×) risk of testicular cancer** because of the paternal history. There is no reliable test to predict it (12p gain is a tumour marker, not a screening test); routine antenatal screening as usual.
-- **Loss of antegrade ejaculation after RPLND:** sympathomimetics (imipramine, pseudoephedrine) to convert retrograde to antegrade ejaculation **(standard answer)**; **post-ejaculatory urine collection** (alkalinised urine, centrifuged) to retrieve sperm; electroejaculation; or **testicular sperm extraction (TESA/TESE) with ICSI/IVF**.
+- **Counselling a couple who want a child 2–3 years after chemotherapy:** they can go ahead; the risk of malformation in the child is not significantly increased; but the **son has a higher (about 4–6×) risk of testicular cancer** because of the paternal history. There is no reliable test to predict it (12p gain is a tumour marker, not a screening test); routine antenatal screening as usual.
+- **Loss of antegrade ejaculation after RPLND:** sympathomimetics; **post-ejaculatory urine collection** (alkalinised urine, centrifuged) to retrieve sperm; electroejaculation; or **testicular sperm extraction (TESA/TESE) with ICSI/IVF**.
 - **Erectile function is not affected by RPLND** (erection is parasympathetic, pelvic); after bilateral orchidectomy it depends on TRT.
 
 ---
 
-## 22. Special situations: bilateral tumours, Leydig cell tumour, lymphoma, burnt-out primary, paediatric tumours
+## 22. Special situations: bilateral tumours, Leydig cell tumour, lymphoma, burnt-out primary
 
 ### Bilateral tumours (synchronous ≈ 1–2%)
 - Options to discuss: bilateral radical orchidectomy; radical orchidectomy on the larger side and **testis-sparing surgery** (frozen section) on the smaller side if criteria are met; right orchidectomy, await HPE, then decide the left.
@@ -737,29 +684,19 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ### Leydig cell tumour
 - Commonest sex cord-stromal tumour; may secrete testosterone (high testosterone, low/normal LH/FSH) or oestrogen (gynaecomastia, loss of libido, ED, infertility); precocious puberty in boys.
-- Mostly benign (≈10% malignant: size > 5 cm, necrosis, infiltrative margins, LVI, mitoses, atypia) **(standard answer)**.
 - Markers (AFP, hCG) are normal and not useful for follow-up; follow with testosterone and imaging.
 - Malignant Leydig/Sertoli tumours are **chemo- and radio-resistant**: surgery (orchidectomy ± RPLND) is the only treatment. If imaging shows enlarged nodes → RPLND; if imaging is clean → observe (no clear guidelines).
 - Small lesions: testis-sparing surgery with frozen section is acceptable.
 
 ### Lymphoma of the testis
 - **Commonest testicular tumour over 50–60 years**; usually **DLBCL (non-Hodgkin)**; often bilateral; markers normal; look for lymphadenopathy, hepatosplenomegaly, B symptoms.
-- Treatment: orchidectomy (diagnosis) + **R-CHOP** ± CNS prophylaxis and RT to the contralateral testis **(standard answer)**.
+- Treatment: orchidectomy (diagnosis) + **R-CHOP** ± CNS prophylaxis and RT to the contralateral testis, with the haematologist.
 - Lesson: **when AFP, hCG and LDH are normal in an older man with bulky nodes, think lymphoma.**
 - **Leukaemic infiltration:** young boys, bilateral; biopsy; RT 20 Gy to both testes.
 - **Secondaries:** prostate, lung, melanoma, kidney, colon — late stage, bilateral.
 
 ### Burnt-out primary / extragonadal GCT
 - Raised markers with a retroperitoneal or mediastinal mass and a normal-feeling testis: ultrasound may show a scar or calcification (burnt-out primary) → orchidectomy.
-- Extragonadal GCT: mediastinum (poor prognosis; associated with Klinefelter syndrome, more yolk sac) > retroperitoneum; treat with chemotherapy; a young man with a midline mass and normal testes: markers; if raised treat as GCT; if undifferentiated carcinoma, isochromosome 12p testing **(standard answer)**.
-
-### Paediatric testicular tumours (standard answer)
-- Mostly **benign** (teratoma — most common prepubertal; epidermoid cyst) and not associated with GCNIS; malignant ones (yolk sac tumour) have a good prognosis.
-- **AFP is physiologically high in infancy** (normal adult levels only by about 1 year); > 100 ng/mL after infancy suggests a tumour.
-- Teratoma: Krone–Carroll sign (complex hypoechoic mass with hyperechoic rim), normal markers → **inguinal exploration, Chevassu, testis-sparing excision with frozen section**.
-- Yolk sac tumour: stage I → orchidectomy and strict follow-up; markers persistently raised or nodes → chemotherapy (BEP).
-- Paratesticular rhabdomyosarcoma: inguinal orchidectomy; RPLND in boys > 10 years (or with positive nodes on CT); chemotherapy.
-- Gonadoblastoma: in DSD with Y material; remove all streak gonads.
 
 ---
 
@@ -772,12 +709,12 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > **History of presenting illness:**
 >
 > - Insidious onset, gradually increasing in size over 3 months; no sudden increase; not reducible on lying down; no change on coughing/straining.
-> - Painless; dragging heaviness **(standard answer)**; no loss of testicular sensation noticed.
+> - Painless; no loss of testicular sensation noticed.
 > - No skin changes or discharge.
 >
 > **Negative history:** no fever, dysuria, urethral discharge, UTI or instrumentation (epididymo-orchitis); no trauma (haematocele); no groin swelling or cough impulse (hernia); no backache, abdominal lump, leg swelling (retroperitoneal nodes); no cough, haemoptysis, breathlessness, neck swelling, bone pain, jaundice, headache (metastasis); no weight loss.
 >
-> **Past / personal / family history:** no undescended testis or orchidopexy, no empty scrotum in childhood, no inguinal/scrotal surgery; no DM, HTN, asthma, hypothyroidism; no addictions; sleep and appetite normal; **no testicular cancer in brother/father**, no Klinefelter syndrome in the family **(standard answer)**. Family not complete.
+> **Past / personal / family history:** no undescended testis or orchidopexy, no empty scrotum in childhood, no inguinal/scrotal surgery; no DM, HTN, asthma, hypothyroidism; no addictions; sleep and appetite normal; no malignancy in the family **[case sheet]**. Family not complete.
 >
 > **General & systemic examination:** normal; no gynaecomastia, no left supraclavicular node, abdomen — all quadrants move with respiration, no lump.
 >
@@ -858,13 +795,12 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > **History of presenting illness:**
 >
 > - Insidious onset, first noticed while bathing, painless, gradually increasing over 1 month; no sudden increase; no aggravating/relieving factors.
-> - Infertility: duration of marriage, unprotected intercourse, libido, erection **(standard answer)**.
 >
-> **Negative history:** no pain, trauma, fever, frequency, urgency, dysuria, poor stream, straining, instrumentation, catheterisation; **no loss of libido or erectile dysfunction**; no constitutional symptoms; no STD; no gynaecomastia **(standard answer — ask it: oestrogen-secreting Leydig tumour)**.
+> **Negative history:** no pain, trauma, fever, frequency, urgency, dysuria, poor stream, straining, instrumentation, catheterisation; **no loss of libido or erectile dysfunction**; no constitutional symptoms; no STD; no gynaecomastia **[case sheet]**.
 >
-> **Past / personal / family history:** nothing significant; ask about undescended testis, mumps, previous scrotal surgery **(standard answer)**.
+> **Past / personal / family history:** nothing significant; ask about undescended testis, previous malignancy, inguinal/scrotal surgery **[case sheet]**.
 >
-> **General & systemic examination:** normal; uncircumcised; examine the breasts and secondary sexual characters **(standard answer)**.
+> **General & systemic examination:** normal; uncircumcised; secondary sexual characteristics **[case sheet]**.
 >
 > **Local examination:** mild fullness of the right hemiscrotum. Right testis enlarged 4 × 3 cm with a well-defined, smooth, firm-to-hard, non-tender intratesticular mass in the middle and lower pole; testis not separate from the mass; epididymis separately palpable and normal; cord normal. **Left testis small (3 × 2 cm) with a small firm non-tender nodule near the upper pole.**
 >
@@ -900,7 +836,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > - Insidious onset, gradually but rapidly increasing in one month; painless; no aggravating/relieving factors.
 > - Ask: onset, duration, sudden increase, injury, change with activity, pain and its type, loss of sensation, the opposite testis, swellings elsewhere (neck, abdomen, axilla), weight loss, appetite, weakness, jaundice, anaemia, bleeding gums, cough, haemoptysis, chest pain, gynaecomastia, past orchidopexy, occupation.
 >
-> **Negative history:** no fever, nausea, vomiting, discharge (infection); no change on lying/standing, chronic cough, constipation (hernia); no TB or contact; no trauma; no multiple sexual partners, LUTS, retention, burning, instrumentation; no jaundice, facial puffiness, exertional breathlessness, leg oedema, abdominal lump; no backache, bone pain, weight loss. **Ask B symptoms: fever, night sweats, weight loss (lymphoma)** **(standard answer)**.
+> **Negative history:** no fever, nausea, vomiting, discharge (infection); no change on lying/standing, chronic cough, constipation (hernia); no TB or contact; no trauma; no multiple sexual partners, LUTS, retention, burning, instrumentation; no jaundice, facial puffiness, exertional breathlessness, leg oedema, abdominal lump; no backache, bone pain, weight loss. No swelling elsewhere in the body (lymph nodes — lymphoma) **[case sheet]**.
 >
 > **Past / personal / family history:** not significant; non-smoker, non-alcoholic; **family complete? sexually active?** (fertility can matter at any age — some patients have young second wives and want more children).
 >
@@ -1010,13 +946,13 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 >
 > **Chief complaint:** 34-year-old married male (two children, family complete) with a swelling of the right hemiscrotum × 3 months with a dragging pain.
 >
-> **History of presenting illness:** gradual increase over 3 months; dragging pain; no sudden increase **(standard answer — confirm)**.
+> **History of presenting illness:** gradual increase over 3 months; dragging pain.
 >
-> **Negative history:** no fever, LUTS, trauma; no abdominal lump, backache, cough, bone pain, weight loss **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, fever, UTI, trauma; no abdominal pain or fullness, pedal oedema, supraclavicular swelling, chest pain, haemoptysis, breathing difficulty, jaundice; no loss of weight or appetite **[case sheet]**.
 >
-> **Past / personal / family history:** no undescended testis **(standard answer)**; ask fertility wishes even though the family is complete.
+> **Past / personal / family history:** ask for undescended testis, previous malignancy, inguinal/scrotal surgery **[case sheet]**; ask fertility wishes even though the family is complete.
 >
-> **General & systemic examination:** normal **(standard answer)**.
+> **General & systemic examination:** performance status (ECOG/KPS), pallor, jaundice, pedal oedema, supraclavicular/generalised lymph nodes; CVS, RS, CNS **[case sheet]**.
 >
 > **Local examination:** firm-to-hard right testicular swelling with **variegated consistency**, non-tender, **inflammatory changes in the scrotum**, transillumination negative.
 >
@@ -1042,23 +978,20 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 >
 > - **Exact time of onset** (the clock starts here — the viability window is 6 hours), sudden onset, severe, constant, radiating to the groin/lower abdomen.
 > - Nausea and vomiting (typical in torsion, uncommon in epididymo-orchitis).
-> - Previous similar self-limiting episodes (intermittent torsion) **(standard answer)**.
 > - Swelling and redness of the scrotum since the pain began.
 >
 > **Negative history:** no fever, dysuria, frequency, urethral discharge, recent mumps/parotitis, UTI or instrumentation (epididymo-orchitis/orchitis); no direct trauma (testicular rupture, haematocele); no swelling that comes with coughing or straining, no constipation (obstructed inguinal hernia); no previous scrotal swelling (tumour presenting with haemorrhage).
->
-> **Past / personal / family history:** undescended testis or orchidopexy; previous scrotal surgery; torsion in a sibling (bell-clapper anomaly can run in families) **(standard answer)**.
+
 >
 > **General & systemic examination:** in pain, tachycardia; afebrile or low-grade fever; abdomen soft (look for an inguinal hernia and an empty hemiscrotum — torsion of an undescended testis).
 >
-> **Local examination:** left hemiscrotum swollen and red; **testis high-riding with a horizontal lie**, exquisitely tender; epididymis may lie anterior; **cremasteric reflex absent**; **Prehn's sign negative** (elevation does not relieve pain); the opposite testis lies horizontally (bell-clapper) **(standard answer)**.
+> **Local examination:** left hemiscrotum swollen and red; **testis high-riding with a horizontal lie**, exquisitely tender; **cremasteric reflex absent**; **Prehn's sign negative** (elevation does not relieve pain).
 >
 > **Provisional diagnosis & differentials (commonest first in this age):** left testicular torsion; torsion of the appendix testis (blue-dot sign, pain localised to the upper pole); acute epididymo-orchitis; obstructed inguinal hernia; trauma; idiopathic scrotal oedema, Henoch–Schönlein purpura (younger children).
 
 ### Key facts
 - **Bimodal age:** neonatal (extravaginal torsion — the whole tunica and cord twist above the tunica, usually prenatal) and peripubertal (intravaginal torsion — bell-clapper deformity: high investment of the tunica vaginalis so the testis hangs free).
 - **Degree of twist:** the class gave a range of 90° to 720°. **(Correct:** complete ischaemia generally needs ≥ 360°; twists of 180° may give partial ischaemia; up to 1,080° and beyond are described. The degree and duration together decide salvage.**)**
-- **Salvage by duration:** < 6 h ≈ 90–100%; 6–12 h ≈ 50%; 12–24 h ≈ 10–20%; > 24 h close to 0 **(standard answer)**.
 - **TLC 13,400** is non-specific (stress leucocytosis); a raised count does not mean infection.
 
 ### Comparison table
@@ -1081,7 +1014,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **Doppler:** absent or reduced intratesticular flow compared with the normal side; **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late, non-viable testis. Reduced (not absent) flow can occur in partial torsion — still explore.
 - Doppler is useful in **doubtful cases** and for **medico-legal documentation**; a normal Doppler does not exclude intermittent/partial torsion.
 - **MRI** is an option in equivocal cases when time allows (rarely practical); scintigraphy is historical.
-- **TWIST score** (testicular swelling 2, hard testis 2, absent cremasteric reflex 1, nausea/vomiting 1, high-riding testis 1): ≥ 5 high risk → straight to theatre; 0–2 low risk; 3–4 → ultrasound **(standard answer)**.
 - **Negative exploration is acceptable**; a missed torsion is not.
 
 ---
@@ -1095,16 +1027,14 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 ### Exploration
 - **Midline scrotal raphe incision** or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour, any haemorrhagic fluid, and the bell-clapper anomaly.
 - **Detort** and assess viability after **10–15 minutes** wrapped in **warm saline swabs**, with **100% oxygen** by the anaesthetist; papaverine/lignocaine to the cord was discussed (not standard).
-- **Viability tests:** return of colour, bleeding from the cut surface. **Mizuno/Arda tunica albuginea incision:** incise the tunica and watch the time to fresh arterial bleeding — grade I immediate (< 10 min, keep), grade II within 10 min (keep, may atrophy), grade III none in 10 min (remove) **(standard answer)**. Tunica albuginea **fasciotomy with a tunica vaginalis flap** can relieve compartment pressure in a borderline testis **(standard answer)**. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
+- **Viability tests:** return of colour, bleeding from the cut surface. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
 - **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand that orchidectomy may be needed.
 - **Always fix the contralateral testis** in the same sitting (the anomaly is usually bilateral).
 - Late presentation (> 24–48 h): still explore — orchidectomy and contralateral fixation. Counsel: fertility is usually preserved with one normal testis; a salvaged testis may atrophy (review at 3–6 months); a prosthesis can be offered later.
 
 ### Orchidopexy: the suture debate
 - **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, not four — posteriorly lie the vessels and the epididymis, so a posterior stitch risks injury. Take care with the **lower-pole stitch** (vas and epididymal tail).
-- The class discussion: one view used **Prolene 4-0, three-point**; the counter-view was that non-absorbable sutures cause sinuses and granulomas and that **Vicryl three-point fixation is enough** because adhesions form within about 90 days.
-- **(standard answer)** There is **no consensus** on the suture material. Most surgeons and texts (Campbell-Walsh, EAU paediatric guidelines) use **fine non-absorbable suture (e.g. 4-0/5-0 Prolene) with three-point fixation**, because **retorsion has been reported after fixation with absorbable sutures**. A **dartos (subdartos) pouch** fixation is an accepted alternative, and many combine the pouch with sutures. Sutures go through the tunica albuginea only superficially (avoid tubules); avoid the posterior aspect.
-- **Neonatal torsion:** extravaginal, rarely salvageable; explore with contralateral fixation **(standard answer)**.
+- The class discussion: one view used **Prolene 4-0, three-point**; the counter-view was that non-absorbable sutures cause sinuses and granulomas and that **Vicryl three-point fixation is enough** because adhesions form within about 90 days. **(Correct:** there is no consensus on the suture material; most texts prefer fine non-absorbable suture with three-point fixation because retorsion has been reported after absorbable sutures; a dartos pouch is an accepted alternative.**)**
 
 ---
 
@@ -1134,8 +1064,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > **History of presenting illness:** gradual onset of pain and swelling; fever with chills; dysuria, frequency, urethral discharge; worsening despite oral antibiotics; pus discharge if an abscess has burst.
 >
 > **Negative history:** no sudden onset/vomiting (torsion); no previous painless swelling (tumour); no cough, weight loss, night sweats, haematuria, sterile pyuria (TB); no recent mumps.
->
-> **Past / personal / family history:** catheterisation, instrumentation, LUTS/BPH or stricture (older men); sexual exposure (younger men — chlamydia/gonorrhoea); diabetes **(standard answer)**.
+
 >
 > **General & systemic examination:** febrile, tachycardic; look for sepsis; DRE for prostatitis.
 >
@@ -1144,7 +1073,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > **Provisional diagnosis & differentials:** acute epididymo-orchitis with abscess; missed torsion (infarcted testis); tumour with necrosis; TB epididymo-orchitis.
 
 - Investigations: CBC, urine routine and culture, urethral swab/NAAT in young men, blood sugar; Doppler (increased flow, abscess, testicular infarction).
-- Treatment: antibiotics (under 35 / sexually acquired: ceftriaxone + doxycycline; older/enteric: fluoroquinolone), scrotal support, analgesia; drain abscess; **orchidectomy (scrotal approach acceptable because malignancy is not suspected)** for a destroyed or infarcted testis; treat the cause (stricture, BPH) **(standard answer)**.
+- **Orchidectomy through the scrotal approach is acceptable** for a destroyed or abscessed testis because malignancy is not suspected.
 - **Specimen description:** testis and epididymis with cord stump; enlarged, oedematous, with areas of necrosis/pus; tunica thickened. Contrast with the tumour specimen (cord long, inguinal approach, solid cut surface).
 
 ---
@@ -1209,7 +1138,6 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 | Number of fixation points? | Three (avoid posterior) |
 | Suture for orchidopexy? | No consensus; fine non-absorbable preferred by most (retorsion reported with absorbable); dartos pouch alternative |
 | Blue-dot sign? | Torsion of the appendix testis |
-| TWIST score threshold for theatre? | ≥ 5 |
 
 ---
 

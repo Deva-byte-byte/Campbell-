@@ -1,6 +1,8 @@
 # Carcinoma Prostate – Practical Exam Notes
 
-Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensitive disease (two versions), CRPC, MRI/PI-RADS, ADT side effects and medical oncology, plus about 20 long and short cases covering raised PSA, localised, locally advanced, metastatic, post-prostatectomy and castration-resistant disease. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. This edition adds the PSMA/theranostics lecture (nuclear medicine), the ward-class and stone-class prostate cases, post-TURP and post-radiotherapy cases and the radical prostatectomy OSCE station. **Every case now opens with an ideal case-sheet block** (template in section 2; all class cases in section 27); points from the handwritten case-sheet notebook are marked **[case sheet]**.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**.
+
+The classes: lectures on metastatic hormone-sensitive disease (two versions), CRPC, MRI/PI-RADS, ADT side effects, medical oncology and PSMA/theranostics (nuclear medicine), plus about 25 long and short cases covering raised PSA, localised, locally advanced, metastatic, post-TURP, post-prostatectomy, post-radiotherapy and castration-resistant disease, the ward-class and stone-class cases and the radical prostatectomy OSCE station. Every point taught or asked is arranged by topic, and repeated points are merged. Where something taught in class or written in the notebooks was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. **Every case opens with an ideal case-sheet block** (template in section 2; class cases in section 27; notebook cases in section 28).
 
 1. The oncology case flow
 2. History
@@ -29,9 +31,10 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 25. Nuclear medicine in prostate cancer: bone scan, FDG, PSMA PET and theranostics
 26. Special scenarios: incidental cancer after TURP, obstruction after radiotherapy, bone lesion of unknown primary, oligometastasis, double malignancy, the RP specimen
 27. The class cases: ideal case sheets and write-ups
-28. All the cases at a glance
-29. Rapid-fire viva questions
-30. Exam technique
+28. Notebook cases: Ca prostate long case, second case and metastatic case
+29. All the cases at a glance
+30. Rapid-fire viva questions
+31. Exam technique
 
 ---
 
@@ -44,7 +47,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - After stratification: **metastatic work-up** (except low risk), then **counselling**.
 - Where **two equally effective treatments** exist (localised disease: surgery vs radiotherapy), counselling must be **detailed and unbiased**, not two lines. Where only one treatment applies, counselling is directed to that treatment.
 - After definitive treatment the examiner will **always** move to **biochemical recurrence, local recurrence and distant metastasis**. Prostate and testis are the two urological cancers with a reliable tumour marker, so this discussion is expected.
-- Know the **landmark trials** for each step (list in section 29).
+- Know the **landmark trials** for each step (list in section 30).
 - In metastatic cases the flow is: history → examination → investigations → **low volume vs high volume** → treatment options.
 
 ---
@@ -55,29 +58,41 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 > **Ideal case sheet — template for any LUTS / raised PSA / suspected or known prostate cancer case [case sheet]**
 >
-> **Chief complaint:** *"Mr [name], a [age]-year-old male from [place], a [job] by occupation, has come with complaints of [voiding/storage LUTS, retention with or without catheter, raised PSA on testing, bone/back pain, haematuria] × [duration]."* Give the complaints in chronological order with their duration.
+> **Chief complaint:** *"Mr [name], a [age]-year-old male from [place], a [job] by occupation, has come with chief complaints of [complaint] × [duration]."* Give the complaints in chronological order with their duration. Age, sex, residence, occupation; don't mention religion, but know it. The usual complaints: **(i) LUTS (voiding/storage); (ii) AUR/CUR with or without a per-urethral catheter (PUC); (iii) LUTS or no symptoms → raised PSA; (iv) dysuria**; also bone/back pain, haematuria. **[case sheet]**
 >
-> **History of presenting illness:** each complaint as **onset, duration, progression**; LUTS split into **voiding** (hesitancy, poor/intermittent stream, straining, post-void dribble, incomplete emptying) and **storage** (frequency, urgency, nocturia, urge incontinence); **IPSS as a fraction with the voiding and storage sub-scores and the QoL (bother) score**; medicines taken for LUTS and the response (alpha-blocker, **5-ARI: PSA halves**); any **known PSA values with dates**; any previous **retention, catheter, biopsy, TURP** (date, histopathology), RP or radiotherapy, and **ADT/other drugs already given**; **sexual history** (erections, SHIM/IIEF-5 if relevant).
+> **History of presenting illness:** each complaint as **onset, duration, progression**; LUTS split into **voiding** (hesitancy, poor/intermittent stream, straining, post-void dribble, incomplete emptying) and **storage** (frequency, urgency, nocturia, urge incontinence); **IPSS as a fraction with the voiding and storage sub-scores and the QoL (bother) score**; medicines taken for LUTS and the response (alpha-blocker, **5-ARI: PSA halves**); any **known PSA values with dates**; any previous **retention, catheter, biopsy, TURP** (date, histopathology), RP or radiotherapy, and **ADT/other drugs already given**; **sexual history** (erections, SHIM/IIEF-5 if relevant). From the notebook: elaborate each complaint (duration, progression); any medication → improvement or worsening; any PSA value known; any intervention in the form of a **biopsy** (for suspected cancer; ask a repeat question if the patient is educated): procedure, post-biopsy symptoms, fever. **[case sheet]**
 >
-> **Negative history (grouped by what it rules out):** no burning micturition, fever, pyuria (UTI/prostatitis/abscess); no haematuria, clots, lithuria (bladder tumour, stone); no flank pain, facial puffiness, pedal oedema, oliguria, nausea/vomiting, breathlessness (obstructive uropathy/renal failure); no bone pain, backache, **lower-limb weakness, numbness, bowel or bladder control change** (bone metastasis, cord compression); no weight loss, loss of appetite, jaundice, cough, chest pain (metastatic disease); no urethral instrumentation, catheterisation, trauma, STD (stricture); no spinal trauma/surgery, long-standing diabetes with neuropathy (neurogenic bladder); no stone disease. **[case sheet]**
+> **Negative history (grouped by what it rules out):** no burning micturition, fever, pyuria (UTI/prostatitis/abscess); no haematuria, clots, lithuria (bladder tumour, stone); no flank pain, facial puffiness, pedal oedema, oliguria, nausea/vomiting, breathlessness (obstructive uropathy/renal failure); no bone pain, backache, **perineal heaviness**, **lower-limb weakness, numbness, bowel or bladder control change** (bone metastasis, cord compression); no weight loss, anorexia, jaundice, cough, chest pain, difficulty in breathing (metastatic disease); no leg swelling, bowel symptoms; no urethral instrumentation, catheterisation, trauma, STD (stricture); no spinal trauma/surgery, long-standing diabetes with neuropathy (neurogenic bladder); no stone disease. **[case sheet]**
 >
 > **Past / surgical / drug history:** similar episodes; **DM, HTN, IHD/CABG/stent (antiplatelets), COPD, TB** — each changes life expectancy and fitness; previous pelvic/abdominal surgery, TURP, RT; drugs for LUTS, **antiplatelets/anticoagulants** (biopsy, surgery), metformin, SGLT2 inhibitors, drugs that precipitate retention, any injections/tablets for suspected cancer; drug allergy. **[case sheet]**
 >
-> **Personal / family history:** diet, **smoking (pack-years), alcohol**, bowel habit (**constipation**), sleep (nocturia); marital and sexual history; **father/brother with prostate cancer <60 or dying of it; breast/ovarian/pancreatic cancer in the family (BRCA)**; parents' and siblings' longevity (life expectancy). **[case sheet]**
+> **Personal / family history:** diet, **smoking (pack-years), alcohol**, other addiction, bowel habit (**constipation**), sleep (nocturia); sexual history (erection, frequency of coitus); marriage and children; **history of malignancy in the family**; **father/brother with prostate cancer <60 or dying of it; breast/ovarian/pancreatic cancer in the family (BRCA)**; parents' and siblings' longevity (life expectancy). **[case sheet]**
 >
-> **General & systemic examination:** conscious, oriented; **ECOG/KPS**; build, weight/BMI; pulse, BP, temperature, RR; **pallor** (bleeding, marrow infiltration, ADT anaemia), icterus, **lymph nodes (left supraclavicular, inguinal)**, **pedal oedema** (nodal/venous obstruction, renal failure), facial puffiness, **signs of CKD**; **oral/dental examination if zoledronic acid is planned**; spine tenderness/deformity; **focused neurological examination** (power, tone, reflexes, sensory level, saddle sensation, anal tone) in anyone with back pain; CVS, RS, CNS. **[case sheet]**
+> **Summarise the history** before moving to the examination. **[case sheet]**
 >
-> **Local examination:** abdomen (palpable bladder, ballotable kidney, liver, nodal mass, scars, hernial orifices); external genitalia (phimosis, meatus, testes — post-orchiectomy?); **DRE**: perianal skin, anal tone, perianal sensation, rectum loaded/empty; prostate **size/grade, consistency (firm vs hard), surface (smooth vs nodular), nodule (side, lobe, size in cm), median sulcus, upper border reached, tenderness, mobility of rectal mucosa over the prostate, seminal vesicles, blood on the glove**. **[case sheet]**
+> **General & systemic examination:** conscious, oriented (time, place, person), cooperative; **ECOG/KPS**; built and nourishment (say *"moderately built, well nourished"* rather than giving height and weight), weight/BMI; pulse, BP, temperature, RR; **pallor** (bleeding, marrow infiltration, ADT anaemia), cyanosis, icterus, **lymph nodes (left supraclavicular, inguinal)**, **pedal oedema** (nodal/venous obstruction, renal failure), facial puffiness, **signs of CKD**; **oral/dental examination if zoledronic acid is planned**; spine tenderness/deformity; **focused neurological examination** (power, tone, reflexes, sensory level, saddle sensation, anal tone) in anyone with back pain; CVS, RS, CNS (NAD); back and spine, long bones. **[case sheet]**
 >
-> **Provisional diagnosis & differentials (commonest first):** history alone → *"bladder outlet obstruction, most probably prostatic, benign or malignant"*; after DRE, e.g. *"BOO due to a clinically malignant prostate (cT3a), with no clinical evidence of metastasis or obstructive uropathy"*. Differentials: BPH → carcinoma prostate → chronic/granulomatous/TB prostatitis, prostatic calculi → stricture, neurogenic/underactive bladder, bladder stone or tumour (only with supporting features).
+> **Local examination:** **per abdomen** — inspection: shape (normal/scaphoid/distended), umbilicus midline, fullness, scars, sinus, **dilated veins (important)**, suprapubic fullness, hernial orifices; palpation: tenderness, mass (ballotable kidney, nodal mass), hepatosplenomegaly, free fluid, bladder, inguinal region and hernial orifices; percussion and auscultation. **External genitalia:** prepuce, penis, meatus, circumcised or not (phimosis, BXO), penile induration, discharge, testes and scrotum (post-orchiectomy?), **PUC: size and hygiene**. **DRE**: inspection (haemorrhoids, skin tags, fissure), anal tone, perianal sensation, rectum loaded/empty; prostate **size/grade (I/II/III), consistency (firm vs hard), surface (smooth vs nodular), nodule (side, lobe, size in cm), median sulcus, upper border reached, lateral borders, tenderness, mobility of rectal mucosa over the prostate, seminal vesicles, blood on the glove**. Then back and spine, long bones. **[case sheet]**
+>
+> **Provisional diagnosis & differentials (commonest first):** history alone → *"bladder outlet obstruction, most probably prostatic, benign or malignant"* (notebook wording: *"My patient probably has BOO secondary to prostatic enlargement, either benign or malignant, with other possible differentials…"* **[case sheet]**); after DRE, e.g. *"BOO due to a clinically malignant prostate (cT3a), with no clinical evidence of metastasis or obstructive uropathy"*. Differentials: BPH → carcinoma prostate → chronic/granulomatous/TB prostatitis, prostatic calculi → stricture, neurogenic/underactive bladder, bladder stone or tumour (only with supporting features).
 
-- **IPSS has three parts; say all three:** the total (/35), split as **voiding (incomplete emptying, intermittency, weak stream, straining: questions 1, 3, 5, 6)** and **storage (frequency, urgency, nocturia: questions 2, 4, 7)** sub-scores, plus the **QoL/bother score (0–6)**. E.g. *"IPSS 18/35, predominantly voiding (13 voiding, 5 storage), QoL 4."* Calculate it mentally while the history is given; examiners expect it in every LUTS case.
+- **IPSS has three parts; say all three:** the total (/35), split as **voiding (incomplete emptying, intermittency, weak stream, straining: questions 1, 3, 5, 6)** and **storage (frequency, urgency, nocturia: questions 2, 4, 7)** sub-scores, plus the **QoL/bother score (0–6)**. E.g. *"IPSS 18/35, predominantly voiding (13 voiding, 5 storage), QoL 4."* Calculate it mentally while the history is given; examiners expect it in every LUTS case. The HOPI of LUTS is built around the **IPSS and QoL score**; elaborate it fully: hesitancy, slow intermittent stream, post-void dribbling, straining, sense of incomplete evacuation; frequency, urgency, nocturia, incontinence. **[case sheet]**
 - **Give every complaint a timeline.** "No haematuria over the last 6 months" invites "and before that?"; say simply "no history of haematuria".
 - **Ask every question for a reason**: the PSA, antibiotics already taken (which drug, how many days), recurrent UTI, any instrumentation **before the PSA was drawn** (instrumentation after the PSA does not explain it).
+
+### Negative history and extra history points from the notebooks [case sheet]
+- **Club the negative history** by what it rules out: (1) for BEP, (2) for stone, (3) for malignancy, (4) for stricture.
+- **Routine OPD negative history:** no haematuria or passage of calculi; no burning micturition; no flank pain, fever with chills; no AUR; no CKD/AKI; no weight loss, backache; no cough, haemoptysis. Then past, personal and family history.
+- **In the Ca prostate long case:** negative history related to LUTS: no burning micturition, flank pain, suprapubic pain, fever with chills, urinary retention, haematuria.
+- **In LUTS the negative history rules out:** renal failure, malignancy, bladder stone, stricture, repeated UTI, retention episodes; also ask bowel habits, sexual history, drug history, and incontinence (especially after prostatectomy).
+- **Metastatic Ca prostate:** history of **progression (important)**; backache: level, intensity, type, continuous or intermittent; associated lower-limb weakness, gait disturbance; urinary and faecal incontinence. Examination: DRE for anal tone and perianal sensation; back examination; full neurological examination.
+- **Retention history (important):** AUR or CUR; painful or painless; number of episodes; intervention (SPC/PUC) and stat output drained; spontaneous or precipitated (drugs: sympathomimetics, anticholinergics; painful perineal condition; surgery/intervention; anaesthesia; increased fluid intake or alcohol binge); prior LUTS; any TWOC; any treatment received, successful or failed; if still on PUC/SPC, frequency of catheter change.
+- **Past history:** similar complaints; DM, HTN, COPD, TB (important for life expectancy); surgical history. **Drug history:** medications for LUTS and other general medications (increase or decrease of symptoms); injections or drugs for suspected cancer; anticoagulants (if DM/HTN); drug allergy.
 
 ### Presenting the history
 - Get through history **fast** and push the examiner on to investigations. *"Don't get stuck in the basics. Investigations are an easier playing field than history and basics."*
 - Present as **ODP** for each complaint: **onset, duration, progression**. Then the other LUTS, the **IPSS as a fraction** (e.g. 17/35) with the **QoL (bother) score**, then **sexual activity**, then negatives, then past/drug/family/personal history.
+- Open with **age, sex, residence, occupation**; don't mention religion, but know it. **[case sheet]**
 - Better than listing symptoms: *"This 68-year-old has voiding LUTS. I would elaborate the history to calculate the IPSS and assess the bother."*
 - Use **"voiding"** and **"storage"**, not "obstructive" and "irritative".
 - Ask about **constipation** and **fluid intake** in a LUTS history.
@@ -88,18 +103,20 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **IPSS question 2** asks: *"How often have you had to urinate again less than 2 hours after you finished urinating?"* (not at all / <1 in 5 / <half / about half / >half / almost always). (Correct: a man who voids every 2–3 hours is **not** voiding within 2 hours, so he scores low on this item, not 4–5. The class went back and forth on this; score it on the "<2 hours" wording.)
 
 ### Differential diagnosis from the history
+- **Notebook list of D/D for LUTS in an aged male:** benign prostatic enlargement, carcinoma prostate, stricture urethra, neurogenic bladder, vesical calculus. **[case sheet]**
 - **Do not give an anatomical/histological diagnosis from history alone.** Say *"bladder outlet obstruction, most probably due to the prostate, which may be benign or malignant"*, and move on. Saying "BPE" or "benign prostatic obstruction" invites a grilling.
 - Keep **3–4 differentials only**, common to rare, each with a reason:
   1. BOO due to **benign prostatic enlargement** (most common; BPH should come **before** carcinoma when the DRE is benign).
   2. BOO due to **carcinoma prostate**.
   3. **Urethral stricture** (only if instrumentation/catheterisation/trauma history).
   4. **Neurogenic bladder / underactive bladder** (e.g. long-standing diabetes → neuropathy, hypotonic bladder).
-  5. **Bladder stone**: only if the history fits (sudden interruption of stream, pain referred to the glans, relief on lying down because the stone falls off the trigone, haematuria). Don't add it without a supporting symptom.
+  5. **Bladder stone**: only if the history fits (sudden interruption of stream, pain referred to the glans, relief on lying down because the stone falls off the trigone, haematuria). Don't add it without a supporting symptom. Vesical calculus symptoms in the notebook: strangury, AUR, haematuria, suprapubic pain. **[case sheet]**
   6. **Bladder cancer**: storage LUTS with haematuria.
 - **Phimosis** can cause voiding LUTS. Ballooning is absent when the prepuce is **adherent to the glans** (chronic balanoposthitis).
 - **Against an underactive bladder:** short history (3 months), urgency and hesitancy.
 - **New-onset LUTS of 1 month at 80** raises suspicion of cancer, but BPH is still commoner; keep BPH first.
 - Bilateral flank pain / upper back pain with LUTS → think of **bilateral ureteric obstruction** (by cancer, TB or BPH) or **spinal metastasis**.
+- **Causes of flank pain in BOO:** VUR, pyelonephritis, co-existent stone disease, co-existing UTUC, GUTB. **[case sheet]**
 
 ### Points to ask in a suspected cancer
 - **Constitutional:** weight loss (how much, over how long), loss of appetite, malaise.
@@ -114,7 +131,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Strong family history of prostate cancer:** **father or brother** (or multiple relatives) diagnosed **before 60**, or who **died of prostate cancer**. A father diagnosed at 80 is **not** a strong family history.
 - First-degree relative → about **2× risk**; two first-degree relatives → about **4×**.
 - Also ask about **breast, ovarian and pancreatic cancer** in the family, and cancers diagnosed **under 50** (BRCA1/2, Lynch).
-- **BPH can also be familial** (heritable in up to about half of early-onset, large-gland cases) (standard answer).
+- **Familial Ca prostate:** know the details (notebook reminder). **[case sheet]**
 - In a short case simply say *"family history non-contributory"* unless asked.
 
 ### Smoking
@@ -130,6 +147,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ### General and systemic examination
 - **ECOG / Karnofsky** = general condition. Vitals, pallor, oedema, lymphadenopathy (supraclavicular), BMI.
+- **Order of examination:** general → systemic → local → DRE. In the general examination say *"moderately built, well nourished"* instead of height and weight. **[case sheet]**
 - **Spine:** tenderness, deformity.
 - **Focused neurological examination** in any patient with back pain, LUTS and diabetes: power, tone, reflexes, sensation, **saddle (S2–S4) sensation, anal tone, bulbocavernosus reflex**. Know these; don't stay silent when asked.
 - Abdomen: bladder, hernias (inguinal hernia is common with BOO), scars.
@@ -146,16 +164,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ### Grading of prostatomegaly on DRE (asked)
 - **Clinical (most commonly used):** grade 1 = small, easily felt all round; grade 2 = upper border reached with little effort, lateral sulci felt; grade 3 = upper border reached with a lot of effort, median sulcus obliterated; grade 4 = upper border cannot be reached.
-- **By projection into the rectum** (one classification quoted in class as Barnes 1959): grade 1 <2 cm, grade 2 2–3 cm, grade 3 3–4 cm, grade 4 >4 cm (standard answer).
 - Most standard textbooks don't grade on DRE; size is better given by ultrasound or cystoscopy. Any reasonable system is accepted.
 
 ### Position for DRE
 - **Left lateral (Sims)** is the routine. Knee-elbow (knee-chest), standing bent forward, lithotomy and supine (dorsal) also work. Knee-chest gives the best feel of the upper prostate but is uncomfortable.
 
 ### Differential diagnosis of a hard prostate (asked repeatedly; know five)
-1. **Carcinoma prostate**
-2. **Chronic prostatitis** (including granulomatous prostatitis, e.g. after BCG)
-3. **Tuberculous prostatitis**
+1. **Carcinoma prostate** **[case sheet]**
+2. **Chronic prostatitis** (including granulomatous prostatitis, e.g. after BCG) **[case sheet]**
+3. **Tuberculous prostatitis** **[case sheet]**
 4. **Prostatic calculi / calcification**
 5. **Post-biopsy / post-TURP fibrosis**
 6. **Lymphoma / sarcoma** of the prostate (rare)
@@ -171,16 +188,17 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Model line in a LUTS case:** *"As per institutional policy, PSA is done in elderly men with LUTS after explaining the pros and cons."*
 - **In an 80–84-year-old with a benign DRE, don't order PSA routinely.** Discuss it with the patient and family first (shared decision). The examiner will pounce otherwise. Autopsy studies find cancer in roughly 60% of men by 80, most of it insignificant; testing pushes the man towards a biopsy he does not need.
 - **When cancer is suspected clinically in the elderly** (hard prostate, hydronephrosis, bone pain), do the PSA and biopsy after discussion. Treatment will change management and you cannot treat what you have not proved.
-- **Estimate life expectancy:** ask about parents' and elder siblings' longevity, comorbidity (**Charlson Comorbidity Index**), frailty (**G8 / CGA**). Before 70 life expectancy is usually >10 years; after 70 it is a shared decision.
+- **Estimate life expectancy:** ask about parents' and elder siblings' longevity (life span of first-degree relatives), comorbidity (**Charlson Comorbidity Index**), any other disease, frailty (**G8 / CGA**). **[case sheet]** Before 70 life expectancy is usually >10 years; after 70 it is a shared decision.
 
 ### Repeat PSA
 - **Always repeat a raised PSA** before acting, unless the DRE is abnormal.
 - Repeat after **about 4 weeks** (consensus up to 4 weeks; the class also said 2–3 weeks and 4–6 weeks).
+- **PSA 4–10 with infected urine, a recent intervention, lithiasis or AUR** → treat the infection → repeat PSA. Why? Because it is the single investigation that might alter the treatment approach in this patient. **[case sheet]**
 - Don't give **empirical antibiotics** for a raised PSA unless there is **fever / clinical UTI**. That concept is given up. If the urine shows pus cells, send a **culture** and treat as per sensitivity, then repeat PSA. Chronic prostatitis rarely shows pus cells without prostatic massage.
 - A **median lobe with residual urine** can raise PSA slightly, even with a benign biopsy.
 - **Hard prostate with raised PSA:** don't repeat; go to MRI and biopsy.
 - If PSA falls to normal after antibiotics but a **hard nodule** persists: in the exam, do the **MRI**; if PI-RADS 3–5 with a palpable nodule, biopsy. A **firm** (not hard) "nodule" with PSA 2.8 may be watched with serial PSA; consider patient anxiety.
-- **PSA half-life is 2–3 days.** (Correct: the class also said 5–7 days; it is 2–3 days.) After radical prostatectomy wait about **5 half-lives** and in practice **6 weeks** for PSA to become undetectable.
+- **PSA half-life is 2–3 days.** (Correct: the class and the notebook also said 5–7 days; it is 2–3 days.) After radical prostatectomy wait about **5 half-lives** and in practice **6 weeks** for PSA to become undetectable. The notebook rule: **wait 4 weeks** after (1) UTI treatment, (2) biopsy, (3) RP before checking PSA. **[case sheet]**
 - **5-ARIs halve the PSA** (double the measured value).
 
 ### Normal PSA but cancer
@@ -190,16 +208,17 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 ### PSA indices (whole exam can run on PSA: know one page of definitions)
 | Index | Point to remember |
 |---|---|
-| **PSA density** | PSA ÷ prostate volume (from TRUS or MRI; app calculators exist). **>0.15 ng/mL/cc** favours cancer (EAU uses 0.15–0.20). Used mainly to decide biopsy in **PI-RADS 3**. (Correct: a student quoted "<0.5"; the cut-off is 0.15.) |
+| **PSA density** | PSA ÷ prostate volume (from TRUS or MRI; app calculators exist). **>0.15 ng/mL/cc** favours cancer (EAU uses 0.15–0.20). Used mainly to decide biopsy in **PI-RADS 3** (notebook: PI-RADS 3 → PSAD; if >0.15 → biopsy **[case sheet]**). (Correct: a student quoted "<0.5"; the cut-off is 0.15.) |
 | **Free/total PSA** | Useful only in the **4–10 ng/mL grey zone** with a normal DRE. **Low f/t = cancer.** <10% high risk; >25% favours benign. Labs often print 0.1 (10%) as cut-off. (Correct: a student said ">25% favours cancer"; it is the reverse.) **No value when PSA is 60 or the gland is hard.** |
 | **PSA velocity** | Rise per year (>0.75 ng/mL/yr historically). Hardly used now. |
 | **PSA doubling time** | **Logarithmic** calculation, not simple subtraction. Strong prognostic marker: **<10 months** = aggressive / likely metastatic; slower rise suggests local recurrence. Used in BCR, nmCRPC and AS (PSA-DT <3 years is an AS trigger). |
 | **Age-specific PSA** | Slightly useful. |
-| **PHI (Prostate Health Index)** | (p2PSA / free PSA) × √total PSA. Percentile-type cut-off (about 35–40, lab-validated). Available in India. **Diagnostic only**, less specific than 4K. |
-| **4Kscore** | **Total PSA, free PSA, intact PSA and hK2** with clinical data. (Correct: the class said "pro-PSA, hK2, hK3".) Predicts high-grade cancer, avoids unnecessary biopsy, and **has prognostic value** (metastasis). Not available in India. |
+| **PHI (Prostate Health Index)** | (p2PSA / free PSA) × √total PSA, i.e. built from **fPSA, tPSA and [-2]proPSA** **[case sheet]**. Percentile-type cut-off (about 35–40, lab-validated). Available in India. **Diagnostic only**, less specific than 4K. (The notebook gives PHI/4K prognostic value for BCR and metastasis-free disease **[case sheet]**.) |
+| **4Kscore** | **Total PSA, free PSA, intact PSA and hK2** with clinical data (same four in the notebook **[case sheet]**). (Correct: the class said "pro-PSA, hK2, hK3".) Predicts high-grade cancer, avoids unnecessary biopsy, and **has prognostic value** (BCR, metastasis) **[case sheet]**. Not available in India. |
 | **PCA3** | Urinary RNA biomarker after DRE; not available in India. |
 
 - **Free vs complexed PSA:** free PSA is unbound. Most complexed PSA is bound to **α1-antichymotrypsin**; smaller amounts to α2-macroglobulin and α1-protease inhibitor. (Correct: the class said "mainly α2-macroglobulin".) Free PSA forms: **proPSA, BPSA, intact PSA**. More free PSA → benign.
+- Know the **role of PSAD, fPSA and PSA velocity** (notebook). **[case sheet]**
 - Today these indices are used loosely: MRI and sensitive assays have replaced most of them. **PSA density (in PI-RADS 3) and PSA doubling time** remain important.
 
 ---
@@ -207,6 +226,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 ## 5. Ultrasound and uroflowmetry
 
 ### Ultrasound
+- **Investigations in the notebook order:** urine, blood, serum PSA, **uroflowmetry (UFR) with PVR**, USG KUB. **[case sheet]**
 - Ask for **USG KUB with pre- and post-void volume** with the routine bloods, **even when PSA is high**. Justify it as an extension of the clinical examination that shows: residual urine, median lobe/IPP, bladder stone, upper tracts (hydronephrosis), large pelvic nodes, liver metastases, and the answer if the cancer turns out benign.
 - **Read it systematically:** solid organs (liver, nodes) → both kidneys → ureters → bladder → prostate. Comment only on relevant organs; if you mention the liver it is an abdominal scan, not KUB.
 - **Don't call normal kidneys "hydronephrotic".**
@@ -219,7 +239,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - Needs a **voided volume ≥150 mL**; below that it is invalid.
 - **Box/plateau shape** (Qave ≈ Qmax) = stricture; **bell shape** normal; prolonged flattened = BOO; **staccato** fluctuates without touching baseline; **intermittent** touches baseline.
 - Students rarely ask for it, but **uroflow is important**: if biopsy is benign you need it to decide medical therapy vs TURP; if cancer, it tells you whether to deobstruct (channel TURP) **before radiotherapy**.
-- **Urodynamics before RP** in a diabetic with LUTS is not routine and will not change management (standard answer). Assess MRI anatomy and diabetes control instead.
+- **Role of UDS** before deciding RP vs RT was left as an open question in the notebook (know it). **[case sheet]**
 
 ---
 
@@ -229,7 +249,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - Prostate cancer is the commonest cancer in men in many countries (about 1 in 6–8 lifetime risk); now number 1 or 2 above 60 in India. Five-year survival for all stages has risen to nearly 99%, largely from earlier diagnosis.
 - **Clinically significant cancer (csPCa):** Gleason ≥7 (including 3+4), and/or volume **≥0.5 cc**, and/or extraprostatic extension. (Correct: one speaker said "volume less than 0.5 cc".)
 - **mpMRI:** sensitivity about 90% for csPCa (vs TRUS biopsy 40–50%), specificity about 70%; avoids about 30% of biopsies. **MRI finds csPCa and misses low-grade cancer; systematic TRUS biopsy finds low-grade cancer and misses some csPCa.**
-- **PI-RADS v2.1 (2019)** is current (v1 2012, v2 2015). It applies only to the **untreated gland**, not after therapy or for recurrence.
+- **PI-RADS v2.1 (2019)** is current (v1 2012, v2 2015). Knowing PI-RADS v2.1 earns a brownie point. **[case sheet]** It applies only to the **untreated gland**, not after therapy or for recurrence.
 - 3 T gives better signal-to-noise than 1.5 T. **Endorectal coil is no longer needed** (surface coils are sufficient). No consensus on bowel preparation or antispasmodics.
 
 ### What "multiparametric" means
@@ -260,15 +280,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **TZ:** T2 decides. T2 1, 2, 4, 5 → final (v2.1: **T2 2 + DWI ≥4 → 3**). **T2 3 + DWI 5 → 4** (DWI is the tie-breaker). **DCE never upgrades a TZ lesion.**
 
 ### Meaning of each category
-| PI-RADS | Likelihood of csPCa | Approximate csPCa rate (standard answer) |
-|---|---|---|
-| 1 | Very low (highly unlikely) | about 2–5% |
-| 2 | Low (unlikely) | about 2–5% |
-| 3 | Intermediate (equivocal) | about 10–20% |
-| 4 | High (likely) | about 40–60% |
-| 5 | Very high (highly likely) | about 70–90% |
+| PI-RADS | Likelihood of csPCa |
+|---|---|
+| 1 | Very low (highly unlikely) |
+| 2 | Low (unlikely) |
+| 3 | Intermediate (equivocal) |
+| 4 | High (likely) |
+| 5 | Very high (highly likely) |
 
-(Correct: the classes quoted 8/20/45/60/85–90% and 27–35/45/>65%; published csPCa rates are roughly as in the table. The faculty correction that PI-RADS 5 is "up to about 80%, not 90%" is close.) PI-RADS does **not** itself say who to biopsy; combine it with PSA density, DRE, family history and age.
+(Correct: the classes quoted csPCa rates of 8/20/45/60/85–90% and 27–35/45/>65%; published rates are roughly 2–5% for PI-RADS 1–2, 10–20% for 3, 40–60% for 4 and 70–90% for 5. The faculty correction that PI-RADS 5 is "up to about 80%, not 90%" is close.) PI-RADS does **not** itself say who to biopsy; combine it with PSA density, DRE, family history and age.
 
 ### Biopsy decision with MRI
 - PI-RADS **4–5 → biopsy** (targeted + systematic).
@@ -280,11 +300,12 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **SV invasion:** low T2 signal in the SV, restricted diffusion, enlarged ejaculatory duct, lost prostate–SV angle, direct extension. Sensitivity about 80%, **specificity about 99%**.
 
 ### Pitfalls
-- **Post-biopsy haemorrhage** (bright on T1, masks T2): wait **at least 6 weeks** after biopsy before staging MRI.
+- **Post-biopsy haemorrhage** (bright on T1, masks T2): wait **at least 6 weeks** after biopsy before staging MRI. This is why TRUS biopsy is not done before MRI: the artefacts delay the MRI (the notebook says "artefacts till 4 weeks"). **[case sheet]** (Correct: post-biopsy haemorrhage artefact persists about 6–8 weeks.)
 - **Prostatitis**, calcification, BPH stromal nodules, the normal central zone.
 
 ### How to read and report an MRI in the exam
 - Order: T2 → find the lesion → DWI/ADC (± DCE) → **zone** → level (apex / mid / base) and sector → **size** → PI-RADS → **capsule/EPE, NVB** → **SV** → **rectal plane** → **bladder neck** → **nodes** → bones.
+- **Notebook list of what to look for in mpMRI:** (1) lesion: location, size, PI-RADS; (2) EPE; (3) planes with surrounding structures; (4) lymph nodal status. **[case sheet]**
 - What you want from the report: **prostate volume** (for PSA density, and for RT/surgery planning), **index lesion with size and PI-RADS**, EPE, SV, NVB, rectum, bladder neck, median lobe, nodes.
 
 ### Cases from the MRI lecture
@@ -304,15 +325,18 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - Evidence: **PROMIS, PRECISION, 4M, MRI-FIRST**. These trials enrolled men with PSA up to about 15 and mostly normal DRE, i.e. **suspected organ-confined disease**. Guidelines: MRI before biopsy in this group, and also before repeat biopsy after a negative one.
 
 ### When MRI before biopsy is not needed
+- **Notebook reasoning:** MRI in a raised but lesser PSA (e.g. <50) because (1) after seeing the MRI some patients can avoid biopsy, (2) targeted biopsy, (3) T and N stage. If **PSA >100 / significantly high**, no need of MRI, as we are already thinking of metastatic disease. **[case sheet]**
+- **EAU statements quoted in the notebook:** (1) perform MRI before prostate biopsy in men with suspected localised disease (strong); (2) in men with suspected locally advanced disease on DRE and/or **PSA ≥50 ng/mL**, consider a **limited biopsy without MRI** (weak). **[case sheet]**
 - **PSA in hundreds with a hard nodular gland**: MRI will not avoid the biopsy, will not tell you where to biopsy, and local staging is irrelevant because you won't treat locally. **Limited biopsy (a few cores from each lobe) is enough to prove cancer and its type.** If PSA were 25 with a hard gland, do the MRI (may still be localised).
 - **Clinically fixed T4 gland where RP is out of the question** → biopsy first, then PSMA PET.
 - **Exam advice from the panel:** *"Don't fix any PSA level above which you skip MRI. Unless the DRE is hard, nodular and fixed and RP is completely out, always do MRI then biopsy. Defending MRI is easier than defending not doing it."* Lines of defence: MRI finds the index lesion for targeted biopsy, and DWI/ADC clarifies doubtful SV or rectal involvement. Some examiners say MRI is pointless when cancer is obvious clinically; if pushed, accept politely.
-- **When MRI is ordered with a hard nodule**, its purpose is **local staging and targeting**, not deciding whether to biopsy. Saying "I want the PI-RADS score" will be challenged.
+- **When MRI is ordered with a hard nodule**, its purpose is **local staging and targeting** (notebook: localisation of the malignant lesion, proper staging, lymph nodal status **[case sheet]**), not deciding whether to biopsy. Saying "I want the PI-RADS score" will be challenged.
 - A plain (non-contrast) MRI can give local staging; DCE adds only for PZ PI-RADS 3.
 
 ### PSMA PET before biopsy?
 - Tata data (AUA 2018): with high PSA and unequivocal PSMA uptake in the prostate and metastases, every patient had cancer on biopsy, so PSMA "has the potential to obviate biopsy". **PRIMARY trial**: PSMA + MRI improves csPCa detection.
 - **A PI-RADS 4 lesion is biopsied, not "cleared" with a PSMA scan**, even when the patient asks for PSMA instead of biopsy (case 20: the biopsy showed chronic prostatitis, which can also be PSMA-avid).
+- **Future (notebook):** skipping biopsy with **mpMRI plus PSMA PET** is under research; AI might play a great role. **[case sheet]**
 - **But in the exam: no PSMA PET before histological proof.** Biopsy first, then PSMA as the metastatic work-up. Reasons: medicolegal; chronic prostatitis can be PSMA-avid; you need histology for neuroendocrine variants. In a very old frail patient, discuss whether biopsy will change treatment.
 - **Biopsy of a metastatic site** (supraclavicular node, pelvic node, bone) is acceptable when prostate biopsy is undesirable (catheter, UTI). Gleason score cannot be given from a metastasis, but it doesn't matter in metastatic disease. A **frozen section of a spinal decompression specimen** may say only "poorly differentiated carcinoma"; a **prostate biopsy** is better, and frozen section of the prostate core will confirm prostatic origin.
 
@@ -325,20 +349,21 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 ### Route
 | Transrectal (TRUS) | Transperineal (TP) |
 |---|---|
-| Widely available, done in OPD, local anaesthesia | Lower infection/sepsis risk; better for **anterior and apical** lesions |
-| Higher infection, rectal bleeding | Needs anaesthesia (or LA free-hand technique), higher retention risk |
-| Most Indian institutes (and Tata) do TRUS | Template/stepper systems cost about ₹1.5 crore; free-hand techniques exist |
+| Widely available, done in OPD, local anaesthesia | Lower infection/sepsis risk (and less morbidity **[case sheet]**); better sampling from the **apex and anterior lobe** **[case sheet]** |
+| Higher infection, rectal bleeding | Needs SA/GA (or LA free-hand technique), higher AUR risk, higher learning curve **[case sheet]** |
+| Most Indian institutes (and Tata) do TRUS | Template/stepper systems cost about ₹1.5 crore; transperineal template vs free-hand vs cognitive fusion **[case sheet]** |
 
 - Recent trials/meta-analyses show **infection rates may be similar** with good prophylaxis, so you need not always vouch for TP. EAU now prefers TP, and many UK centres have moved to TP.
+- After transperineal biopsy, several studies have shown **difficulty in apical dissection during RP**. **[case sheet]**
 - **Exam line:** *"Although infection is marginally lower with TP, in our institute we do TRUS-guided systematic plus targeted biopsy."*
-- **Finger-guided biopsy:** only practical shortcut for a clearly metastatic, hard, fixed gland when you want to save cost. **Don't say it in the exam** unless asked; standard answer is TRUS-guided.
+- **Finger-guided biopsy:** only practical shortcut for a clearly metastatic, hard, fixed gland when you want to save cost. **Don't say it in the exam** unless asked; the expected answer is TRUS-guided. The notebook: with a significantly raised PSA (e.g. >100), TRUS biopsy with **limited cores** is sufficient (no need of 12 cores), and finger-guided biopsy can also be done; the biopsy is only to confirm and document Ca prostate (and look for a neuroendocrine component). **[case sheet]**
 
 ### Types of biopsy
 - **Systematic:** 12-core (sextant × 2, lateral-directed).
 - **Targeted:** **at least 2–3 cores from each MRI lesion** + systematic. Guidance: **cognitive** (visual estimation), **software MRI–TRUS fusion**, or **in-bore MRI**. No proven superiority of fusion over cognitive.
 - **Saturation (>20 cores):** after a negative biopsy with persistent suspicion.
 - When MRI shows PI-RADS ≥3, **targeted + systematic** is standard. (Correct: the panel said fusion/targeted biopsy is "only for prior negative biopsy with rising PSA". Current EAU advice is targeted + systematic in biopsy-naïve men with a positive MRI, and targeted biopsy is especially useful after a negative biopsy. In a hard gland full of cancer a simple systematic biopsy is enough.)
-- **Specify the biopsy** in your answer: *"TRUS-guided 12-core systematic plus MRI-targeted (cognitive) biopsy."*
+- **Specify the biopsy** in your answer: *"TRUS-guided 12-core systematic plus MRI-targeted (cognitive) biopsy."* Notebook wording: **TRUS-guided extended-core biopsy with targeted biopsy from the lesion**; scheme: **basal, middle and apical cores with lateral and far-lateral regions, and 2 cores from each suspected lesion**. **[case sheet]**
 
 ### Timing
 - **MRI after biopsy:** wait ≥6 weeks.
@@ -346,8 +371,8 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **RP after TURP:** about **3 months**. Get an MRI first: if TURP left only a capsule, RP is very difficult (fibrosis, piecemeal removal, retained SV). If TURP was recent, do a cystoscopy on the table to see how close the ureteric orifices are to the wide bladder neck (risk of suturing them during bladder-neck reconstruction).
 
 ### Atypia and PIN
-- **ASAP (atypical small acinar proliferation):** repeat biopsy within **3–6 months**; about 30–40% show cancer on rebiopsy. (Correct: a student said repeat at 1 year.)
-- **HGPIN:** repeat biopsy only if **multifocal (≥3 cores)**, within about 6 months; unifocal HGPIN needs no rebiopsy.
+- **ASAP (atypical small acinar proliferation):** repeat biopsy within **3–6 months** (notebook: about 40% risk of malignancy, repeat after 3 months **[case sheet]**); about 30–40% show cancer on rebiopsy. (Correct: a student said repeat at 1 year.)
+- **HGPIN:** repeat biopsy only if **multifocal (≥3 cores)**, within about 6 months; unifocal (single) HGPIN needs no rebiopsy. **[case sheet]**
 
 ---
 
@@ -376,6 +401,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - Grade groups **predict recurrence and aggressiveness**: GG5 is more likely to be systemic, to respond poorly, and to become castration-resistant early. It is not a death sentence.
 
 ### What the biopsy report must give
+- The biopsy report gives the **Gleason score**; then metastatic work-up with **PSMA PET**. **[case sheet]**
 - Histological type (acinar adenocarcinoma; any **variant**: ductal, **neuroendocrine/small-cell**, intraductal, cribriform), Gleason and grade group, **% pattern 4**, **number of cores positive per site**, **% of each core involved**, PNI, LVI.
 - Number of cores and % involvement matter only in **low/favourable-intermediate** disease (to decide AS and risk group). **In Gleason 8–10 they are immaterial.**
 - With **Gleason 9–10 and a low PSA**, ask the pathologist to look for a **neuroendocrine** component. Pathologists usually report NE only if >10%.
@@ -451,6 +477,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 ### Who needs metastatic work-up
 - **Not low risk.** EAU: **intermediate risk with ISUP ≥3 (unfavourable) and all high risk** (cross-sectional imaging + bone scan, or PSMA PET). Favourable intermediate usually not. (Correct: the class said "metastatic work-up for all except low risk"; strictly it is unfavourable intermediate and above. Some institutes do PSMA even for 3+3; acknowledge it as institutional policy.)
 - If there is **any primary pattern 4**, always do metastatic work-up.
+- The notebook: no need for metastatic work-up in **low-risk localised disease** ("PSA <4, Gleason ≤6, T1/T2a"). **[case sheet]** (Correct: low risk = PSA <10, GS ≤6/ISUP 1, cT1–T2a.)
 
 ---
 
@@ -461,9 +488,10 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **proPSMA trial:** PSMA PET accuracy **92% vs 65%** for CT + bone scan in high-risk disease, with fewer equivocal results and less radiation.
 - PSMA shows **prostate, nodes, bone, bone marrow and viscera** in one scan. **Bone scan shows only bone** (osteoblastic reaction), misses marrow and lytic lesions, and needs a separate CT for nodes and viscera.
 - Caveat: **most trials (CHAARTED, STAMPEDE, LATITUDE etc.) defined metastatic disease on conventional imaging**; PSMA has not been shown to change survival. We still apply trial definitions to PSMA findings in practice.
+- **Staging (notebook):** PSMA PET-CT, or CECT abdomen and pelvis + bone scan if PSMA PET is not available; read about **Ga-68 PSMA PET** in detail. **Bone scan vs PSMA PET: sensitivity 73% vs 96%, specificity 84% vs 98%** (marrow and lytic lesions are missed by bone scan). **[case sheet]**
 - **Sensitivity/specificity of PSMA:** sensitivity about 85–90% and specificity >95% for nodal and bone metastases (published ranges vary). (Correct: a student said sensitivity 75%. The class also quoted bone scan sensitivity as 40–50%; bone scan sensitivity is roughly 70–80% overall and falls at low PSA.)
-- **PSMA sensitivity depends on PSA** (asked): roughly **<0.2 ng/mL: about 30–45%; 0.2–0.5: about 50%; 0.5–1: about 70%; >2: about 95%** (EAU table, standard answer). Below 0.5 PSMA is often equivocal.
-- **PSA non-secretors** with adenocarcinoma still get PSMA PET.
+- **PSMA sensitivity depends on PSA** (asked). Below 0.5 PSMA is often equivocal.
+- **PSA non-secretors** with adenocarcinoma still get PSMA PET (notebook: about 5% are PSA non-secretors and PSMA PET is still the investigation of choice **[case sheet]**). (Correct: PSA non-secreting/dedifferentiated tumours often have low PSMA expression; FDG PET is complementary.)
 - If the patient **already has CT + bone scan showing florid metastases**, no need to repeat with PSMA. A baseline PSMA is still useful because follow-up scans will be PSMA.
 - **Lung nodules that are not PSMA-avid** may still be metastases. Review the CT with a radiologist; a fall in size after 3 months of ADT confirms they were metastases.
 
@@ -472,12 +500,12 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Choline PET** is older and less sensitive than PSMA.
 
 ### Why not FDG PET (asked often; answer in two lines)
-- **Prostate cancer is mostly slow-growing with low glucose metabolism, so FDG uptake in the primary and metastases is low and equivocal**, and inflammation takes up FDG too.
-- FDG PET is added **only for a neuroendocrine/small-cell component** (PSMA-negative disease), or Gleason 9–10 with low PSA and PSMA-negative lesions.
+- **Prostate cancer is mostly slow-growing with low glucose metabolism, so FDG uptake in the primary and metastases is low and equivocal**, and inflammation takes up FDG too. **[case sheet]**
+- FDG PET is added **only for a neuroendocrine/small-cell component** (notebook: a considerable NE component on biopsy **[case sheet]**; PSMA-negative disease), or Gleason 9–10 with low PSA and PSMA-negative lesions.
 - If a patient arrives with an FDG PET that shows florid metastases, you need not repeat with PSMA; if it doesn't match the PSA/biopsy, do PSMA.
 
 ### Nodes on PSMA
-- **SUV** is the unit of tracer uptake. Judge a node by **size, shape and SUV together**: a round node >8 mm–1 cm is suspicious even with low SUV (e.g. 2.9); a subcentimetric node with low SUV is not convincing.
+- **SUV** is the unit of tracer uptake (notebook: role of SUVmax on PSMA; standardised uptake value >2 suggests malignancy **[case sheet]**). Judge a node by **size, shape and SUV together**: a round node >8 mm–1 cm is suspicious even with low SUV (e.g. 2.9); a subcentimetric node with low SUV is not convincing.
 - Even with a negative PSMA, nodes may be positive at surgery; use **nomograms (Briganti, MSKCC)** to decide PLND.
 
 ### Role of MRI in metastatic disease
@@ -494,10 +522,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **Definition:** curative-intent strategy of **closely monitoring** low-risk cancer and **delaying radical treatment** until there is evidence of progression, **without losing the chance of cure**. It spares the side effects of surgery or radiation.
 - **Candidates:** life expectancy **>10 years**; **GG1** (very low and low risk) and **very selected GG2** (low % pattern 4, PSA <10, low volume). **Never GG3.** Age is not itself a criterion.
 - **Relative cautions** (as taught): African-American ancestry, **BRCA2** carriers, likely non-compliance. Unfavourable intermediate on AS only in an exceptional compliant patient who refuses all treatment; don't offer it in the exam.
-- **Protocol** (merged from classes): **PSA every 3–6 months**, **DRE yearly**, **MRI at 12–18(–24) months** and on any change, **confirmatory biopsy at 6–12 months**, then biopsy every 2–5 years or when triggered.
+- **Protocol** (merged from classes): **PSA every 3–6 months**, **DRE yearly**, **MRI at 12–18(–24) months** and on any change, **confirmatory biopsy at 6–12 months**, then biopsy every 2–5 years or when triggered. Notebook protocol: **6-monthly PSA and DRE; yearly TRUS biopsy, preferably with a pre-procedure mpMRI** (not in guidelines yet). **[case sheet]**
 - **Triggers to treat:** upgrade to GG≥2–3 or larger volume, **PSA-DT <3 years**, MRI progression, patient choice.
 - Protocols are now **MRI-based**: biopsy only when PSA or MRI changes. No PSMA needed.
-- **Refining selection:** genomic tests **Decipher, Oncotype DX GPS, Prolaris** add a score to NCCN groups; 4Kscore has prognostic value.
+- **Refining selection:** genomic tests **Decipher, Oncotype DX GPS, Prolaris** add a score to NCCN groups; 4Kscore has prognostic value. All four are listed in the notebook to identify the best AS candidate. **[case sheet]**
+- **>3 cores with >50% involvement → offer IMRT or RP** rather than AS. **[case sheet]**
 - **AS counselling script:** your cancer is low-grade and unlikely to harm you in the near term; we will watch it closely with PSA, examination, MRI and biopsy; if it changes, we treat with the same chance of cure; this spares you incontinence and impotence for now.
 - **ProtecT (UK, 15-year results):** active monitoring vs RP vs RT (+ neoadjuvant ADT) in PSA-detected localised disease. **Prostate-cancer mortality equally low (about 3%) in all three; metastasis and progression more with active monitoring; RP and RT equivalent.** (Active monitoring in ProtecT was PSA-based, not modern MRI-based AS.) **PIVOT (US):** RP vs observation, no significant mortality difference overall; ProtecT is the stronger evidence.
 - In the West, AS is now used in **>40% of 3+3 cancers**, even with >2 positive cores. In India it is accepted with a pinch of salt because patients are not counselled for it.
@@ -507,6 +536,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **90-year-old asymptomatic** with metastatic disease: WW or ADT alone. Don't offer AS to a 90-year-old.
 - **83-year-old, incidental 1% Gleason 3+3 on TURP (T1a):** watchful waiting.
 - **Move from AS to WW** when life expectancy falls below 10 years.
+- Life expectancy **<10 years → watchful waiting → ADT alone** (when treatment is needed). **[case sheet]**
 - Know the **AS vs WW table** (AUA/EAU):
 
 | | Active surveillance | Watchful waiting |
@@ -534,7 +564,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 - **For surgery:** younger fit man (e.g. 61–64 with 15–25 years of life ahead); **significant LUTS/obstruction or a large median lobe** (RT worsens LUTS; RP cures them); full pathological staging and node status; PSA becomes undetectable, so follow-up is simple; **salvage RT is easy after RP, but salvage RP after RT is difficult** (fibrosis, rectal injury, no nerve sparing, poor R0); avoids RT side effects; avoids 10–15% local recurrence over 20+ years after RT.
 - **For radiotherapy:** avoids surgery and anaesthesia (cardiac/respiratory comorbidity, recent angioplasty on DAPT); **no immediate incontinence or erectile loss** (ED may come after 2–3 years); same oncological outcome.
 - **Exam answer (as framed by a faculty member):** *"I would opt for RP in this patient because (a) life expectancy is good, (b) he has obstructive symptoms, (c) his comorbidities are manageable for anaesthesia, and (d) we have good experience and outcomes in our institution. RT with ADT is an equal alternative; I will explain both and the patient will choose."*
+- **Notebook counselling line:** *"I will explain the options to the patient and relatives"* (after evaluating fitness): **ADT + radiation** (assess LUTS improvement at 3 months) or **RP followed by ADT** [as written]. **[case sheet]**
+- **Older patients have a higher risk of incontinence after RP.** **[case sheet]**
 - **Alpha-blockers or ADT may relieve LUTS**, so LUTS alone does not force surgery (e.g. IPSS 20 can fall by 6–9 points on an alpha-blocker). If the patient has severe LUTS and chooses RT, deobstruct first (section 14).
+
+### RT vs RP: advantages and disadvantages (notebook) [case sheet]
+| | Radiotherapy | Radical prostatectomy |
+|---|---|---|
+| Advantages | (1) Less morbidity, less invasive; (2) good outcomes, equivalent to surgery; (3) less risk of local recurrence; (4) can be given to unfit patients as well | (1) Curative; (2) gives the pathological stage; (3) if recurrence occurs it can be treated with RT |
+| Disadvantages | (1) Recurrence, if it occurs, is difficult to detect and treat; (2) proper pathological staging is not possible; (3) radiation-related side effects | (1) Morbid procedure; (2) risk of incontinence and ED |
 
 ### Counselling for surgery: what to say
 - What is removed: **prostate with both seminal vesicles + extended pelvic lymph node dissection**.
@@ -1131,13 +1169,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **Chief complaint:** 71-year-old male with urinary complaints (voiding LUTS) × [duration not stated], **catheterised for retention 2 weeks ago**.
 >
-> **History of presenting illness:** voiding LUTS progressing to retention; catheter in situ; IPSS and QoL to be stated before the catheter; no haematuria; ask bone pain, weight loss and appetite (none recorded) **(standard answer)**.
+> **History of presenting illness:** voiding LUTS progressing to retention; catheter in situ. Retention history: acute or chronic, painful or painless, number of episodes, PUC/SPC and output drained, precipitating factors, prior LUTS, any TWOC, frequency of catheter change. **[case sheet]**
 >
-> **Negative history:** no fever, burning, pyuria (UTI from the catheter); no flank pain, puffiness, oedema, oliguria (obstructive uropathy); no back pain, limb weakness, numbness, bowel/bladder change (cord compression); no weight loss, anorexia, cough, jaundice (visceral metastases) **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** **no comorbid illness**; **no significant family history** (always state both in a metastatic case, even a short one: they decide how intensively you treat and whether genetic testing matters); smoking/alcohol to be stated **(standard answer)**.
+> **Past / personal / family history:** **no comorbid illness**; **no significant family history** (always state both in a metastatic case, even a short one: they decide how intensively you treat and whether genetic testing matters); smoking/alcohol, bowel habit, sexual history, drugs and allergy as in the template. **[case sheet]**
 >
-> **General & systemic examination:** **ECOG 1**; no pallor, no supraclavicular nodes, no oedema, spine non-tender, **no neurological deficit** **(standard answer for the negatives)**.
+> **General & systemic examination:** **ECOG 1**; general examination as in the template; in metastatic disease, back examination and a full neurological examination. **[case sheet]**
 >
 > **Local examination:** catheter in situ; DRE **grade 3, hard, nodular prostate**, median sulcus obliterated, rectal mucosa to be commented on.
 >
@@ -1154,15 +1192,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **Chief complaint:** 64-year-old male with LUTS × [duration not stated], found to have a raised PSA.
 >
-> **History of presenting illness:** voiding and storage LUTS with IPSS and QoL; PSA **13.3 → 10.1** on repeat (after excluding UTI); sexual function (**SHIM** score needed for nerve-sparing decisions) **(standard answer for SHIM)**.
+> **History of presenting illness:** voiding and storage LUTS with IPSS and QoL; PSA **13.3 → 10.1** on repeat (after excluding UTI); sexual history (erection, frequency of coitus). **[case sheet]**
 >
-> **Negative history:** no haematuria, fever, retention; no bone pain, weight loss; no flank pain or features of renal failure **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities and fitness for anaesthesia; family history of prostate/breast cancer; smoking **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG 0–1, no pallor or lymphadenopathy, spine normal **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE — gland about 42 cc, firm, no definite nodule (cT stage by DRE) **(standard answer for the DRE wording)**.
+> **Local examination:** DRE as in the notebook proforma; gland about 42 cc on USG. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** BOO due to BPE vs carcinoma prostate; raised PSA from BPH, prostatitis, UTI.
 
@@ -1178,11 +1216,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** voiding LUTS with IPSS/QoL; any retention; PSA value and date; no prior biopsy.
 >
-> **Negative history:** no bone pain, cord symptoms; no weight loss, cough; no flank pain/renal failure symptoms (**right hydroureteronephrosis was found on imaging later**) **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery (**right hydroureteronephrosis was found on imaging later**). **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, life expectancy, smoking **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, pallor, supraclavicular nodes, spine, neurology **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **hard, nodular gland involving both lobes; rectal mucosa free** (cT3 clinically suspected).
 >
@@ -1200,13 +1238,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS returning years after TURP; IPSS/QoL; **TURP histology (benign)**; PSA 34.
 >
-> **Negative history:** no haematuria, retention; no bone pain, weight loss; no features of obstructive uropathy; no urethral stricture symptoms after TURP **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, fitness, family history **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, nodes, spine, neurology **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE **hard nodule in the left lobe** (give size), rectal mucosa mobile **(standard answer for mucosa)**.
+> **Local examination:** DRE **hard nodule in the left lobe** (give size); mucosa over the prostate free or not. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** carcinoma prostate arising in the peripheral zone left after TURP; DD post-TURP fibrosis, calculi, granulomatous prostatitis.
 
@@ -1221,9 +1259,9 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** pain — site, onset, character, radiation, night pain, analgesic need; **no limb weakness, numbness, bowel/bladder change**; LUTS with IPSS; **diabetes** (relevant to drug choice).
 >
-> **Negative history:** no fever, weight loss, cough, jaundice; no trauma (fracture as cause of bone pain/bone-scan uptake) **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** **diabetic**; other comorbidities; family history **(standard answer for the rest)**.
+> **Past / personal / family history:** **diabetic**; similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
 > **General & systemic examination:** ECOG; **spine and hip tenderness, focused neurological examination: no deficit (state it)**.
 >
@@ -1242,11 +1280,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS with IPSS/QoL; **urine showed WBCs** (treat UTI, repeat PSA if needed); life expectancy questions (family longevity, comorbidity).
 >
-> **Negative history:** no bone pain, cord symptoms, weight loss; no renal failure symptoms **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, G8/CGA for an elderly man **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, nodes, spine, neurology **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **hard gland**.
 >
@@ -1263,13 +1301,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS; right flank pain (stent was later placed for pain); urine output; prior PSA testing (**in an 84-year-old, PSA only after shared decision**).
 >
-> **Negative history:** no fever (infected obstruction), no puffiness/oedema/oliguria (renal failure), no bone pain, cord symptoms, weight loss **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, life expectancy **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, pallor, oedema, renal angle, neurology **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE **firm gland** (not hard); rectal mucosa **(standard answer)**.
+> **Local examination:** DRE **firm gland** (not hard); mucosa over the prostate free or not. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** carcinoma prostate with nodal/periureteric spread causing right HUN; DD BPH with bilateral back-pressure (but unilateral HUN points to a ureteric cause).
 
@@ -1284,11 +1322,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** new-onset LUTS (voiding/storage split, IPSS, QoL); **burning/pyuria (pus cells were found)**; PSA 14.8.
 >
-> **Negative history:** no fever, haematuria, retention; no bone pain, weight loss; no stricture history **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, **life expectancy estimation** (family longevity, Charlson, G8) before PSA/biopsy **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, neurology **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** **DRE benign** (firm, smooth).
 >
@@ -1304,11 +1342,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** voiding LUTS, IPSS/QoL; **uroflow Qmax 4.9 mL/s**; prior PSA values.
 >
-> **Negative history:** no retention, haematuria, UTI; no bone pain, weight loss **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** fit for his age; comorbidities, life expectancy **(standard answer)**.
+> **Past / personal / family history:** fit for his age; similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG 0–1 **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **hard nodular gland**.
 >
@@ -1325,13 +1363,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** haematuria (painless/painful, clots, stone colic, lithuria); left flank pain; UTI episodes; LUTS with IPSS.
 >
-> **Negative history:** no fever, pyuria (infected stone); no bone pain, weight loss; no renal failure symptoms **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** previous stone disease and surgery; family history of prostate cancer **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG 0, renal angle **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE — no hard nodule recorded **(standard answer)**.
+> **Local examination:** abdomen and external genitalia; DRE as in the notebook proforma (anal tone, perianal sensation, rectum; prostate grade, tenderness, sulci, upper border, consistency, nodule, mucosa, blood on the finger). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** haematuria from the staghorn (most likely) vs bladder/upper-tract tumour vs prostatic bleeding; raised PSA under evaluation.
 
@@ -1346,11 +1384,11 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS (voiding vs storage; **hesitancy, poor stream vs urgency**), IPSS; **diabetes for 15 years** (neuropathy, underactive bladder).
 >
-> **Negative history:** no numbness/burning of feet, no bowel symptoms (autonomic neuropathy) **(standard answer)**; no haematuria, bone pain, weight loss.
+> **Negative history:** no haematuria, bone pain, weight loss; rest as in the template, including trauma to the spine or back surgery (neurogenic bladder and LUTS). **[case sheet]**
 >
-> **Past / personal / family history:** diabetes control, other comorbidities **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG; **peripheral neuropathy, saddle sensation, anal tone, bulbocavernosus reflex** **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **grade 3, hard gland**.
 >
@@ -1362,15 +1400,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 > **Ideal case sheet — Case 12: low-risk cancer suitable for active surveillance**
 >
-> **Chief complaint:** 52-year-old male (a doctor) referred with a **rising PSA (11.5)**; asymptomatic or minimal LUTS **(standard answer for symptoms)**.
+> **Chief complaint:** 52-year-old male (a doctor) referred with a **rising PSA (11.5)** (complaint type: LUTS or asymptomatic → raised PSA). **[case sheet]**
 >
 > **History of presenting illness:** PSA trend; LUTS if any; sexual function; anxiety about the diagnosis.
 >
-> **Negative history:** no haematuria, UTI, bone pain, weight loss **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, **family history (brother/father <60?)**, BRCA-related cancers **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** fit, ECOG 0 **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **small nodule** (give side and size).
 >
@@ -1384,15 +1422,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **Chief complaint:** 83-year-old male with voiding LUTS and **phimosis** × [duration not stated].
 >
-> **History of presenting illness:** LUTS with IPSS; ballooning, balanoposthitis; diabetes (phimosis in diabetics) **(standard answer)**.
+> **History of presenting illness:** LUTS elaborated (voiding, storage; IPSS); any medication and its effect. **[case sheet]**
 >
-> **Negative history:** no haematuria, retention, UTI; no bone pain **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, life expectancy **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** **phimosis**; DRE benign **(standard answer for DRE)**.
+> **Local examination:** **phimosis** (external genitalia: prepuce, meatus, circumcised or not); DRE as in the notebook proforma. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** BOO due to BPE ± phimosis.
 
@@ -1406,13 +1444,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS before retention (IPSS), precipitating factors, TWOC attempts.
 >
-> **Negative history:** no haematuria, fever, bone pain; no renal failure symptoms **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** **5-ARI use** (PSA would be halved) **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE large (110 g) firm smooth gland **(standard answer for the description)**.
+> **Local examination:** DRE as in the notebook proforma; gland 110 g. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** BPE with retention; PSA 8 raised by retention/catheter/large gland (**PSA density 8/110 ≈ 0.07, low**).
 
@@ -1426,15 +1464,15 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** back pain (site, night pain); **true loss of power vs pain-limited movement**; sensory level, **bowel and bladder control**; LUTS.
 >
-> **Negative history:** no trauma; no fever (infective spondylitis); no prior prostate treatment **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / surgical history:** **CABG**, **hypertension**, **creatinine 1.57**; antiplatelets **(standard answer for antiplatelets)**.
+> **Past / surgical history:** **CABG**, **hypertension**, **creatinine 1.57**; anticoagulants (if DM/HTN) as in the drug history. **[case sheet]**
 >
-> **Personal / family history:** to be stated **(standard answer)**.
+> **Personal / family history:** diet, smoking/alcohol, bowel habit, sexual history; malignancy in the family. **[case sheet]**
 >
 > **General & systemic examination:** ECOG (bed-bound); **neurological examination: power, tone, reflexes, sensory level, saddle anaesthesia, anal tone**; spine tenderness.
 >
-> **Local examination:** DRE hard prostate (state findings) **(standard answer)**.
+> **Local examination:** DRE with **anal tone and perianal sensation** (metastatic case) and the full prostate findings. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **metastatic spinal cord compression from carcinoma prostate**; DD other primaries (lung, kidney, myeloma), infective spondylitis.
 
@@ -1450,7 +1488,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS elaborated (frequency, urgency, nocturia, poor flow, intermittency, incomplete emptying; IPSS, bother, sexual activity); back pain (site, onset, character, radiation, aggravating/relieving factors); weight loss, breathlessness, pedal oedema. In a short case, keep the history brief and present it already pointing to the diagnosis.
 >
-> **Negative history:** **no limb weakness or sensory/bowel/bladder change (say "no neurological deficit")**; no haematuria, retention, catheter; no fever **(standard answer for some negatives)**.
+> **Negative history:** **no limb weakness or sensory/bowel/bladder change (say "no neurological deficit")**; rest as in the template. **[case sheet]**
 >
 > **Past / personal / family history:** **hypertension** only; **no family history**.
 >
@@ -1470,13 +1508,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **Chief complaint:** 71-year-old male with LUTS × [duration not stated]; PSA 41.
 >
-> **History of presenting illness:** LUTS; **rectal symptoms** (tenesmus, bleeding, altered bowel habit) **(standard answer)**.
+> **History of presenting illness:** LUTS elaborated (IPSS); bowel symptoms and bowel habit. **[case sheet]**
 >
-> **Negative history:** no bone pain, cord symptoms, weight loss; no renal failure symptoms **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, nodes **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
 > **Local examination:** DRE **hard, fixed gland with fixed rectal mucosa (cT4)**.
 >
@@ -1492,13 +1530,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** date of surgery; **pre-op agonist doses (hence "yp")**; **continence (pads/day)**, erectile function; PSA at 6 weeks.
 >
-> **Negative history:** no bone pain, weight loss; no urinary retention/thin stream (bladder neck contracture) **(standard answer)**.
+> **Negative history:** as in the template; in LUTS after prostatectomy ask specifically about **incontinence**. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, wound, lymphocele/hernia **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; ECOG/KPS; build, nourishment, weight; vitals; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; oral examination if zoledronic acid is planned; CVS, RS, CNS; back, spine and long bones. **[case sheet]**
 >
-> **Local examination:** DRE of the prostatic bed (rarely useful) **(standard answer)**.
+> **Local examination:** abdomen and external genitalia; DRE as in the notebook proforma (anal tone, perianal sensation, rectum; prostate grade, tenderness, sulci, upper border, consistency, nodule, mucosa, blood on the finger). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **ypT3b pN0 (0/11), non-focal margins ≥3 mm** — high risk of BCR.
 
@@ -1512,9 +1550,9 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** storage-predominant LUTS with partial response to an alpha-blocker; **IPSS split into voiding and storage sub-scores plus QoL**; **antibiotics already given for the raised PSA (drug and duration)**; PSA **4.5 → 7.2 in about 3 months** (nearly doubled); no recurrent UTI; **no instrumentation before the PSA**.
 >
-> **Negative history:** **no haematuria** (say it plainly, not "over the last 6 months"); no instrumentation/catheterisation (stricture, PSA rise); no facial oedema, breathlessness, lower-limb oedema (renal failure); no bone pain, weight loss **(standard answer for the last)**.
+> **Negative history:** **no haematuria** (say it plainly, not "over the last 6 months"); no instrumentation/catheterisation (stricture, PSA rise); no facial oedema, breathlessness, lower-limb oedema (renal failure).
 >
-> **Past / personal / family history:** **no comorbidities**; family history and smoking to be stated **(standard answer)**.
+> **Past / personal / family history:** **no comorbidities**; family history of malignancy, smoking/alcohol as in the template. **[case sheet]**
 >
 > **General & systemic examination:** conscious, oriented, vitals stable; per abdomen no lump, no organomegaly, bladder not palpable.
 >
@@ -1539,7 +1577,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** LUTS before retention (IPSS); **nature of retention (acute/chronic, volume drained)**, precipitating factors; **medications — long-term dutasteride** (so PSA 3.2 ≈ **6.4 corrected**) and alpha-blocker; previous bother.
 >
-> **Negative history:** no haematuria or dysuria; no instrumentation; no facial oedema, breathlessness, lower-limb oedema; no bone pain, weight loss **(standard answer for the last)**.
+> **Negative history:** no haematuria or dysuria; no instrumentation; no facial oedema, breathlessness, lower-limb oedema.
 >
 > **Past / personal / family history:** **no comorbidities**.
 >
@@ -1566,7 +1604,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** pre-TURP **PSA 7.9, 50 g prostate, pre-void 350 mL, PVR 110 mL, uroflow voided volume 290 mL, Qmax 7.2, Qave 3 mL/s**; post-TURP voiding, continence, haematuria.
 >
-> **Negative history:** no bone pain, cord symptoms, weight loss; no post-TURP retention, incontinence or clot retention **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
 > **Past / personal / family history:** **diabetic and hypertensive on medication**; no major cardiac event; life expectancy >10 years.
 >
@@ -1591,17 +1629,17 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** voiding before retention; catheter changes; haematuria; fever; **PSA trend: 0.78 seven months ago → 2.3 now**; any recent imaging (PSMA).
 >
-> **Negative history:** **no fever**; no haematuria **(as presented)**; no bone pain, cord symptoms, weight loss; no bowel symptoms (radiation proctitis) **(standard answer for the last)**.
+> **Negative history:** **no fever**; no haematuria **(as presented)**; no bone pain, cord symptoms, weight loss.
 >
-> **Past / personal / family history:** original stage/risk group, RT dose, ADT duration; comorbidities (a young man may still have received RT for cardiac reasons) **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** **haemodynamically stable**, afebrile; ECOG **(standard answer)**.
+> **General & systemic examination:** **haemodynamically stable**, afebrile; rest as in the template. **[case sheet]**
 >
-> **Local examination:** catheter in situ; DRE of the irradiated gland (hard, fibrotic) **(standard answer)**.
+> **Local examination:** catheter in situ (PUC: size, hygiene); DRE as in the notebook proforma. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **BOO after RT**: local recurrence (rising PSA) vs benign obstruction vs radiation bladder neck contracture/stricture vs contracted/underactive bladder; rising PSA on ADT → **progression towards castration resistance (not "recurrence")**; catheter-related E. coli bacteriuria may raise PSA.
 
-- **Investigations:** Hb 14, **TLC 14,440**, creatinine 1.2, **PSA 2.3**, urine **WBC 8200/hpf**, culture **E. coli** (catheter colonisation; treat if symptomatic or before instrumentation). Phoenix not yet met (nadir 0.78 + 2 = 2.78). Check **testosterone** (castrate?) **(standard answer)**.
+- **Investigations:** Hb 14, **TLC 14,440**, creatinine 1.2, **PSA 2.3**, urine **WBC 8200/hpf**, culture **E. coli** (catheter colonisation; treat if symptomatic or before instrumentation). Phoenix not yet met (nadir 0.78 + 2 = 2.78).
 - **Imaging:** **PSMA PET-CT** (CT if not available).
 - **Bladder drainage:** **suprapubic catheter** (less infection, avoids urethral damage) rather than channel TURP: **irradiated rigid urethra may not take a large resectoscope; landmarks lost; high risk of sphincter injury and incontinence; recurrence will re-obstruct**.
 - **Side question — localised cancer, RT chosen, in retention:** ADT + alpha-blocker → TWOC at 4–6 weeks (ADT relieves ~50%); if it fails → **channel TURP before RT** → RT after healing (section 26).
@@ -1613,13 +1651,13 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **Chief complaint:** elderly male (age to be elicited; scenario continued as a **62-year-old**) with pain over the right pubic/hip region × [duration not stated]; an X-ray pelvis shows a **lytic lesion in the right inferior pubic ramus**.
 >
-> **History of presenting illness:** bone pain (site, night pain, trauma), LUTS, haematuria, weight loss; symptoms of other primaries (cough/haemoptysis, breast lump, neck swelling, flank mass) **(standard answer)**.
+> **History of presenting illness:** backache/bone pain: level, intensity, type, continuous or intermittent; lower-limb weakness, gait disturbance; urinary and faecal incontinence; history of progression. **[case sheet]**
 >
-> **Negative history:** no limb weakness or sphincter disturbance (cord compression); no impending fracture symptoms (pain on weight-bearing) **(standard answer)**.
+> **Negative history:** no burning micturition, haematuria, retention; no fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea/vomiting; no backache, perineal heaviness, weight loss, anorexia; no chest pain, breathlessness, jaundice; no stone disease, urethral intervention, spinal trauma or back surgery. **[case sheet]**
 >
-> **Past / personal / family history:** smoking (lung, kidney, bladder); family history **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM/HTN/COPD/TB (life expectancy); surgical history; drugs for LUTS, anticoagulants, drug allergy; diet, smoking/alcohol, bowel habit (constipation); sexual history; malignancy in the family. **[case sheet]**
 >
-> **General & systemic examination:** **spine examination and lower-limb neurology**, lymph nodes, thyroid, breasts, chest **(standard answer for the last three)**.
+> **General & systemic examination:** **spine examination and lower-limb neurology**, lymph nodes; back examination and a full neurological examination. **[case sheet]**
 >
 > **Local examination:** **DRE (nodular hard prostate?)**, abdominal examination for a renal mass.
 >
@@ -1635,7 +1673,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 >
 > **History of presenting illness:** bladder history (three negative check cystoscopies, biopsies negative, no CIS); LUTS (on alpha-blocker for BPH for 2 years; flow later decreased); **PSA 2.1** at diagnosis, **later 15 and then 20**; anxiety ("I don't want to live with the fear of cancer").
 >
-> **Negative history:** no bone pain, weight loss; no recurrence of haematuria **(standard answer for the first)**.
+> **Negative history:** no recurrence of haematuria; rest as in the template. **[case sheet]**
 >
 > **Past / personal / family history:** **no comorbidity**, no addictions, no family history of malignancy.
 >
@@ -1665,7 +1703,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ---
 
-## 28. All the cases at a glance
+## 29. All the cases at a glance
 
 | Case | Key findings | Teaching / management |
 |---|---|---|
@@ -1700,7 +1738,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ---
 
-## 29. Rapid-fire viva questions
+## 30. Rapid-fire viva questions
 
 | Question | Answer |
 |---|---|
@@ -1807,7 +1845,7 @@ Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensiti
 
 ---
 
-## 30. Exam technique
+## 31. Exam technique
 
 - **History fast, investigations in one go, then stratify risk, then counsel, then treat, then follow up.** Don't get stuck in history and basics.
 - **Diagnosis from history:** "BOO, probably prostatic, benign or malignant". Don't say "BPH" (histological) or "BPO" on history alone.

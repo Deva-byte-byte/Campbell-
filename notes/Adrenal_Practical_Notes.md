@@ -1,6 +1,6 @@
 # Adrenal Masses – Practical Exam Notes
 
-Compiled from the adrenal case classes in the ward-class series. They covered a 19-year-old woman with ACTH-independent hypercortisolism, mildly raised metanephrines and a lipid-poor adenoma, and a 38-year-old man with a 16.7 cm non-functioning right adrenal mass (adrenocortical carcinoma). Also included is the OSCE station on a phaeochromocytoma adrenalectomy specimen. The standard history, negative history, examination and textbook points come from the Pratik Shah ward notes (Part 1, Adrenal chapter, p. 96–110). Every point taught or asked is included, with repeated points merged. Textbook points are marked **(standard answer)**. Where the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). The classes covered a 19-year-old woman with ACTH-independent hypercortisolism, mildly raised metanephrines and a lipid-poor adenoma, a 38-year-old man with a 16.7 cm non-functioning right adrenal mass (adrenocortical carcinoma), and the OSCE station on a phaeochromocytoma adrenalectomy specimen. Points from the notebooks are marked **[case sheet]**. Where something taught was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
 
 1. The case flow for an adrenal case
 2. The standard case sheet: history
@@ -57,128 +57,91 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 
 ## 2. The standard case sheet: history
 
-> **Standard history for an adrenal case (checklist)**
+> **Standard case sheet — adrenal mass / phaeochromocytoma: history** **[case sheet]**
 >
-> **Chief complaint** in the patient's words with duration: e.g. "weight gain, dark velvety skin lesions and facial puffiness × 6 months", or "headache with palpitations and sweating", or "lump in the right flank × 15 days".
+> **Opening:** Mr/Mrs [name], [age]-year-old male/female patient, a [occupation] by occupation, from [place], has come with the chief complaints of:
+> 1. Hypertension.
+> 2. Headache / palpitations.
+> 3. Flank mass / pain.
+> 4. Incidental findings.
 >
-> **Organise the history symptom by symptom.** For each symptom think of its causes:
-> - Weight gain: diet, steroids, hypothyroidism, Cushing's, PCOS.
-> - Skin lesions.
-> - Facial puffiness: renal, cardiac, thyroid or Cushing's.
+> **History of presenting illness:**
+> - **Hypertension:** age at onset; duration and progression; control with medications (number of drugs); paroxysmal / sustained / orthostatic hypertension; end-organ damage – decreased vision, chest pain, TIA, renal failure, ED.
+> - **Flank pain / mass:** detailed history of the flank pain and mass, as in the renal mass case sheet (see the RCC file).
+> - **Phaeochromocytoma:** headache, palpitations, tachycardia, episodic perspiration, anxiousness, panic attacks.
+> - **Cushing's:** proximal muscle weakness, easy bruisability, diabetes, increased weight, abdominal striae, history of fracture, stone disease.
+> - **Conn's:** muscle cramps (hypokalaemia), nausea, vomiting, hypertension.
+> - **Addison's:**
+>   - Fatigue, lack of energy, decreased strength, anorexia, weight loss, myalgia, hyperpigmentation (glucocorticoid deficiency).
+>   - Salt craving (mineralocorticoid deficiency).
+>   - Dry itchy skin, loss of libido (androgen deficiency).
+> - **Malignancy history (ACC):**
+>   - Functional: all the above features of increased function (phaeochromocytoma, Conn's, Cushing's).
+>   - Feminising: gynaecomastia, decreased sexual desire.
+>   - Masculinising / virilising: male-pattern baldness, hirsutism, oligomenorrhoea.
+>   - Local effect: abdominal fullness, backache, nausea, vomiting, lower-limb oedema.
+>   - Metastases: jaundice, chest pain, breathlessness, haemoptysis, cough, bone pain.
+>   - **Metastasis to the adrenal from a primary (important):** melanoma – skin lesion; RCC – haematuria, flank pain, mass; breast mass; neck swelling – thyroid.
+> - **Syndromic history:** MEN, VHL etc.
 >
-> **Cushing's features:**
-> - Weight gain (central), moon face.
-> - Easy bruising, purple striae, thin skin.
-> - Proximal muscle weakness (difficulty climbing stairs or rising from a chair).
-> - Acne, hirsutism.
-> - Menstrual irregularity (oligo- or amenorrhoea).
-> - Mood change or depression.
-> - Polyuria and polydipsia (diabetes), hypertension.
-> - Osteoporosis or fractures.
-> - Recurrent infections.
+> **Past history:** diabetes, hypertension (metabolic syndrome); TB (for Addison's); COPD; any previous surgery – in phaeochromocytoma ask about problems during surgery (hypertensive crisis, readmission).
 >
-> **Phaeochromocytoma features:**
-> - The classic triad: episodic headache, palpitations and sweating (perspiration).
-> - Anxiety or panic attacks, pallor, tremor, chest pain.
-> - Paroxysmal or sustained hypertension.
-> - Precipitating factors: exercise, micturition, tight clothes, coughing, foods (cheese, wine, chocolate), drugs.
+> **Personal history:** diet; smoking / alcohol; addictions; bladder and bowel habits.
 >
-> **Conn's features:**
-> - Resistant or early-onset hypertension.
-> - Muscle weakness, cramps, periodic paralysis, polyuria (hypokalaemia).
+> **Family history:** married, children; any complaints in family members (VHL, MEN).
 >
-> **Androgen or oestrogen excess:**
-> - Hirsutism, virilisation, deepening of the voice, clitoromegaly, male-pattern baldness in women.
-> - Precocious puberty in children.
-> - Gynaecomastia or feminisation in men.
+> **Sexual history:** sexual activity; loss of libido, ED.
 >
-> **Mass effect:**
-> - Flank pain or fullness, early satiety, vomiting.
-> - Weight loss.
+> **Menstrual history:** cycles regular or irregular; menorrhagia; oligomenorrhoea / amenorrhoea (virilisation).
 >
-> **Pituitary or ectopic ACTH:** headache, visual disturbance, galactorrhoea; cough, haemoptysis, smoking (lung carcinoid or small-cell carcinoma).
+> **Drug history:** antihypertensives; catecholamine-affecting drugs (they interfere with the tests); ketoconazole, abiraterone (drug-induced Addison's).
 >
-> **In adolescents:** developmental and sexual-development history.
->
-> **Past history:**
-> - Steroid intake (oral, inhaled, topical, injections, "native" or herbal medicines) – the commonest cause of Cushing's.
-> - Diabetes, hypertension (duration, number of drugs), hypothyroidism, TB, malignancy elsewhere (adrenal metastasis), anticoagulants (adrenal haemorrhage).
->
-> **Family history:**
-> - MEN2: medullary thyroid cancer, hyperparathyroidism.
-> - VHL: renal, CNS and retinal tumours.
-> - NF1.
-> - Paraganglioma syndromes.
-> - Li–Fraumeni (ACC).
-> - Sudden deaths, early-onset hypertension.
->
-> **Menstrual and obstetric history** in women.
+> **Summarise the history.**
 
-- **Negative history to record, grouped by disease:**
-  - **Cushing's:** no increased appetite or thirst, no polyuria, no proximal weakness, no menstrual irregularity, acne or hirsutism, no bruising, purple striae or thin skin, no mood change, no steroid intake.
-  - **Phaeochromocytoma:** no headache, palpitations, sweating, anxiety attacks or episodic hypertension.
-  - **Conn's:** no muscle weakness, cramps or polyuria.
-  - **Virilisation or feminisation:** no hirsutism, voice change or gynaecomastia.
-  - **Pituitary:** no headache, visual disturbance or galactorrhoea.
-  - **Hypothyroidism:** no cold intolerance, constipation, lethargy or dry skin.
-  - **Malignancy or metastasis:** no weight loss, cough, haemoptysis or bone pain.
-  - **Renal:** no haematuria, flank pain, LUTS or fever (to exclude a renal origin of a flank mass).
-  - **Comorbidities:** no diabetes, hypertension or TB.
-- ** (standard answer) Indications to screen for Cushing's syndrome:**
-  - Features of Cushing's.
-  - Metabolic syndrome.
-  - Hypogonadotropic hypogonadism.
-  - Osteoporosis under 65 years.
-  - Incidental adrenal mass.
-  - Recurrent stones with Cushingoid features.
-- ** (standard answer) Indications to screen for Conn's syndrome:**
-  - Early-onset hypertension.
-  - Severe or resistant hypertension (more than 3 drugs).
-  - Hypertension with hypokalaemia (spontaneous or diuretic-induced).
-  - Hypertension with an adrenal incidentaloma.
-  - Unexplained hypokalaemia.
-  - Hypertension with a family history of Conn's or early stroke.
-- **Differentials of hypertension in a young patient (standard answer):**
-  - Phaeochromocytoma.
-  - Renovascular hypertension.
-  - Renal parenchymal disease.
-  - AV malformation.
-  - Reninoma.
-  - Conn's.
-  - Coarctation.
+- **For each presenting symptom, think of its causes:**
+  - Weight gain: diet, steroids, hypothyroidism, Cushing's, PCOS.
+  - Facial puffiness: renal, cardiac, thyroid or Cushing's.
+- **Steroid intake** (oral, inhaled, topical, injections, "native" or herbal medicines) is the commonest cause of Cushing's – always ask.
+- **In adolescents:** developmental and sexual-development history.
 
 ---
 
 ## 3. The standard case sheet: examination
 
-> **Standard examination for an adrenal case (checklist)**
+> **Standard case sheet — adrenal mass: examination** **[case sheet]**
 >
-> **General:**
-> - Height, weight, BMI.
-> - Central obesity, moon face, buffalo hump, supraclavicular fat pads.
-> - Plethora; thin skin, bruising, wide purple striae.
-> - Acanthosis nigricans (insulin resistance or hypercortisolism).
-> - Acne; **hair distribution** (male-pattern hirsutism points to androgen excess; virilisation in young girls suggests ACC).
-> - Proximal myopathy (squat test).
-> - Oedema.
-> - **BP in both arms and postural BP; pulse.**
-> - Pallor, tremor, sweating.
-> - Thyroid swelling (MEN2).
-> - Café-au-lait spots and neurofibromas (NF1).
-> - Mucosal neuromas and marfanoid habitus (MEN2B).
-> - Retinal angiomas (VHL).
+> **General examination:**
+> - Conscious, oriented (time, place, person), cooperative.
+> - Built and nourishment; **BMI (important).**
+> - Central obesity, moon facies, buffalo hump.
+> - Striae; pigmentation (hypo / hyper); bruises on the body.
+> - Muscle weakness; thin skin.
+> - Loss of axillary and pubic hair / excess hair.
+> - Signs of adrenarche / pubarche in children.
 > - Gynaecomastia.
-> - Lymph nodes.
 >
-> **Abdomen:**
-> - Mass: site, size, upper border (can you get above it, or insinuate fingers under the costal margin?).
-> - Mobility with respiration; ballotable or not; does it cross the midline?
-> - Percussion: dull over the mass, or resonant (colon in front).
-> - Liver.
+> **Vitals:**
+> - **Pulse:** tachycardia / irregular pulse (important – phaeochromocytoma).
+> - **BP (important).**
+> - Respiratory rate, temperature.
+> - Pallor, icterus, cyanosis, lymphadenopathy, pedal oedema, facial puffiness, other signs of CKD (no need for detail).
 >
-> **External genitalia:** clitoromegaly, testicular atrophy. PV is deferred in an unmarried woman.
+> **Systemic examination:** CVS, RS, CNS – look for end-organ damage.
 >
-> **Systemic:** chest (metastases), CVS (cardiomyopathy in phaeochromocytoma), fundus (hypertensive retinopathy).
+> **Per abdomen:**
+> - Inspection: shape, umbilicus, fullness, quadrant movement, scars, sinuses, striae, truncal obesity.
+> - Palpation: tenderness, mass, hepatosplenomegaly, organomegaly.
+> - Percussion and auscultation: normal.
+> - Hernial orifices: free.
+> - **For a flank mass:** examine as in the renal mass (RCC) examination proforma.
+>
+> **External genitalia:**
+> - Male: pubic hair; penis – length, midline meatus, prepuce; scrotum – rugosity, development; testes – both normal, or atrophic in ACC (feminisation).
+> - Female: labia majora / minora normal; external urethral meatus normal; hymen; any discharge; vaginal examination only if married.
+>
+> **DRE:** anal tone, rectal contents; prostate in a male.
+>
+> **Back and spine:** normal.
 
 - **Always mention BP, hair distribution, striae, buffalo hump and proximal myopathy,** even when they are normal.
 - **A large right upper quadrant/flank mass:** first decide the organ. In order of commonness, consider renal (hydronephrotic kidney from PUJO, renal tumour), then adrenal, retroperitoneal or liver.
@@ -202,7 +165,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Cortisol:**
   - The fasciculata secretes about 20 mg of cortisol per day.
   - Circadian peak in the early morning; nadir at about 11 pm–midnight.
-  - ACTH maintains the viability of the cortex. In ACTH deficiency all zones atrophy except the glomerulosa, which is driven by renin–angiotensin. **(standard answer)**
 - **Adrenaline is made only in the adrenal medulla (and organ of Zuckerkandl).** It needs the enzyme PNMT, which is induced by high cortisol from the cortex. Extra-adrenal paragangliomas therefore mostly secrete noradrenaline.
 
 ### Blood supply
@@ -215,12 +177,9 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 | Right adrenal vein | Short; drains directly into the posterior IVC |
 | Left adrenal vein | Long; joins the inferior phrenic vein and drains into the left renal vein |
 
-- **The adrenal has three patterns of blood supply:** capsular arteries, cortical sinusoidal capillaries draining into the medullary sinusoids (cortisol reaches the medulla), and medullary arteries. **(standard answer)**
 - **Accessory or anomalous veins are common:** inferior phrenic, renal, and anomalous hepatic veins. This explains why BP may not fall after the main vein is ligated.
-- **Lymphatics:** para-aortic nodes from the diaphragm to the ipsilateral renal artery. **(standard answer)**
 - **Normal adrenal on CT:** an inverted Y or V shape; limbs 4–5 mm thick (compare with the crura).
   - Right adrenal: posterolateral to the IVC.
-  - Left adrenal: posterior to the splenic artery / pancreas. **(standard answer)**
 - **On ultrasound,** a right adrenal mass is easily picked up because the liver and IVC form a window.
 
 ---
@@ -230,7 +189,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 ### Definition and causes
 - **An incidentaloma is an unsuspected adrenal mass larger than 1 cm** found on imaging done for an unrelated reason.
 - **Incidence:** about 5% of abdominal CTs, increasing with age.
-- **About 20% are potentially surgical lesions** (functioning or suspicious). **(standard answer)**
 - **Causes:**
   - Non-functioning adenoma (commonest).
   - Cortisol-secreting adenoma (mild autonomous cortisol secretion).
@@ -263,11 +221,9 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
   - Well circumscribed, highly vascular.
   - Usually more than 10 HU (often more than 35 HU) with slow washout.
   - Some are lipid-rich, or wash out like adenomas.
-  - **Iodinated contrast does not cause a hypertensive crisis** with modern non-ionic agents. **(standard answer)**
 
 ### MRI
 - **Chemical-shift MRI:** loss of signal on out-of-phase images compared with in-phase images shows intracellular lipid (adenoma).
-- **There is no MRI washout study equivalent to CT. CT is the best modality for incidentalomas.** **(standard answer)**
 - **T2 hyperintense ("light bulb") lesions:** phaeochromocytoma, ACC, metastasis, haemorrhage, neural tumours, cysts.
 - **MRI is the investigation of choice in pregnancy and in children.**
 
@@ -279,29 +235,13 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 | 4–6 cm | ≈6% |
 | >6 cm | ≈25%; considered malignant until proved otherwise |
 
-- **Excise (standard answer):**
-  - All functioning tumours (phaeochromocytoma, aldosteronoma, overt Cushing's; consider for mild autonomous cortisol secretion with comorbidities).
-  - Suspicious imaging.
-  - Non-functioning masses larger than 4–6 cm.
-  - Growth of more than 1 cm per year (or more than 20% plus at least 5 mm) on follow-up.
-
-### Follow-up of a non-operated incidentaloma
-- ** (standard answer):**
-  - Re-image at 6, 12 and 24 months.
-  - Annual hormonal panel for up to 4 years if the mass is larger than 3 cm.
-  - About 10% grow by more than 1 cm at 3 years; about 2% become hormonally active.
-  - Growth of more than 1 cm per year is an indication for surgery.
-- **Current ESE/ENSAT guidance (standard answer):**
-  - A benign-appearing (≤10 HU) adenoma smaller than 4 cm needs no further imaging.
-  - Indeterminate lesions: repeat imaging at 6–12 months, or surgery.
-
 ### Biopsy of an adrenal mass
 - **Not indicated for a resectable suspected ACC:** risk of capsular breach, seeding, and poor diagnostic accuracy.
 - **Biopsy only:**
   - To confirm metastasis from another primary or lymphoma.
   - For unresectable or metastatic disease before systemic therapy.
   - **Always after excluding phaeochromocytoma.**
-- **(standard answer)** lists biopsy "in all suspected ACC".
+- **Biopsy in suspected ACC:**
   - **(Correct:** biopsy is contraindicated in a resectable suspected ACC. It is reserved for metastatic or unresectable disease, or a suspected metastasis to the adrenal, and only after phaeochromocytoma has been excluded biochemically.**)**
 
 ---
@@ -325,18 +265,8 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Why metanephrines are better than catecholamines:**
   - Catecholamines are released in paroxysms.
   - Metanephrines are produced continuously inside the tumour by COMT, so the blood levels are steady.
-  - VMA is the final product of MAO in the adrenal and the sympathetic nervous system. **(standard answer)**
 - **The class figure for the urinary test was garbled** ("sensitivity drops to 7%").
   - **(Correct:** 24-hour urinary fractionated metanephrines have about 92–97% sensitivity and about 90–95% specificity. Plasma free metanephrines are the first-line test, and in practice only plasma metanephrines are done first.**)**
-- **Preparation and interference (standard answer):**
-  - Fast and rest supine.
-  - Avoid caffeine and smoking for a day.
-  - Avoid paracetamol (5 days), and TCAs, levodopa and MAO inhibitors.
-  - Stop beta-blockers before a repeat test.
-  - Borderline result: repeat with precautions, measure urinary metanephrines, or do a clonidine suppression test.
-  - **A raise of more than 3–4 times the upper limit is almost diagnostic.** Mild elevations are often false positives (stress, drugs).
-- **In VHL,** phaeochromocytomas secrete mainly noradrenaline, so normetanephrine alone may be raised. **(standard answer)**
-
 ### Cortisol excess
 
 | Test | Method | Interpretation |
@@ -349,19 +279,13 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 
 - **The class gave the 1 mg DST cut-off as more than 10.**
   - **(Correct:** cortisol <1.8 µg/dl (50 nmol/L) after 1 mg dexamethasone excludes autonomous secretion. More than 5 µg/dl (138 nmol/L) confirms autonomous cortisol secretion, and 1.9–5 is "possible" autonomous secretion.**)**
-- **Drug interactions with the DST (standard answer):**
-  - CYP450 inducers (rifampicin, phenytoin, carbamazepine) speed up dexamethasone metabolism and cause false positives (failure to suppress).
-  - CYP450 inhibitors cause false negatives.
-  - Oral contraceptives raise cortisol-binding globulin and cause false positives.
-  - Pratik Shah's text says inducers give a "negative" result and inhibitors a "false positive".
+- **Drug interactions with the DST:**
   - **(Correct:** inducers cause false-positive results (failure to suppress), and inhibitors such as itraconazole, ritonavir and fluoxetine cause false-negative results.**)**
 - **Why dexamethasone suppresses cortisol:** low-dose dexamethasone (3–4 times the physiological dose) suppresses ACTH and therefore cortisol. An autonomous adrenal source, or a pituitary adenoma that is relatively insensitive to feedback, fails to suppress.
 - **8 am serum cortisol** alone is a poor screening test.
 
 ### Aldosterone excess
 - **Screen with the morning plasma aldosterone concentration (PAC), plasma renin activity (PRA) or direct renin, and the aldosterone–renin ratio (ARR).**
-- **Positive screen (standard answer):** ARR more than 30, with aldosterone more than 15–20 ng/dl.
-  - **(standard answer)** ARR more than 20–30 (ng/dl per ng/ml/h) with PAC more than 15 ng/dl.
 - **Confirm with one of:**
   - Oral sodium loading.
   - IV saline infusion.
@@ -375,7 +299,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
   - Liberal salt intake.
   - **Stop mineralocorticoid antagonists (spironolactone, eplerenone) and diuretics for 4–6 weeks.**
   - Beta-blockers, ACE inhibitors and ARBs affect the result. Switch to verapamil, hydralazine or alpha-blockers where possible.
-- ** (standard answer) says "stop beta-blockers for 6 weeks".**
+- **Which drugs to stop:**
   - **(Correct:** the drugs to stop for 4–6 weeks are spironolactone, eplerenone, amiloride and other diuretics. Beta-blockers cause false positives (they suppress renin) and are usually stopped about 2 weeks before testing, if safe.**)**
 
 ### Sex steroids
@@ -392,7 +316,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Paraganglioma:** an extra-adrenal tumour.
   - **Sympathetic paragangliomas:** organ of Zuckerkandl (near the aortic bifurcation/IMA origin – the commonest extra-adrenal site), para-aortic, bladder (micturition attacks, haematuria), thorax. Usually functioning.
   - **Parasympathetic paragangliomas:** head and neck (carotid body, glomus). Usually non-functioning.
-- **Name:** "phaeochromocytoma" is Greek for dark (dusky) colour – the cut surface darkens with chromium salts. Mayo did the first adrenalectomy for phaeochromocytoma, and Gagner the first laparoscopic one. **(standard answer)**
+- **Name:** "phaeochromocytoma" is Greek for dark (dusky) colour – the cut surface darkens with chromium salts. Mayo did the first adrenalectomy for phaeochromocytoma, and Gagner the first laparoscopic one.
 
 ### The rule of 10s and why it is outdated
 
@@ -416,13 +340,9 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Other features:** pallor, anxiety, tremor, chest pain, hyperglycaemia, weight loss, constipation, orthostatic hypotension, cardiomyopathy, arrhythmia, stroke.
 - **Bladder paraganglioma:** attacks on micturition, haematuria.
 - **Precipitants:** exercise, micturition, tight clothes, coughing, abdominal palpation, anaesthesia, foods (cheese, wine, chocolate), drugs (metoclopramide, glucagon, TCAs, steroids).
-- ** (standard answer) Why the symptoms vary:**
-  - Tumours differ in their enzymes (PNMT) and metabolise catecholamines within themselves.
-  - **Small tumours are often more symptomatic than large ones.** Large tumours metabolise more catecholamine inside the tumour and release more inactive metabolites.
 - **Orthostatic hypotension:** volume depletion from chronic vasoconstriction plus impaired baroreceptor reflexes.
 - **Hypokalaemia:** β2 stimulation shifts potassium into cells.
 - **Cardiomyopathy:** catecholamine toxicity, ischaemia, fibrosis and β-receptor down-regulation. It is reversible with alpha blockade.
-- **After surgery (standard answer):** about 95% of paroxysmal hypertension and about 75% of sustained hypertension improve. The rest persist because of vascular remodelling.
 - **Pseudophaeochromocytoma:** catecholamine excess from physiological or pharmacological sources (anxiety, drugs, withdrawal).
 
 ### Hereditary syndromes
@@ -436,13 +356,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 | Familial paraganglioma syndromes | SDHB, SDHD, SDHC, SDHA, SDHAF2 | Paragangliomas; SDHB – high metastatic risk |
 | Others | TMEM127, MAX, FH | — |
 
-- **Indications for genetic testing:** current guidelines recommend offering it to all patients. **(standard answer)** lists:
-  - Family history.
-  - Age under 50.
-  - Bilateral or multifocal tumours.
-  - Paraganglioma.
-  - Metastatic disease.
-  - Syndromic features.
+- **Indications for genetic testing:** current guidelines recommend offering it to all patients.
 
 ### Imaging and functional imaging
 - **CT (or MRI) first.** If CT is positive and biochemistry is clear, no more imaging is needed.
@@ -464,18 +378,11 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 ### Special situations
 - **Hereditary or bilateral phaeochromocytoma:**
   - Counsel about bilateral disease, metastatic risk and lifelong steroid replacement if both glands are removed.
-  - Consider bilateral partial (cortex-sparing) adrenalectomy. **(standard answer)**
 - **Metastatic phaeochromocytoma:**
   - Palliative debulking (adrenalectomy for symptom relief; no survival advantage).
   - ¹³¹I-MIBG or ¹⁷⁷Lu-DOTATATE therapy.
   - Chemotherapy (CVD: cyclophosphamide, vincristine, dacarbazine).
   - Sunitinib.
-- **Phaeochromocytoma in pregnancy (standard answer):**
-  - MRI is the investigation of choice.
-  - Alpha blockers can be given safely.
-  - First trimester: surgery (with high fetal loss).
-  - Second trimester: laparoscopic adrenalectomy (the best time).
-  - Third trimester: control medically, caesarean section, then adrenalectomy at the same sitting or later.
 
 ---
 
@@ -512,8 +419,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 2. Orthostatic hypotension present, but standing BP not below 80/45 mmHg.
 3. ECG free of ST-T changes for 1 week.
 4. No more than 1 premature ventricular contraction every 5 minutes.
-- **Pratik Shah** gives criterion 4 as "no more than 5 VPCs per minute".
-  - **(Correct:** the Roizen criterion is no more than one PVC every 5 minutes.**)**
+- **(Correct:** the Roizen criterion 4 is no more than one PVC every 5 minutes, not 5 VPCs per minute.**)**
 
 ---
 
@@ -532,11 +438,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - Succinylcholine (fasciculations compress the tumour).
 - Ketamine and desflurane (sympathomimetic).
 - Metoclopramide, droperidol, ephedrine.
-- **Preferred agents (standard answer):**
-  - Induction with propofol or thiopentone.
-  - Vecuronium.
-  - Maintenance with sevoflurane.
-  - Pratik Shah lists desflurane, but it is better avoided.
 
 ### Hypertensive crisis during tumour handling
 - Sodium nitroprusside.
@@ -639,7 +540,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Autonomous aldosterone secretion** causes sodium retention, potassium loss, hypertension and suppressed renin.
 - **Primary aldosteronism:** renin is low and aldosterone is high.
 - **Secondary hyperaldosteronism:** both renin and aldosterone are high (renovascular disease, diuretics, heart failure).
-- **Mineralocorticoid escape:** sodium and water retention activate ANP, which causes natriuresis. Body weight rises by no more than about 1.5 kg, so there is no oedema. **(standard answer)**
 - **Hypokalaemia is present in only about 30–40% of cases.**
 
 ### Causes
@@ -670,13 +570,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 
 ### Epidemiology
 - **Rare.** Bimodal age distribution: under 5 years, and 40–50 years.
-- **Associated syndromes (standard answer):**
-  - Li–Fraumeni (TP53).
-  - Lynch.
-  - Carney complex.
-  - McCune–Albright.
-  - Beckwith–Wiedemann.
-  - MEN1.
 - **About 50–70% are functional** (about 90% in children).
   - Commonest: cortisol (ACTH-independent).
   - Others: androgens (virilisation is the commonest presentation in children), mixed, oestrogens, aldosterone (rare).
@@ -699,15 +592,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
   - **A metastatic work-up before surgery is mandatory.** Skipping it is a big blunder.
 - **MRI for IVC involvement.**
 - **No biopsy** in a resectable tumour (section 5).
-
-### ENSAT staging (standard answer)
-
-| Stage | Definition |
-|---|---|
-| I | ≤5 cm, confined to the adrenal |
-| II | >5 cm, confined to the adrenal |
-| III | Infiltration of surrounding tissue, or positive regional nodes, or tumour thrombus in the IVC/renal vein |
-| IV | Distant metastasis |
 
 ### Surgery
 - **Open adrenalectomy**, en bloc with any involved organs (kidney, liver, spleen, pancreas tail, IVC, bowel), aiming for **R0**.
@@ -738,7 +622,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **The equivalent scores for phaeochromocytoma:**
   - PASS (Phaeochromocytoma of the Adrenal gland Scaled Score): 4 or more suggests aggressive potential.
   - GAPP.
-- ** (standard answer) Good prognostic features:** tumour weight under 550 g, size under 10.5 cm, no mitoses.
 
 ### Adjuvant therapy
 - **Mitotane:**
@@ -759,7 +642,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Tumour-bed radiotherapy:**
   - For R1/Rx resection or high-risk disease.
   - Mark the tumour bed with titanium clips at surgery.
-  - **(standard answer)** No RT is needed for a localised R0 tumour under 8 cm with Ki-67 under 10% and no LVI.
 - **Advanced disease:** EDP (etoposide, doxorubicin, cisplatin) + mitotane (FIRM-ACT trial).
 - **MDT; follow-up with the endocrinologist.**
 
@@ -832,23 +714,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 - **Midline.**
 - **Makuuchi (J-shaped).**
 - **Thoracoabdominal (8th–10th intercostal space):** for huge right-sided tumours.
-- **Posterior (lumbodorsal) approach:** standard answer, for small tumours.
 - **The class view on subcostal incisions** was that they are less suitable for large tumours.
-
-### Steps: right laparoscopic adrenalectomy (standard answer)
-1. Left lateral decubitus position; 3–4 ports.
-2. Mobilise the right triangular ligament of the liver and retract the liver.
-3. Incise the posterior peritoneum along the IVC.
-4. Identify the short right adrenal vein entering the posterolateral IVC. **Clip and divide it early** (phaeochromocytoma: inform the anaesthetist).
-5. Dissect the gland from the IVC, the kidney and the posterior abdominal wall.
-6. Control the arteries (inferior phrenic, aortic, renal branches).
-7. Remove the gland in a bag.
-
-### Steps: left laparoscopic adrenalectomy (standard answer)
-1. Right lateral decubitus position.
-2. Mobilise the splenic flexure, then the spleen and pancreatic tail medially (splenorenal ligament).
-3. Identify the left renal vein and the left adrenal vein joining the inferior phrenic vein. Clip and divide.
-4. Dissect the gland. Remove it in a bag.
 
 ### Complications
 - **Bleeding:**
@@ -1228,9 +1094,7 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 | Post-operative risk after adrenalectomy for Conn's? | Hyperkalaemia (suppressed contralateral glomerulosa) |
 | Commonest hormone secreted by ACC? | Cortisol (often mixed with androgens) |
 | Commonest presentation of ACC in children? | Virilisation |
-| Syndromes associated with ACC? | Li–Fraumeni, Lynch, Carney complex, Beckwith–Wiedemann, MEN1 |
 | CT features of ACC? | >4–6 cm, irregular, heterogeneous, necrosis, calcification, HU >10–20, poor washout, invasion, IVC thrombus |
-| ENSAT stage II ACC? | >5 cm, confined to the adrenal |
 | Number of Weiss criteria and cut-off? | 9 criteria; ≥3 = malignant |
 | Name four Weiss criteria | High nuclear grade, mitoses >5/50 HPF, atypical mitoses, necrosis, capsular/venous/sinusoidal invasion, ≤25% clear cells, diffuse architecture |
 | Equivalent score for phaeochromocytoma? | PASS (≥4 aggressive potential), GAPP |
@@ -1241,7 +1105,6 @@ Compiled from the adrenal case classes in the ward-class series. They covered a 
 | Gold-standard approach for a benign adrenal tumour? | Laparoscopic adrenalectomy |
 | Incision for a huge right adrenal tumour? | Thoracoabdominal (8th–9th intercostal space) or Makuuchi |
 | Differentials of a calcified adrenal? | TB, old haemorrhage, ACC, metastasis, phaeochromocytoma, neuroblastoma |
-| Imaging of choice for phaeochromocytoma in pregnancy? | MRI |
 
 ---
 

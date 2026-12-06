@@ -1,6 +1,6 @@
 # Paediatric Urology – Practical Exam Notes
 
-Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, ectopic ureter, posterior urethral valves, prenatally detected hydronephrosis, megaureter, bilateral single-system ectopic ureters, the 4-year-old girl with reflux after Deflux, the 19-year-old with bilateral hydroureteronephrosis after valve fulguration and bladder neck incision, reflux with bladder rupture during MCU, prune belly syndrome, and the hypospadias questions), merged with Dr Pratik Shah's ward-clinic notes (Part 1: VUR, UDT; Part 2: PUV, ectopic ureter and ureterocele, megaureter, hypospadias). Every teaching point from the classes is included, arranged by topic, with repeats merged. Points added from textbooks, guidelines or the Pratik Shah notes that were not taught in class are marked **(standard answer)**. Where something taught in class was wrong or outdated, the correct version follows in brackets as **(Correct: …)**. The detailed urodynamics, neurogenic bladder, CIC and drug material is in the companion file *Neurogenic Bladder & Urodynamics – Practical Exam Notes*; only what is needed for the paediatric cases is repeated here.
+Compiled from the class transcripts (the paediatric case-discussion classes: VUR, neurogenic bladder, ectopic ureter, posterior urethral valves, prenatally detected hydronephrosis, megaureter, bilateral single-system ectopic ureters, the 4-year-old girl with reflux after Deflux, the 19-year-old with bilateral hydroureteronephrosis after valve fulguration and bladder neck incision, reflux with bladder rupture during MCU, prune belly syndrome, and the hypospadias questions) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. Every teaching point is included, arranged by topic, with repeats merged. Where something taught was wrong or outdated, the correct version follows in brackets as **(Correct: …)**. The detailed urodynamics, neurogenic bladder, CIC and drug material is in the companion file *Neurogenic Bladder & Urodynamics – Practical Exam Notes*; only what is needed for the paediatric cases is repeated here.
 
 1. The case flow in a paediatric urology case
 2. The standard paediatric case sheet: history
@@ -20,7 +20,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 16. Prenatally detected hydronephrosis (urinary tract dilation)
 17. Duplex system, Weigert–Meyer law, ectopic ureter and ureterocele
 18. Prune belly syndrome
-19. Hypospadias
+19. Hypospadias, epispadias and exstrophy
 20. Undescended testis
 21. Case 1 – 5-year-old boy: febrile UTI, bilateral grade IV VUR with paraureteric diverticula
 22. Case 2 – 1-year-old boy: crying while voiding after circumcision (posterior urethral valves)
@@ -128,24 +128,22 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 
 - **Dictum: any infant with unexplained fever must have a urine examination.**
 - **Causes of pyelonephritis in a 5-year-old (commonest first):** VUR (dominant if there were previous episodes), constipation / BBD, phimosis, PUJ obstruction, stone disease; cystic disease is "not at all common" and should not be first.
-- **Causes of UTI under 2 years** **(standard answer):** PUV, VUR, ureterocele, duplex system, stone, primary obstructive megaureter, neurogenic bladder.
 
 ### Urine collection
 | Child | Method |
 |---|---|
 | Toilet-trained | **Clean-catch midstream** (separate the labia / retract the prepuce) |
 | Not toilet-trained | **Catheter sample** or **suprapubic aspiration** (SPA is the best) |
-| Adhesive bag | **Poor for culture** (contamination); gives only an idea of output. Useful only if negative **(standard answer)** |
+| Adhesive bag | **Poor for culture** (contamination); gives only an idea of output. |
 
 - **Pyuria in a child:** more than 5 WBC/hpf is abnormal; under 2 years up to 10 is accepted by some (class). **(Correct: the usual definitions are ≥10 WBC/mm³ in uncentrifuged urine or ≥5 WBC/hpf in centrifuged urine, at any age; nitrite and leucocyte esterase support the diagnosis.)**
 - **Why routine shows no pus cells but culture grows Proteus:** samples taken at different times, by different people, prior antibiotics.
-- **AAP criterion (standard answer):** pyuria **and** ≥50,000 CFU/mL of a single uropathogen on a catheter/SPA sample.
 - **Culture from a good lab with a microbiologist.** Automated systems run by technicians and VITEK strips vary; base therapy on a lab you trust.
-- **Creatinine norms:** a creatinine of 1.1 in a 1-year-old is abnormal; many labs cannot report values below 0.8–0.9, which hides a raised value in an infant (0.9 is high at 6 months). Normal child creatinine about 0.4 **(standard answer)**; after day 2 of life the neonatal value no longer reflects the mother's.
+- **Creatinine norms:** a creatinine of 1.1 in a 1-year-old is abnormal; many labs cannot report values below 0.8–0.9, which hides a raised value in an infant (0.9 is high at 6 months). After day 2 of life the neonatal value no longer reflects the mother's.
 - **WBC count 4,000–11,000** is the adult range; don't argue over a slightly raised count in a child.
 
 ### Choosing the antibiotic
-- **Ill-looking child, high fever, loin pain, high counts / CRP, oedematous kidney on USG → admit, IV antibiotics** (after discussing with the paediatrician): third-generation cephalosporin (ceftriaxone, cefoperazone–sulbactam), piperacillin–tazobactam, aminoglycoside **(standard answer for names)**. Control fever and infection, then switch to oral and then prophylaxis.
+- **Ill-looking child, high fever, loin pain, high counts / CRP, oedematous kidney on USG → admit, IV antibiotics** (after discussing with the paediatrician), e.g. cefoperazone–sulbactam, piperacillin–tazobactam (as used in the cases). Control fever and infection, then switch to oral and then prophylaxis.
 - **Well child with simple febrile UTI → oral antibiotic as per culture**, review reports the same evening, admit if no response.
 - **Nitrofurantoin and fosfomycin: high urinary concentration but poor parenchymal penetration.** Do not use them for pyelonephritis (fever, counts of 34,000, raised CRP). Use drugs with **both** urinary concentration and parenchymal penetration (amoxicillin–clavulanate, cephalosporins, aminoglycosides).
 - **MIC values are for blood levels.** A drug with a low MIC but poor urinary concentration is useless for UTI.
@@ -156,27 +154,19 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 ### Antibiotic prophylaxis (continuous low-dose, at bedtime)
 | Drug | Dose | Notes |
 |---|---|---|
-| **Nitrofurantoin** | 1–2 mg/kg/day | Avoid in the first 3 months **(standard answer)**; pulmonary fibrosis, neuropathy, haemolysis in G6PD deficiency |
+| **Nitrofurantoin** | 1–2 mg/kg/day | Pulmonary fibrosis, neuropathy, haemolysis in G6PD deficiency |
 | **Trimethoprim ± sulfamethoxazole** | TMP 1–2 mg/kg/day | Sulfa avoided in the first 2 months (kernicterus) |
-| **Cephalexin** | 10 mg/kg/day **(standard answer)** | Preferred in the first 2 months with amoxicillin |
+| **Cephalexin** | Dose not given in class | Preferred in the first 2 months with amoxicillin |
 | **Amoxicillin** | 5–10 mg/kg/day | Neonates |
 
-- **Amoxicillin–clavulanate is not used for prophylaxis** (the student suggested it; the class corrected it). Prophylaxis = cephalexin, amoxicillin, nitrofurantoin, trimethoprim–sulfamethoxazole or trimethoprim alone. Rule of thumb: one-third to one-half of the treatment dose at bedtime. **(Correct: the Pratik Shah notes list cephalexin 1–2 mg/kg/day; the usual prophylactic dose is about 10 mg/kg/day.)**
+- **Amoxicillin–clavulanate is not used for prophylaxis** (the student suggested it; the class corrected it). Prophylaxis = cephalexin, amoxicillin, nitrofurantoin, trimethoprim–sulfamethoxazole or trimethoprim alone. Rule of thumb: one-third to one-half of the treatment dose at bedtime. **(Correct: the usual prophylactic dose of cephalexin is about 10 mg/kg/day.)**
 - **Breakthrough infection:** a **documented UTI** (culture-proven) while on prophylaxis. Pus cells alone in an asymptomatic child are not enough: send a culture; if positive, it is a breakthrough UTI. Clinical febrile UTI, failure to thrive, weight loss, new scars on DMSA, worsening hydronephrosis all count as evidence.
 - **Causes of breakthrough UTI:** resistant organism, under-dosing, poor compliance, high PVR / large bladder, constipation / BBD, poor perineal hygiene.
-- **Asymptomatic bacteriuria in a previously treated child is not recurrent UTI** and not an indication for surgery **(standard answer)**.
-
-### Imaging after a UTI (standard answer)
-| Guideline | Recommendation |
-|---|---|
-| **Indian Academy of Paediatrics** | <1 year: USG, MCU, DMSA. 1–5 years: USG, DMSA; MCU only if DMSA abnormal. >5 years: USG (further tests only if abnormal). Timing: USG soon after UTI; MCU 1–2 weeks after treatment; DMSA 2–3 months after the UTI |
-| **AAP (2–24 months)** | USG after the first febrile UTI; MCU only if USG abnormal (hydronephrosis, scarring, high-grade VUR or obstruction) or after a second febrile UTI |
-| **Sibling screening** | >5 years with normal USG: nothing; <5 years normal USG: clinical judgement; <5 years abnormal USG: MCU then DMSA |
 
 ### Circumcision
 - If the child has **phimosis** and reflux / recurrent UTI, **advise circumcision** even at 5 years.
 - The benefit is greatest **under 1 year**, where circumcision reduces UTI markedly. **(Correct: the class quoted a 20–25% reduction; meta-analyses show about a 10-fold reduction in UTI risk in infant boys — the number needed to treat is about 100 in normal boys but only about 4 in boys with high-grade VUR.)**
-- **Techniques (WHO classification): free-hand** (dorsal slit and circumferential excision, sleeve technique and other modifications), **clamp** (guillotine, Gomco/Mogen — standard answer), and **devices** (Plastibell — the most commonly used device; stapler/ShangRing — standard answer). More than 50 techniques are described.
+- **Techniques (WHO classification): free-hand** (dorsal slit and circumferential excision, sleeve technique and other modifications), **clamp** (guillotine), and **devices** (Plastibell — the most commonly used device). More than 50 techniques are described.
 - **Physiological phimosis** (adhesions, preputial ring) resolves by 3–4 years; retract gently and clean; don't circumcise a 3-month-old for prophylaxis unless there is severe ballooning or recurrent UTI.
 
 ---
@@ -189,12 +179,12 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Go to the same sonologist** every time, go with the patient, and write down what you want ("I am interested in 1, 2, 3, 4, 5"). A good paediatric sonologist can tell you the tapering of the lower ureter, an ectopic opening, scarring, and often the diagnosis.
 
 ### Checklist (bottom up)
-1. **Bladder:** capacity (prevoid volume), **wall thickness** (normal 3–5 mm, measured at three points and averaged — class; >4–5 mm abnormal; BBD threshold >2–3 mm in a full bladder — standard answer), trabeculation, diverticulum, internal echoes, ureterocele, **post-void residue**.
+1. **Bladder:** capacity (prevoid volume), **wall thickness** (normal 3–5 mm, measured at three points and averaged — class; >4–5 mm abnormal), trabeculation, diverticulum, internal echoes, ureterocele, **post-void residue**.
 2. **Posterior urethra:** dilated (**keyhole sign** = dilated bladder + dilated posterior urethra in valves).
 3. **Ureteric jets.**
 4. **Lower ureter:** dilated? **Measure the diameter** (≥7 mm = megaureter); tortuosity; tapering at the VUJ; ectopic insertion.
 5. **Pelvis and calyces:** APD, SFU/UTD grade, calyceal dilatation.
-6. **Parenchyma:** thickness at the poles and mid-pole, echogenicity, **corticomedullary differentiation**, cysts (dysplasia), **polar scars** (cortical thinning at the poles with preserved mid-pole thickness is a hint of reflux scarring), size (normal: 0–6 months 5 cm, 6–12 months 6 cm, 1–5 years 7–7.5 cm — standard answer).
+6. **Parenchyma:** thickness at the poles and mid-pole, echogenicity, **corticomedullary differentiation**, cysts (dysplasia), **polar scars** (cortical thinning at the poles with preserved mid-pole thickness is a hint of reflux scarring).
 7. **Perinephric:** urinoma, ascites (valves).
 
 ### Signs suggesting reflux on ultrasound
@@ -205,7 +195,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **The sonologist cannot grade reflux** on USG; a report of "grade III VUR" on ultrasound is a habit of radiologists, not a diagnosis.
 
 ### PVR and wall thickness (adult and child)
-- A single PVR has no significance; repeat it. Significant PVR: **>10% of the prevoid volume** or **more than one-third** (books differ — be ready with both). **(Standard answer for children: PVR >20 mL, or >10% of expected bladder capacity, on repeated measurement.)**
+- A single PVR has no significance; repeat it. Significant PVR: **>10% of the prevoid volume** or **more than one-third** (books differ — be ready with both).
 - Correlate with the prevoid volume: 250 mL residue is insignificant if the prevoid volume was 1,500 mL (patient over-hydrated for the scan).
 
 ---
@@ -217,7 +207,6 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
   1. It can **flare the infection** (iatrogenic pyelonephritis).
   2. The result is **fallacious**: oedema and inflammation of the VUJ cause transient reflux, and **gram-negative endotoxin relaxes ureteric smooth muscle**, so the ureter looks more dilated.
 - Treat the UTI, wait until the child is asymptomatic and a **urine routine** shows no significant pus cells (a culture takes 3 days and costs money — a normal routine is enough if the child is clinically well), then do the MCU **under antibiotic cover** (about 1–2 weeks after the infection).
-- **(Standard answer)** If the MCU is negative but suspicion of reflux is high, some do it during infection under antibiotic cover to unmask borderline reflux.
 
 ### Technique (say it in this order)
 1. Explain to the parents; consent; **antibiotic cover** (know the drug and dose your institute uses — ask the weight first).
@@ -234,7 +223,6 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 | **Koff: (age in years + 2) × 30 mL** | Children over 2 years. 5 years → 210 mL (fill about 150–170 mL); 4 years → 180 mL (fill about 140–160 mL) |
 | **Weight (kg) × 7 mL** | Infants (simplest); 5 kg → 35 mL, fill about 30 mL |
 | **Holmdahl: (age in months × 2.5) + 38 mL** | Infants |
-| Hjälmås: 30 + (age × 30) mL | Older children **(standard answer)** |
 
 - **(Correct: the class called Koff's formula the "infant" formula and gave "8 × 7" for under-2s; Koff's formula is for children ≥2 years, and infants use weight × 7 or the Holmdahl formula.)**
 
@@ -243,7 +231,6 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - Signs the bladder is full: flow through the drip slows, the child becomes restless, **toes go up (upgoing toes)**, leak beside the tube, suprapubic fullness.
 - **Tricks:** run a tap / make a water sound; drip a few mL of sterile water or saline over the glans or the lower abdomen with a syringe.
 - **Do not press on the abdomen** (Credé) and do not do "expression cystography" under anaesthesia: a pathological bladder can **rupture** (see Case 9). **MCU under GA is not advised** (the anaesthetist hurries, the bladder is overfilled, pressure is applied).
-- Infants void spontaneously because of the primitive micturition reflex **(standard answer)**.
 
 ### Reading an MCU (bottom up, mild to severe)
 1. Pilot: bones (spine, sacrum), gas, stones.
@@ -267,13 +254,11 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 | IV | | Moderate dilatation and tortuosity of the ureter; moderate pelvicalyceal dilatation; blunted fornices, papillary impressions preserved |
 | V | | Gross dilatation and tortuosity; loss of papillary impressions |
 
-- **Radionuclide cystogram (RNC) grading (standard answer):** grade 1 = VCUG I; low grade (2) = VCUG II–III; high grade (3) = VCUG IV–V. RNC has about 1% of the radiation of an MCU but poor anatomical detail; used for screening and post-operative follow-up.
-- **Limitations of grading (standard answer):** subjective; disproportionate calyceal dilatation; coexisting PUJO falsely upgrades.
 
 ### Reflux index, phase and ureteric diameter ratio
 - **Phase:** reflux in the **early filling phase (low-pressure reflux)** has less chance of resolution and a higher chance of breakthrough infection than reflux seen only on voiding. The **VUR index** scores gender, grade, phase (early/late filling, voiding), duplication and ureteral abnormalities to predict resolution and breakthrough UTI.
 - In practice most radiologists give only three films (full bladder, voiding, post-void) unless you do the MCU yourself.
-- **Ureteral diameter ratio (UDR):** largest ureteric diameter in the false pelvis ÷ distance from the lower endplate of L1 to the upper endplate of L3. **Higher UDR → less spontaneous resolution, more scarring, more breakthrough UTI.** Cut-offs vary between papers (0.24, 0.25, 0.4–0.5 were quoted); the latest categorise up to 0.25, up to 0.5, >0.5. **(Standard answer: UDR >0.24 is the commonly cited threshold for a low chance of resolution.)**
+- **Ureteral diameter ratio (UDR):** largest ureteric diameter in the false pelvis ÷ distance from the lower endplate of L1 to the upper endplate of L3. **Higher UDR → less spontaneous resolution, more scarring, more breakthrough UTI.** Cut-offs vary between papers (0.24, 0.25, 0.4–0.5 were quoted); the latest categorise up to 0.25, up to 0.5, >0.5.
 - **Three things to judge in any reflux:** risk of **breakthrough infection**, risk of **scarring**, chance of **spontaneous resolution**.
 
 ---
@@ -282,17 +267,15 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 
 ### DMSA (cortical scan)
 - **Aims:** differential (relative) function **and** scarring.
-- **Timing:** wait **8–12 weeks (at least 3 months)** after the acute infection. An acute DMSA shows **photopenic areas** of pyelonephritis that cannot be distinguished from scars. **(Correct/standard: for permanent scar most guidelines wait 4–6 months; the Pratik Shah notes say 6 months. An acute DMSA in the first 1–2 weeks is used only to confirm pyelonephritis.)**
+- **Timing:** wait **8–12 weeks (at least 3 months)** after the acute infection. An acute DMSA shows **photopenic areas** of pyelonephritis that cannot be distinguished from scars. **(Correct: for permanent scar most guidelines wait 4–6 months; an acute DMSA in the first 1–2 weeks is used only to confirm pyelonephritis.)**
 - **Scar vs acute photopenia:** a scar is peripheral, a break in the contour of the kidney, with volume loss; acute photopenia is often not peripheral and has no contour loss.
 - **In bilateral disease the differential function is unreliable** (both kidneys may be bad). Ask for **absolute GFR**, not just the split.
-- DMSA sensitivity about 90%, specificity about 92% for pyelonephritis **(standard answer)**.
-- **Reflux scars are polar, upper more than lower** (compound papillae at the poles allow intrarenal reflux) **(standard answer)**.
 
 ### Diuretic renogram in infants
 - **Tracer:** **MAG3** preferred; **EC** (ethylenedicysteine) is what most Indian centres use (availability); **DTPA is not indicated in infants** (high background activity, immature kidneys).
 - **Timing:** kidneys mature by 4–12 weeks; a renogram at 4 weeks is acceptable if the APD is large; most wait 6–8 weeks.
 - **Protocols:** **F0** (radiotracer and frusemide together), **F−15** (frusemide 15 min before the tracer — for gross hydronephrosis / large pelvis), **F+20** (frusemide 20 min after). Class choice: F0 in practice (single prick, both injected together; the European guidance prefers it); F−15 for gross hydronephrosis.
-- **Frusemide 0.5–1 mg/kg (maximum 1 mg/kg; adult maximum 40 mg — standard answer).**
+- **Frusemide 0.5–1 mg/kg (maximum 1 mg/kg).**
 - **Ideal:** well-hydrated child (IV drip), **bladder catheterised / infant feeding tube** (continuous drainage — essential when there is reflux), voiding before the post-void images, **region of interest including the VUJ** in megaureter / reflux.
 - **Write in the referral:** tracer (MAG3, else EC), protocol, frusemide dose, catheter, ROI (duplex system: tell the radiologist to draw separate upper- and lower-moiety ROIs).
 - **Read:** differential function (and GFR), curve pattern, T½ (>20 min obstructed), cortical transit time, size, counts, post-void drainage.
@@ -303,48 +286,26 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 
 ## 8. Vesicoureteric reflux: grading, natural history and risk factors
 
-### Definitions and epidemiology (standard answer unless stated)
-- **VUR:** retrograde flow of urine from the bladder into the ureter.
-- **Primary VUR:** the VUJ itself is at fault — short intramural tunnel (**Paquin ratio 5:1**, tunnel length : ureteric diameter, is altered).
-- **Secondary VUR:** a normal VUJ overwhelmed by high bladder pressure: **PUV (50–70% have reflux)**, ureterocele, neurogenic bladder (spina bifida, sacral dysmorphism), dysfunctional voiding, **bladder and bowel dysfunction, constipation**. Primary and secondary can coexist.
-- **Normal intravesical ureteric length:** 1–6 years 6 mm; 6–9 years 9 mm; 9–12 years 12 mm; ≥12 years 15 mm.
-- **Incidence:** about 30% of children with UTI; 1–2% of asymptomatic children. Males predominate in the first year, females after. **Siblings 30–35%** (younger siblings more), offspring up to 66%, identical twins nearly 100%.
-- Genes: PAX2, GDNF/RET — VUR is part of CAKUT.
-- **Cut-off bladder pressure for secondary reflux:** about 40 cm H₂O at full bladder.
-
-### How reflux damages the kidney (standard answer)
-- Reflux delivers infected urine to the renal pelvis; the dilated system is a reservoir; **endotoxin paralyses ureteric peristalsis**.
-- **Ransley and Risdon:** reflux nephropathy needs infection (sterile reflux is generally harmless); **big-bang theory** — most scarring occurs with the first pyelonephritis, especially in infancy.
-- **Hodson's water-hammer theory:** sterile high-pressure reflux in an abnormal bladder can damage the kidney.
-- **Mackie–Stephens:** an abnormally placed ureteric bud meets the metanephric blastema abnormally → congenital **dysplasia** (more ectopic orifice = more severe reflux = more dysplasia).
-- **Consequences:** pyelonephritis, scarring, hypertension (renin), proteinuria, CKD, failure of somatic growth, complications in pregnancy (pyelonephritis, hypertension, pre-eclampsia — scarring, not reflux itself, is what matters).
-
 ### Why the age of 5 years matters
 - The **immature kidney below 5 years is at high risk of scarring**; after 5 the risk is minimal but **not zero** (diabetics with pyelonephritis also scar).
 - By 5 years the VUJ remodels: elongation and condensation of the intramural ureter, stabilisation of bladder dynamics. So 5 years is the traditional end of watchful waiting.
 
 ### Spontaneous resolution
-| Grade | Class answer | Pratik Shah | **(Standard: AUA, at ~5 years)** |
-|---|---|---|---|
-| I–II | 60–70% | I 90–100%, II 80–90% | about 80% (I) to 60–80% (II) |
-| III–IV | 40–50% | III 60–70%, IV 30–40% | III about 50%; IV about 10–30% |
-| V | about 20% | 15–20% | <10% bilateral, slightly better unilateral |
+| Grade | Class answer |
+|---|---|
+| I–II | 60–70% |
+| III–IV | 40–50% |
+| V | about 20% |
 
 - **(Correct: resolution rates in the class were an underestimate for low grades and an overestimate for grade IV–V; quote the AUA figures — grade I–II resolve in most, grade III in about half, grade IV–V rarely, and bilateral high-grade reflux least of all.)**
-- Resolution depends on **grade, age at presentation, laterality (unilateral better), sex, BBD, scarring, UDR, phase of reflux, duplication**. Annual resolution rate is about 10–15% for low grade **(standard answer)**.
+- Resolution depends on **grade, age at presentation, laterality (unilateral better), sex, BBD, scarring, UDR, phase of reflux, duplication**.
 
 ### Paraureteric (Hutch) diverticulum
 - **Small** paraureteric diverticulum: manage the reflux exactly as if no diverticulum were present.
 - **Large** diverticulum (orifice opening into it): reflux is unlikely ever to subside → surgery.
-- **(Standard answer)** VUR with a paraureteric diverticulum is treated as an independent variety; operate if the orifice opens into the diverticulum.
 
-### VUR with other anomalies (standard answer)
-- **VUR + PUJ obstruction:** about 10% of PUJO have VUR; 1–3% of VUR have PUJO. **(The class quoted 10–40% — that is the older-child data; prenatally detected series differ.)** **Treat the PUJO first**: obstruction is more damaging, reimplantation oedema can worsen the PUJO, and the infected refluxing urine would enter an obstructed pelvis. **Never do pyeloplasty and reimplantation together** (both ends of the ureter disconnected = devascularisation). In grade V reflux with a big obstruction, operate on the obstruction first.
-- **Signs of coexisting PUJO on MCU:** dilated ureter but pelvis poorly filled; contrast entering the pelvis is diluted; contrast retained in the pelvis for a long time. Confirm with a renogram **with a catheter in the bladder** (T½ >20 min).
-- **Hollowell groups:** 1 = primary PUJO + incidental low-grade VUR; 2 = secondary PUJO from high-grade VUR (kinking); 3 = dilated pelvis, good drainage.
-- MCDK / renal agenesis: 25% contralateral reflux.
-- **Megacystis–megaureter:** massive reflux cycles urine back into the bladder → large thin bladder and dilated ureters (DD prune belly, PUV).
-- Syndromes: VACTERL, CHARGE, imperforate anus, exstrophy.
+### VUR with PUJ obstruction
+- **The class quoted 10–40%** of PUJO with reflux (older-child data; prenatally detected series differ). In grade V reflux with a big obstruction, **operate on the obstruction first**. **Never do pyeloplasty and reimplantation together** (both ends of the ureter disconnected = devascularisation).
 
 ---
 
@@ -363,18 +324,15 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 7. **DMSA at 3 months** (function + scars).
 
 ### Long-term follow-up on prophylaxis
-- Urine routine monthly (or 3-monthly — standard answer) to detect breakthrough infection.
+- Urine routine monthly to detect breakthrough infection.
 - **USG every 3–6 months** (upper tracts, bladder, diverticula).
 - **MCU** at about 1–1½ years, earlier if a breakthrough UTI; **DMSA** at 2 years or if a breakthrough UTI.
-- Weight, growth and **blood pressure at every visit** **(standard answer)**.
 - **Continue prophylaxis 1–2 years** from the initial episode; if the child stays well for 2 years, stop prophylaxis and watch (class approach for Case 1, even with grade IV reflux).
-- **(Standard answer) When to stop:** reflux resolved on MCU; or child >5 years, toilet-trained, normal bowel habit, verbal, compliant, and family ready to treat a UTI promptly.
 
 ### Evidence quoted
 - **International Reflux Study:** antibiotics vs surgery — the incidence of UTI (about 38%) and new scars was the same in both arms; surgery reduced febrile pyelonephritis.
 - **RIVUR:** prophylaxis **halved recurrent UTI** (about 50%; 60% fewer febrile UTIs; about 80% fewer in children with BBD) but **had no effect on new scarring**.
 - **No study shows early surgery prevents renal failure** compared with prophylaxis; surgery has good success but is reserved for specific indications.
-- **Swedish reflux trial** (standard answer): girls 1–2 years with grade III–IV — prophylaxis and endoscopic treatment both reduced UTI and new scarring vs surveillance.
 - Read the **EAU / AUA guideline summaries** (low-, moderate- and high-risk VUR).
 
 ---
@@ -389,16 +347,13 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 | **Parental preference** | **Non-compliance** with prophylaxis or refusal of prolonged prophylaxis |
 | New scars / progression of scars, deterioration of renal function, failure of renal or somatic growth | Girls approaching puberty with persistent reflux |
 
-- **(Standard answer, Pratik Shah age bands):** <1 year: prophylaxis for all grades. 1–5 years: prophylaxis for I–IV; surgery for grade V with scarring. 6–10 years: surgery for bilateral grade IV or unilateral grade V.
 - **Will reimplantation improve function?** No — it only prevents further damage, and only if it prevents further infection.
 
 ### Endoscopic treatment (Deflux)
-- **Deflux = dextranomer microspheres (80–250 µm) in a non-animal stabilised hyaluronic acid gel.** The gel is biodegradable; the microspheres are encapsulated by fibroblasts and collagen. About **17–18% of the volume is absorbed by 3 months** (class; Pratik Shah: about 23% beyond 3 months) — so long-standing obstruction after Deflux is rare; transient obstruction occasionally needs a stent.
+- **Deflux = dextranomer microspheres (80–250 µm) in a non-animal stabilised hyaluronic acid gel.** The gel is biodegradable; the microspheres are encapsulated by fibroblasts and collagen. About **17–18% of the volume is absorbed by 3 months** — so long-standing obstruction after Deflux is rare; transient obstruction occasionally needs a stent.
 - **STING** (O'Donnell and Puri, 1984): needle at **6 o'clock, 2–3 mm below the orifice**, advanced 4–5 mm submucosally; a "volcano" mound with the orifice on top, orifice becomes slit-like.
 - **HIT / double HIT** (Kirsch, 2004): hydrodistend the orifice and inject **within the ureteric tunnel** (proximal, ± distal) for coaptation of the whole tunnel; HIT about 89% vs STING about 79%.
 - **Success:** about 70–90% after one injection in low-grade reflux (higher in grade II–III); **endoscopy is offered up to grade III; above that avoid talking about it** (some studies quote 60–80% in high grade but surgical success is far higher). Not for a reflux with a paraureteric diverticulum.
-- **Follow-up (standard answer):** prophylaxis for 3 months, then USG + MCU; repeat injection after 6 months if persistent; open surgery if it fails again. Recurrence about 20% at 2 years.
-- **Agents (standard answer):** PTFE (Teflon — migration), bovine collagen, polydimethylsiloxane (Macroplastique), Deflux, Coaptite; autologous fat, chondrocytes. Concerns: migration (particles <50–80 µm) and durability.
 - **Factors predicting success:** grade, age, sex, laterality, duplication, voiding dysfunction, operator.
 
 ### Open / laparoscopic reimplantation
@@ -406,9 +361,8 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Principles:** exclude secondary reflux; adequate mobilisation; **tunnel 5:1** (length : diameter); good detrusor backing; gentle handling of the bladder (spasm).
 - **Bilateral reflux → Cohen cross-trigonal** (intravesical; both sides at once). **Bilateral extravesical reimplant causes transient retention / voiding dysfunction** (pelvic plexus damage — the plexus lies 1.5–2 cm dorsomedial to the VUJ) and can create a neurogenic bladder (about 10–20%).
 - **Disadvantage of Cohen:** later retrograde access to the ureter (stones, URS) is difficult because of the cross-trigonal course; flexible scopes are not available everywhere.
-- **Trabeculated / thick bladder (valves):** Cohen is favoured (class) — Pratik Shah notes favour Lich–Grégoir for a trabeculated bladder; both views exist.
+- **Trabeculated / thick bladder (valves):** Cohen is favoured.
 - **Say what is done in your institute and defend it** ("in our institute we do X; I am familiar with it"). Apply theory to *this* case.
-- **Complications (standard answer):** persistent reflux, contralateral new reflux, early obstruction (oedema, clot, submucosal haematoma — usually settles in 1–2 weeks; stent if needed), late obstruction (suprahiatal kink, hiatus angulation — a "high" reimplant, tunnel compression, orifice stenosis). Hydronephrosis can persist up to 3 months after surgery; MCU if beyond.
 - **Causes of failure:** unrecognised secondary reflux (bladder dysfunction), short tunnel, high-grade reflux, failure to taper, poor bladder dynamics.
 - **Redo:** remobilise; psoas hitch (one side only), transureteroureterostomy, Boari flap, ileal ureter.
 
@@ -422,9 +376,8 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 
 ## 11. Bladder and bowel dysfunction, constipation and the non-neurogenic neurogenic bladder
 
-- **BBD (standard answer):** an acquired abnormality of bladder and bowel function, often from early attempts to suppress the bladder during toilet training. Features: recurrent UTI, constipation, fewer than 3 or more than 8 voids/day, poor stream, holding manoeuvres, wetting. Investigations: wall thickness >2–3 mm, PVR >20 mL, uroflow (staccato / interrupted), MCU **spinning-top** posterior urethra.
 - **BBD worsens reflux:** more breakthrough UTI on prophylaxis, less spontaneous resolution, higher failure after surgery and after Deflux. **Treat BBD before any anti-reflux procedure.**
-- **Constipation work-up (as taught):** functional constipation by symptoms (Rome criteria — standard answer); look for **warning signs** (malaena, severe pain); **faecal impaction?** No → diet, fluids, fibre, laxatives; Yes → disimpaction (wash-out enemas) then maintenance; stop a month after symptom-free; refractory → further evaluation.
+- **Constipation work-up (as taught):** functional constipation by symptoms; look for **warning signs** (malaena, severe pain); **faecal impaction?** No → diet, fluids, fibre, laxatives; Yes → disimpaction (wash-out enemas) then maintenance; stop a month after symptom-free; refractory → further evaluation.
 - **Hinman syndrome (non-neurogenic neurogenic bladder):** a severe form of dysfunctional voiding — **learned sphincter discoordination** (sphincter contracts during voiding) without a neurological lesion — producing a trabeculated bladder, high PVR, reflux, upper-tract damage, wetting and constipation. Diagnosed mostly in adolescence or later.
 - **Causes of a dilated posterior urethra in a child:** **PUV** (infant), **neurogenic bladder / DSD**, **prune belly syndrome** (functional, not anatomical obstruction), **bulbomembranous stricture**, a stone stuck in the bulbar urethra, anterior urethral valve, **Hinman syndrome** (adolescents). Spinning top = dysfunctional voiding.
 - Full neurogenic bladder, uroflow and urodynamic notes: see the companion file.
@@ -432,13 +385,6 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 ---
 
 ## 12. Posterior urethral valves: diagnosis
-
-### Key facts (standard answer unless stated)
-- Incidence about 1 in 5,000–8,000 male births; the commonest cause of bladder outlet obstruction and of end-stage renal disease from obstruction in boys.
-- **Young's classification:** type I (95%) — folds from the verumontanum running distally and anteriorly; type II — folds from veru to bladder neck (not obstructive; hypertrophied muscle; no longer called valves); type III (5%) — a membrane with a central hole distal to the veru ("windsock" valve). **COPUM** (Dewan) — congenital obstructing posterior urethral membrane: all valves are one membrane. Type IV — kinked dilated posterior urethra of prune belly.
-- **Theories:** abnormal insertion of the Wolffian duct into the cloaca (Stephens) is the most accepted.
-- Pathology: kidneys (dysplasia, obstructive nephropathy, loss of concentrating ability), ureters (reflux, dilatation), bladder (thick, trabeculated, diverticula), bladder neck (hypertrophied, elevated).
-- **Pulmonary hypoplasia (oligohydramnios) is the commonest cause of death.**
 
 ### Presentation
 - **Antenatal:** bilateral hydroureteronephrosis, thick distended bladder, **keyhole sign**, oligohydramnios, echogenic kidneys (detected at about 24 weeks).
@@ -457,25 +403,16 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
   - **Irregular, trabeculated, sacculated ("saw-tooth") bladder with pseudodiverticula**.
   - **Bladder neck hypertrophy** — a **notch** at the bladder neck.
   - **Hypertrophied interureteric bar (Mercier's bar)** on lateral/oblique films.
-  - **Reflux** (often unilateral — VURD), dilated ejaculatory ducts, flattened veru (standard answer).
+  - **Reflux** (often unilateral — VURD).
 - Describe from mild to severe: posterior urethra → bladder (wall, trabeculation, diverticula) → bladder neck → reflux → upper tracts → residue.
-- **P sign / C sign (standard answer):** urinoma around the kidney on MCU.
 
-### Antenatal management (standard answer)
-- Selection for fetal intervention: male, single pregnancy, signs of BOO, non-cystic kidneys, early oligohydramnios, **favourable fetal urine** (Na <100, Cl <90 mEq/L, osmolality <210, low β2-microglobulin), ideally 20–32 weeks (before 20 incompatible with life if oligohydramnios; after 32 deliver early).
-- Options: **vesicoamniotic shunt** (Rodeck/Harrison, Seldinger technique — complications: preterm labour, displacement, fetal injury, loss), **fetoscopic valve ablation**, amnioinfusion. **PLUTO trial** — poor recruitment, stopped early; survival may improve but renal outcome does not.
-- Biochemical prognostic charts (Campbell): if the fetal urine shows poor prognosis, intervention only adds risk ("the fate is sealed"); intervene only where prognosis is good.
+### Antenatal management
+- **A theoretical question in the exam.** One option is a **vesicoamniotic shunt** to maintain pulmonary function (amniotic fluid). Go through the good and bad prognostic factors.
+- Biochemical prognostic charts (Campbell): if the fetal urine shows poor prognosis, intervention only adds risk to the fetus and mother ("the fate is sealed"); where the prognosis is good, make all-out attempts to salvage what you can.
 
 ---
 
 ## 13. Posterior urethral valves: fulguration, diversion and follow-up
-
-### The neonate with suspected valves (standard answer, Pratik Shah / Gangopadhyay protocol)
-| Day | Action |
-|---|---|
-| Day 0 | NICU; **5 Fr infant feeding tube** (not a Foley: balloon blocks the orifice, spasm; if the tube coils in the dilated posterior urethra, use a guidewire); fix with micropore; electrolytes, ABG, IV fluids, antibiotics |
-| Day 2–3 | **Creatinine** (before 48 h it reflects the mother's), **USG**, **MCU** through the feeding tube (fill 7 × weight; the neonate voids spontaneously) — confirm the diagnosis |
-| Day 3–5 | **Valve ablation** once electrolytes and acidosis are corrected (not on day 1: unstable, diagnosis unconfirmed); weight ≥3 kg ideally |
 
 ### Endoscopic ablation
 - **Scope:** paediatric cystoscope 6–7.5 Fr (a 9 Fr may not pass in a 6-month-old); paediatric resectoscopes 8–13 Fr; **ureteroscope** can be used.
@@ -485,10 +422,9 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
   - Electrical: **Bugbee electrode**, **paediatric resectoscope hook**, a stylet through the ureteroscope; low energy.
   - **Laser** (holmium) — precise; several in the class had stopped using cautery.
   - Terminology: "incision / ablation", not "resection".
-- **Technique:** inspect the bladder, fill it; withdraw to just distal to the veru; **stop the inflow; apply gentle suprapubic pressure** so the valve leaflets balloon; incise at **5 and 7 o'clock** (some add 12 o'clock; Pratik Shah: 4, 8 and 12 o'clock).
-- **Don't be over-zealous:** you can go in again after 4 weeks; an over-zealous fulguration creates a stricture that "haunts you for life". The aim is to restore normal bladder cycling, not to remove the valve (thin, avascular leaflets). Cutting current on low setting (standard answer).
+- **Technique:** inspect the bladder, fill it; withdraw to just distal to the veru; **stop the inflow; apply gentle suprapubic pressure** so the valve leaflets balloon; incise at **5 and 7 o'clock** (some add 12 o'clock).
+- **Don't be over-zealous:** you can go in again after 4 weeks; an over-zealous fulguration creates a stricture that "haunts you for life". The aim is to restore normal bladder cycling, not to remove the valve (thin, avascular leaflets).
 - **Bladder neck:** do **not** incise a hypertrophied bladder neck at the first sitting; once the valve is relieved, the child may void comfortably. Use alpha-blockers if the bladder neck remains obstructive; TUBNI only after a failed trial.
-- **Circumcision** with fulguration if reflux is present (Pratik Shah).
 
 ### Antegrade fulguration (through a vesicostomy or SPC track)
 - Done when a vesicostomy exists or retrograde access is impossible (first described by puncture and Amplatz sheath, as in PCNL).
@@ -498,8 +434,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 ### After fulguration
 - **Catheter:** infant feeding tube or a paediatric Foley — both acceptable. Foley sizes 6, 8, 10 Fr have a **stylet** because they are too floppy to pass otherwise (from 12 Fr onwards no stylet); balloon maximum 3–5 mL. Fix a feeding tube to the glans/penis with tape.
 - **Remove after 24–48 hours** (be specific: "in my institute 48 hours"); antibiotics; watch vitals; after removal watch the stream and crying (or the mother's video).
-- If the child does not void / cries after removal: clot, oedema, sphincter spasm, incomplete fulguration. Voids well then problems after a week: UTI **(standard answer)**.
-- **Medicines (standard answer):** antibiotics 5 days; oxybutynin in many units.
+- If the child does not void / cries after removal: clot, oedema, sphincter spasm, incomplete fulguration.
 
 ### Follow-up after fulguration
 - **Subjective:** the presenting symptom (frequency, crying) has gone; stream better (parents' report / video).
@@ -507,14 +442,12 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Functional evaluation (DMSA)** — always mention it.
 - **Schedule (class institute):** review at 2 weeks, then every 3 months with USG, urine routine and creatinine; **lifelong follow-up** for valve bladder.
 - **Check cystoscopy only if** the stream does not improve, PVR is high, the upper tracts deteriorate, creatinine rises or UTIs recur — not routinely.
-- **Post-fulguration MCU at 6–12 weeks** (some institutes, instead of a check cystoscopy): the posterior urethra remains somewhat dilated for a long time; use the **posterior/anterior urethral ratio** — PU diameter at the midpoint between bladder neck and membranous urethra ÷ maximum bulbar diameter; normal 2.5–3; in PUV 4–14 (standard answer).
-- **Success criteria (standard answer):** nadir creatinine <0.8 mg/dL at 1 year (Warshaw), resolution of reflux, safe kidneys.
+- **Post-fulguration MCU at 6–12 weeks** (some institutes, instead of a check cystoscopy): the posterior urethra remains somewhat dilated for a long time; use the **posterior/anterior urethral ratio** (homework from class).
 
 ### Diversion
 - **Despite fulguration, if clinical parameters don't improve, functional parameters deteriorate or upper-tract dilatation keeps increasing → divert.** Vesicostomy is preferred. Expand: nadir creatinine stays above about 1, creatinine rising, increasing hydronephrosis, repeated UTI.
 - **SPC vs vesicostomy:** a suprapubic cystostomy has a tube; a vesicostomy has none — the bladder (dome) is sutured to the skin. **Blocksom vesicostomy: the dome is opened near the urachus and brought to the skin** (bringing the posterior wall forward prevents prolapse and keeps the stoma open; an SPC track closes within no time when the tube is removed). Vesicostomy allows bladder cycling (urine must be expelled by contraction).
 - **Ureterostomy (loop, ring, end, Sober Y) / pyelostomy:** old indications (6th–7th edition Campbell): creatinine >1.7 despite catheter drainage, marked dilatation, bilateral hydroureteronephrosis; if bilateral reflux → vesicostomy, if no reflux → ureterostomy. **Present era:** vesicostomy whether reflux is unilateral or bilateral; proximal diversion only for a **markedly tortuous ureter that won't drain despite a vesicostomy** (secondary VUJ obstruction). Paediatric surgeons are fond of ureterostomies; the class urologists had never needed one in 25 years. Vesicostomy can be done under local anaesthesia in a very sick child.
-- **Standard answer:** if creatinine, infection or HUN do not improve within a week of catheter drainage → consider ureterostomy; do not fulgurate at the same sitting as bilateral ureterostomy (dry urethra → synechiae); make ureterostomies high; undivert at 3–5 years after DMSA, MCU, bladder capacity and UDS.
 
 ### Practical points
 - **Valve kidneys have poor concentrating ability (nephrogenic DI).** Don't rely on urine output to judge hydration: a child with loose motions can keep a "good" output and be in a very bad shape by evening.
@@ -530,37 +463,24 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 3. **Polyuria (marked diuresis)** from tubular damage.
 4. Residual valve / distal obstruction / bladder neck obstruction.
 5. **Secondary VUJ obstruction** — least likely (<5%).
-6. Dysplastic kidney (standard answer).
 
-### Valve bladder syndrome (standard answer from Pratik Shah, mentioned in class)
-- Mitchell: intrinsic bladder abnormality causing upper-tract deterioration and incontinence in a successfully treated PUV patient. Components: **poor sensation, large capacity, poor compliance, high storage pressure** (Koff: polyuria + poor compliance + high residue).
-- Bladder evolution: infant — poor compliance; toddler — hypercontractile; post-puberty — **myogenic failure**.
-- Incontinence in post-PUV boys: poor sensation, poor compliance, polyuria, overactivity.
-- **Glassberg:** type I drains independent of bladder volume; type II drains only when the bladder is empty; type III obstructed regardless.
-- **Management:** timed and double voiding, alpha-blockers, antimuscarinics for overactivity, **CIC** (urethral sensation makes it hard → Mitrofanoff), **overnight catheter drainage** (nocturnal overdistension), augmentation for a small poorly compliant bladder.
-- About 35–70% of PUV boys develop valve bladder; about 50% reach CKD/ESRD (mean age 15–20 years).
-- **UDS in PUV:** before transplant, persistent day wetting after 5 years, unexplained GFR deterioration, increasing dilatation without obstruction; wait 6–12 months after fulguration. Patterns: myogenic failure, detrusor overactivity, low capacity / poor compliance.
+### Valve bladder syndrome
+- **Not covered in these classes** (kept for a separate class with neurogenic bladder). Incontinence after valve fulguration/incision is not common from sphincter damage — an over-zealous incision more often ends in a stricture; incontinence is usually part of the valve bladder syndrome.
 
 ### VUR in PUV
 - 33–70% have reflux (often bilateral). After fulguration: about one-third resolve, one-third stable, one-third worse; resolution takes 1–2 years. Reflux alone does not need surgery; operate only for recurrent UTI in a normally functioning bladder (thick wall → high recurrence and stricture).
 - **VURD (valves, unilateral reflux, dysplasia — Hoover and Duckett):** high-grade reflux into a non-functioning kidney acts as a **pop-off** protecting the other kidney; it gives a false sense of security (long-term function is not good).
 - **Pop-off mechanisms (Rittenberg):** urinary ascites, bladder diverticulum, VURD, urinoma.
 
-### Prognostic factors (standard answer)
-- Poor: early oligohydramnios, dysplastic kidneys, unfavourable fetal urine, presentation with urosepsis/ascites, presentation under 1 year (or over 1 year in some lists), bilateral reflux, **nadir creatinine >0.8 at 1 year**.
-- eGFR in children: **Schwartz formula** = k × height (cm) ÷ serum creatinine (k ≈ 0.413 for the bedside formula — standard answer).
-
 ### Transplant in a valve patient
 - **Make the bladder safe first:** evaluate the bladder (UDS), establish CIC and antimuscarinics, augment if the capacity is low or pressure high (goal: hold age-expected capacity at <30 cm H₂O). Counsel that reimplantation into a bad bladder has a high failure rate.
-- Graft survival is comparable once the bladder is managed **(standard answer)**.
-- **Bladder cycling** (standard answer): progressive catheterisation programme with set volume and dwell time (increase 10–15 mL every 2 days) to regain capacity in a defunctionalised bladder.
 
 ---
 
 ## 15. Megaureter
 
 ### Definitions
-- **Megaureter = ureter ≥7 mm** (the cut-off taught in class and by Pratik Shah; one student said 20 mm — wrong). Normal ureter up to 5 mm in children, 6.5 mm in adults **(standard answer)**. Measure the lower ureter behind the bladder.
+- **Megaureter = ureter ≥7 mm** (the cut-off taught in class; one student said 20 mm — wrong). Measure the lower ureter behind the bladder.
 - "Megaureter" is a descriptive term — many prefer "dilated ureter".
 
 ### Classification (King / Smith)
@@ -579,9 +499,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - USG (diameter, parenchyma), **MCU** (rule out reflux and secondary causes), **diuretic renogram with a catheter and ROI including the ureter** (function, drainage). Don't ask for a CT IVU in a child with marked thinning: it gives anatomy, not function, exposes to radiation, and a kidney with 4 mm parenchyma will not excrete well.
 - Marked parenchymal thinning without reflux → obstruction is the likely type.
 
-### Management (standard answer for indications)
-- Most primary megaureters improve: conservative with USG follow-up; **prophylaxis** in infants with ureter >10 mm or high-grade dilatation.
-- **Surgery for POMU:** symptomatic (pain, UTI), recurrent UTI, progressive dilatation, function <40% or a drop of >10% on serial scans, obstructive drainage with deteriorating function. In infants a temporary refluxing reimplant or DJ / cutaneous ureterostomy before definitive surgery after 1 year.
+### Management
 - **Definitive: excision of the aperistaltic segment + ureteric remodelling (tapering or plication) + non-refluxing reimplantation.**
   - **Plication:** **Kalicinski** (fold the lateral defunctionalised part back and suture) and **Starr** (imbricate the lateral redundant ureter over a catheter) — better blood supply, less leak, but bulky; for ureters up to about 17 mm.
   - **Hendren excisional tapering:** excise the lateral wall over an 8–10 Fr tube; gradual taper; taper only the distal part needed to reach the opposite orifice; leave the last 2–3 mm unsutured for the anastomosis.
@@ -617,7 +535,6 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 | 3 | Pelvis and virtually all calyces uniformly dilated; parenchyma preserved |
 | 4 | Grade 3 plus parenchymal thinning |
 - A five-grade variant and the Onen grading also exist.
-- **UTD 2014 classification (standard answer):** antenatal A1 (low risk) and A2–3 (increased risk); postnatal P1, P2, P3 using APD (≥10 mm abnormal postnatally), calyceal dilatation (central/peripheral), parenchymal thickness and appearance, ureter, bladder.
 
 ### APD by trimester (as taught)
 | | Mild | Moderate | Severe |
@@ -631,7 +548,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Scan earlier** if: **bilateral** hydronephrosis, **solitary kidney**, **suspected lower tract obstruction (PUV)**, oligohydramnios / other anomalies.
 
 ### Chemoprophylaxis — indications (as taught)
-- Suspected lower tract obstruction; bilateral hydronephrosis; hydronephrosis in a solitary kidney; **APD >15 mm or SFU >2 in the third trimester**; hydroureter / high-grade dilatation. **(Standard answer: also when reflux is proven.)**
+- Suspected lower tract obstruction; bilateral hydronephrosis; hydronephrosis in a solitary kidney; **APD >15 mm or SFU >2 in the third trimester**; hydroureter / high-grade dilatation.
 - Not routinely for mild unilateral dilatation; only if follow-up is unreliable.
 
 ### Normal first postnatal scan after an abnormal prenatal scan
@@ -655,8 +572,7 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 ### Duplication (top to bottom)
 - Bifid pelvis → partial duplication (bifid ureter, Y-junction) → **complete duplication** (two orifices) → ureterocele / ectopic ureter of the upper moiety.
 - **Weigert–Meyer law:** in complete duplication the **upper-moiety ureter opens inferior and medial** to the lower-moiety orifice (often ectopic, prone to **obstruction** — ureterocele, ectopia); the **lower-moiety ureter opens superior and lateral** (short tunnel, prone to **reflux**).
-- **Exceptions:** about 3–5% do not obey the law (the class could not recall a name; "a triple ureter does not follow it"). **(Standard answer: the law holds in about 95% of complete duplications; exceptions are recognised, e.g. the upper-pole orifice lying lateral/cranial.)**
-- **Antenatal upper-pole "cyst" = duplex system until proved otherwise** (standard answer).
+- **Exceptions:** about 3–5% do not obey the law (the class could not recall a name; "a triple ureter does not follow it").
 - Inform the nuclear medicine department about the duplex system so separate ROIs are drawn for the moieties.
 
 ### Ectopic ureter
@@ -664,9 +580,8 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Males — always above the external sphincter → continent;** present with UTI, epididymo-orchitis, pain:
   - **Posterior (prostatic) urethra (commonest)**, bladder neck, **seminal vesicle**, vas deferens, ejaculatory duct; suprasphincteric.
 - **Females — can open below the sphincter → continuous incontinence:**
-  - Urethra (commonest, about one-third), **vestibule**, **vagina**, rarely cervix/uterus (standard answer for the proportions); perineum.
+  - Urethra (commonest), **vestibule**, **vagina**; perineum.
 - **Continuous dribbling with normal voiding in between in a girl: only two situations** — **ectopic ureter** and **ureterovaginal fistula** (after surgery). "She is always wet", never dry for more than 30 minutes.
-- In females about 80% of ectopic ureters drain the upper moiety of a duplex system; in males most are single systems **(standard answer)**.
 - **A male with the same lesion** would present with UTI, not wetting.
 
 ### Investigating an ectopic ureter / ureterocele
@@ -674,11 +589,11 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 2. **USG:** dilated upper pole (or whole single kidney), parenchyma, echogenicity, contralateral kidney, **ureterocele in the bladder** (thin-walled cyst — note size, wall, location), the ureter followed down to an opening outside the bladder.
 3. **MCU:** bladder, **reflux** (often into the lower moiety or the ectopic ureter itself), cecoureterocele, everting ureterocele, ectopic opening seen filling below the bladder neck. Management depends on reflux status.
 4. **Function:** DMSA (or renogram) — qualitative for an upper moiety (functioning or not). Class approach: a CT IVU anatomically showing a non-functioning atrophic kidney does not need a DMSA for decision-making (though the institute did one).
-5. **CT/MR urography** for anatomy (dysplastic upper pole, ectopic opening); MR urography is excellent for a poorly functioning ectopic moiety **(standard answer)**. Not CT in a 5-month-old — do a functional study.
+5. **CT/MR urography** for anatomy (dysplastic upper pole, ectopic opening). Not CT in a 5-month-old — do a functional study.
 6. **Cystoscopy ± vaginoscopy** before surgery to find the orifices; fill the bladder gradually (a ureterocele flattens and disappears with a full bladder).
 - **Three worries in an ectopic ureter:** make the diagnosis; **is it a duplex system?**; **is there reflux?**
 
-### Management of ectopic ureter (as taught + Pratik Shah algorithm)
+### Management of ectopic ureter (as taught)
 | System | Function | Operation |
 |---|---|---|
 | Single | Functioning (>10%) | **Ureteric reimplantation** |
@@ -687,18 +602,10 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 | Duplex | Functioning | **Ureteropyelostomy / ureteroureterostomy** (upper to lower moiety), or **common-sheath reimplantation** (rarely, e.g. when the lower moiety refluxes) |
 
 - **Do not dissect the ectopic ureter right down to its termination** below the bladder neck: you damage the sphincter mechanism / pelvic nerves → **incontinence or neurogenic bladder**. Leave a short stump.
-- **Ureteric stump syndrome:** majority of times nothing happens — the stump is short, the voiding pressure in it is low, it drains after voiding; chasing it down causes total incontinence. (Excise the stump only if it gives infection/symptoms — standard answer.)
+- **Ureteric stump syndrome:** majority of times nothing happens — the stump is short, the voiding pressure in it is low, it drains after voiding; chasing it down causes total incontinence.
 - **Sick, septic infant:** divert — **cutaneous ureterostomy** (in a 5-month-old you don't do a nephrostomy).
 - **Bilateral single-system ectopic ureters in a girl** (Case 4): the trigone and bladder neck are poorly developed; reimplant with a non-refluxing technique, dissect only to the bladder wall, and consider bladder neck reconstruction for continence.
 - Late result of an untreated obstructed ectopic system: **obstructive atrophy** (Case 3 — the ureter passing through the sphincter muscle obstructs it).
-- Upper-pole heminephrectomy pitfalls (standard answer): preserve the lower-pole vessels, transect the upper ureter early and use it for traction, stay on the wall of the upper ureter; complications urinoma, loss of lower-pole function.
-
-### Ureterocele (standard answer, Pratik Shah)
-- **Definition:** cystic dilatation of the terminal ureter within the bladder or spanning the bladder neck/urethra. **Simple (intravesical)** — entirely in the bladder; **ectopic** — part permanently at the bladder neck/urethra; **cecoureterocele** — orifice in the bladder but the sac extends into the urethra.
-- **Stephens:** stenotic, sphinctero-stenotic, sphincteric, cecoureterocele, blind, non-obstructive. Theory: persistent Chwalla's membrane.
-- **Ureterocele disproportion:** a small ureterocele with a severely dysplastic upper pole.
-- **Transurethral incision (TUI):** small transverse ("smile") incision at the **most dependent** part near the base with a Collins knife / Bugbee / laser; see the inner ureteric mucosa; decompression in 90–95%; new reflux in 0–18% (more with ectopic ureteroceles). For a cecoureterocele extend the incision into the urethral part or make two incisions. Watering-can incisions give no advantage.
-- **Algorithm:** single system — functioning: TUI ± reimplant; non-functioning: nephrectomy (± aspiration). Duplex — upper pole non-functioning: upper-pole heminephrectomy (± later lower tract reconstruction if reflux); upper pole functioning: TUI or ureteropyelostomy; with reflux: ureterocele excision + **common-sheath reimplantation** with detrusor plication behind it.
 
 ---
 
@@ -711,71 +618,199 @@ Compiled from the paediatric case-discussion classes (VUR, neurogenic bladder, e
 - **Urinary tract (top to bottom):** variable hydronephrosis and dysplasia; PUJ obstruction; **dilated, tortuous, aperistaltic ureters**, sometimes with stenotic segments; **large, smooth (non-trabeculated) bladder**, urachal remnant/diverticulum, wide trigone with laterally placed orifices, **reflux**; fewer α1A receptors → wide bladder neck; **dilated prostatic urethra** (prostatic hypoplasia — type IV valve appearance), atretic or absent seminal vesicles and vasa; anterior urethra — **megalourethra** (scaphoid or fusiform variants), urethral atresia.
 - **Other systems:** pulmonary hypoplasia (oligohydramnios, large abdomen), cardiac (VSD, PDA, tetralogy), musculoskeletal (club foot, limb deficiency), gastrointestinal (malrotation).
 - **Woodard categories:** I — severe (oligohydramnios, pulmonary hypoplasia, renal dysplasia, urethral atresia) → usually die; conservative/palliative. II — classical full triad, moderate upper-tract dilatation, need most intervention. III — mild, stable function → conservative follow-up and symptomatic care. **Spontaneous paternity has been reported** in categories II–III but is rare (the testes are not spermatogenic in most; ICSI).
-- **Management:** depends on what is involved. PUJO → pyeloplasty; large refluxing megaureter in a normal (non-neurogenic) bladder → reimplant (± tapering); poor emptying → CIC/vesicostomy; **orchidopexy** (bilateral, early — Fowler–Stephens; laparoscopic); **abdominoplasty** (Ehrlich, Monfort, Randolph techniques — the Monfort technique is used to reconstruct a large bulge) **(standard answer for names)**.
+- **Management:** depends on what is involved. PUJO → pyeloplasty; large refluxing megaureter in a normal (non-neurogenic) bladder → reimplant (± tapering); poor emptying → CIC/vesicostomy; **orchidopexy** (bilateral, early — Fowler–Stephens; laparoscopic); **abdominoplasty** (the Monfort technique is used to reconstruct a large bulge).
 - **Haematuria in prune belly** is unusual: think infection first; then stone, cystitis glandularis, inverted papilloma, or a foreign body/suture granuloma after previous surgery (Case 10).
 
 ---
 
-## 19. Hypospadias
+## 19. Hypospadias, epispadias and exstrophy
 
 ### Definition and classification
-- **Abnormal (proximal and ventral) position of the urethral meatus** — arrested development of the urethra, ventral prepuce and corpus spongiosum. **Classic triad:** ventral meatus, **chordee** (ventral curvature), **dorsal hooded prepuce** (deficient ventrally). Incidence about 1 in 250–300 boys **(standard answer)**.
+- **Abnormal (proximal and ventral) position of the urethral meatus** — arrested development of the urethra, ventral prepuce and corpus spongiosum. **Classic triad:** ventral meatus, **chordee** (ventral curvature), **dorsal hooded prepuce** (deficient ventrally).
 - **Barcat / Duckett (after chordee correction):** **anterior (50–70%)** — glanular, coronal, distal penile; **middle (about 30%)** — midshaft, proximal penile; **posterior (about 20%)** — penoscrotal, scrotal, perineal.
 - **Chordee without hypospadias** (Devine–Horton types I–III — dysgenetic tissue; IV — corporal disproportion / congenital curvature; V — congenital short urethra).
-- **MIP (megameatus intact prepuce):** distal hypospadias with a normal foreskin found at circumcision — complete the circumcision; results of later repair are no different (standard answer).
 
-### Examination points (the list examiners want; class + Pratik Shah)
-1. **Primary or redo?** (scars, skin tags, fistulae) — first rule this out.
-2. **Prepuce:** thick or thin hood, complete or incomplete — skin availability.
-3. **Glans:** width (small/adequate — at least 14 mm in a child; about 1.9 cm in an adult as quoted), configuration (deep cleft, shallow, flat).
-4. **Meatus:** site (before and after retracting the skin), **stenotic or not**, the glanular groove.
-5. **Urethral plate:** width (>8 mm favours a single-stage TIP), depth/configuration (deep groove vs flat), quality.
-6. **Spongiosum:** where it bifurcates; how far it is developed; thin distal urethra.
-7. **Surrounding skin:** pliable or scarred.
-8. **Chordee:** absent, superficial or deep; degree.
-9. **Penile torsion**, **penoscrotal transposition**, bifid scrotum.
-10. **Stretched penile length.**
-11. **Testes:** both in the scrotum, normal size? (**Hypospadias + undescended testis = DSD until proved otherwise**; non-palpable testis + hypospadias about 50% DSD, palpable undescended about 15%; any posterior hypospadias needs DSD evaluation.)
-12. Inguinal hernia, associated syndromes, upper tract (USG in proximal hypospadias).
+### History [case sheet]
+- **Opening line:** *"Master / Mr [name], a [age]-year-old male child / patient, studying in [class] or [occupation], brought by mother / father / relatives, coming from [place], with chief complaint of passing urine from below the tip of the penis (from the undersurface of the penis) since …"* Note the age, who brought him and **who gave the history**.
+- **Passing urine from below the tip:** how long — from birth? noticed by the parents or himself? onset, duration, progression.
+- **Where exactly** (distance from the tip) — tells the type of hypospadias or the site of a fistula. Does he also pass from the tip (**double stream** — two openings → fistula)?
+- **Stream, straining**; LUTS; burning micturition / crying during voiding; trauma; hernia; constipation.
+- **Penis straight or bent** (ventral chordee). If erection cannot be seen in a child, ask the patient / mother about bending of the penis on erection.
+- **Circumcision done or not** (important — the preputial skin is needed for the repair).
+- **Previous surgery — ask in detail:** details/records if available; whether the site of the urine flow improved; stream decreased; double stream (fistula).
+- **Syndromic history:** undescended testes (unilateral/bilateral); anorectal malformation; facial dysmorphism, microcephaly (**Smith–Lemli–Opitz**); scrotal / inguinal swelling (hernia); cleft lip / palate (**Opitz G syndrome**).
+- **Recurrent UTI, fever, dysuria, flank pain** (VUR); renal agenesis if already known on USG.
+- **Antenatal history:** maternal age at conception; ART use; diabetes, alcohol intake, placental anomalies; progestogen, OCP or pesticide intake; antenatal USG (any anomalies).
+- **Delivery:** term / preterm; vaginal / CS (reason); birth weight; any obvious congenital deformity at birth.
+- **Postnatal:** any illness in the postnatal period; developmental anomalies; recurrent UTI; developmental milestones.
+- **Adolescent / adult:** sexual development, androgenisation, erection / libido; **psychological impact (important)**; married or not, sexual history; diet, smoking, alcohol, addiction.
+- **Past history:** any surgery — hypospadias repair (in detail); comorbidity.
+- **Family history:** siblings (number, any anomaly); hypospadias in the father.
+- Summarise the history.
+
+### General examination [case sheet]
+- Conscious, oriented (time, place, person), cooperative (child: playful, irritable, lethargic); built and nourishment; **height and weight for age** (adequate / stunted).
+- **Syndromic manifestations:** mental retardation, facial dysmorphism, microcephaly, syndactyly, WAGR, hypertelorism, TE (tracheo-oesophageal) defect, cleft lip / palate.
+- Temperature, pulse, BP, respiratory rate; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema.
+- Systemic examination: CVS, RS, CNS — NAD (look for a syndromic association).
+- Per abdomen as usual; **inguinal region** — hernia, testes (if undescended).
+
+### Local examination points (the list examiners want)
+1. **Primary or redo?** (scars, skin tags, fistulae, the meatus; a **suprapubic scar** of a previous catheter) — first rule this out. [case sheet]
+2. **Prepuce:** **dorsal hood, ventrally deficient**; thick or thin hood, complete or incomplete, its length and **at what level the preputial fold starts (important)** — skin availability; circumcised or not. [case sheet]
+3. **Glans:** width (small/adequate — **at least 14 mm** in a child; about 1.9 cm in an adult as quoted), well developed (conical) or not, **downward glans tilt**, glans wings, cleft seen or not; configuration (deep cleft, shallow, flat); the **glans groove** — narrow, good, splayed. [case sheet]
+4. **Meatus:** site (before and after retracting the skin), shape, size, pliable, **stenotic or not**, the glanular groove. [case sheet]
+5. **Urethral plate:** width (>8 mm favours a single-stage TIP; broad / narrow, uniformly wide — measure it), depth/configuration (deeply grooved vs flat), quality (supple, vascular). [case sheet]
+6. **Spongiosum:** **where it bifurcates in relation to the meatus** (important — if the distal urethra is covered only by skin, the skin has to be opened back to healthy spongiosum); how far it is developed; thin distal urethra. [case sheet]
+7. **Surrounding skin:** normal, pliable or scarred. [case sheet]
+8. **Chordee (important):** absent, superficial or deep; degree. Retract the prepuce to see it; ideally assessed during erection; **deviation of the penile raphe**; approximate the degree (Campbell); a **goniometer** measures the angle. [case sheet]
+9. **Penile torsion**, **penoscrotal transposition**, bifid scrotum, **buried penis**. [case sheet]
+10. **Stretched penile length**; corpora equal in size and length. [case sheet]
+11. **Scrotum and testes in detail:** scrotal development, rugosity, hydrocele, hernia; a scrotal fold above the testis (abnormal); scrotal encroachment onto the penile shaft; midline scrotal cleft. Testes: both in the scrotum, normal size? (**Hypospadias + undescended testis = DSD until proved otherwise**; non-palpable testis + hypospadias about 50% DSD, palpable undescended about 15%; any posterior hypospadias needs DSD evaluation.) **Proximal hypospadias with bilateral undescended testes → suspect DSD → LH, FSH, testosterone, karyotyping.** [case sheet]
+12. Inguinal hernia, associated syndromes, upper tract (USG in proximal hypospadias). DRE — NAD. [case sheet]
+- **GMS score** (glans–meatus–shaft score) for hypospadias. [case sheet]
+
+### Investigations [case sheet]
+- **All patients:** urine routine/microscopy, CBC, RFT.
+- **With voiding difficulty:** USG KUB with a full bladder and PVR; uroflowmetry; RGU; urethral calibration; cystoscopy with examination under anaesthesia.
+- **USG abdomen and pelvis** is not compulsory; do it if there is voiding difficulty or to look for associated congenital anomalies.
+- **Suspected DSD:** LH, FSH, testosterone, karyotyping.
 
 ### Principles of management (say these first — "that is where you score")
 - **Goals:** a straight penis, a slit-like **meatus at the tip**, a urethra that allows a forward stream (stand and void), normal cosmesis, sexual function and insemination.
 - **Steps:** **orthoplasty (chordee correction) → urethroplasty → meatoplasty and glanuloplasty → skin cover**; a second (intermediate) layer — dartos flap, tunica vaginalis, de-epithelialised skin.
 - **Timing: 6–12 months.**
+- **General principles of repair:** degloving → assessment and correction of chordee → neourethra over a feeding tube with **subepithelial sutures, watertight, with inversion of the mucosa** → cover with dartos / tunica with **non-overlapping suture lines**. Asepsis; minimal tissue handling; preserve flap vascularity; multilayered cover; adequate haemostasis. [case sheet]
+- **Feeding tube for the neourethra:** prepubertal 6–8 Fr; postpubertal 10–12 Fr (or calibrate and decide). [case sheet]
+- **Ideal patient for TIP:** glans width 1.4 cm; urethral plate 8 mm, healthy and supple; minimal chordee; distal / mid-penile hypospadias. [case sheet]
+- **The examiner usually expects the management as a single-stage or a two-stage repair.** Read the role of testosterone. [case sheet]
+- **Causes of chordee in hypospadias:** (1) taut skin (resolves with degloving); (2) taut dartos; (3) taut Buck's fascia; (4) taut spongiosum; (5) taut (short) urethra. [case sheet]
+- **Persistent chordee after degloving (on the Gittes test):** (1) dorsal plication (shortens the penis); (2) dissection of the urethral plate, releasing it from the surrounding bands; (3) multiple superficial ventral corporotomies; (4) ventral corporal incision with a graft (skin, vein, fascia); (5) excision (transection) of the urethral plate. [case sheet]
+- **Second (intermediate) layers:** (1) dartos flap; (2) tunica vaginalis flap; (3) spongioplasty if healthy spongiosum is available to cover the urethral tube. [case sheet]
+- **Success in proximal hypospadias:** free graft < pedicled flap; single-stage (60–70%) < staged (80%). [case sheet]
 - **Chordee assessment:** deglove first (most distal chordee is skin/dartos tethering — the class said about 85% is due to skin); **artificial erection test (Gittes)** with tourniquet and saline (or Asopa's non-injection compression test).
   - **<30°:** **dorsal plication** (Nesbit / Baskin, 6-0 Prolene; in the 12 o'clock midline, between the neurovascular bundles which lie at 11 and 1 o'clock) → **single-stage TIP (Snodgrass)** or onlay.
   - **>30°:** mobilise the spongiosum and plate; if still >30° **transect the urethral plate** → single-stage (**Asopa tube / Duckett transverse preputial island tube / Koyanagi**) or **two-stage** (Bracka with buccal mucosal graft, Byars flaps); ventral corporotomies ± graft for severe curvature.
 - **Single-stage options by site:** glanular — **MAGPI**; coronal/subcoronal — **Mathieu flip-flap** (fish-mouth transverse meatus, needs supple proximal skin), **TIP**; midshaft — **TIP**, **onlay island flap (Duplay/Elder)**, split prepuce in-situ onlay; proximal — TIP if good plate, onlay, Duckett tube, **Asopa tube** (inner and outer preputial layers together — Professor H.S. Asopa of Agra, a pioneer from India), Koyanagi.
 - **Two-stage indications:** severe proximal hypospadias, severe chordee needing plate transection, small phallus, poor skin, redo cases. Second stage after 4–6 months when the graft is soft (no induration, nodularity, tenderness); calibrate and do a uroflow before the second stage.
 - **Redo:** plate preserved, good skin → TIP / flap; scarred plate → BMG inlay or two-stage Bracka.
-- **Technical (standard answer):** magnification, fine instruments, 6-0/7-0 PDS or polyglactin subepithelial sutures, bipolar only (no monopolar), tourniquet or dilute adrenaline, urethroplasty over an 8–10 Fr tube, compression dressing, catheter/feeding tube 5–10 days (distal repair in a non-toilet-trained child can be stent-free), oxybutynin for spasm, no routine oestrogen. Preoperative testosterone for small glans (<14 mm) — mixed opinions; more bleeding.
+- **Problems in reoperative hypospadias surgery:** paucity of healthy tissue (e.g. prepuce); poor blood supply (ischaemia and fibrosis); disturbed natural planes. **Why wait 6 months before a redo:** inflammation subsides, neovascularisation, complete healing. [case sheet]
+- **Hypospadias cripple:** multiple failed repairs with a significant anatomical and functional defect and inadequate tissue for reconstruction. [case sheet]
+- **Factors associated with failure** [case sheet]:
+  - Patient-related: selection (glans width, urethral plate, location of a fistula); proximal hypospadias; previous failed surgery; BXO.
+  - Operative: tightly closed glans; chromic sutures; non-subepithelial sutures; overlapping suture lines; non-watertight anastomosis; excessive handling; excessive cautery; traumatic dissection; poor tissue vascularity; haematoma, infection; inadequate cover.
 
 ### Complications
 - **Immediate:** bleeding, haematoma (commonest), glans blackening/ischaemia, oedema.
 - **Early:** wound infection, dehiscence, flap/graft necrosis.
 - **Late:** **urethrocutaneous fistula** (single or multiple; 15–45% overall in older series), **meatal stenosis**, stricture, diverticulum, **complete breakdown**, residual chordee, BXO, hair in the urethra; the **hypospadias cripple** (multiple failed repairs — needs staged reconstruction with grafts).
 - **Fistula repair:** wait 6–12 months; exclude distal obstruction (calibrate, RUG, cystoscopy); excise the tract, close in layers with an intermediate layer; convert multiple fistulae to one.
+- **Urethrocutaneous fistula — notebook points** [case sheet]:
+  - Assess: (1) number; (2) location; (3) size; (4) surrounding skin; (5) condition of the rest of the urethra. RGU / urethroscopy is the best assessment.
+  - Causes: (1) distal obstruction; (2) chromic sutures; (3) technical errors in suturing; (4) inadequate cover; (5) infection.
+  - Commonest site: the proximal or distal anastomotic site; the worst site is at the **coronal sulcus**.
+  - Repair: single, small, non-infected → excision and repair; multiple, close together, infected → **staged repair** (initial excision and laying open → later tubularisation).
 
 ### The class picture question (proximal hypospadias)
 - Picture of a penis with a very proximal ventral meatus; "what types of surgical management?" Answer the principles first (site, plate, glans, chordee, skin), then: chordee <30° with plication → single-stage TIP/onlay; >30° → divide the plate → single-stage tube (Asopa, Duckett) or two-stage (Bracka BMG, Byars). Minimum plate width for a single-stage tubularisation about 8 mm.
 
 ### The Hindi hypospadias class (captions largely unrecoverable)
-- Usable points: a boy with an operated hypospadias passing urine from more than one site (multiple fistulae); assess whether the **urethral plate is still present**, how much healthy skin is available, which fistulae communicate, skin tightness; if the plate and skin are not available, use a **buccal mucosal graft / staged repair**; if the plate is wide the tube can be made; the urethral plate width needed for a tube about 8 mm or more; examine the meatus and the distal urethra; assess the glans. **(The remainder of the Hindi audio could not be reconstructed; the standard points above cover it.)**
+- Usable points: a boy with an operated hypospadias passing urine from more than one site (multiple fistulae); assess whether the **urethral plate is still present**, how much healthy skin is available, which fistulae communicate, skin tightness; if the plate and skin are not available, use a **buccal mucosal graft / staged repair**; if the plate is wide the tube can be made; the urethral plate width needed for a tube about 8 mm or more; examine the meatus and the distal urethra; assess the glans. **(The remainder of the Hindi audio could not be reconstructed.)**
 
+### Epispadias [case sheet]
+- **History:** passing urine from the **top (dorsal) side of the penis** at an abnormal site; **incontinence** — take a detailed history; penile bend (**dorsal chordee**); syndromic history — reflux, unilateral renal agenesis.
+- **Examination:** penile length and **stretched penile length**; a **mucosal strip lining the dorsum of the penis** — how far it extends (up to the bladder neck? → sphincter involvement); the meatus — its location in detail; **corporal bodies separated** (length and width); dorsal chordee; **widening of the pubic symphysis**.
+- **Female:** bifid clitoris with the meatus in between.
+
+### Exstrophy–epispadias complex [case sheet]
+- **History:** swelling in the lower abdomen with urine leakage from birth; **waddling gait**, outward rotation of the lower limbs (increased distance between the hips — skeletal defect); abdominal wall defects; **inguinal hernia (important)**; rectal prolapse; reflux (UTI, flank pain, fever); antenatal USG — pelvic, horseshoe, solitary, hypoplastic or dysplastic kidney; features of CKD.
+- **Describe the exstrophy:** size; distance from the umbilicus; pubic diastasis; the ureteric orifices and trigone; bladder mucosa — keratinised or not, supple or not; **polyps** (how many); **adequacy of the bladder plate**; surrounding skin — healthy, supple, excoriated.
+- **Epispadias:** examine as above; the corporal bodies are separate and short, with a long convex ventral surface and a short wedge-shaped dorsal surface.
+- **Skeletal defects:** pubic diastasis (measure the distance); any spinal deformity (rare).
+- **Abdominal wall defects:** **foreshortened distance between the umbilicus and the anus**; inguinal hernia.
+- **Anorectal examination:** broad, short perineum; **anteriorly displaced anus**; rectal prolapse.
+- **Scrotum:** normal; testes, vas, cord and epididymis normal.
 ---
 
 ## 20. Undescended testis
 
-*(Not taught as a case in these classes; only mentioned in prune belly and torsion discussions. Standard answer from the Pratik Shah notes and guidelines.)*
+*(Not taught as a case in the classes — only mentioned in the prune belly and torsion discussions. This section is from the two notebooks.)* [case sheet]
 
-- **Definition:** a testis that cannot be brought into the bottom of the scrotum; palpable (inguinal, high scrotal, ectopic) or impalpable (intra-abdominal, absent/vanishing). Retractile testis comes down and stays; 5–10% of retractile testes ascend by puberty → follow up.
-- **Incidence:** about 3% of term boys, 30% of preterm; most descend by 3–6 months.
-- **Examination:** warm room, frog-leg/cross-legged position, milk from the internal ring, look for ectopic sites (perineal, femoral, superficial inguinal pouch), the other testis (compensatory hypertrophy suggests absence), hypospadias (DSD).
-- **Bilateral impalpable or impalpable + hypospadias → DSD work-up** (karyotype, hormones, hCG stimulation, AMH/inhibin B). Imaging (USG/MRI) does not change management — **diagnostic laparoscopy** is the investigation for an impalpable testis.
-- **Timing of surgery: orchidopexy between 6 and 18 months** (EAU/AUA). Hormonal treatment (hCG/GnRH) is not recommended for descent.
-- **Surgery:** palpable — inguinal (or scrotal — Bianchi) orchidopexy, herniotomy of the patent processus, dartos pouch. Impalpable — laparoscopy: viable testis → laparoscopic orchidopexy, or **Fowler–Stephens** one- or two-stage (vessel division) for a high testis; blind-ending vessels → stop; nubbin → excise.
-- **Risks:** infertility (lower paternity in bilateral), **malignancy 4–6 times** (higher if intra-abdominal; GCNIS; seminoma commonest), torsion, hernia, trauma, psychological. Orchidopexy before puberty reduces the cancer risk and allows self-examination.
-- **WAGR** (Wilms, aniridia, GU anomalies, retardation) and prune belly are associations.
+> **Ideal case sheet — Undescended testis** [case sheet]
+>
+> **Opening line:** Master [name], a [age]-year-old male child (or young adult), studying in [school / college], religion, brought by mother / father / relative, from [place]; **history given by whom (important)**; with chief complaints of absence of the testis (unilateral / bilateral) since …
+>
+> **Chief complaints (possible):** (i) absence of the testis (unilateral / bilateral) since birth; (ii) present at birth but later absent; (iii) sometimes in the scrotum and sometimes not (retractile); (iv) swelling in the inguinal region (or another ectopic site); (v) hernia; (vi) voiding difficulty (e.g. hypospadias).
+>
+> **History of presenting illness:** Unilateral or bilateral; since birth; noticed by whom; how it was noticed; **constantly or intermittently absent** (does the testis intermittently come into the scrotum? — retractile); was it in the scrotum before and later absent; onset, duration, progression. Aggravated by coughing, playing; relieved by lying down / rest (e.g. early morning). Swelling in the inguinal region or other ectopic sites (superficial inguinal pouch — commonest, anterior to the rectus; perineal, prepubic, femoral, peripenile, contralateral scrotum). The opposite testis. Associated hernia (inguinoscrotal swelling that changes with lying supine or coughing). Hypospadias (passing urine below the tip / through two openings); penile development. Pain or trauma in a swelling at an abnormal site (torsion, trauma, epididymo-orchitis). Back swelling or a neurological deficit (meningocele, meningomyelocele).
+>
+> **Negative history:** No trauma to the testis; no acute episode of pain in the scrotum / lower abdomen; no mumps or filariasis; no fever, nausea or vomiting; no voiding problems, burning micturition or haematuria; no inguinal surgery.
+>
+> **History of aetiology:** Type of delivery; full-term or preterm; low birth weight (<2.5 kg); maternal history — hormones, smoking; father / siblings; endocrine disruptors — DES, pesticides.
+>
+> **History of complications:** Torsion, trauma, epididymo-orchitis; tumour (adult) — pain, increase in size; lymph nodes — abdominal pain, fullness, pedal oedema; metastases — chest, bone.
+>
+> **Adolescent (>15 years) / adult:** Secondary sexual characters — voice; pubic, facial and axillary hair; growth spurt; penile development. Tumour symptoms (above). Sexual history — intercourse, erection, libido; **infertility history in detail**.
+>
+> **Antenatal and birth history:** Any significant antenatal history. Premature → 40% risk of UDT (as written) **(Correct: commonly quoted about 30% in preterm boys)**; full term → 4–8% (as written) **(Correct: commonly 3–5%)**. Vaginal / LSCS; cried at birth; birth weight; NICU stay.
+>
+> **Developmental history:** Normal milestones; secondary sexual characteristics (if post-pubertal).
+>
+> **Past history:** Any surgery — **hernia surgery can cause an acquired undescended testis**; surgery for the cause.
+>
+> **Personal history:** Diet; adult — addiction, smoking, alcohol.
+>
+> **Family history:** Adult — married, children, sexual history; child — siblings; any history in family members. Summarise the history.
+>
+> **General examination:** Conscious, oriented (time, place, person), cooperative; child — playful, irritable, lethargic; built and nourishment; height / weight; **secondary sexual characters (important) — facial, pubic and axillary hair**; temperature, pulse, BP, respiratory rate; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema. Systemic examination: CVS, RS, CNS — NAD. Per abdomen as usual.
+>
+> **Local examination:** Always describe the **normal side first, in one line** (e.g. *"right testis is intrascrotal, firm in consistency, of size …, non-tender; vas and epididymis palpable"*). Then the scrotum, testis and penis on the affected side (below).
+>
+> **Diagnosis:** Make a clear **clinical diagnosis (important)**.
+
+### Examination of the genitalia and inguinal region [case sheet]
+- **Inspection:** (1) rugosities of the scrotum; (2) **scrotal development compared with the opposite side** — a developed scrotum suggests the testis had descended and later retracted (acquired causes such as trauma or surgery); (3) visible swelling over the external ring / inguinal canal; (4) visible cough impulse; (5) penis — circumcised or not, penile development, external urethral meatus normal or hypospadias, hooding of the prepuce, chordee; (6) hernial orifices; pubic hair development.
+- **Inguinal region — examine in detail (important):** any swelling (describe fully; hernia or testis?); at what level; mobile or fixed; reducible or not; change in size on coughing / position (hernia); leg-raising test; **can it be brought down to the scrotum, and to what level (important)**; tenderness; **consistency (important — malignancy)**; testicular sensation; **size compared with the opposite side (important — atrophy)**; the skin over the swelling.
+- **Palpation** confirms the inspection: testis not palpable in the scrotal sac; testis palpable in the inguinal region; cough impulse. If a testis is palpable: position, shape, size, consistency (firm / soft), smooth surface, margin, mobility, the overlying skin, no local rise of temperature, no tenderness; palpate the vas and epididymis; hernia, hydrocele; **lowest attainable level of the testis (important)**; examine the opposite testis fully.
+- **Penis:** stretched penile length, circumcision, external urethral meatus, hypospadias (examine it).
+- **Techniques:**
+  - **Milk from the anterior superior iliac spine towards the scrotum** with one hand and palpate with the other.
+  - **Cross-legged seated / frog-leg position** (soles of the feet together) — mainly for a retractile testis.
+  - **Squatting position** — relaxes the cremaster so the testis drops into the scrotum.
+  - **On-chair test:** the child sits on a chair with the feet on the chair, knees fully flexed and brought towards the chest — pressure on the inguinal canal pushes a retractile testis down into the scrotum.
+  - **Leg-raising test.**
+- DRE — NAD. **Back and spine** — rule out neurological anomalies.
+
+### Terms and definitions [case sheet]
+- **Cryptorchidism / undescended testis; retractile testis; ectopic testis; vanishing testis.**
+- **Normal position of the testis:** the midpoint of the testis lies at or below the midpoint of the scrotum, with the epididymis posterolateral.
+- **Ectopic testis sites:** (1) superficial inguinal pouch (Denis Browne pouch); (2) root of the penis; (3) perineum; (4) femoral region; (5) crossed testicular ectopia; (6) prepenile.
+- **High inguinal testis:** an intracanalicular testis near the deep inguinal ring.
+- **Retractile testis — how to assess:** squatting / frog-leg position relaxes the cremaster; milk the testis into the scrotum; a retractile testis **stays in the scrotum without pain for some time**.
+- **Gliding testis:** can be brought down to the root of the scrotum but goes back immediately on release.
+- **Syndromes associated with cryptorchidism:** Kallmann syndrome; Prader–Willi syndrome; prune belly syndrome; testicular dysgenesis syndrome; exstrophy.
+- Chance of spontaneous descent within the first 6 months.
+- **70% of undescended testes are palpable; 30% impalpable.** Findings at diagnostic laparoscopy for an impalpable testis: 50% intracanalicular / peeping / intra-abdominal; 20% absent; 20% atrophic / nubbin (as written in the notebook — the figures add to 90%).
+
+### Investigations [case sheet]
+- CBC, RFT, urine routine/microscopy.
+- **USG of both inguinoscrotal regions — why:** (1) testicular size (atrophy); (2) testicular blood supply; (3) an associated hernia; (4) obese patients (the testis may be impalpable even in the canal); also for documentation.
+- **Testicular atrophy index** = (contralateral volume − affected volume) ÷ contralateral volume × 100: <20% → orchidopexy; >20% → orchidectomy (as written).
+- **USG abdomen and pelvis — why:** to rule out associated anomalies such as renal agenesis.
+- **Serum testosterone** if bilateral.
+- **Normal testicular size (as written):** prepubertal 3 × 4 cm (10–15 mL); postpubertal 4 × 5 cm (20–30 mL). **(Correct: a prepubertal testis is about 1–2 mL, about 1.5–2 cm long; an adult testis is about 4–5 × 2–3 cm, about 15–25 mL.)**
+
+### Management [case sheet]
+- **Operative plan depends on four factors:** (1) age of the patient; (2) position and size of the opposite testis; (3) palpable or impalpable; (4) site of a palpable testis. Explain every possibility to the patient / parents.
+- **When to operate:** you can wait till 6 months (chance of descent; spermatogenesis is affected from 6 months) — so the best time is as early as possible after 6 months (and before 18 months as per the guidelines).
+- **After puberty with a normal opposite testis → orchidectomy** (raised malignancy risk; after puberty the endocrine and fertility function of the undescended testis is lost).
+- **Why orchidopexy:** (1) better spermatogenesis; (2) better testosterone production; (3) a malignancy, if it ever occurs, is easy to diagnose.
+- **Incision:** adults — inguinal incision; children — transverse inguinal incision along Langer's lines → skin, subcutaneous tissue, external oblique aponeurosis → testis mobilised and brought to a **subdartos pouch**. Know the steps of mobilisation in detail.
+- **Prentiss manoeuvre:** conventional — the inferior epigastric vessels are divided; modified — the vessels are kept intact and a tunnel is made behind them.
+- Know **Fowler–Stephens** orchidopexy in detail.
+- **While answering, be practical:** the patient should not be harmed; your approach should be explainable; always know *why*.
+
+---
 
 ---
 
