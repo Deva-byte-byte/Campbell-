@@ -47,6 +47,7 @@ Compiled from the class transcripts (the andrology clinic class — a 34-year-ol
 - **Chief complaints [case sheet]:** swelling in the scrotum; pain in the inguinoscrotal region (or inability to conceive).
 - Age, marital status, **duration of marriage**, inability to conceive (primary/secondary infertility), plus any local complaint (scrotal swelling, dragging pain).
 - **Primary infertility:** never conceived; **secondary:** previous conception (with any partner).
+- **Infertility is defined by duration of regular unprotected intercourse (≈ 1 year)** — so always ask for it. A couple at 6 months to 1 year: ask about timing of intercourse and consummation before labelling infertility.
 
 ### History of the swelling and pain (varicocele vs others)
 - Site: purely scrotal or inguinoscrotal; does it extend along the cord; is the testis itself swollen?
@@ -118,7 +119,7 @@ Compiled from the class transcripts (the andrology clinic class — a 34-year-ol
 - **Scrotum:** development, rugosity, the side that hangs lower; visible veins.
 - **Testes:** position, consistency (soft testes = poor spermatogenesis), tenderness, masses, and **size/volume on each side** — always state it. Compare both sides.
   - **Prader's orchidometer** or **Seager's orchidometer** [case sheet].
-  - Without an orchidometer, a **Foley catheter balloon inflated with 5, 10, 15 mL** gives a practical comparison for volume (notebook: fill with 5–10 cc [case sheet]). Do not just say "the size of the Foley bulb".
+  - Without an orchidometer, a **Foley catheter balloon inflated with 5, 10, 15 mL** gives a practical comparison for volume (class used a 14 F Foley; notebook: fill with 5–10 cc [case sheet]). Do not just say "the size of the Foley bulb".
   - A smaller testis on the varicocele side suggests **time-dependent damage** (and supports intervention). **Unilateral decrease** → prolonged testicular damage with an increased risk of abnormal semen parameters, and an indication for surgery; **bilateral decrease** → hypogonadism [case sheet].
 - **Epididymis:** fullness, induration or cysts (obstruction — a **turgid, distended epididymis** suggests obstruction; if found, varicocele surgery is not indicated), nodules (TB).
 - **Vas deferens:** present or absent on each side (absent vas → CBAVD/CUAVD), beading (TB), thickening.

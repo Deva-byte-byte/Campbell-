@@ -117,7 +117,7 @@ Marking conventions:
 ## 3. The standard case sheet: examination (primary and groins)
 
 ### General [case sheet]
-- Conscious, oriented, cooperative.
+- Conscious, oriented (time, place, person), cooperative.
 - Built and nourishment, weight; **performance status (ECOG/KPS)**.
 - Temperature, pulse, BP, respiratory rate.
 - Pallor, icterus, cyanosis, lymphadenopathy (supraclavicular — **Troisier's sign on the left**), pedal oedema.
@@ -125,7 +125,7 @@ Marking conventions:
 - Facial puffiness [case sheet]; inguinal nodes are described in the local examination [case sheet].
 
 ### Systemic
-- Abdomen: shape, umbilicus, fullness, scars, sinuses; **suprapubic fullness** (retention); quadrant movement; tenderness; liver/spleen; organomegaly; pelvic/abdominal masses (iliac nodes) [case sheet].
+- Abdomen: shape, umbilicus, fullness, scars, sinuses; **suprapubic fullness** (retention); quadrant movement; tenderness; liver/spleen; organomegaly; pelvic/abdominal masses (iliac nodes) [case sheet]; percussion and auscultation → normal **[case sheet]**.
 - Chest, CVS, CNS → NAD [case sheet].
 
 ### Local examination — inspection [case sheet]
@@ -306,7 +306,8 @@ Marking conventions:
 - **No role for CT or FDG-PET in the initial diagnosis** of the primary [case sheet].
 - **Notebook roles of MRI [case sheet]:** gives an idea of the **depth of invasion**; if the growth is near the **base of the penis**, shows the proximal extent; gives some idea of the inguinal and pelvic nodes.
 - **MRI (with artificial erection/prostaglandin optional)** — when induration crosses toward the **root of the penis**, the whole shaft is involved, there is prepubic oedema/induration, a hard area is felt in the urethra through the scrotum, or to decide between partial, total and radical penectomy; also shows the nodes and vessel wall involvement in fixed nodes (resectability). MRI is expensive — use it judiciously.
-- Skip lesions are found either as a palpable lesion beyond a normal shaft (very rare) or when the pathologist reports tumour at an unexpected level (frozen section/emboli).
+- Skip lesions are found either as a palpable lesion beyond a normal shaft (very rare) or when the pathologist reports tumour at an unexpected level (frozen section/emboli). On high-frequency USG a **Peyronie's plaque or calcification** can mimic a skip lesion.
+- MRI is also useful **after previous surgery**, when CT is inconclusive.
 
 ### The groins
 - **Notebook investigations [case sheet]:** urine R/M, urine C/S; CBC, RFT, serum electrolytes; **USG of both inguinal regions** (especially in obese patients, after previous inguinal surgery, and with non-palpable nodes); penile lesion wedge biopsy. If USG shows suspicious nodes → **USG-guided FNAC + contrast-enhanced CT abdomen and pelvis** (for pelvic nodal status).
@@ -350,7 +351,7 @@ Marking conventions:
 
 ### Radiotherapy for organ preservation
 - Selection: T1–T2 lesions < 4 cm on the glans/prepuce, patient refusing surgery, reliable for follow-up; **circumcision beforehand** (proper dosimetry, avoids radiation phimosis/balanitis).
-- **Brachytherapy** (preferred — local control ≈ 80%): LDR/PDR/HDR, twice-daily fractions. Only the lesion is covered with a small margin.
+- **Brachytherapy** (preferred — local control ≈ 80%): LDR/PDR/HDR, twice-daily fractions. Only the lesion is covered with a small margin; interstitial needles are placed through a template, ≈ 12–15 mm apart.
 - **EBRT:** the penis held in a wax block/water bath through a lead window, patient prone.
 - **(Correct:** the doses quoted in class ("66–74 Gy over 5–7 weeks"; "3 Gy six-hourly for 6 days") were uncertain. EBRT to the primary is about 60–70 Gy; HDR brachytherapy is typically about 3 Gy twice daily to about 38–40 Gy. Also, "nobody uses chemoradiation in penile cancer" is too strong: EAU (weak) and NCCN accept **chemoradiation for the primary** in non-resectable or locally advanced disease or for patients who refuse surgery, and NCCN lists adjuvant groin CRT.**)**
 
@@ -359,8 +360,8 @@ Marking conventions:
 ## 9. Treatment of the primary: glansectomy, partial, total and radical penectomy
 
 ### Definitions
-- **Glansectomy:** removal of the glans **in the avascular plane between the glans (spongiosum) and the tips of the corpora cavernosa (tunica albuginea)**, without opening the corpora — like the plane in hypospadias dissection. For tumours confined to the glans not reaching the corpora. Dissection starts above Buck's fascia; if Buck's fascia is involved go below it but do not enter the corpora. Neourethral meatus at the tip; corporal tips covered with a split-skin graft (neoglans). Some sensation and sexual function are preserved. The plane becomes familiar only after doing a few — the first ones often open the corpora.
-- **Partial penectomy:** amputation of the distal penis with a negative margin, leaving a **functional stump — the patient can pass urine standing without soiling the scrotum/clothes** (classically ≥ 2–3 cm; "minimum 2 cm, maximum — whatever can be saved"; do not cut normal shaft just to keep "2 cm"). The definition is functional, not a fixed length.
+- **Glansectomy:** removal of the glans **in the avascular plane between the glans (spongiosum) and the tips of the corpora cavernosa (tunica albuginea)**, without opening the corpora — like the plane in hypospadias dissection. For tumours confined to the glans not reaching the corpora. Dissection starts above Buck's fascia; if Buck's fascia is involved go below it but do not enter the corpora. Neourethral meatus at the tip; corporal tips covered with a split-skin graft (neoglans). Some sensation and sexual function are preserved. If needed, part of the tunica albuginea can be shaved off with the margin without opening the corpora. The plane becomes familiar only after doing a few — the first ones often open the corpora.
+- **Partial penectomy:** amputation of the distal penis with a negative margin, leaving a **functional stump — the patient can pass urine standing without soiling the scrotum/clothes** (classically ≥ 2–3 cm; "minimum 2 cm, maximum — whatever can be saved"; do not cut normal shaft just to keep "2 cm"). The definition is functional, not a fixed length: the patient can **hold the stump with his fingers to void standing**, and can have sexual activity.
 - **Total penectomy:** removal of the entire penis including the corpora down to their crural attachments, with **perineal urethrostomy**. For tumours where a functional stump cannot remain (e.g. within ≈ 1 cm of the root).
 - **Subtotal vs total vs radical (class definitions):** removal at the suspensory ligament (dividing it) = subtotal; dissecting the corpora down to just short of scraping them off the ischiopubic rami = total; scraping each crus off the ischiopubic ramus = radical.
 - **Notebook [case sheet]:** radical penectomy = complete excision of the penis with the suspensory ligament. If a total penectomy is planned, always say **"total penectomy with perineal urethrostomy"**.
@@ -373,6 +374,7 @@ Marking conventions:
 ### Partial penectomy: planning [case sheet]
 - Tailor the decision to the patient: check the **scrotum** for any swelling (hydrocele) and the **pubic fat** (especially a buried penis).
 - The length after partial penectomy should be adequate for **voiding standing without soiling the clothes** and for **penetration**.
+- Before the incision, **cover the tumour with a glove finger** (tied or sutured in place) to avoid contamination of the field.
 
 ### Steps of total penectomy with perineal urethrostomy
 1. Elliptical incision at the base of the penis; divide the suspensory ligament; ligate the dorsal neurovascular bundle.
@@ -483,6 +485,7 @@ Marking conventions:
 ## 14. Follow-up
 
 - **Self-examination** of the penis and groins, taught to the patient.
+- **Local examination is the key part of every follow-up visit** — do not just order sonography or blood tests.
 - **Clinical examination of the primary and groins** at every visit, with groin USG ± FNAC as needed; CT/PET for high-risk pN+ patients.
 - Schedule: **every 3 months for the first 2 years**, then **every 6 months to 5 years**.
 - Most recurrences occur within the first 2 years. A patient with no recurrence in 2 years has a ≈ 95% chance of staying disease-free; with none at 5 years, ≈ 98%. In pN0 disease, 5-year cancer-specific survival is > 90–95%.
@@ -796,4 +799,7 @@ Marking conventions:
 - **Quote guidelines accurately and in their order** ("CT abdomen/pelvis and chest; PET-CT is an option") — if unsure of a number (RT doses), say so rather than inventing.
 - **Avoid far-fetched answers** (DRE for "pelvic deposits", "punctate bleeding means aggressive tumour"). A simple honest answer is always better.
 - **Come prepared**: the case is circulated beforehand. Mistakes are welcome in class — not in the exam.
+- **OSCE photo stations:** about 2 minutes per slide. For investigations, write the diagnostic tests first (**biopsy, groin USG**), not routine CBC.
+- **Answer for the case shown:** for a small lesion, listing total penectomy is overtreatment and loses marks — say WLE / glans resurfacing / glansectomy with SSG, or partial penectomy, as fits the lesion.
+- **Keep differentials to the 2–3 most likely** (carcinoma penis, condyloma, BXO); do not add herpes unnecessarily.
 - Speak in scientific, impersonal language when describing steps ("the urethra is mobilised…"), not "you will do… I will save…".
