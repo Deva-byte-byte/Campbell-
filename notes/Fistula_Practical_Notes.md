@@ -222,6 +222,8 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - Notebook list: location of the fistula; number and size; margins (induration/inflammation); relation to the ureteric orifice; foreign body/suture/stone; bladder capacity. **Mature fistula:** fibrosed, well-marginated, smooth margin. **Immature fistula:** bullous oedema around the fistula with indurated, irregular margins. **[case sheet]**
 - **Number, size, site** (relation to trigone, bladder neck, **ureteric orifices**), maturity (mature: smooth edges, distinct ostium; immature: oedema and bullous inflammation around an indistinct opening — not ready), surrounding mucosa, **suture material/foreign body/stone in the bladder**, slough, **bladder capacity** (small bladder may need augmentation; fistula near the orifice may need reimplantation), urine jets from both orifices, **biopsy** if malignancy suspected or after radiotherapy.
 - A guide wire through the fistula from the bladder that comes out of the vagina confirms the track.
+- Combine with **vaginoscopy** to confirm the vaginal opening and assess vaginal capacity; pass **ureteric catheters into both ureters (± RGP)** to exclude a ureteric stricture or an associated ureteric fistula — even without hydronephrosis.
+- Ureteric catheters also help identify the fistula and the orifices at repair (a wire or catheter coming out through the vagina marks the track).
 - **RGP** only if CT-IVU findings are doubtful/equivocal or to evaluate the ureter near the fistula (not routinely as the first test). **[case sheet]**
 - **EUA package:** P/S + P/V + cystoscopy ± RGP; can be done separately or immediately before the repair.
 
@@ -236,6 +238,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ### Criteria for conservative / minimally invasive management
 - Fistula ≤3 mm, recent (<3 weeks; early detection), long oblique track, leak decreasing after catheterisation, no infection/inflammation → PUC placement + anticholinergics; re-evaluate at 3 weeks (notebook) to 4–6 weeks (class). **[case sheet]**
 - **Contraindications to conservative trial:** radiation-induced, malignancy, extensive scarring, >6 weeks old, leak not decreasing after 4–6 weeks of catheterisation.
+- **Class criteria (paeds/fistula class):** small (<5 mm, at most <1 cm), long oblique track, uncomplicated fistula → continuous bladder drainage for ≈3 weeks or longer with anticholinergics. Other minimally invasive options for a small VVF: **electrofulguration of the tract, laser ablation, fibrin glue injection** (into the tract or between the bladder and vaginal layers) — role controversial, success not well documented. Contraindicated with scarring or a large fistula.
 
 ### Timing of repair
 - **Intra-operatively recognised / within 72 hours ("golden period")** → immediate repair (notebook: a post-surgical fistula diagnosed within 72 hours, if simple and small, → immediate repair can be considered; after 72 hours → wait 3 months). **[case sheet]**
@@ -259,6 +262,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 
 - **Notebook choice of route:** transabdominal → supratrigonal (high) fistula, narrow vagina, fistula near the ureteric orifice, small bladder capacity, associated UVF; transvaginal → low-lying fistula, capacious vagina. **[case sheet]**
 - In expert hands both routes give >90% success; choose by fistula characteristics and your training. Purely transvesical repair without opening the abdomen (excise tract, close bladder vertically and horizontally) also gives good results in published series (class experience of 50 cases).
+- Class: the vaginal route suits a simple, supratrigonal fistula well away from the ureteric orifices when no augmentation or reimplantation is needed; the abdominal route otherwise. There is **no absolute contraindication to the vaginal route except the need for ureteric reimplantation or augmentation** — experienced surgeons repair all types vaginally (one teacher cited a surgeon with more than 5000 vaginal repairs). In the exam, classify the fistula and state the route your unit follows.
 
 ---
 
@@ -367,6 +371,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - Identify the ureter at the uterine artery crossing and uterosacral area; dissect the bladder well off the cervix/vault; avoid blind haemostatic sutures; limit cautery near the bladder/ureter.
 - **High-risk patients for post-hysterectomy VVF:** previous LSCS, endometriosis, PID/infection, diabetes/atherosclerosis, prior radiotherapy.
 - Pre-operative ureteric stents/lighted stents in difficult cases (help identification; do not reduce injury rate); pre-operative hydration and furosemide; **cystoscopy at the end of difficult surgery** with IV indigo carmine/methylene blue for jets; check ureteric peristalsis.
+- For the gynaecologist, use a **≥6 Fr ureteric catheter** so that it can be felt during dissection, or a lighted catheter.
 - Watch post-operatively for ileus, fever, haematuria, flank pain, prolonged drain output; check drain creatinine.
 - Prevention is not always possible; aim for early recognition and repair.
 
@@ -501,6 +506,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - First rephrase: *"a young woman after hysterectomy with left flank pain and continuous leak but normal intermittent voiding — my first diagnosis is a left ureterovaginal fistula; a small VVF near the orifice is less likely."*
 - Do not add "VVF with stone" or details of obliquity before investigations; diagnosis after history and examination remains UVF (associated VVF only if asked: "possible in up to 25%, I will look for it").
 - Why speculum often fails: small fistula high at the vault angle, oedema, inflammation.
+- **Exam tips from this case:** plan the history in your mind — first what the fluid is, then its character (continuous/intermittent, volume, pads), then associated symptoms and the surgical/radiation history; give only the differentials that fit (sometimes only one) — whatever you say you must defend; when shown reports, give the key points only (do not read every line) and ask for the next investigation at once.
 - **Investigations:** CBC, creatinine, urine routine/culture (often contaminated); ultrasound — kidneys normal/mild left hydronephrosis, fluid pooling in the vagina (say this and move on); **CT urography with delayed images**: mild left hydroureteronephrosis, abrupt narrowing of the distal ureter before the VUJ, periureteric collection along the lower ureter tracking retrovesically, fluid pooling in the vagina; report also noted a thin streak of contrast from the bladder to the anterior vaginal wall.
 - **Diagnosis:** distal left UVF (possibly with a small VVF).
 
@@ -536,6 +542,11 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - **Why no flank pain:** no significant collection or obstruction — probably a nick rather than a ligation/transection.
 - Contrast with Case 5: there the leak plus pain localised to the ureter; here no pain and leak despite catheter.
 - Management: as for UVF — cystoscopy, RGP, DJ stent; reimplantation if stenting fails.
+- **Sequence answer given in this class:** cystoscopy → **RGP first as a "road map"** (slow instillation under fluoroscopy; you are never penalised for asking an RGP) → if contrast goes up, pass a **guide wire (pathfinder)** — if the ureter is not completely transected it usually reaches the upper tract → only then a **small (4.5 Fr) ureteroscope**. Do not start with ureteroscopy: it pushes fluid, mucosa/slough and disrupted fibres obscure the view, and it can extend the injury. (Contrast with the Case 3 unit protocol of wire first without RGP — both are defended in class.) A rendezvous procedure (antegrade wire retrieved with the ureteroscope) is another option.
+- **What was done:** the wire kept entering the fistulous track; with a small ureteroscope and saline under slight pressure the mucosa was seen on one side, the wire was passed along it into the kidney and a DJ stent placed.
+- **Leak recurs after the stent is removed at 3 months** → definitive surgery (reimplantation), after repeat imaging (CT urography); the track is epithelialised and will not heal (like a fistula-in-ano). A long-term (1-year) stent only for a debilitated patient unfit for surgery. Thermal injury in laparoscopic surgery causes delayed necrosis.
+- **Lower ureteric injury: no ureteroureterostomy** even if the distal stump is found — poor blood supply of the lower ureter, ischaemic fibrotic area, and a static column of urine between the anastomosis and the VUJ → recurrence; **reimplant** instead. A Boari flap works well because the bladder has a rich blood supply.
+- Another presentation: no leak after stent removal, but pain and hydronephrosis 6 weeks later → the fistula has healed by fibrosis (stricture) → reimplantation.
 
 ---
 
