@@ -538,7 +538,6 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **A broad-based tumour justifies going straight to MRI.** In one case CT suggested muscle invasion after TURBT and MRI showed only blood clot; no tumour was found.
 - **Model exam answer (one class):** *"MRI is a very good investigation, still evolving. It gives very good anatomical resolution and may help decide T1 vs T2. Contrast CT urography is still considered the best answer at present."* **[Practicals Cases]**: *"MRI has very good anatomical resolution and can differentiate T1 from T2, but CECT is still the best at present; in future the role of MRI may get established."*
 - **Another class's line:** say CT urography first (most examiners and guidelines prefer it), and if asked say MRI is equal or better for local staging and is used when CT contrast is unsafe. If asked "best for local staging", say **MRI**. If you say MRI, expect VI-RADS questions.
-- **Current EAU position:** CTU is preferred for the upper tracts; mpMRI (VI-RADS) is superior to CT for T staging and can be considered before TURBT; CT and MRI are about equal for nodes and T3 **(standard answer)**.
 - **Neither can detect microscopic perivesical invasion.**
 - **MRI distinguishes prostatic stromal from urethral involvement.**
 
@@ -1305,7 +1304,6 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - **Small oral sips from day 1** (120–200 mL/day, about 30 mL/h, or 15–20 mL every half hour) to keep the throat moist.
   - Flatus usually after 48–72 h (day 3–4), then advance liquids gradually.
 - **Instruct patients about quantity:** patients who gulp large volumes vomit and mimic obstruction (an Alzheimer's patient kept drinking and had recurrent distension).
-- Other ERAS elements not discussed in class **(standard answer)**: early feeding, alvimopan where available, chewing gum, avoiding routine NG tubes, early mobilisation, goal-directed fluids, multimodal opioid-sparing analgesia.
 
 ---
 
@@ -1366,7 +1364,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 >
 > **History of presenting illness:** date and type of surgery and diversion; **final histopathology (pT, pN, nodes retrieved, margins including ureteric and urethral, LVI, variant)**; **NAC/adjuvant therapy given** (drug, cycles); current symptoms — flank pain, fever, **stoma output and appliance problems**, bowel function, vomiting/distension, weight loss, bone pain; for neobladder — continence day/night, CIC, mucus, retention.
 >
-> **Negative history:** no fever/rigors (pyelonephritis), no flank pain (uretero-ileal stricture), no haematuria/urethral discharge (urethral recurrence), no bone pain, cough, jaundice (metastases), no diarrhoea (B12/bile salt), no fatigue/breathlessness (acidosis) **(standard answer)**.
+> **Negative history:** the template negatives (section 2): no fever, flank pain, backache, weight loss, loss of appetite, bone pain, chest pain, breathlessness, jaundice, decreased output, facial puffiness, pedal oedema, nausea/vomiting. **[case sheet]**
 >
 > **Past / personal / family history:** comorbidities, renal function before surgery, smoking now.
 >
