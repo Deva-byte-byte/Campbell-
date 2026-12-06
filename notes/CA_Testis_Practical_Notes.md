@@ -67,7 +67,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 | Ask | Why |
 |---|---|
 | **Side**; where did it **appear first** (groin → scrotum = hernia; scrotum only = scrotal) | Inguinoscrotal vs pure scrotal swelling |
-| **Duration, onset** (sudden or insidious), **progression**; size at onset and now | Tunica vaginalis hydrocele takes 1–2 years; tumour grows over weeks to months; torsion within half an hour; epididymo-orchitis over hours with fever |
+| **Duration, onset** (sudden or insidious), **progression**; size at onset and now | Tunica vaginalis hydrocele takes 1–2 years; tumour grows over weeks to months; torsion within half an hour; epididymo-orchitis over hours with fever. A short history (3–6 months) of a large swelling often only means the patient noticed it late (many men do not look at their genitalia) |
 | **Rate of growth**; any **sudden increase in size** | See causes below |
 | **Any decrease in size; change on lying down, coughing, straining** | Hernia, varicocele, communicating hydrocele |
 | **Pain**: present or not, type (dull/dragging/sharp), relieved on elevation? | Painless in most tumours; pain in 10% (haemorrhage, infarction) |
@@ -83,7 +83,8 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
   - Trauma → haematocele / haematoma.
   - Infection → abscess, pyocele, epididymo-orchitis on an existing hydrocele.
   - Torsion (of the testis, or of a testis harbouring a tumour).
-  - Malignant change in a previously benign swelling; secondary hydrocele.
+  - Malignant change in a previously benign swelling; secondary hydrocele (commoner).
+  - Extravasation of urine into the scrotum after urethral injury (rare).
 - **Painful scrotal swellings:** torsion, acute epididymo-orchitis, trauma/haematoma, infected hydrocele/pyocele, haemorrhage or infarction in a tumour, strangulated hernia.
 - **Painless scrotal swellings:** tunica vaginalis hydrocele, complete (inguinoscrotal) hernia, chronic epididymo-orchitis, tuberculosis, gumma, tense hydrocele, tumour, varicocele, epididymal cyst/spermatocele.
 - **Organise the answer in three axes** (more marks for the framing than for the list): painful vs painless; acute vs gradual; with or without fever; and testicular vs extratesticular.
@@ -132,7 +133,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 ## 3. The standard case sheet: examination
 
 ### General examination [case sheet]
-- Conscious, oriented, co-operative; built and nourishment; **weight, performance status (ECOG/KPS)**; temperature, pulse, BP, RR.
+- Conscious, oriented (time, place, person), co-operative; built and nourishment; **weight, performance status (ECOG/KPS)**; temperature, pulse, BP, RR.
 - Pallor, cyanosis, jaundice, pedal oedema.
 - **Lymph nodes: left supraclavicular (Virchow's)** and generalised lymphadenopathy (lymphoma) **[case sheet]**.
 - **Gynaecomastia** (examine the chest) and **secondary sexual characters** **[case sheet]**.
@@ -142,6 +143,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 ### Abdomen [case sheet]
 - **Inspection:** shape, umbilicus, fullness, quadrants moving with respiration, scars, sinuses.
 - **Palpation:** tenderness, **retroperitoneal mass (para-aortic, epigastric, left hypochondrium)**, liver, spleen.
+- **Percussion and auscultation:** normal **[case sheet]**.
 - **Regions of the abdomen are nine** (not 11). The examiner knows only nine: examine the nine regions, and separately the inguinoscrotal regions and the left supraclavicular fossa.
 - **Inguinal region**: inspect and palpate; **inguinal nodes matter if the scrotal skin is involved** or there has been scrotal surgery **[case sheet]**.
 
@@ -149,7 +151,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - Examine **standing and supine**, in a warm, well-lit room, after explaining and with a chaperone.
 - Scrotal development, rugosity (preserved or lost), **empty scrotal sac** on either side.
 - Swelling: side, site, size, shape, number; **relation to the testis**; whether it **crosses the median raphe**, pushes the penis or the opposite testis to the other side.
-- Skin over the swelling: smooth, stretched, scars, sinuses (posterior sinus = TB; anterior = syphilis), ulceration, discharge, redness.
+- Skin over the swelling: smooth, lobulated, stretched, scars, sinuses (posterior sinus = TB; anterior = syphilis), ulceration, discharge, redness.
 - Impulse on coughing.
 - Penis: midline, prepuce, meatus, BXO changes; circumcised or not.
 - **When a picture is shown, describe only what you see** ("the left hemiscrotum is enlarged, the swelling appears confined to the scrotum, the skin over it is normal, rugosity preserved, the median raphe is displaced to the right"). Do not imagine findings.
@@ -160,12 +162,14 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 | **Temperature, tenderness** | Warm/tender → inflammation |
 | **Can you get above the swelling?** | Yes → purely scrotal (not a hernia) |
 | **Is the testis separately palpable from the swelling?** | No → the swelling is the testis (tumour, orchitis); yes → hydrocele/epididymal |
-| Site, size, shape, surface (smooth/nodular/irregular), margins, consistency (firm/hard/variable) | Tumour: enlarged, firm to hard, smooth or nodular, heavy |
+| Site, size, shape, surface (smooth/lobulated/nodular/irregular), margins, consistency (firm/hard/variable) | Tumour: enlarged, firm to hard, smooth or nodular, heavy |
+| **Skin over the swelling**: fixed or mobile **[case sheet]** | Fixity → scrotal wall involvement |
+| **Relation of the swelling to the testis** (upper pole, lower pole, or the swelling is the testis) **[case sheet]** | If the swelling is the testis, then palpate the epididymis and cord separately |
 | **Testicular sensation** | **Loss of testicular sensation** (not "non-tender") is the classic phrase for malignancy |
 | **Epididymis** separately felt or not; epididymal cyst | Epididymis often not felt separately in a tumour |
 | **Spermatic cord**: normal, thickened, beaded vas | Beaded vas = TB |
 | **Fluctuation, transillumination, reducibility, cough impulse** | Missing these two tests at MCh level is unforgivable |
-| Secondary hydrocele | Examine the testis after tapping if needed |
+| Associated hydrocele: primary or secondary **[case sheet]** | If secondary, the testis must be examined (after tapping if needed) |
 | Opposite testis: size, consistency, nodules | Bilateral tumour, atrophy |
 | Valsalva | Varicocele |
 
@@ -175,7 +179,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 ### DRE
 - NAD **[case sheet]**.
-- Done as completion of the examination (prostate in an older man; to rule out infective pathology such as prostatitis in a scrotal swelling). Not essential for a pure testicular swelling, but do not argue: *"as completion of my physical examination"*.
+- Done as completion of the examination (prostate in an older man; to rule out infective pathology such as prostatitis in a scrotal swelling; rectal pathology if there is constipation with bleeding). Not essential for a pure testicular swelling, but do not argue: *"as completion of my physical examination"*.
 
 ### Back and spine [case sheet]
 - Normal.
@@ -191,7 +195,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - **Causes of a non-fluctuant scrotal swelling:** solid swelling (tumour, orchitis, torsion, chronic epididymo-orchitis, gumma); very tense hydrocele; thickened skin or sac; calcified sac; thick pyocele; organised haematocele; very little fluid.
 
 ### Transillumination
-- **Technique:** dark room (or a rolled tube of dark paper / an X-ray film); patient supine; hold the scrotum steady from above and below (patient can hold it); **torch on one lateral side and the viewing tube on the opposite lateral side, so the testis is not in the path.**
+- **Technique:** dark (dim) room (or a rolled tube of dark paper / an X-ray film); patient supine, exposed from nipple to knee; hold the scrotum steady from above and below (patient can hold it); **torch on one lateral side and the viewing tube on the opposite lateral side, so the testis is not in the path.**
 - **Commonest mistake (MBBS to MS):** putting the torch above, below or behind, so that the testis comes in between. The testis lies posteriorly: never put the torch posteriorly.
 - **Principles:** light travels in a straight line; it is dispersed/diffused through clear fluid; refraction (red glow).
 - **Transillumination-negative hydrocele:** thickened scrotal skin (e.g. after previous inflammation), thickened or calcified sac, chylocele, haematocele, pyocele.
@@ -314,7 +318,8 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
   - **Markers raised or clinical suspicion high:** CT before (or simultaneously with) orchidectomy.
   - **Markers normal and diagnosis not certain:** CT can follow the HPE.
   - **Torsion of a tumour, or a patient needing urgent surgery:** orchidectomy first, staging after.
-- **What to look for:** nodes in the **landing zones** (size, number, relation to great vessels, renal vein compression, hydronephrosis), retrocrural/supraclavicular disease, lung, liver, bone, IVC compression/thrombus (thrombus is uncommon; bulky nodes compress the IVC).
+- **Technique:** CT chest can be plain; abdomen and pelvis contrast-enhanced.
+- **What to look for:** nodes in the **landing zones** (enlarged > 10 mm or lying anterior to the great vessels; size, number, relation to great vessels, renal vein compression, hydronephrosis), retrocrural/supraclavicular disease, lung, liver, bone, IVC compression/thrombus (thrombus is uncommon; bulky nodes compress the IVC).
 
 ### Chest X-ray or CT chest?
 - CT chest is more sensitive: **about 10% of NSGCT patients have pulmonary nodules not seen on chest X-ray**, many subpleural. A chest X-ray alone is acceptable only for low-risk seminoma with a normal CT abdomen; give the reason if the examiner asks "why not an X-ray?".
@@ -377,6 +382,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 1. GA/SA, supine; 5–7 cm **inguinal incision** in the line of the inguinal canal (2 fingers above the inguinal ligament, parallel to it).
 2. Camper's and Scarpa's fasciae; **open the external oblique aponeurosis** in the line of its fibres; preserve the **ilioinguinal nerve**.
 3. **Loop the cord at the external ring and control/clamp the cord at the deep ring before touching the testis** (to prevent tumour cells being squeezed into the veins/lymphatics). Never handle or deliver the tumour before cord control.
+   - *"But the testis was handled in the OPD and during transillumination?"* Gentle clinical examination is not the concern; delivering the testis under anaesthesia through a narrow external ring squeezes it hard. Once the cord is controlled and divided, any handling or pressure on the tumour is safe.
 4. Deliver the testis from the scrotum, dividing the gubernaculum; (Chevassu manoeuvre if needed).
 5. **Divide the cord at the deep ring** ("high"): vas ligated separately; cord vessels transfixed with **non-absorbable suture**.
 6. **Leave a long Prolene (blue, non-absorbable) suture on the cord stump** and push it back through the deep ring so the stump can be found and excised at a later RPLND.
@@ -544,7 +550,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 | Option | Pros | Cons |
 |---|---|---|
 | **Active surveillance** (preferred for **low risk**; option for high risk) | 70–80% cured by orchidectomy alone; no overtreatment; relapse is salvaged with chemotherapy | Relapse 20–30% (90% within 2 years, 60–70% in the retroperitoneum); needs compliance (markers 2-monthly in the first year); repeated CT (radiation); anxiety |
-| **One cycle of BEP** (preferred for **high risk**, LVI +) | Lowest relapse: from 50% down to about **1–3%**; treats micrometastases; no specialised centre | Overtreats 50–80%; chemotherapy toxicity (hair loss, fatigue, neuropathy, lung); does not treat teratoma; still needs surveillance |
+| **One cycle of BEP** (preferred for **high risk**, LVI +) | Lowest relapse: from 50% down to about **1–3%**; treats micrometastases; no specialised centre | Overtreats 50–80%; chemotherapy toxicity (hair loss, fatigue, neuropathy, lung); does not treat teratoma; still needs surveillance. A relapse after 1 × BEP is not chemoresistant — the real issue is overtreatment |
 | **Primary nerve-sparing RPLND** (modified template) | Avoids chemotherapy; **accurate tissue staging**; removes teratoma; tissues soft (not post-chemo); antegrade ejaculation preserved (> 90%, one series 93% at 1 year, no recurrences); no need for routine abdominal CT afterwards | Major abdominal surgery in an expert centre; small risk of ejaculatory dysfunction; 10% still relapse (outside the field) and need chemotherapy |
 
 - **Choice:** low risk → surveillance; high risk → **1 × BEP** (strongly recommended for LVI +) or surveillance, or nerve-sparing RPLND for those who want to avoid chemotherapy but cannot follow surveillance. Rarely an anxious low-risk patient wants therapy.
@@ -621,6 +627,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 ### Templates
 - **Full bilateral template:** bulky disease, post-chemotherapy masses (Cases 5 and 6).
+- **Modified (unilateral) template:** clinical stage I or IIA, or a very small post-chemotherapy residual mass.
 - The remnant of the gonadal vein and cord (the Prolene marker at the deep ring) is removed.
 - **Case 1** (left, small residual mass, post-chemo): left modified template, laparoscopic: superiorly the renal vein, inferiorly the common iliac, laterally the ureter, medially the IVC/interaortocaval region.
 
@@ -1151,7 +1158,8 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - **Ask for markers before orchidectomy** and after 4 half-lives; know half-lives.
 - **Do not offer biopsy** of a testicular mass; if pressed, explain why.
 - When the examiner asks the next step after a complication (e.g. flank pain), give the **simple, safe first step** (creatinine, USG) — let the examiner lead.
-- **Describe a CT** by modality, phase, site, size in two dimensions, relation to vessels, hydronephrosis, other organs; the examiner should be able to see the film with closed eyes.
+- **Describe a CT** by modality, phase, site, size in two dimensions, relation to vessels, hydronephrosis, other organs; the examiner should be able to see the film with closed eyes. Go straight to the mass (the normal organs can be said in one line at the end); a left-sided mass in the para-aortic region is simply "para-aortic".
+- **Prepare in writing the sequence of questions for about 10 common exam presentations** (scrotal swelling, haematuria, flank pain…) — about ten questions for each symptom — and practise them, so that the history comes out systematically.
 - **Name the regimen and the number of cycles** (3 × BEP, 4 × EP, carboplatin AUC 7 × 1); do not say "chemotherapy" alone.
 - **Use the correct risk system:** stage I risk factors only for N0; IGCCCG for metastatic disease.
 - **Specimen station:** identify and justify in one sentence (e.g. "radical orchidectomy specimen — long cord indicates the inguinal approach; homogeneous cream cut surface suggests seminoma").

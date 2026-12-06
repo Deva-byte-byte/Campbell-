@@ -1031,7 +1031,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ## 18. Special kidneys: duplex, CKD and the solitary kidney
 
 **Duplex kidney**
-- **Weigert–Meyer law:** the **upper-moiety ureter opens inferomedial** (ectopic, prone to obstruction or ureterocele); the **lower-moiety ureter opens superolateral** (prone to reflux). Class said the upper moiety opens "medial". **(Correct: inferomedial (caudal and medial) to the lower-moiety orifice.)** Exceptions occur (Stephens).
+- **Weigert–Meyer law:** the **upper-moiety ureter opens inferomedial** (ectopic, prone to obstruction or ureterocele); the **lower-moiety ureter opens superolateral** (prone to reflux). Class said the upper moiety opens "medial". **(Correct: inferomedial (caudal and medial) to the lower-moiety orifice.)** Exceptions occur (Stephens). Class example of the exception: an upper-moiety orifice that lies superolateral to the lower one refluxes instead of obstructing.
+- **Terminology:** complete duplication with two separate orifices = **double ureter**; two ureters that join somewhere along their course = **bifid ureter**.
 - **Imaging:** contrast CT or urography shows duplication better than NCCT. Check the moiety function on DTPA (each moiety can have a different pattern).
 - **At URS, identify the correct ureter** (RGP of each orifice). A scope going up the wrong ureter is a known pitfall.
 - **Surgery for a stricture after an impacted stone in duplex:**
@@ -1272,9 +1273,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **DJ or URS:** already 5 days on antibiotics, afebrile, TLC 11,000, no pus cells, poor EF. One definitive sitting avoids repeated procedures.
 - **Best answer:** cystoscopy, look at the efflux from the left orifice (± gentle RGP), then decide: **turbid means DJ only; clear means URS may be considered.**
 
-**What happened:** URS + DJ. On day 1 he was lethargic, with TLC 26,000, urine output 800 mL, Na 126, K 3.4 and creatinine 3.9. **Culture: Candida** (fungal sepsis from uncontrolled diabetes and immunocompromise). He was treated with fluconazole or amphotericin per sensitivity and **slow sodium correction**, and improved.
+**What happened:** URS + DJ. On day 1 he was lethargic, with TLC 26,000, urine output 800 mL, Na 126, K 3.4 and creatinine 3.9. **Culture: Candida** (fungal sepsis from uncontrolled diabetes and immunocompromise). He was treated with an antifungal per sensitivity (fluconazole, caspofungin, voriconazole or amphotericin), a higher-dose antibiotic, and **slow sodium correction**, and improved.
 
-**Lessons:** frank pus means no endoscopy: DJ only. Doing URS in pyonephrosis is not an exam answer.
+**Lessons:** frank pus means no endoscopy: DJ only. Doing URS in pyonephrosis is not an exam answer. Use the word "options" only when there are real alternatives (e.g. radical prostatectomy vs radiotherapy); for a VUJ stone say what you will do (drain or remove) and why. When debating PCN vs DJ, **prioritise the reasons** (old, sick, diabetic, raised TLC, poor EF) before the technical ones (local anaesthesia, bedside).
 
 ### Case 5 – A 50-year-old woman: right VUJ stone (15.7 mm) with urosepsis; subcapsular collection after URS
 
