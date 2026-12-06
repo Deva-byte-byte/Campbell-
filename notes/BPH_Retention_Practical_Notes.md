@@ -1,6 +1,6 @@
 # BPH, LUTS and Urinary Retention – Practical Exam Notes
 
-Compiled from five BPH / LUTS case-discussion classes (about 14 long and short cases): AUR, chronic retention, raised PSA, bladder and renal stones, recurrent gland after TURP, prostatitis and abscess, hernia, MIST, lasers, open prostatectomy and TUR syndrome. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where current guidelines differ from what was taught, a **Note** says so.
+Compiled from five BPH / LUTS case-discussion classes (about 14 long and short cases): AUR, chronic retention, raised PSA, bladder and renal stones, recurrent gland after TURP, prostatitis and abscess, hernia, MIST, lasers, open prostatectomy and TUR syndrome. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
 
 1. Definitions: nocturia, IPSS, retention
 2. History and examination (including DRE)
@@ -40,7 +40,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 
 ### IPSS (International Prostate Symptom Score)
 - **7 questions** (incomplete emptying, frequency, intermittency, urgency, weak stream, straining, nocturia), each scored **0–5**, for a **total of 0–35**. A **separate quality-of-life (bother) question** is scored **0–6**.
-- **Mild 0–7 (taught as 1–7), moderate 8–19, severe 20–35.**
+- **Mild 0–7, moderate 8–19, severe 20–35.** (Taught as 1–7. **Correct:** mild is 0–7.)
 - **Clinical importance:** quantifies severity and **bother**; guides treatment (mild → watchful waiting; moderate or severe → medical or surgical); monitors response; used in trials. It is **not diagnostic** of BPH (it is not specific to it).
 - Write it as a fraction: "IPSS 12/35, QoL 4".
 
@@ -174,7 +174,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 ### Choice of alpha-blocker
 - **Silodosin** was chosen in the class case: the most **α1A-selective**, so **least cardiovascular / orthostatic effect**. That suits a patient with **IHD, post-CABG, already on antihypertensives**. (Side effect: **ejaculatory dysfunction**.)
 - Onset: action starts within **hours (6–8 h)**; maximum effect by **3–7 days**.
-- **Alfuzosin** has the strongest trial evidence for TWOC success (ALFAUR) **(standard answer)**. Tamsulosin is also used.
+- Silodosin was called the drug of choice for AUR. (**Correct:** the best TWOC evidence is for **alfuzosin** (ALFAUR) and tamsulosin; any alpha-blocker for 2–3 days before TWOC is accepted.)
 - **5-ARIs do not help the TWOC.** They act on the **static** component, take **3–6 months**, and need a prostate > 40 g. Start them (combination therapy) for **long-term progression risk**.
 
 ### Indications for combination therapy (alpha-blocker + 5-ARI)
@@ -183,6 +183,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
   - **PSA > 1.4–1.6 ng/mL** (a surrogate for volume)
   - **PVR > 100 mL** (practically: **> one-third of the pre-void volume**)
   - **Qmax < 10 mL/s**
+  - (**Correct:** EAU's criteria for combination therapy are moderate–severe LUTS with **prostate > 40 mL and/or PSA > 1.4–1.6**. PVR and Qmax are risk factors for progression, not formal criteria.)
 - Otherwise (prostate < 40 g, no risk factors) → **alpha-blocker alone** (choose an agent for convenience and side-effect profile).
 
 ### How to conduct a TWOC
@@ -254,7 +255,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Transvesical vs retropubic open prostatectomy (standard answer):** **transvesical (Freyer)** if there is a bladder **stone, diverticulum or large intravesical median lobe**; **retropubic (Millin)** otherwise.
 
 ### Ejaculation-preserving options (for example a 55-year-old who wants antegrade ejaculation)
-- **Prostatic urethral lift (UroLift):** a median lobe was earlier a contraindication; newer techniques now treat it.
+- **Prostatic urethral lift (UroLift):** taught that a median lobe is no longer a contraindication. (**Correct:** an obstructive median lobe is still a contraindication for standard UroLift; only the MedLift technique treats selected median lobes.)
 - **Water-vapour thermal therapy (Rezum).**
 - **Ejaculation-preserving TURP:** leave **10–15 mm (1–1.5 cm)** of tissue **just proximal to the verumontanum** (paracollicular tissue) ± preserve the bladder neck. This lowers the risk of retrograde ejaculation but is **not guaranteed**.
 - Others **(standard answer):** Aquablation, iTIND, prostatic artery embolisation.
@@ -277,7 +278,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Free/total PSA ratio:** a **high ratio (> 0.25) favours benign disease**; **< 0.1 is suspicious**. (The case: 0.384 → benign.)
 - **PSA density (PSAD) = PSA ÷ prostate volume (USG). > 0.15 is suspicious** (case: 9.14 ÷ 80 ≈ 0.11).
 - **PSA velocity / doubling time**, repeat PSA.
-- **5-ARI for ≥ 6 months halves PSA, so multiply by 2** to get the true value (some sources: ×2.3–2.5 after long use).
+- **5-ARI for ≥ 6 months halves PSA, so multiply by 2** to get the true value. A chat question quoted ×2.5 at 6 months. (**Correct:** ×2 after 6 months; some use ×2.3–2.5 only after more than 2 years.)
 - **Alpha-blockers do not change PSA** **(standard answer)**.
 
 ### Infection and PSA
@@ -293,7 +294,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 3. **TRUS vs MRI-fusion biopsy:** fusion is **not available everywhere and not needed in every patient**. If a TRUS biopsy is negative but clinical or lab suspicion persists → **fusion biopsy**.
 
 - MRI also shows **extraprostatic extension** and highly suspicious areas.
-- **Note:** EAU now prefers **transperineal** biopsy (lower infection risk).
+- TRUS (transrectal) biopsy was taught. (**Correct:** EAU now prefers **transperineal** biopsy because of its lower infection risk.)
 - **Case outcome:** PI-RADS 3 → biopsy → **chronic prostatitis**. Then uroflow: voided volume **114 mL (< 150 → not reliable)**, Qmax 3, Qave 1.56; IPSS 21. **Treat the UTI, then TURP.**
 
 ---
@@ -429,7 +430,7 @@ Asking negatives shows the examiner what you are thinking. Group them:
   - Also note nodularity, surface, fixity of the rectal mucosa and blood on the glove.
 - **Typical normal record:** "Grade II enlargement, firm, smooth, non-tender, median sulcus felt, rectal mucosa mobile, no faecal loading, no blood on the glove; anal tone normal."
 - **Tender prostate = prostatitis.** **Boggy, fluctuant, warm = abscess** (see section 23).
-- **Giant prostate:** **> 500 g** **(standard answer: some define it as > 200–500 g)**. It can be palpated suprapubically. A 650 g gland was reported by the faculty.
+- **Giant prostate:** taught as **> 500 g**. (**Correct:** most literature defines a giant prostate as **> 200 g**; > 500 g is "massive".) It can be palpated suprapubically. A 650 g gland was reported by the faculty.
 - **Normal prostate weight 18–20 g.** It starts enlarging after the fourth decade.
 
 ---
@@ -472,8 +473,8 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - diverticula and saccules
   - bladder weight
   - PUA (on TRUS)
-  - PCAR: **> 0.8 (80%) obstructive** in this class; one answer quoted < 0.7 as non-obstructive
-- **Note:** the class was unsure about the PUA cut-off; > 35° is the published value.
+  - PCAR: **> 0.8 (80%) obstructive**; one answer quoted < 0.7 as non-obstructive (**Correct:** PCAR ≥ 0.8 suggests BOO)
+- One faculty member doubted the PUA cut-off of 35° and guessed 110–120°. (**Correct:** **PUA ≥ 35°** on TRUS is associated with BOO. 35° was right.)
 
 ### IPP: full significance
 - **Correlates with symptoms, bother and obstruction better than prostate size.**
@@ -486,7 +487,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 
 ### Uroflowmetry: interpretation
 - **Voided volume < 150 mL makes the study unreliable** (114 mL and 156 mL were both questioned in class).
-- **Ignore a narrow spike lasting < 3 s.** It is an artefact from straining. Read Qmax from the sustained part of the curve (here 16.5 mL/s became < 10 mL/s). **(ICS uses a 2-second rule for artefacts: standard answer.)**
+- **Ignore a narrow spike lasting < 3 s.** It is an artefact from straining. Read Qmax from the sustained part of the curve (here 16.5 mL/s became < 10 mL/s). (**Correct:** ICS says to ignore spikes shorter than **2 seconds**; 3 s was taught.)
 - **Patterns:**
   - **Prolonged, flattened (blunted) curve:** BOO (prostate)
   - **Box / plateau:** stricture
@@ -508,7 +509,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 - **Don't comment on a "VUJ stone" until you have seen the sagittal / reconstructed images.** It may lie in a **diverticulum** or behind the IPP. Always ask for the plain film.
 
 ### PSA: screening and selection
-- **Guideline screening:** **from 50 years, yearly**; **from 45 with a family history** (high risk); up to about 75 years; always after **informing the patient** that it is a screening test.
+- **Guideline screening:** taught as **from 50 years, yearly**; **from 45 with a family history**; up to about 75 years; always after **informing the patient**. (**Correct, EAU:** offer from 50, from 45 with a family history or African descent, and from 40 with a BRCA2 mutation. The interval is risk-adapted (2–8 years), not yearly.)
 - **A positive DRE → PSA regardless of age.**
 - **PSA in follow-up** after treatment of cancer: nadir after radical prostatectomy or radiotherapy, and response to hormones.
 - **EAU:** not routine unless the patient asks, or DRE is abnormal. **In India it is routinely asked for in the exam.** Listing PSA in a BPH case is not wrong.
@@ -518,11 +519,11 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - even if it came back 12, would you do an MRI or biopsy? It would only add confusion
   - Say: "In view of his age and the infection, this is not the right time for PSA."
 - **PSA rises with age and gland size.**
-- **Case: PSA 11.2 with a 130 cc gland.** PSAD = 11.2 ÷ 130 ≈ **0.09**, below 0.15 and favouring benign disease. (The class quoted 0.01, which is an arithmetic slip.) If in doubt, do **mpMRI before surgery**: PSAD and PI-RADS complement each other, and PSAD improves the negative predictive value of MRI.
+- **Case: PSA 11.2 with a 130 cc gland.** PSAD = 11.2 ÷ 130 ≈ **0.09**, below 0.15 and favouring benign disease. (Class said 0.01. **Correct:** 11.2 ÷ 130 = **0.086**.) If in doubt, do **mpMRI before surgery**: PSAD and PI-RADS complement each other, and PSAD improves the negative predictive value of MRI.
 
 ### Raised PSA in a recurrent / previously operated gland (77 M, TURP in 2013)
 - **TURP 10 years earlier** for a 240 g gland; now IPSS 16, **124–157 cc**, PSA 19.8, culture negative, MRI benign (chronic prostatitis, no restriction), **PSAD 0.12**. Uroflow Qmax 16.5 mL/s but straining, very prolonged and intermittent → BOO. Left kidney small.
-- **Regrowth after TURP is common:** the class quoted > 20% at 10 years; retreatment is about 1–2% per year **(standard answer)**.
+- **Regrowth after TURP is common:** taught as > 20% at 10 years. (**Correct:** the retreatment rate is about **1–2% per year**, roughly 10–15% at 8–10 years.)
 - **An antibiotic trial with repeat PSA only if there is clear evidence of infection.** Here urine and culture were normal and there was no fever or dysuria, so antibiotics won't help.
 - **Take USG reports with a pinch of salt.** "Mild prostatitis" from two focal 9–10 mm hypoechoic areas is wrong: prostatitis gives **diffuse** hypervascularity and is a clinical diagnosis (tender DRE).
 - **If you choose medical therapy first:** use an alpha-blocker only, **not a 5-ARI** (it lowers PSA and masks the trend). Repeat PSA after about 4 weeks.
@@ -537,8 +538,8 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 ### Alpha-blockers
 - **Onset:** hours; a good response is expected **within 1 week**. Before a TWOC give **≥ 72 h** (3–5 days). Saying "3–4 weeks" is wrong.
 - **Silodosin:**
-  - **Chosen for:** least cardiovascular effect, compatible with antihypertensives, rapid onset; the class also claimed better nocturia control.
-  - **Side effects:** dizziness, fatigue, asthenia, **anejaculation** (not truly retrograde ejaculation). The class was unsure of the frequency: 30–40% was quoted. **(Standard answer: about 28% in trials, higher in some series.)**
+  - **Chosen for:** least cardiovascular effect, compatible with antihypertensives, rapid onset. Better nocturia control was also claimed. (**Correct:** no alpha-blocker is proven better for nocturia.)
+  - **Side effects:** dizziness, fatigue, asthenia, **anejaculation** (not truly retrograde ejaculation). Quoted as 30–40% or 70–90%. (**Correct:** about **28%** in the registration trials, higher in some series.)
 - **Tamsulosin or alfuzosin** are fine if the patient is not sexually active.
 
 ### 5-ARIs: dutasteride vs finasteride
@@ -546,11 +547,11 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 |---|---|---|
 | Isoenzymes blocked | **Type 1 and 2** (dual) | **Type 2 only** |
 | DHT suppression | More complete (~90%) | ~70% |
-| Onset | Faster | Slower |
+| Onset | Faster (as taught) | Slower |
 | Long-term size reduction, side effects | Similar | Similar |
 
 - Both **reduce gland vascularity and bleeding**. There is literature for this as a class effect, but none showing one is better than the other. Some centres use 5-ARIs pre-operatively in large glands to reduce intra-operative bleeding.
-- **Full effect at 6 months** (3–6 months).
+- **Full effect at 6 months** (3–6 months). (**Correct:** dutasteride's "faster onset" is biochemical. Clinical symptom improvement takes a similar time with both.)
 - **Combination therapy (EAU):** gland > 40 cc **and** PSA > 1.6.
 
 ### Tadalafil (PDE-5 inhibitor, 5 mg daily)
@@ -587,9 +588,9 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 
 | Procedure | How it works | Size / anatomy | Median lobe? |
 |---|---|---|---|
-| **UroLift** | Implants retract the lateral lobes | Up to 80 g by guidelines; in practice small glands with bladder neck obstruction; more clips for larger glands | **No** (Midlift protocol for a small median lobe: pulls it to one lateral lobe; mention only if asked) |
-| **Rezum** | Steam injections; each treats ~10 g; max ~15 injections per handpiece (theoretically up to 150 g) | **30–80 g by guidelines** | **Yes: the only MIST that treats a median lobe** |
-| **Optilume** | **Paclitaxel-coated balloon** splits the anterior commissure (12 o'clock); paclitaxel is antifibrotic, so the tear does not heal by fibrosis and an anterior channel remains | Balloon lengths about 4.5 and 5.5 cm; **choose a balloon ~1 cm longer than the prostatic urethra**. The only procedure where **prostatic urethral length** decides suitability | — |
+| **UroLift** | Implants retract the lateral lobes | Up to 80 g as taught (**Correct:** FDA label now 30–100 mL); in practice small glands with bladder neck obstruction; more clips for larger glands | **No** (Midlift protocol for a small median lobe: pulls it to one lateral lobe; mention only if asked) |
+| **Rezum** | Steam injections; taught as "each treats ~10 g, max ~15 per handpiece, so up to 150 g" (**Correct:** about one injection per 1 cm of each lobe; the number depends on prostatic urethral length, not a fixed 10 g each) | **30–80 g by guidelines** | **Yes: the only MIST that treats a median lobe** |
+| **Optilume** | **Paclitaxel-coated balloon** splits the anterior commissure (12 o'clock); paclitaxel is antifibrotic, so the tear does not heal by fibrosis and an anterior channel remains | Balloon lengths about 4.5 and 5.5 cm; **choose a balloon ~1 cm longer than the prostatic urethra**. Taught as the only procedure where **prostatic urethral length** matters (**Correct:** urethral length also matters for UroLift implant count and iTIND sizing) | — |
 | **iTIND** | Nitinol device with 3 struts makes incisions at **12, 5 and 7 o'clock by pressure necrosis**; removed after **5 days** | Small glands | — |
 | **Aquablation** (not MIST) | Robotic high-pressure **waterjet** under **TRUS** guidance after cystoscopic and TRUS mapping, from the bladder neck to just proximal to the veru. **Spares 10–2 o'clock (the roof)**, which preserves ejaculation; everything below is ablated | Up to **150 g**; depth about **24 mm per pass**, so a thicker gland needs a second pass | **Yes, good for a median lobe** (bladder neck and median lobe are not spared) |
 
@@ -599,8 +600,8 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 ### Prostatic artery embolisation (PAE)
 - **Indications:** **frail, elderly patients unfit for surgery**, large prostates (**minimum about 40–60 g**). Not for a 30 g gland.
 - **Super-selective embolisation;** gland size does not matter once the supply is blocked.
-- The class called it "experimental"; about **60% become catheter-free** (faculty asked students to verify).
-- **Note:** EAU now lists PAE as an option for moderate–severe LUTS in men who accept less durable results, performed in experienced centres. It is no longer purely experimental.
+- Taught as "experimental". (**Correct:** EAU now lists PAE as an option for moderate–severe LUTS in men who accept less durable results, in experienced centres.)
+- About **60% become catheter-free** was taught, and faculty asked students to verify. (**Correct:** series in catheter-dependent men report about **70–80%** catheter-free.)
 
 ### Choosing the operation in the 66 M (73 g, IPSS 27, PVR 113 of 386)
 - **TURP is the gold standard.** At nearly 80 g: "In my hands I may not complete the resection in one go. **If he accepts a possible two-stage procedure, TURP; otherwise AEEP (anatomical endoscopic enucleation).**"
@@ -615,7 +616,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 - **Settings:**
   - **Monopolar:** cut **110 W, pure cut**; coagulation **90 W, spray**; use **blend** for a very vascular, inflamed gland
   - **Bipolar:** similar settings, saline irrigation
-- **Note:** both are valid; EAU calls TURP (monopolar or bipolar) the reference for 30–80 mL glands.
+- Both are valid; EAU calls TURP (monopolar or bipolar) the reference for 30–80 mL glands.
 
 ### TUR syndrome
 - **Definition:** **serum Na < 125 mmol/L with symptoms**. Dilutional hyponatraemia and fluid overload from absorption of irrigant through **open venous sinuses** (and capsular perforation).
@@ -666,7 +667,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - harder to learn without training
   - **Best for large glands without a large IPP or bladder pathology.** A small stone can still be removed through the bladder neck; a big stone → Freyer.
   - No reports of robotic Millin; retropubic dissection between capsule and adenoma looks very difficult robotically.
-- **Size:** EAU suggests open / enucleation for > 80 mL glands; an older guideline was quoted as 125 g.
+- **Size:** quoted as a guideline cut-off of 125 g for open surgery. (**Correct:** EAU recommends open prostatectomy or enucleation for glands **> 80 mL**.)
 - **The case:** 130 g with a diverticular stone → **Freyer's**, because both are handled. Millin's is the best option for a large gland with no large IPP and no bladder stone.
 - **Don't assume frailty.** In the 82-year-old with a 42 g gland the student said "frail, comorbid": he had no comorbidities. Use the data given.
 
@@ -865,6 +866,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
     - **fluoroquinolones**, **trimethoprim–sulfamethoxazole**, tetracyclines, macrolides
     - injectable **cephalosporins**, **aminoglycosides**
     - the class mnemonic was "S F Soft C"
+    - (**Correct, EAU:** a fluoroquinolone if local resistance is low; for a septic patient, IV broad-spectrum penicillin with a beta-lactamase inhibitor or a third-generation cephalosporin ± an aminoglycoside, then de-escalate by culture.)
 - **Supportive care:**
   - **alpha-blocker** (may also help drainage of the prostatic ducts), **NSAIDs**, sitz (hot) baths
   - **tight glucose control**
@@ -873,7 +875,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - **prostatic massage / expressed prostatic secretions** (painful and obsolete; it drains nothing unless there is an opening)
   - **uroflow** (unreliable during infection)
 - **Transabdominal USG:** mainly to check **PVR** (is he emptying?) and look for a gross abscess.
-  - The class said TRUS is contraindicated in acute prostatitis.
+  - Taught: TRUS is contraindicated in acute prostatitis. (**Correct:** TRUS is not contraindicated, only limited by pain. Avoid prostatic massage and biopsy.)
   - **Faculty correction:** TRUS is **not** contraindicated, only limited by pain. **CT or MRI** if an abscess is suspected.
   - In the case, USG was suboptimal and **MRI showed multiloculated abscesses** replacing the gland.
 - **On improvement** (afebrile for 24 h): switch to oral antibiotics, discharge, review at 1 week.
@@ -985,9 +987,9 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 | Bladder weight cut-off? | > 35 g at 250 mL suggests BOO |
 | PCAR? | Prostate area ÷ area of circle of its maximum diameter; > 0.8 = obstructive |
 | Alpha-blocker before TWOC: how long? | ≥ 72 h (3–7 days) |
-| Why silodosin in a cardiac patient? | Most α1A-selective → least hypotension |
+| Why silodosin in a cardiac patient? | Most α1A-selective → least hypotension (best TWOC evidence is for alfuzosin) |
 | Does a 5-ARI help the TWOC? | No: static component, 3–6 months |
-| Indications for combination therapy? | Prostate > 40 g, PSA > 1.4–1.6, PVR > 100 mL (> 1/3), Qmax < 10 |
+| Indications for combination therapy? | Prostate > 40 g, PSA > 1.4–1.6 (PVR > 100 mL and Qmax < 10 were also taught; **Correct:** these are progression risk factors, not EAU criteria) |
 | TWOC instructions? | Take the night dose, no constipation, small frequent fluids (no fluid load), check voided volume and PVR |
 | Indications for urodynamics? | PVR > 300, voided volume < 150, age < 50 or > 80, neurological disease, diabetes, chronic retention |
 | Minimum voided volume for a valid uroflow? | 150 mL |
@@ -1007,20 +1009,19 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 | SPC or urethral catheter long term? | SPC |
 | Uroflow with a bladder stone? | Not indicated: won't change management, and fallacious |
 | BPH + stone: one sitting? | Depends on stone size, prostate size and expertise; safety first, stage if needed |
-
 | Frequency definition? | > 8 voids during the day |
 | Symptom most suggestive of an enlarged prostate? | Hesitancy (marked hesitancy suggests a median lobe) |
 | Most bothersome LUTS? | Nocturia; storage symptoms are more bothersome than voiding |
 | Stricture vs BPH on straining? | Straining improves the stream in a stricture; it worsens it in BPH (median lobe ball valve) |
 | Commonest presentation of chronic retention? | Overflow incontinence |
 | Sequence of bladder changes in BOO? | Detrusor hypertrophy → trabeculation → sacculation → diverticula → stones, UTI → hydronephrosis → renal failure |
-| Giant prostate? | > 500 g (some: > 200 g); palpable suprapubically |
+| Giant prostate? | Taught > 500 g (**Correct:** > 200 g); palpable suprapubically |
 | BWT: how to measure? | Anterior wall, 3 points, mucosa to adventitia, mean; fill 150–250 mL; normal < 3 mm |
 | BWT > 5 mm + significant IPP? | Strongly predicts urodynamic obstruction |
 | Where is the PUA measured? | On TRUS, not abdominal USG |
-| Uroflow spike < 3 s? | Ignore it (artefact); read Qmax from the sustained curve |
+| Uroflow spike? | Ignore spikes as artefact (taught < 3 s; **Correct:** ICS < 2 s); read Qmax from the sustained curve |
 | UDS with infection or a stone? | Never; and not when an absolute indication for surgery exists |
-| PSA screening ages? | Yearly from 50; from 45 with a family history; up to ~75; positive DRE → always |
+| PSA screening ages? | From 50; from 45 with a family history; positive DRE → always (taught yearly; **Correct:** risk-adapted interval, 2–8 years) |
 | PSA in an 82-year-old with UTI? | No: life expectancy < 10 y, infection raises it, won't change management |
 | Diagnose cancer with TURP? | Never: mpMRI or biopsy |
 | Antibiotic trial for raised PSA? | Only with clear evidence of infection |
@@ -1033,7 +1034,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 | Aquablation: what is spared? | 10–2 o'clock (roof); up to 150 g; ~24 mm depth per pass |
 | Optilume? | Paclitaxel-coated balloon; anterior commissurotomy; choose by prostatic urethral length |
 | iTIND? | Nitinol, incisions at 12, 5 and 7 o'clock by pressure necrosis, removed at 5 days |
-| PAE indication? | Frail, unfit, large gland (≥ 40–60 g) |
+| PAE indication? | Frail, unfit, large gland (≥ 40–60 g); now a guideline option, not experimental |
 | TUR syndrome definition? | Na < 125 with symptoms; dilutional hyponatraemia + fluid overload |
 | TUR syndrome treatment? | Stop surgery, O2, Na level, fluid restriction, furosemide, 3% saline if Na < 120 or severe (slow correction) |
 | Open control of TURP bleeding: order? | Coagulate → sutures at 5 and 7 o'clock → plication / trigonisation → vessel ligation → pack (last) |
