@@ -1,6 +1,6 @@
 # Urogenital Fistula – Practical Exam Notes
 
-Compiled from the fistula classes (an English/Hindi class with four short scenarios — post-hysterectomy VVF, vesicouterine fistula, ureteric injury after laparoscopic hysterectomy and bilateral ureteric ligation in a duplex system — and a long-case class with a 43-year-old and a 50-year-old with ureterovaginal fistula), the garbled Hindi fistula classes (61-year-old and 32-year-old women), and a ward-round case of faecal discharge per urethra after radical cystectomy, merged with the Pratik Shah ward-clinic notes (Urogynaecological fistula chapter, Part 1). Points added from textbooks or guidelines that were not taught are marked **(standard answer)**. Where the class taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
+Compiled from the class transcripts (the fistula classes: an English/Hindi class with four short scenarios — post-hysterectomy VVF, vesicouterine fistula, ureteric injury after laparoscopic hysterectomy and bilateral ureteric ligation in a duplex system — and a long-case class with a 43-year-old and a 50-year-old with ureterovaginal fistula; the garbled Hindi fistula classes with 61-year-old and 32-year-old women; and a ward-round case of faecal discharge per urethra after radical cystectomy) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. Where the class or notebook taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
 
 1. Definitions and types of urogenital fistula
 2. The standard case sheet: history
@@ -32,23 +32,17 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 
 ## 1. Definitions and types of urogenital fistula
 
-- **Fistula:** an abnormal (usually epithelialised) communication between two hollow organs or between a hollow organ and the body surface. Both ends must open into a cavity or the surface.
+- **Fistula:** an abnormal (usually epithelialised) communication between two hollow organs (or body cavities) or between a hollow organ and the body surface. Both ends must open into a cavity or the surface. **[case sheet]**
+- **Sinus:** the notebook defines it as an abnormal connection of a body cavity or hollow organ to the skin **[case sheet]**. **(Correct: a sinus is a blind-ending tract opening onto an epithelial surface.)**
 - **Types:** vesicovaginal (VVF), ureterovaginal (UVF), urethrovaginal, vesicouterine, vesicocervical, ureterouterine, rectovesical/colovesical, recto-urethral (RUF), vesicocutaneous, ureterocutaneous, combined (VVF + UVF, VVF + RVF).
-- **Causes of VVF (Pratik Shah):** gynaecological surgery (abdominal/vaginal hysterectomy — commonest in the developed world and in our urban practice), vaginal biopsy, anti-incontinence surgery, TURBT; **obstructed labour** (commonest worldwide, poor obstetric care); malignancy; radiotherapy; foreign body/trauma; infection/inflammation (TB, schistosomiasis).
 - **Obstructed labour injury complex:** bladder-neck/urethral loss, hydroureteronephrosis, rectovaginal fistula, rectal atresia, PID, renal failure, secondary infertility, osteitis pubis, stress incontinence, foot drop — mostly due to cephalopelvic disproportion in young mothers with poor access to care.
 - Post-hysterectomy VVF is most often at the **anterior vaginal vault** and appears **2–3 weeks after surgery**, usually after the catheter is removed.
 - **Mechanism of post-hysterectomy VVF:** unrecognised bladder injury, cautery necrosis, suture through the vaginal cuff and bladder, blind haemostatic sutures for pelvic bleeding.
-- **Fathers of fistula surgery** (asked as a one-liner in class): J. Marion Sims (vaginal repair, Sims position and speculum) **(standard answer for the names)**.
-
-### WHO classification of fistula (Pratik Shah)
-| Simple ("good prognosis") — all must be present | Complex — any one present |
-|---|---|
-| Size <4 cm | Size >4 cm |
-| Continence mechanism not involved | Continence mechanism (urethra/bladder neck) involved |
-| No scarring, minimal tissue loss | Severe tissue loss, scarring |
-| No circumferential defect | Circumferential defect |
-| No previous repair | Previous failed repair |
-| Ureters open into the bladder | Ureteric involvement; associated rectovaginal fistula; post-radiation; stone |
+- **Causes of fistula during hysterectomy (notebook):** (1) adhesions, (2) thinning of the bladder wall during adhesiolysis, (3) missed vesical rent, (4) inadequate closure of the vault, (5) passage of a suture through the bladder during vault closure. **[case sheet]**
+- **Causes of ureteric (UVF) injury (notebook):** (1) cautery injury, (2) ligation of the ureter while ligating the lateral pedicle/broad ligament, (3) sharp injury during dissection. **[case sheet]**
+- **Laparoscopic hysterectomy is more prone to complications (and ureteric injury)** than open or transvaginal hysterectomy. **[case sheet]**
+- **Read:** classifications; pathophysiology of obstetric fistula; UV fistula. **[case sheet]**
+- **Father of VVF surgery: J. Marion Sims** (asked as a one-liner in class). **First transabdominal VVF repair: Trendelenburg.** **[case sheet]**
 
 ---
 
@@ -56,6 +50,9 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 
 ### Opening line
 - *"Mrs [name], a [age]-year-old woman, P[x]L[y], presented with involuntary leakage of urine per vaginum for [duration] following [surgery/delivery] [time] ago."*
+- Notebook opening: *"Mrs [name], [age]-year-old female patient, a [occupation] by occupation, from [place], has come with chief complaints of ..."* **[case sheet]**
+- **Chief complaints to expect:** (1) continuous leakage of urine per vagina; (2) leak of urine with ability to pass urine in between. **[case sheet]**
+- **Surgical history goes in the HOPI**, because it is usually the cause; the catheterisation history related to the surgery also goes in the HOPI (leak after how many days of catheter removal). **[case sheet]**
 
 ### First, what are the causes of urinary leakage? (say them before asking details)
 - **Fistula** (VVF, UVF, urethrovaginal, vesicouterine).
@@ -66,15 +63,20 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - Severe infection (cannot hold urine).
 - Ectopic ureter (since childhood, continuous dribble with normal voiding).
 - Other fluid per vaginum: vaginal discharge, ascites, lymph, peritoneal fluid — first establish that the fluid is urine (smell, colour; dye tests).
+- **Notebook D/Ds for involuntary leakage of urine:** (1) urinary incontinence (stress, mixed, overflow), (2) overactive bladder, (3) VVF, (4) UVF, (5) urethrovaginal fistula (leak during voiding), (6) small-capacity bladder with poor compliance. **[case sheet]**
+- **Continuous (overflow, VVF, UVF) vs intermittent (urge, stress, small VVF)**; passing urine in between → small VVF or UVF. **[case sheet]**
 
 ### History of the leak
 | Ask | Why |
 |---|---|
-| Onset (immediately after catheter removal/delayed), relation to surgery or delivery | VVF after hysterectomy 2–3 weeks; UVF 1–4 weeks; obstetric fistula a few days after delivery (necrosis) |
+| Onset (spontaneous or after an event; immediately after catheter removal/delayed), duration, progression, relation to surgery or delivery **[case sheet]** | VVF after hysterectomy 2–3 weeks; UVF 1–4 weeks; obstetric fistula a few days after delivery (necrosis) |
 | **Continuous or intermittent** | Continuous → fistula above the external sphincter |
 | **Is she also voiding normally?** | **Continuous leak + normal voiding = UVF** (or a small VVF); continuous leak with no voiding = large VVF |
 | Positional (more lying down or standing) | Small supratrigonal VVF leaks more when lying (dependent); infratrigonal/large fistula leaks more on standing |
-| Quantity: pads/diapers per day, wet clothes | Size |
+| Quantity: pads/diapers per day (quantify), wet clothes; colour and consistency of the leak **[case sheet]** | Size |
+| Normal voiding in between: how many times, amount **[case sheet]** | Small VVF/UVF |
+| Associated LUTS (urgency, urge incontinence, SUI) **[case sheet]** | Mixed picture |
+| Any treatment taken for the complaint (drugs, surgery) and any improvement **[case sheet]** | Course |
 | Smell (urine vs faeces), passage of flatus/faeces per vagina | Rectovaginal/colovesical fistula |
 | Leak with cough/sneeze | SUI (may coexist) |
 | Urgency, frequency, dysuria, fever | Infection, OAB |
@@ -82,15 +84,15 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 | Flank pain, fever, vomiting | UVF with obstruction or urinoma |
 | Haematuria, passage of tissue, weight loss, bleeding | Malignancy |
 
-### Surgical/obstetric event — ask in detail (very important)
-- Indication for hysterectomy (fibroid, DUB, prolapse, malignancy), **route (abdominal/vaginal/laparoscopic)** — laparoscopic is more prone to ureteric injury; difficult surgery, duration, blood loss/transfusion, **whether another surgeon (urologist) was called intra-operatively** (suggests an event).
-- Catheter: how long kept, when removed, whether the leak started immediately or later; drain output; recatheterisation and its effect on the leak.
-- Post-operative course: **fever, pain, prolonged ileus/abdominal distension, wound discharge, haematuria**, prolonged stay (high association with VVF: ileus, haematuria, bladder irritability, rising WBC — Pratik Shah).
+### Surgical/obstetric event — ask in detail (very important) [case sheet]
+- Type of surgery — C/S, hysterectomy (vaginal/abdominal/laparoscopic) or any other surgery; indication (C/S → e.g. obstructed labour; hysterectomy → benign/malignant: fibroid, DUB, prolapse, malignancy); intra-operative findings and any known intra-/post-operative complication; **route (abdominal/vaginal/laparoscopic)** — laparoscopic is more prone to ureteric injury; difficult surgery, duration, blood loss/transfusion, **whether another surgeon (urologist) was called intra-operatively** (suggests an event).
+- Catheter: present or absent, how long kept, when removed; leak with the catheter in or after removal; how many days/weeks after removal; **did she void well at any time after removal**; drain output; re-catheterisation and its effect on the leak; any post-operative acute retention.
+- Post-operative course: **fever, pain, prolonged ileus/abdominal distension, peritonitis, wound discharge, haematuria**, prolonged stay.
 - **Histopathology report** (malignancy → radiotherapy plans; recurrence).
 - Previous radiotherapy (fistula can appear years later), previous repairs.
 - Obstetric history: parity, mode of deliveries (LSCS — vesicouterine fistula), prolonged/obstructed labour, instrumental delivery, fetal outcome.
-- Menstrual history; menopause (atrophic vagina, oestrogen before vaginal repair).
-- Sexual history (dyspareunia; vaginal length after repair), wish for future pregnancy.
+- Menstrual history: cycles regular/irregular, menorrhagia, oligomenorrhoea, excess bleeding/clots; menopause (atrophic vagina, oestrogen before vaginal repair). **[case sheet]**
+- Sexual/family history: married, children, deliveries; sexual activity; dyspareunia (vaginal length after repair); wish for future pregnancy. **[case sheet]**
 
 ### Negative history (grouped)
 - No leak with coughing/sneezing (SUI); no urgency (OAB); no voiding difficulty or palpable bladder (overflow).
@@ -99,8 +101,15 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - No weight loss, loss of appetite, bleeding per vaginum, bone pain (malignancy/recurrence); no history of radiotherapy.
 - No cough, evening fever, contact with TB (TB).
 - Diabetes, hypertension, steroids (healing), nutrition, anaemia.
+- **Notebook negatives:** (1) no LUTS, (2) no burning micturition, (3) no haematuria/pyuria/lithuria, (4) no fever, nausea, vomiting, (5) no weight loss, malaise, cough, jaundice, loss of appetite (malignancy), (6) no radiotherapy for malignancy (radiation), (7) no obstructed labour in the past (obstetric cause), (8) no trauma. **[case sheet]**
+- **Notebook negative history / complications, grouped:** UTI — fever, pyuria, burning micturition, flank pain, haematuria; renal failure — decreased output (difficult to measure), pedal oedema, facial puffiness, lethargy, anorexia, nausea, vomiting; malignancy — weight loss, known malignancy, radiotherapy; local complications — excoriation, pruritus, pain. **[case sheet]**
 
-### Personal
+### Past, personal, drug history [case sheet]
+- Past: DM, HTN, COPD, TB; any surgery or similar complaints in the past.
+- Personal: diet; smoking/alcohol; addiction; bowel habits.
+- Drug history: anticoagulants, allergy, any drug for the complaint.
+- Family history.
+- **Summarise the history** before the examination.
 - Socioeconomic and nutritional status matter for **obstetric** fistulas (and for healing generally), not for a post-hysterectomy fistula; social isolation, depression in long-standing leaks.
 
 ---
@@ -108,15 +117,29 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 ## 3. The standard case sheet: examination (P/S, P/V)
 
 ### General
+- Conscious, oriented (time, place, person), cooperative; built and nourishment — **nutritional status (important for healing of the fistula)**; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness; signs of CKD (dry skin, brittle nails, pruritus). **[case sheet]**
 - Nutrition, pallor (anaemia), oedema, BP, temperature; signs of sepsis or uraemia.
+- Systemic: CVS, RS, CNS — NAD. **[case sheet]**
 - **Smell of urine**, wet clothes/pads.
 
 ### Abdomen
-- Scar (Pfannenstiel, midline, port sites): healing, infection, discharge, healing by secondary intention.
+- Inspection — shape, umbilicus, fullness, quadrant movement, **scar (important — describe it in detail)**, sinuses; palpation — tenderness, mass, hepatosplenomegaly/organomegaly, bladder palpable or not; percussion/auscultation normal; hernial orifices free. **[case sheet]**
+- Scar (Pfannenstiel, midline, port sites): healing, infection, hernia, discharge, healing by secondary intention. **[case sheet]**
 - Tenderness (suprapubic, flank), **renal angle tenderness/fullness** (UVF with obstruction), collection, palpable bladder, ascites.
 
 ### Local examination (lithotomy, good light, Sims speculum, after emptying the bladder)
 - **Inspection:** vulval/perineal skin — **ammoniacal dermatitis/excoriation**, labial fat pad thickness (for Martius flap), urine pooling, discharge, atrophy.
+- **Notebook P/V + speculum findings (say them combined):** **[case sheet]**
+  - External: mons pubis, labia majora and minora well developed with a good fat pad; prolapse if any.
+  - Perineal skin: dry, excoriation, wrinkling, redness, temperature, scratches.
+  - External urethral meatus: position; calibration up to [n] Fr without resistance; surrounding skin.
+  - Vagina: pooling of urine; mucosa healthy/atrophied, supple/pink, pale/indurated, lubricated/dry; tenderness (including the fornices); **capacious — admits ≥3 fingers** (vaginal capacity and elasticity).
+  - Speculum: blade went in easily or with difficulty.
+  - **Fistula:** present/absent; seen on normal examination or only on speculum; **number, site (usually the anterior vaginal wall), size, shape, margins** (smooth/indurated/regular/irregular); extent — proximal relation to the cervix (or vault after hysterectomy), distal extent and **distance from the EUM/introitus**; midline or skewed; any visible suture material.
+  - Mucosa around the fistula: pink, pale, supple, indurated; tenderness, inflammation, redness; urine leak, pus, bleeding; edges friable or bleeding on touch.
+  - Cervix (lips supple, tenderness, mass); fornices (mobility, tenderness); any residual mass; vaginal vault prolapse; **cystocele/rectocele (important)**.
+  - **Cough test** to rule out SUI.
+  - **DRE:** anal tone, rectum loaded or not.
 - **Per speculum (Sims position/speculum, or lithotomy with Sims):** vaginal mucosa (healthy, atrophic, inflamed, oedematous), vault, **fistula: number, site (vault/anterior wall/trigone), size, distance from the external urethral meatus and from the cervix/vault**, margins (healthy, indurated, friable), granulation/slough, suture material, bladder mucosa prolapsing through a large fistula, urine pooling and its source, cervix (vesicouterine/vesicocervical).
 - **Per vaginal (digital):** induration around the fistula, mobility, whether the fistula can be reached with a finger (accessibility for a vaginal repair), **vaginal capacity and elasticity (roomy or narrow)**, scarring, mass (malignancy), urethral length and continence mechanism.
 - **Bonney's/cough test** for associated SUI.
@@ -140,7 +163,7 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 | Swab test | Middle swab blue | **Upper swab orange, not blue** | — |
 
 - **Continuous leak with no per-urethral voiding — differentials within fistula:** large VVF; **bilateral UVF**; UVF on one side with the other ureter ligated (non-functioning); **UVF in a solitary kidney**.
-- **Positional incontinence:** small supratrigonal VVF leaks less when lying, more when walking (Pratik Shah wording); class wording: supratrigonal small fistula leaks more in dependent position, infratrigonal more on standing — the point is that a small high fistula may leak only when the bladder fills or with position.
+- **Positional incontinence:** class wording: supratrigonal small fistula leaks more in dependent position, infratrigonal more on standing — the point is that a small high fistula may leak only when the bladder fills or with position.
 - **A very small high fistula with an oblique track can give intermittent leak with normal voiding** (like water through a tight tap); vesicouterine fistula also leaks intermittently when the bladder is very full.
 - **Flank pain after hysterectomy with a leak:** think UVF first; but do not jump to "ureteric ligation" until you have the history; say "ureteric obstruction from injury/stricture/stone/collection".
 - **About 12% (class: up to 25%) of VVFs have an associated UVF** — image the upper tracts in every fistula; but do not put "VVF + UVF" as the first diagnosis without evidence.
@@ -185,7 +208,6 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - Do not ask for "CT urography with CT cystogram" unless you mean retrograde contrast filling of the bladder; the bladder images are part of the CT urogram. Retrograde CT cystography is added when a small VVF is suspected and not seen.
 - Ask for the **lateral/sagittal images**: bladder and vagina are not superimposed.
 - Conventionally: IVU (with high oblique/lateral films) + voiding cystogram with lateral films — now replaced by CT.
-- **Vaginal tampon** during imaging improves sensitivity for a small fistula (Pratik Shah).
 
 ### Cystogram / stress cystogram
 - When a VVF is suspected but not seen clinically or on CT: **stress cystogram** — fill the bladder until the patient has a good desire to void and take films while she strains; sequence: plain → filling → stress (AP and obliques/lateral) → drainage film. Lateral films are most important.
@@ -200,10 +222,6 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - **RGP** if CT is equivocal or to evaluate the ureter near the fistula (not routinely as the first test).
 - **EUA package:** P/S + P/V + cystoscopy ± RGP; can be done separately or immediately before the repair.
 
-### UVF specific (Pratik Shah)
-- CT IVU: some obstruction and upper tract dilatation, drainage into the vagina, urinoma.
-- RGP: abrupt termination of the distal ureter or extravasation.
-
 ---
 
 ## 7. VVF: conservative management, timing and routes of repair
@@ -214,7 +232,7 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 
 ### Criteria for conservative / minimally invasive management
 - Class: fistula ≤3 mm, recent (<3 weeks), long oblique track, leak decreasing after catheterisation, no infection/inflammation, re-evaluate at 4–6 weeks.
-- **O'Conor criteria (Pratik Shah):** fistula <5 mm, oblique tract, no inflammation around it, mature epithelialised tract → fulguration of the tract (Bugbee electrode/Collins knife withdrawn slowly until edges blanch), fibrin sealant, laser, with catheter and anticholinergics after.
+- **Notebook indications for conservative treatment:** (1) fistula ≤3 mm, (2) long and oblique tract, (3) early detection → PUC placement + anticholinergics → reassess at 3 weeks. **[case sheet]**
 - **Contraindications to conservative trial:** radiation-induced, malignancy, extensive scarring, >6 weeks old, leak not decreasing after 4–6 weeks of catheterisation.
 
 ### Timing of repair
@@ -242,8 +260,9 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 
 ## 8. VVF repair techniques and interposition flaps
 
-### Principles of repair (Pratik Shah)
-- Good exposure, adequate mobilisation, **multilayer, watertight, tension-free closure with non-overlapping suture lines**, well-vascularised tissue interposition when needed, continuous bladder drainage afterwards.
+### Principles of repair (notebook) [case sheet]
+- Decide: excision vs no excision; sending the tract for HPE or not (**HPE in a malignant/post-malignant fistula**); how much dissection around the fistula (**about 1–2 cm**); **non-overlapping suture lines, perpendicular to each other**; SPC or not (**SPC optional — for a complex fistula**).
+- **Definitive surgery:** abdominal — open/laparoscopic/robotic (read all details); transvaginal — Raz, Latzko, Webster and two more.
 
 ### Vaginal repairs
 - **Latzko (high partial colpocleisis):** denude 2–3 cm of vaginal mucosa around the fistula, close the denuded area in layers without opening the bladder; easy, high success; shortens the vagina — for vault fistulas after hysterectomy.
@@ -259,14 +278,9 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - **Laparoscopic/robotic:** less morbidity and shorter stay; difficult with adhesions/inflammation and intracorporeal suturing. **Vaginal pack keeps the pneumoperitoneum**; after removing the pack, loss of pneumoperitoneum indicates an incomplete repair.
 - **Ureteric catheters/DJ stents in both ureters and a ureteric catheter through the fistula** before repair (guides dissection, allows a small cystotomy instead of complete bivalving).
 
-### Interposition flaps (Pratik Shah)
-- **Transvaginal:** **Martius (labial fibrofatty) flap**, peritoneal flap, gracilis muscle flap, labial myocutaneous flap.
-- **Transabdominal:** **omentum**, peritoneal flap, rectus abdominis, free bladder mucosa, intestinal submucosa.
-- **Indications for a flap:** irradiated tissue, closure under tension, obstetric (ischaemic) fistula, large fistula, prior failed repair, poor tissue quality.
-- **Martius flap:** blood supply from the external pudendal (superior), internal pudendal (inferior/posterior) and obturator (lateral) arteries; dissection limits — labia minora medially, labiocrural fold laterally, Colles' fascia over the urogenital diaphragm posteriorly; based on the superior or inferior pedicle (the other two sacrificed); tunnelled under the labia minora/vaginal wall (tunnel 1–3 cm) to the repair site. Uses: low trigonal VVF, urethrovaginal fistula, urethral diverticulectomy, failed SUI surgery, sling erosion. Cannot reach a high vault fistula; vulval disfigurement.
-- **Omentum:** easily mobilised on its vascular pedicle (right gastroepiploic artery is the better pedicle for the pelvis), heals in infection, lymphatic/absorptive properties, epithelialises.
-- If omentum is not available: peritoneum, perivesical fat or a muscle flap.
-- **Multiple small VVFs at cystoscopy:** convert into one large fistula and repair with a flap (Pratik Shah).
+### Interposition flaps
+- **Interposition flaps** — know them (notebook heading under definitive surgery). **[case sheet]**
+- In a transabdominal repair, if omentum is not available: peritoneum, perivesical fat, a muscle flap, or the **seromuscular layer of bowel**. **[case sheet]**
 
 ---
 
@@ -277,31 +291,12 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 - Anticholinergics to prevent bladder spasms; antibiotics; vaginal pack out on day 1; light work after 1–2 weeks; avoid strenuous activity for 4 weeks; **no intercourse for 3 months**; regular urine examinations.
 - **Pregnancy:** avoid for 1 year; deliver by elective LSCS (if uterus preserved).
 
-### Leak after repair (Pratik Shah)
-- **Day 1, around the catheter:** bladder overactivity, catheter blocked/not draining.
-- **Day 1, per vaginum:** blocked catheter, associated UVF, missed small VVF, peritoneovaginal leak, catheter irritating the suture line.
-- **After catheter removal:** reinsert catheter for 1–2 weeks; if still leaking, re-explore after 3 months.
-- **Leak 1 week after catheter removal:** usually bladder outlet obstruction or infection.
-- Causes of failure after vaginal repair: vaginal atrophy, poor nutrition, bladder spasm, infection, tension, poor vascularity.
-- **SUI after vaginal VVF repair:** neuropraxia, injury to pelvic support.
-
-### Counselling (Pratik Shah)
-- Document sexual function and dyspareunia pre-operatively; explain options; catheter for 2–4 weeks; urgency/frequency after catheter removal is common and usually settles; **success >90%**.
-
 ### Indications for urinary diversion in VVF
 - Malignancy where repair is impossible, severe radiation damage, multiple failed repairs, huge obstetric fistula with loss of the bladder neck/urethra — conduit, or ureteric ligation with lifelong PCN as palliation.
 
 ---
 
 ## 10. Ureterovaginal fistula and ureteric injury: management
-
-### Pathogenesis (Pratik Shah)
-- Injury (transection, laceration, suture, crush, cautery/ischaemia) → urine extravasation → urinoma → planes disturbed → drains through the vaginal cuff → infection, ischaemia → fistula; usually appears **1–4 weeks** after surgery.
-- About 10% of women have a lower ureteric branch from the uterine artery that is divided at hysterectomy → late ischaemic UVF.
-- Vascular surgery (aortofemoral bypass) → devascularisation/inflammation → late UVF.
-- Endometriosis pulls the ureter medially, causes adhesions and may involve the ureter → higher risk.
-- Vaginal hysterectomy carries less risk than abdominal; open vs laparoscopic — Pratik Shah says no difference, the class said laparoscopic is more prone to injury.
-- Ureteric blood supply: proximal from medial side (renal, aorta, gonadal), mid from posterior (common iliac), distal from lateral (superior vesical, uterine) — mobilise accordingly.
 
 ### Diagnosis
 - Continuous leak with normal voiding; flank pain, fever, ileus; mild hydronephrosis; CT IVU: hydroureteronephrosis with abrupt narrowing/cut-off near the VUJ, periureteric collection, contrast in the vagina; RGP; cystoscopy to exclude a coexisting VVF.
@@ -631,7 +626,7 @@ Compiled from the fistula classes (an English/Hindi class with four short scenar
 | Investigation of choice | CT urography with delayed images (delayed CT cystography) |
 | Most important film in cystogram for VVF | Lateral |
 | Mature fistula at cystoscopy | Smooth margin, distinct ostium, no bullous oedema |
-| O'Conor criteria for conservative treatment | <5 mm, oblique tract, no inflammation, mature tract |
+| Notebook criteria for conservative treatment | ≤3 mm, long oblique tract, early detection — PUC + anticholinergics, reassess at 3 weeks |
 | Golden period | Within 72 hours |
 | Wait for obstetric fistula | 3–6 months |
 | Wait for radiation fistula | 6–12 months or more |

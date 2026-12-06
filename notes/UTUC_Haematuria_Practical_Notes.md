@@ -1,6 +1,6 @@
 # Upper Tract Urothelial Carcinoma and the Approach to Haematuria – Practical Exam Notes
 
-Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered an 84-year-old man with a renal pelvic tumour and a 63-year-old woman with a non-functioning kidney. Also included are the UTUC case in the RCC classes (a 70-year-old woman with lower ureteric squamous carcinoma), the haematuria and clot-retention cases from the stone and renal mass classes (including the 27-year-old man with upper tract bleeding and clot retention, managed by the CATCH-22 approach), and the specimen class. The standard haematuria history, negative history and examination are taken from the Pratik Shah ward notes (Part 1: UTUC p. 248–250; haematuria history in the Ca bladder chapter p. 275–279). Every point taught or asked is included, with repeated points merged. Textbook points are marked **(standard answer)**. Points from the case-sheet PDFs are marked **[case sheet]**. Where the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. Renal cell carcinoma is covered in a separate file, as is bladder cancer.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). The classes covered an 84-year-old man with a renal pelvic tumour and a 63-year-old woman with a non-functioning kidney, the UTUC case in the RCC classes (a 70-year-old woman with lower ureteric squamous carcinoma), the haematuria and clot-retention cases from the stone and renal mass classes (including the 27-year-old man with upper tract bleeding and clot retention, managed by the CATCH-22 approach), and the specimen class. Points from the notebooks are marked **[case sheet]**. Where something taught was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. Renal cell carcinoma is covered in a separate file, as is bladder cancer.
 
 1. The case flow for a haematuria / UTUC case
 2. The standard case sheet: history of haematuria
@@ -52,102 +52,53 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 
 ## 2. The standard case sheet: history of haematuria
 
-> **Standard history for haematuria / suspected UTUC (checklist)**
+> **Standard case sheet — upper tract TCC / haematuria: history** **[case sheet]**
 >
-> **Chief complaint:** e.g. "blood in urine × 1 month with difficulty in passing urine × 1 month", in the patient's own words, with duration.
+> The case-sheet notebook uses one template for "RCC / upper tract TCC / flank pain / mass" (written out in full in the RCC file, section 2). The haematuria history is in the Ca bladder / haematuria case sheet (Ca bladder file). The points specific to haematuria and upper tract TCC are:
 >
-> **Haematuria:**
-> - Onset and duration; number of episodes.
-> - Gross or microscopic.
-> - Total, initial or terminal.
-> - Painless or painful.
-> - Continuous or intermittent; self-limiting or not.
-> - Clots: worm-like (vermiform, serpiginous) from the upper tract, or amorphous/globular from the bladder.
-> - Passage of tissue bits.
-> - Previous episodes and treatment, transfusions.
+> **Chief complaints:** flank mass; flank pain; haematuria; fever; asymptomatic (incidental); metastatic symptoms. Which came first?
 >
-> **Associated symptoms:**
-> - Flank pain or clot colic.
-> - LUTS (IPSS); retention.
-> - Fever, dysuria.
-> - Strangury.
-> - Lump.
+> **Haematuria:** timing (initial, total, terminal); gross; clots and the type of clots; painful or painless; continuous or intermittent.
 >
-> **Constitutional and metastatic symptoms:** weight loss (>10% in 6 months is significant), appetite loss, bone pain, cough, breathlessness, jaundice.
+> **Flank pain:** type, onset, progression, duration, radiation, severity, intermittent or continuous, relief with medication, effect on routine activity, associated complaints, relation to micturition.
 >
-> **Risk factors:**
-> - Smoking (pack-years).
-> - Occupation: aniline dyes, rubber, chemical, paint, coal tar and petrochemical industries.
-> - Analgesic abuse (phenacetin).
-> - Aristolochic acid (Chinese herbs; Balkan nephropathy).
-> - Arsenic.
-> - Alkylating chemotherapy (cyclophosphamide).
-> - Pelvic radiotherapy.
-> - Long-standing stone or infection (squamous cell carcinoma).
-> - Schistosomiasis (travel to Egypt or Africa).
+> **Negative history:** UTI (fever, pyuria, LUTS); lithuria; any previous intervention (to rule out ureteric stricture); AKI/CKD (low urine output, pedal oedema, facial puffiness, nausea/vomiting); metastases (backache, cough, haemoptysis, breathlessness, jaundice, bone pain, loss of weight and appetite).
 >
-> **Previous bladder cancer:** TURBT, cystectomy, BCG.
+> **In a patient with haematuria:** no bleeding disorder or anticoagulation; no previous radiation or chemotherapy.
 >
-> **Drug history:** anticoagulants and antiplatelets (warfarin, heparin, aspirin, clopidogrel), cyclophosphamide.
+> **Past history:** similar complaints; diabetes, hypertension, COPD, TB; previous surgery or intervention.
 >
-> **Past history:** diabetes, hypertension, CKD, TB, stones, instrumentation (previous cystoscopy findings, VIU, stricture).
+> **Drug history:** anticoagulants; drug allergy; analgesic abuse; drugs that cause high-coloured urine.
 >
-> **Family history:** Lynch syndrome (HNPCC) – colorectal, endometrial, ovarian, gastric, small bowel and skin tumours, and UTUC.
+> **Personal history:** diet; smoking / alcohol; addictions; bowel and bladder habits.
+>
+> **Family history:** married, children; family history of any malignancy.
+>
+> **Summarise the history.**
 
-- **Negative history to record, grouped by disease:**
-  - **Stone disease:** no colic, no stone passage.
-  - **Infection or TB:** no fever, dysuria or frequency; no evening rise of temperature, night sweats or weight loss; no past TB or TB contact.
-  - **Renal failure:** no facial puffiness, pedal oedema, oliguria or breathlessness.
-  - **Glomerular disease:** no smoky or cola-coloured urine, frothy urine, recent sore throat or skin infection, rash or joint pains.
-  - **Bleeding disorder:** no bleeding from other sites, no anticoagulants, no easy bruising.
-  - **Trauma:** no recent injury. This is commonly missed; always ask.
-  - **Prostate:** no LUTS, no previous prostate surgery.
-  - **Metastasis:** no bone pain, cough, haemoptysis or jaundice.
+- **For flank pain, club the negative history by the differentials:** stone (lithuria); pyelonephritis or renal abscess (fever, nausea/vomiting, pyuria); RCC (haematuria, flank mass, weight loss, lung symptoms); UTUC (haematuria, flank mass, weight loss); PUJO (long-standing flank pain); GUTB (flank pain with LUTS, haematuria). **[case sheet]**
 - **Smoking:**
   - Raises the relative risk of UTUC by about 2.5–7 times (the class also quoted 2–3 times).
   - Advise the patient to stop. Stopping lowers the risk but does not eliminate it.
-  - **(standard answer)** The risk never becomes equal to that of a non-smoker. After about as many smoke-free years as smoking years (at least 20), it becomes substantially lower but is still slightly higher.
 - **Ethnicity:** worldwide, people in China and Taiwan are more prone to UTUC (aristolochic acid).
-- **Hereditary UTUC (Lynch syndrome) – suspect when (standard answer):**
-  - The patient is under 60 years.
-  - There is a personal history of an HNPCC-type cancer.
-  - A first-degree relative had an HNPCC cancer before age 50.
-  - Two first-degree relatives had HNPCC cancers.
-  - **(standard answer)** Test with immunohistochemistry for mismatch-repair proteins or microsatellite instability, then germline testing.
 - **Important history in UTUC:**
   - Any surgery for bladder cancer in the past, or any earlier diagnosis of bladder cancer.
   - Patients with high-risk NMIBC who received BCG have a different (higher) rate of UTUC recurrence than those with MIBC or those who did not receive BCG.
-- ** (standard answer) Why ask each history point:**
-  - Drug history: antiplatelets alter platelet function, not platelet number.
-  - Instrumentation: previous cystoscopy findings or stricture; instrumentation itself can cause bleeding.
-  - TB history: BCG may be needed in the future.
-  - Occupation: aniline dye, paint, coal tar and petrochemical workers have a higher risk.
-
 ---
 
 ## 3. The standard case sheet: examination
 
-> **Standard examination for haematuria / UTUC (checklist)**
+> **Standard case sheet — upper tract TCC / renal mass: examination** **[case sheet]**
 >
-> **General:**
-> - Build; performance status (ECOG / Karnofsky).
-> - Pallor; pulse and BP (tachycardia is an early sign of significant bleeding).
-> - Icterus, lymph nodes (supraclavicular), pedal oedema.
-> - Signs of bleeding disorders (bruises, petechiae).
-> - Cachexia.
+> The notebook examination for RCC / upper tract TCC is written out in full in the RCC file (section 3), together with the general proforma for examining an abdominal lump. In outline:
 >
-> **Abdomen:**
-> - Flank fullness and renal angle tenderness.
-> - Palpable kidney: hydronephrosis or tumour. Is it ballotable? Does it move with respiration?
-> - Palpable bladder: retention or clot retention.
-> - Liver.
-> - Scars.
+> **General:** conscious, oriented, cooperative; built and nourishment; weight; ECOG / KPS; temperature, pulse, BP, respiratory rate; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD.
 >
-> **External genitalia:** meatus (blood, growth), urethra.
+> **Systemic:** CVS, RS, CNS.
 >
-> **DRE:** prostate size, consistency, nodules; induration or fixity of the bladder base; blood on the glove.
+> **Abdomen:** inspection (contour, umbilicus, movement with respiration, scars, sinuses, dilated veins, fullness, renal angle fullness sitting, opposite flank, hernial orifices, supraclavicular fullness); palpation (tenderness, renal angle, lump – site, size, margins, getting above it, consistency, mobility, bimanual palpation and ballotability; liver, spleen, bladder, inguinal region, supraclavicular region); percussion (lump, renal angle, fluid thrill); auscultation (bowel sounds, bruits).
 >
-> **Systemic:** chest, spine, bones.
+> **External genitalia; DRE** (haemorrhoids, prostate, Blumer's shelf); **back and spine.**
 
 - **Report the summary:** "No pallor, icterus, lymphadenopathy or pedal oedema. Spine normal. Abdomen soft, no lump, no renal angle tenderness, bladder not palpable. DRE: [findings], no blood on the glove. Chest, CVS and CNS normal."
 - **A tender palpable bladder with haematuria** suggests clot retention. A palpable kidney suggests hydronephrosis or a mass.
@@ -157,36 +108,18 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 
 ## 4. Interpreting haematuria: causes, stream, clots, pain and age
 
-### Causes of haematuria (standard answer)
+### Differential diagnosis of haematuria [case sheet]
+- **Gross painless haematuria with clots – young patient:** stones; PUJO with trauma; medical renal disease; GUTB; AV fistula; renal vein thrombosis; papillary necrosis; coagulation disorders; anticoagulants; haemorrhagic cystitis; radiation cystitis.
+- **Gross painless haematuria with clots – older patient:** Ca bladder; UTUC; RCC; advanced Ca prostate; advanced Ca rectum involving the bladder; AML; ADPKD with bleeding; stones; GUTB; renal trauma; medical renal disease; haematochyluria.
+- **Glomerular haematuria (dysmorphic RBCs, RBC casts, proteinuria):** Alport's disease; SLE; Goodpasture's; post-streptococcal GN; IgA nephropathy.
+- **Painful haematuria:** clot colic (RCC, UTUC); stones; cystitis; obstruction; inflammation; infection (UTI, TB).
 
-| Group | Causes |
-|---|---|
-| Cancer | Bladder urothelial carcinoma, RCC, upper tract urothelial carcinoma, prostate cancer |
-| Stone | Renal, ureteric, bladder |
-| Infection | UTI, TB, schistosomiasis |
-| Inflammation | Cyclophosphamide cystitis, radiation cystitis, interstitial cystitis |
-| Trauma | Blunt or penetrating |
-| Cystic disease | Renal cysts, ADPKD |
-| Vascular | AV fistula/malformation, renal vein thrombosis, pseudoaneurysm, loin pain–haematuria |
-| Nephrological | IgA nephropathy, Alport syndrome, post-streptococcal GN, Goodpasture syndrome |
-| Medical / haematological | Coagulation disorders, warfarin, sickle cell disease/trait (papillary necrosis) |
-| Prostate | BPH (vascular prostate), prostatitis |
-
-- **Frank haematuria in a 50–60-year-old man – frequency of causes (standard answer):**
-  - Bladder urothelial carcinoma: 28–30%.
-  - UTI: 10%.
-  - Renal calculi: 7%.
-  - RCC: 5%.
-  - UTUC: 5%.
-  - Prostate cancer: 5%.
 - **The major urological causes:** urothelial malignancy, prostate cancer, RCC, UTI, stone disease, GU TB, and medical (nephrological) causes.
 - **In a young patient** (for example a 27-year-old man), consider TB (send GeneXpert), stone, trauma, AV malformation, glomerular disease and bleeding disorders. Malignancy is less likely but must still be excluded.
 - **Above 60 years,** malignancy is the commonest cause of haematuria.
 
-### Timing of blood in the stream (standard answer)
-- **Initial haematuria:** urethra or meatus.
-- **Terminal haematuria:** bladder neck or prostatic urethra (also bladder stone or schistosomiasis).
-- **Total haematuria:** bladder or upper tract. The class also used the term "global" haematuria; causes include stone, tumour and TB.
+### Timing of blood in the stream
+- **Total haematuria:** the class also used the term "global" haematuria; causes include stone, tumour and TB.
 
 ### Clots
 - **Worm-like (vermiform or serpiginous) clots** are casts of the ureter, so they suggest an upper tract source: UTUC, RCC, or bleeding from the kidney.
@@ -194,34 +127,11 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 - **Clot colic** is colicky flank pain from a clot passing down the ureter. Seen with UTUC, RCC or an upper tract bleed.
 
 ### Pain
-- **Painful haematuria:** infection, inflammation, stone, obstruction, cystitis.
+- **Painful haematuria:** infection (UTI, TB), inflammation, stone, obstruction, cystitis, clot colic (RCC, UTUC). **[case sheet]**
 - **Painless haematuria:** malignancy, especially bladder cancer, until proved otherwise.
 - **Colic:** UTUC or RCC (clot colic), or stone.
 - **Strangury** is slow, painful passage of urine drop by drop, with suprapubic pain at the end of micturition from bladder-neck spasm. It suggests stone or cystitis.
 - **Dysuria** is a burning sensation along the urethra, worst at the tip. It usually indicates urethral or bladder inflammation.
-
-### Other urine findings (standard answer)
-- **Whitish urine:**
-  - Pyuria: dipstick shows alkaline pH, leucocytes and nitrite; urine shows pus cells.
-  - Phosphaturia: clears when acetic acid is added.
-  - Chyluria: chyle with triglycerides.
-- **Bence Jones protein:** the dipstick is negative but the sulphosalicylic acid test is positive (light chains, myeloma).
-- **Urine protein electrophoresis:**
-  - Glomerular disease: 70% or more albumin.
-  - Tubulointerstitial disease: more than 70% immunoglobulins and low-molecular-weight proteins.
-
-### Coagulation tests (standard answer)
-
-| Condition | PT/INR | APTT | Bleeding time | Platelets |
-|---|---|---|---|---|
-| Warfarin / vitamin K deficiency | Prolonged | Normal (may prolong) | Normal | Normal |
-| Heparin | Normal | Prolonged | Normal | Normal |
-| Aspirin / clopidogrel | Normal | Normal | Prolonged | Normal |
-| Uraemia | Normal | Normal | Prolonged | Normal |
-
-- PT measures the extrinsic pathway (normal 10–14 s; INR about 1.0).
-- APTT measures the intrinsic pathway (normal 25–35 s).
-- Bleeding time measures platelet function.
 
 ---
 
@@ -257,7 +167,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Gives T staging and the status of the nodes and the contralateral kidney.
   - Add CT chest for staging.
 - **Before CT, hydrate the patient.** If the eGFR is borderline, calculate it first and give contrast with hydration.
-- **Flat lesions (CIS) are not seen on CT** unless they cause a mass effect. **(standard answer)**
 - **MR urography** is used when CTU cannot be done. Indications, in order:
   1. Contrast allergy.
   2. Low eGFR.
@@ -282,7 +191,8 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 - Post-ambulatory, freshly voided urine. Not the first morning sample, because the cells degenerate overnight.
 - 25–50 ml.
 - Three consecutive days, which increases sensitivity.
-- **Collect cytology before contrast studies (RGP, CTU),** because contrast damages the cells. **(standard answer)**
+- Send the complete voided sample, not a midstream sample. **[case sheet]**
+- The notebook gives the reason for avoiding the early-morning sample as "we are looking for malignant cells, not RBCs (which will be haemolysed)". **(Correct:** the main reason is that exfoliated cells degenerate during the prolonged overnight dwell in bladder urine.**)** **[case sheet]**
 - In the class case, 40–50 ml of urine was collected on days 1, 2 and 3.
 
 ### Voided versus barbotage
@@ -292,8 +202,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Sensitivity 30–60% overall.
   - Specificity close to 100%.
   - Sensitivity depends on grade: about 20% for low-grade tumours and about 75% (up to 90%) for high-grade tumours.
-- **Cytology is less sensitive for UTUC than for bladder cancer.** **(standard answer)**
-- **Positive cytology with a normal cystoscopy, normal prostatic urethra and normal urethra** is highly suggestive of UTUC (or bladder CIS). **(standard answer)**
 
 ### The Paris system (TPS) for urine cytology
 
@@ -316,22 +224,13 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Squamous cells in the sample indicate contamination.
   - "No high-grade features" cannot rule out malignancy.
 - **Many centres treat "atypical cells" as suspicious cytology** and investigate further with cystoscopy and barbotage.
-- ** (standard answer) Positive cytology work-up:**
-  1. Repeat (reconfirm) the cytology.
-  2. CTU.
-  3. Cystoscopy. If it is positive, treat the bladder lesion first. If it is negative, take selective upper tract samples and repeat the cytology after the bladder is treated.
-  4. CIS of the upper tract is a diagnosis of exclusion.
-
 ---
 
 ## 7. UTUC: epidemiology, risk factors and the bladder connection
 
 ### Key facts
-- **Urothelial carcinoma is the 5th commonest carcinoma.** About 90–95% arise in the bladder and 5–10% in the upper tract. **(standard answer)**
-- **About 60% of UTUCs are invasive at diagnosis.** **(standard answer)**
 - **Pelvicalyceal tumours are about twice as common as ureteric tumours.**
   - Ureteric tumours occur mostly in the lower ureter (about 70%).
-  - **(standard answer)**
 - **Multifocal in 10–20%. Bilateral in about 2–8%.**
 - **Peak age 70–90 years. Men are affected about twice as often as women.**
 
@@ -358,15 +257,8 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 - **Theories of why UTUC recurs in the bladder:**
   - **Field cancerisation (field change):** the whole urothelium is exposed to the carcinogen.
   - **Intraluminal (downstream) seeding and implantation:** monoclonal seeding from the upper tract tumour.
-  - **(standard answer)** "Field change disease" and "monoclonal downstream seeding theory".
 - **Why the bladder cuff must be removed:** see section 11.
-- **Predictors of bladder recurrence after RNU (standard answer):**
-  - **Patient factors:** male sex, previous bladder cancer, pre-operative CKD.
-  - **Tumour factors:** ureteric location, multifocality, necrosis, invasive stage.
-  - **Treatment factors:** positive margins, extravesical (rather than transvesical) cuff removal, laparoscopic approach, diagnostic ureteroscopy before RNU.
-
 ### Pathology
-- **85% of pelvic tumours are papillary and 15% sessile.** About 50% of papillary and 80% of sessile tumours are invasive. **(standard answer)**
 - **Variants:** squamous differentiation, glandular differentiation, micropapillary, plasmacytoid, sarcomatoid.
 - **Pure squamous cell carcinoma is under 5%.** It is associated with long-standing stones and infection.
 - **The renal pelvis and ureter have a thin muscle layer and no submucosa in the pelvis,** so invasion into the periureteric fat or renal parenchyma occurs early.
@@ -416,12 +308,7 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - **A tumour** is attached to the wall, enhances, and persists.
 
 ### Diagnostic ureteroscopy and biopsy
-- **Indications (standard answer):**
-  - Diagnostic uncertainty after imaging and cytology.
-  - Kidney-sparing treatment being considered (to confirm low risk).
-  - Solitary kidney or bilateral disease.
-  - Before neoadjuvant chemotherapy (histology needed).
-  - **URS and biopsy only if they will change management.**
+- **URS and biopsy only if they will change management.**
 - **Role in UTUC:**
   - Mainly risk stratification and diagnosis when there is doubt.
   - With positive cytology and a large visible mass, diagnostic URS adds little, other than ruling out bilateral or other lesions.
@@ -478,24 +365,7 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 | — | Variant histology |
 
 - **In any malignancy stratification, low risk must have all the criteria and high risk needs any one.** Remember the low-risk list.
-- **Pratik Shah's version:**
-  - Low risk: unifocal, <2 cm, low-grade cytology, low-grade biopsy, no hydronephrosis.
-  - High risk: hydronephrosis, multifocality, >2 cm, high grade, positive cytology, previous cystectomy for bladder cancer.
-
-### Prognostic factors (standard answer)
-
-| Pre-operative | Post-operative |
-|---|---|
-| Advanced age | Stage (most important) |
-| Ethnicity | Grade |
-| Tobacco consumption | CIS |
-| BMI >30, comorbidity, poor performance status | Lymphovascular invasion |
-| Multifocality | Lymph node status |
-| Tumour location (ureteric worse than pelvic) | Tumour architecture (sessile worse than papillary) |
-| Hydronephrosis | Tumour necrosis |
-| Delay to surgery >3 months | Positive margins |
-| High neutrophil-to-lymphocyte ratio | Variant histology |
-
+### Delay to surgery
 - **Delaying definitive surgery by more than about 12 weeks is an adverse factor.** This is the argument against neoadjuvant chemotherapy in a frail patient.
 
 ---
@@ -523,7 +393,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - **For small tumours:** ablation or distal ureterectomy, accepting a higher recurrence risk.
   - **Otherwise:** radical surgery with lifelong dialysis.
 - **Follow-up after KSS must be strict:** cytology, CTU and ureteroscopy (see section 13).
-- **Recurrence after conservative treatment** progresses from proximal to distal in 33–55%. Recurrence proximal to the original tumour is very rare. **(standard answer)**
 - **Pure squamous cell carcinoma in a small low ureteric tumour with a functioning kidney:** distal ureterectomy with Boari flap or psoas hitch reimplantation is possible. There is no field change, so a 2 cm margin is enough.
 
 ---
@@ -531,7 +400,7 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 ## 11. Radical nephroureterectomy: bladder cuff, lymph node dissection, approach
 
 ### Standard operation
-- **The standard answer is "radical nephroureterectomy with bladder cuff excision, plus template lymph node dissection".**
+- **The expected answer is "radical nephroureterectomy with bladder cuff excision, plus template lymph node dissection".**
 - **Without the template LND the answer is incomplete.**
 
 ### Why the bladder cuff must be removed
@@ -541,7 +410,7 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 - Removing the cuff takes the entire distal ureter and its orifice.
 - **Bladder cuff methods:**
   - **Open transvesical.**
-  - **Extravesical:** tenting up and stapling. This risks leaving residual ureter and raises bladder recurrence. **(standard answer)**
+  - **Extravesical:** tenting up and stapling.
   - **Endoscopic:** "pluck" (resect around the orifice), intussusception, or the endoscopic cuff method that was done in Case 1. The class described doing cystoscopy, cutting the bladder cuff around the ureter, then doing the nephroureterectomy.
 - **Clip or ligate the ureter below the tumour early in the operation.** This reduces cell migration and spillage.
 
@@ -555,11 +424,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 | Lower third of the ureter | Ipsilateral pelvic nodes: common iliac, external iliac, internal iliac (hypogastric), obturator, presacral |
 
 - **The renal pelvis, upper ureter and lower ureter each have a different nodal template.** Know all three.
-- ** (standard answer):**
-  - Kondo showed a survival advantage of LND from pT2 disease onwards. No role for LND in T1.
-  - Roscigno showed that a template-based LND matters more than the number of nodes removed.
-  - **In invasive disease, template-based LND improves staging, prognostication and survival.**
-
 ### Open, laparoscopic or robotic?
 - **Guidelines prefer open surgery for T3/T4 or bulky tumours.** Laparoscopic or robotic surgery is acceptable for organ-confined disease in experienced hands.
 - **Concerns with MIS in advanced disease:**
@@ -602,7 +466,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Gemcitabine–cisplatin, or carboplatin if the eGFR is low.
 - **Results:** improved disease-free survival (HR about 0.45), with an overall survival benefit seen at later follow-up.
 - **Now the standard recommendation** for muscle-invasive or node-positive UTUC after RNU.
-- **(standard answer) Adjuvant nivolumab (CheckMate 274)** is an option after high-risk muscle-invasive urothelial carcinoma, including UTUC. The UTUC subgroup benefit was less clear.
 
 ### Single post-operative intravesical instillation after RNU
 - **A single dose of mitomycin C (40 mg)** reduces the risk of bladder recurrence.
@@ -623,15 +486,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Ultrasound and CT chest and abdomen every 6 months for 3 years.
   - Cystoscopy every 6 months for 3 years, then yearly.
 - **The follow-up depends on the surgery done (KSS or RNU) and on the risk group.**
-
-### EAU schedule (standard answer)
-
-| Treatment and risk | Cystoscopy | Cytology | CTU | URS (ipsilateral) |
-|---|---|---|---|---|
-| After RNU, low risk | 3 months, then yearly | — | Yearly | — |
-| After RNU, high risk | 3 months, then 6-monthly to 2 years, then yearly | With cystoscopy | 6-monthly to 2 years, then yearly | — |
-| After KSS, low risk | 3 and 6 months, then yearly | — | 3 and 6 months, then yearly | 3 months (second look), then as needed |
-| After KSS, high risk | 3 and 6 months, then yearly | 3 and 6 months, then yearly (including upper tract) | 3 and 6 months, then 6-monthly to 2 years, then yearly | 3 and 6 months |
 
 - **(Correct:** the class schedule was simplified. EAU follow-up after RNU is cystoscopy at 3 months and then yearly for low risk. For high risk it is cystoscopy and cytology every 6 months for 2 years, then yearly, with CTU every 6 months for 2 years and then yearly. KSS needs additional upper tract surveillance with CTU and ureteroscopy.**)**
 - **Contralateral upper tract:** check it on every CTU.
@@ -656,6 +510,17 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - **C** – Catheter: 22 Fr three-way.
   - **H** – Hydration.
   - **22** – 22 Fr.
+- **Notebook version of the CATCH 22 protocol (for clot retention / haematuria):** **[case sheet]**
+  - **C** – 22 Fr three-way Foley catheter.
+  - **A** – Antibiotics to control infection, plus analgesics.
+  - **T** – Adopt the "clot + 1 L" rule when manipulating the catheter: total irrigation should be 1 litre once the urine is clear, i.e. after the last clot is removed.
+  - **C** – Catheter with the MBW protocol; if it fails, cystoscopy.
+  - **H** – Hydration.
+- **MBW (manual bladder wash) protocol:** **[case sheet]**
+  - Insert the catheter and irrigate the bladder with saline.
+  - Repetitive pressurised irrigation and suction with a sterile syringe (like a Toomey).
+  - Deflate and advance the catheter balloon to reach all surfaces of the bladder wall.
+  - Twist the catheter to re-align the eye of the tip and expel saline in different directions.
 - **The emergency principle:** "I will examine and investigate, and side by side resuscitate and relieve the retention." Clot retention, active haematuria and torsion are emergencies.
 - **Steps:**
   1. Resuscitate: IV access, bloods, group and crossmatch, correct coagulopathy, stop anticoagulants if possible.
@@ -677,6 +542,10 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
   - Repeat the CT once the urine is clear.
   - **Avoid early upper tract instrumentation.** A guide wire, stent or scope denudes the urothelium, and then iatrogenic bleeding cannot be told apart from a true lesion.
   - Later, do a **"wireless" (no-touch) diagnostic flexible ureteroscopy** without an access sheath, using NBI for suspicious areas and biopsy.
+- **Clots in the PCS – notebook approach:** **[case sheet]**
+  - Initial bladder clot clearance; urine cytology; ureteric wash cytology; then observe.
+  - If the haematuria settles, wait for the clots to pass completely, then do RIRS – preferably wireless and sheathless, to avoid injuring the mucosa.
+  - If the clots persist, place a DJ stent.
 - **Active haematuria:** no role for URS.
 - **Repeated clot colic:** stent.
 - **Tranexamic acid** can be tried.
@@ -946,7 +815,6 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 >
 > **Local examination:**
 > - Abdomen normal; no lump.
-> - Per vaginal examination for any vaginal or cervical lesion (standard answer).
 >
 > **Provisional diagnosis & differentials (commonest first):**
 > - Bladder cancer.
@@ -1156,27 +1024,21 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 
 | Question | Answer |
 |---|---|
-| Proportion of urothelial cancers in the upper tract? | 5–10% |
-| Proportion of UTUC invasive at diagnosis? | ≈60% |
 | Pelvis versus ureter – which is commoner? | Pelvicalyceal tumours are about twice as common as ureteric tumours |
 | Strongest risk factor for UTUC? | Smoking (RR 2.5–7) |
 | Name the nephropathy associated with UTUC | Balkan nephropathy / aristolochic acid (Chinese herb) nephropathy |
 | Hereditary syndrome with UTUC? | Lynch syndrome (HNPCC) |
-| When to suspect Lynch-associated UTUC? | Age <60, personal or family history of HNPCC cancers |
 | Concurrent bladder cancer at UTUC diagnosis? | ≈17% |
 | Bladder recurrence after RNU? | 22–47% |
 | UTUC after primary bladder cancer? | 2–4% |
 | Theories of bladder recurrence? | Field cancerisation and intraluminal downstream seeding |
 | Investigation of choice for visible haematuria? | CT urography + cystoscopy |
 | Indications for MR urography? | Contrast allergy, low eGFR, pregnancy |
-| Can CT detect upper tract CIS? | No (only if mass effect) |
 | Cytology sensitivity, low vs high grade? | ≈20% low grade, ≈75–90% high grade; specificity ≈100% |
-| How do you collect urine cytology? | Post-ambulatory fresh voided sample, ≥25 ml, 3 consecutive days, before contrast |
+| How do you collect urine cytology? | Post-ambulatory fresh voided sample (complete, not midstream), ≥25 ml, 3 consecutive days |
 | Barbotage versus voided cytology? | Barbotage yields more cells and is more sensitive |
 | Paris system HGUC criteria? | N:C ≥0.7, moderate–severe hyperchromasia, coarse chromatin, irregular nuclear membrane |
 | Significance of "atypical cells"? | Indeterminate – infection, stones or instrumentation can cause them; investigate as suspicious |
-| Positive cytology with normal cystoscopy and normal CT? | Suspect CIS (bladder, prostatic urethra or upper tract); selective upper tract cytology, biopsies |
-| Indications for diagnostic URS in UTUC? | Diagnostic doubt, KSS planned, solitary kidney, before NAC – only if it changes management |
 | Limitation of URS biopsy? | Small samples; stage under-called; grade correlates better |
 | Effect of diagnostic URS before RNU? | Raises intravesical recurrence (HR ≈1.5); no effect on survival |
 | Complication rate of flexible URS? | Sepsis 0.3–0.6%, overall 1–2.6% |
@@ -1189,22 +1051,18 @@ Compiled from the upper tract urothelial carcinoma (UTUC) class, which covered a
 | Why remove the bladder cuff? | Most recurrences are at the stump; intramural ureter cannot be surveyed |
 | LND template for a lower ureteric tumour? | Ipsilateral pelvic nodes: common, external, internal iliac, obturator, presacral |
 | LND template for a renal pelvic tumour? | Hilar, para-aortic (left) or paracaval/interaortocaval (right), down to IMA/bifurcation |
-| From which stage does LND give survival benefit? | pT2 and above (Kondo); template matters more than number (Roscigno) |
 | Open versus MIS RNU? | Open preferred for T3/T4/bulky; MIS acceptable for organ-confined in experienced hands |
 | Rationale for neoadjuvant chemotherapy in UTUC? | Renal function best before RNU (cisplatin eligibility); downstaging |
 | Adjuvant chemotherapy trial in UTUC? | POUT – platinum-based after RNU for pT2–T4/N+ improves DFS |
 | Single instillation after RNU? | Mitomycin C 40 mg (ODMIT-C, ≈11% absolute reduction) or pirarubicin within 48 h |
 | Follow-up after RNU, high risk? | Cystoscopy and cytology 3 months then 6-monthly to 2 years then yearly; CTU 6-monthly to 2 years then yearly |
-| What is CATCH-22? | Call for help, Antibiotics/analgesia, Total irrigation until clear + 1 L, Catheter 22 Fr three-way, Hydration |
+| What is CATCH-22? | Class: Call for help, Antibiotics/analgesia, Total irrigation until clear + 1 L, Catheter 22 Fr three-way, Hydration. Notebook: 22 Fr three-way Catheter, Antibiotics + analgesics, "clot + 1 L" irrigation, Catheter with manual bladder wash (cystoscopy if it fails), Hydration |
 | Catheter for clot retention? | 22–24 Fr three-way Foley |
 | When to take the patient for clot evacuation? | Catheter not draining or repeated clotting despite washes – emergency, don't wait till morning |
 | Red efflux from one ureteric orifice – next step? | Observation or CT angiography (± embolisation); avoid early URS; stent only for repeated clot colic |
 | Why avoid early upper tract instrumentation in bleeding? | It denudes the urothelium, so iatrogenic bleeding cannot be distinguished from a lesion |
 | Clot versus tumour on CT? | Clot – contrast all around, no enhancement, changes over time; tumour – attached to the wall, enhances |
-| Initial / terminal / total haematuria? | Urethra / bladder neck–prostate / bladder or upper tract |
 | Worm-like clots suggest? | Upper tract source |
-| Commonest cause of frank haematuria in a 50–60-year-old man? | Bladder urothelial carcinoma (≈28–30%) |
-| PT versus APTT? | PT – extrinsic pathway (warfarin); APTT – intrinsic pathway (heparin) |
 | Why is creatinine misleading in the elderly? | Low muscle mass – creatinine underestimates the loss of GFR; calculate eGFR |
 
 ---

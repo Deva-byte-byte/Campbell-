@@ -1,9 +1,9 @@
 # BPH, LUTS and Urinary Retention – Practical Exam Notes
 
-Compiled from five BPH / LUTS case-discussion classes (about 14 long and short cases): AUR, chronic retention, raised PSA, bladder and renal stones, recurrent gland after TURP, prostatitis and abscess, hernia, MIST, lasers, open prostatectomy and TUR syndrome. Later classes added post-TURP bleeding (ward rounds), the TURP trolley, irrigating fluids, working elements and post-TURP complications, MIST and enucleation for large glands (67 M, 136 g, failed TWOC), a rising-PSA 90 g gland (74 M), BPH with a vesical calculus (77 M), the medical-vs-surgical decision and MIST choice in a 57-year-old diabetic, and uroflowmetry reading (sections 25–30). Every point taught or asked is included and arranged by topic, and repeated points are merged. **Every case opens with an ideal case-sheet block** (chief complaint, history, negative history grouped by disease, past/personal history, examination with DRE, provisional diagnosis). Where a question was asked but the answer in class was incomplete or garbled, or a case-sheet gap is filled from Pratik Shah's notes (Part 1, BPH/TURP p. 46–68) or standard textbooks, the point is marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**. The classes were five BPH / LUTS case discussions (about 14 long and short cases: AUR, chronic retention, raised PSA, bladder and renal stones, recurrent gland after TURP, prostatitis and abscess, hernia, MIST, lasers, open prostatectomy and TUR syndrome), and later classes on post-TURP bleeding (ward rounds), the TURP trolley, irrigating fluids, working elements and post-TURP complications, large glands, a rising-PSA gland, BPH with a vesical calculus, the medical-vs-surgical decision and uroflowmetry reading. Every point taught or asked is included and arranged by topic, and repeated points are merged. **Every case opens with an ideal case-sheet block.** Where something taught in class or written in the notebooks was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
 
 1. Definitions: nocturia, IPSS, retention
-2. History and examination (including DRE)
+2. History and examination (including DRE and the notebook case sheet)
 3. Investigations: PSA, urine, upper-tract imaging, haematuria
 4. Ultrasound in BOO
 5. Acute retention: TWOC and medical therapy
@@ -54,27 +54,29 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Sudden, painful inability to void**, with a palpable, tender bladder.
 - **Two types:**
   - **Spontaneous (≈50%)**: the natural progression of BPH.
-  - **Precipitated:** **severe pain**, **opioid analgesia**, **anaesthesia** (post-operative), **binge alcohol**, **sympathomimetics** (cold remedies), **anticholinergics**; also constipation, UTI or prostatitis, immobility, fluid overload **(standard answer)**.
-- Precipitated AUR has a better TWOC success rate and lower recurrence than spontaneous AUR **(standard answer)**.
+  - **Precipitated:** **severe pain**, **opioid analgesia**, **anaesthesia** (post-operative), **binge alcohol**, **sympathomimetics** (cold remedies), **anticholinergics**.
+  - **Notebook list of precipitating factors [case sheet]:** urinary tract infection, alcohol, GA, anticholinergics, pain. The urology case sheet adds sympathomimetics, a painful perineal condition, surgery or intervention, anaesthesia, and increased fluid intake or an alcohol binge.
 
 ### Chronic urinary retention (CUR)
+- **Know both definitions of chronic urinary retention.** **[case sheet]**
 - **Painless, non-tender bladder that remains palpable or percussable after voiding.**
 - **PVR > 300 mL**, documented **at least twice** and persisting for **≥ 6 months**.
 - The duration criterion excludes short-lived painless retention (for example **after anaesthesia** with a 300+ mL residual, which is **not** chronic retention).
 - **High-pressure CUR:** high end-filling detrusor pressure → **bilateral hydroureteronephrosis and renal impairment**. Needs prompt drainage and **watch for post-obstructive diuresis**.
 - **Low-pressure CUR:** large, floppy, compliant bladder; **upper tracts usually not dilated, renal function normal**.
-- **Acute-on-chronic retention:** painful AUR on a background of chronic retention (preceded by voiding LUTS and a known large residual). Larger drained volumes (often > 800 mL) **(standard answer)**.
+- **Acute-on-chronic retention:** painful AUR on a background of chronic retention (preceded by voiding LUTS and a known large residual).
 
 ---
 
 ## 2. History and examination
 
 ### The standard BPH / LUTS case sheet (use this layout for every prostate case)
-> **Chief complaint (template):** [age]-year-old man with c/o [poor stream, hesitancy, straining, frequency, nocturia ×/night] × [duration] ± [acute retention on [date], catheterised / haematuria / fever] × [duration].
+> **Chief complaint (template):** usual complaint "difficulty in passing urine since [time]" **[case sheet]**; [age]-year-old man with c/o [poor stream, hesitancy, straining, frequency, nocturia ×/night] × [duration] ± [acute retention on [date], catheterised / haematuria / fever] × [duration].
 >
 > **History of presenting illness:**
+> - **FUNPISS [case sheet]:** Frequency, Urgency, Nocturia, Poor stream, Intermittency, Straining, Sense of incomplete voiding; also hesitancy, incontinence, post-micturition dribbling. **IPSS = FUNPISS + QoL: know the score.**
 > - Onset (insidious), duration, progression; **go through the 7 IPSS items in order** and give the score as a fraction (e.g. 13/35), split into voiding and storage sub-scores, with the **QoL (bother) score**.
-> - Retention: spontaneous or precipitated (drugs, alcohol, constipation, surgery); catheter size, ease, volume drained; TWOC attempts.
+> - Retention: spontaneous or precipitated (drugs, alcohol, constipation, surgery); catheter size, ease, volume drained; TWOC attempts. Full retention history: see the notebook template below.
 > - Haematuria, clots, dysuria, fever; overflow incontinence; drugs already tried (alpha-blocker, 5-ARI: for how long).
 > - **Sexual history** (ejaculation wishes change the drug and the operation).
 >
@@ -93,9 +95,51 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 >
 > **Local examination (DRE):** perianal region; anal tone; rectum loaded or empty; prostate **grade, consistency, surface, median sulcus, lateral sulci, upper border reachable, nodules, tenderness, mobility of rectal mucosa**; blood or mucus on the glove.
 >
-> **Provisional diagnosis & differentials (commonest first):** bladder outlet obstruction from **benign prostatic enlargement**; carcinoma prostate; bladder stone (BPH with stone); neurogenic bladder / detrusor underactivity (diabetic cystopathy); urethral stricture; bladder tumour (rare); posterior urethral stone **(standard answer, Pratik Shah: differentials of obstructive LUTS in an old man)**.
->
-> For **storage-predominant** LUTS in an old man: BPH, **GU TB, bladder mass (CIS)**, neurogenic bladder, bladder stone **(standard answer)**. "Never suspect BPH in a patient with primary storage symptoms in the absence of obstructive symptoms" (Pratik Shah).
+> **Provisional diagnosis & differentials (on history alone) [case sheet]:** BOO secondary to prostatomegaly, which may be benign or malignant. Other differentials to keep in mind: urethral stricture, meatal stenosis, phimosis, vesical calculus, urethral calculus, neurogenic bladder.
+
+### Notebook case sheet: BPE / LUTS / retention [case sheet]
+- **Opening line:** Mr [name], a [age]-year-old man from [place], a [occupation] by occupation, has come with chief complaints of …
+- **Chief complaints:**
+  1. LUTS: obstructive (voiding) or irritative (storage).
+  2. AUR or CUR, with or without a per-urethral catheter (PUC).
+  3. LUTS or no symptoms, with a raised PSA.
+  4. Dysuria.
+- **History of present illness:** elaborate each complaint (duration, progression). LUTS in full, using the IPSS approach: hesitancy, slow intermittent stream, post-void dribbling; straining, sense of incomplete evacuation; frequency, urgency, nocturia, incontinence. Any medication, and any improvement or worsening on it. Any PSA value known.
+- **Retention history (important):**
+  - AUR or CUR; painful or painless; number of episodes.
+  - Intervention (SPC or PUC); stat output drained.
+  - Spontaneous or precipitated: drugs (sympathomimetics, anticholinergics), a painful perineal condition, surgery or intervention, anaesthesia, increased fluid intake or an alcohol binge.
+  - Prior LUTS; any TWOC.
+  - Treatment received: successful or failed.
+  - If still on a PUC or SPC: how often the catheter is changed.
+- **Negative history (Practicals Cases list):** burning micturition; history of passage of stones or gravel; previous AUR; flank pain, fever, nausea, vomiting; suprapubic pain; instrumentation or Foley catheter; constipation; backache, cough, haemoptysis, weight loss.
+- **Negative history (urology case sheet list):**
+  - Burning micturition (cystitis), haematuria, retention (acute or chronic).
+  - Fever, flank pain, leg swelling, facial puffiness, bowel symptoms, nausea, vomiting.
+  - Backache, perineal heaviness, weight loss, anorexia.
+  - Chest pain or breathlessness, jaundice.
+  - Any stone disease; any urethral intervention in the past (to rule out stricture; trauma, STD).
+  - Spinal trauma or back surgery (neurogenic bladder and LUTS).
+- **What the negative history in LUTS must rule out:** renal failure, malignancy, bladder stone, stricture, repeated UTI, retention episodes; also ask bowel habits, sexual history, drug history and incontinence (especially after prostatectomy).
+- **Past history:** similar complaints; DM, HTN, COPD, TB (important for life expectancy); surgical history.
+- **Drug history:** medication for LUTS; other general medication that increases or decreases the symptoms; anticoagulants (with DM or HTN); drug allergy.
+- **Personal history:** diet; smoking, alcohol, other addictions; bowel habits (constipation).
+- **Sexual history:** erections, frequency of coitus.
+- **Family history:** marriage, children; malignancy in the family.
+- Summarise the history.
+- **General examination:** conscious, oriented (time, place, person), cooperative; ECOG or KPS; built and nourishment, weight; temperature, pulse, BP, respiratory rate; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness; signs of CKD (dry skin, brittle nails).
+- **Systemic examination:** CVS, RS, CNS (record "NAD" if normal).
+- **Per abdomen:**
+  - Inspection: shape (normal, scaphoid, distended); umbilicus midline; no fullness, scars, sinuses or dilated veins (important); suprapubic fullness; hernial orifices free.
+  - Palpation: tenderness, mass, hepatosplenomegaly, free fluid, **bladder**; inguinal region and hernial orifices. **Don't forget hernias.**
+  - Percussion and auscultation: normal.
+- **External genitalia:** prepuce, penis, meatus, circumcised or not; testes, scrotum; BXO; penile induration; any discharge; a PUC (size, hygiene).
+- **DRE:**
+  - Inspection: haemorrhoids, skin tags.
+  - Palpation: anal tone, haemorrhoids or fissure, perianal sensation; rectum loaded or empty.
+  - Prostate: grade (I, II, III); tender or non-tender; median sulcus, lateral borders, whether you can get above it; consistency; nodule (unilateral or bilateral); rectal mucosa over the prostate free or not; blood on the examining finger.
+- **Back and spine:** normal. **Long bones:** normal.
+- Tackle every problem the patient has, in sequence; don't focus only on the urological complaints.
 
 ### Ideal case sheet for the long case
 
@@ -106,7 +150,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 > **History of presenting illness:**
 > - Poor stream, gradually progressive over 6 months; **voiding-predominant LUTS, IPSS 12/35** (record QoL).
 > - **AUR 5 days ago**: painful, palpable bladder; **16 Fr catheter passed easily** (no stricture); note the volume drained.
-> - Spontaneous or precipitated? Ask about cold remedies, anticholinergics, alcohol, constipation (standard answer).
+> - Spontaneous or precipitated? Take the full retention history (episodes, painful or painless, stat output, precipitating drugs, anaesthesia, alcohol binge, TWOC). **[case sheet]**
 > - **Haematuria after catheterisation** (urine RBC 60–80/hpf).
 > - No previous treatment for LUTS.
 >
@@ -138,11 +182,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Rectum:** loaded or empty; any rectal mass.
 - **Prostate:** **size (grade), surface, consistency, median sulcus, lateral sulci, whether the upper border can be reached, mobility of the rectal mucosa over the prostate, tenderness, nodularity or induration**, protrusion into the rectal lumen.
 - **On withdrawal:** blood or mucus on the glove; anal tone, BCR.
-- **Consistency comparisons (standard answer):**
-  - **normal / BPH:** firm, rubbery, like the **tip of the nose** or the contracted thenar eminence
-  - **carcinoma:** stony hard, like the **knuckle / forehead**
-  - **prostatitis or abscess:** **boggy** or fluctuant, tender
-
+- **Prostatitis vs abscess on DRE [case sheet]:** prostatitis is tender; an abscess is tender and boggy (bogginess comes late, in a well-formed large abscess; at first there is only tenderness).
 ### DRE grading of prostatic enlargement (protrusion into the rectum)
 | Grade | Protrusion |
 |---|---|
@@ -160,6 +200,9 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 ## 3. Investigations
 
 ### Basic tests
+- **Notebook list [case sheet]:** urine routine and microscopy, urine culture and sensitivity, CBC, RFT, serum electrolytes, uroflowmetry with PVR, USG KUB, serum PSA.
+  - **As per the guidelines, the initial evaluation is only:** examination, DRE, IPSS, urine routine and microscopy, serum PSA, uroflowmetry with PVR. CBC, RFT and USG are part of the specialised evaluation.
+  - **In our institute** follow-up is often delayed: most patients come from far away or are poor, and investigations get a date 1–2 weeks or even a month later. So all the investigations are usually advised at the first visit.
 - **Urine routine and microscopy, urine culture, CBC, RFT (creatinine), USG KUB with prostate volume, PVR and IPP**, and **uroflowmetry** (not while catheterised; voided volume must be **≥ 150 mL** to be valid).
 - **Long case results:** urine WBC 8–10/hpf, **RBC 60–80/hpf**, albumin +1, culture sterile; Hb 14, TLC 8800, **creatinine 0.82**, **PSA 0.78**.
 
@@ -175,7 +218,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
   - **Lower tract:** **BPH** (increased **microvessel density** / VEGF), **carcinoma prostate**, **bladder stone**, **drug-induced** (antiplatelets, anticoagulants), **infection**, **catheter trauma**, bladder tumour.
   - **Upper tract (rare):** RCC, upper-tract urothelial tumour, **AV malformations, haemangiomas**.
   - **Proteinuria with haematuria** → think **medical renal disease**.
-- **Relevance on catheter:** 3–4 RBC/hpf may simply be from the catheter. **60–80/hpf is significant** and needs evaluation (cystoscopy + upper-tract imaging, CT urography for visible haematuria) **(standard answer)**.
+- **Relevance on catheter:** 3–4 RBC/hpf may simply be from the catheter. **60–80/hpf is significant** and needs evaluation.
 - **Why BPH bleeds:** increased **microvessel density** in the hyperplastic gland.
 
 ### Indications for upper-tract imaging in BPH
@@ -197,7 +240,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Never comment on bladder wall thickness unless the bladder is adequately full (about 250 mL, range 200–300 mL)**: a partly filled bladder always looks thick.
 - At 250 mL, **normal BWT is < 3 mm**; **> 3 mm is significant**. (Rough guide: collapsed bladder 3–5 mm; > 5 mm in a partly filled bladder is thickened.)
 - Beyond 250 mL, wall thickness no longer changes, so **always state the volume at which it was measured**.
-- **Detrusor wall thickness ≥ 2 mm at ≥ 250 mL** suggests BOO **(standard answer)**.
 
 ### Intravesical prostatic protrusion (IPP)
 | Grade | IPP |
@@ -210,12 +252,20 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
   1. A larger IPP → higher risk of **progression and AUR**
   2. **TWOC likely to fail** with significant IPP
   3. **5-ARIs may be less effective** with significant IPP (recent data)
-  4. **IPP > 10 mm predicts BOO** **(standard answer)**
 
 ### Other ultrasound markers of BOO
 - **Prostatic urethral angle (PUA):** the angle between the proximal and distal prostatic urethra (at the veru). **> 35° suggests BOO.** A more angulated urethra means more obstruction.
+  - The notebook wrote "PUA < 120° = obstruction risk, > 120° = normal" (Correct: a PUA > 35° is associated with BOO; 120° is not the standard cut-off). **[case sheet]**
 - **Ultrasound-estimated bladder weight (UEBW):** at **250 mL**, measure the outer and inner bladder volumes; the difference = wall volume ≈ weight. **> 35 g suggests BOO.** (Like calculating tile area from the outer minus inner perimeter of a square.)
 - **Presumed circle area ratio (PCAR):** draw a circle with the prostate's largest transverse diameter and compare the prostate's cross-sectional area with it. **> 0.8 (≈ 81%) = rounder gland = more obstructive.**
+  - The notebook wrote "ratio < 0.7 non-obstructed, ≥ 0.7 obstructed" (Correct: the cut-off usually quoted for BOO is about 0.79–0.8, as above). **[case sheet]**
+- **What to see on USG (notebook list) [case sheet]:**
+  - Both kidneys: parenchymal thickness, corticomedullary differentiation, echogenicity, cyst, lesion.
+  - PCS dilatation; ureteric dilatation.
+  - Bladder: wall thickness, regularity, diverticula, stone.
+  - Pre-void volume and PVR.
+  - Prostate: size, median lobe.
+- **USG with an empty bladder (needs at least 150 mL) cannot assess [case sheet]:** intravesical protrusion of the median lobe, the state of the bladder, wall thickness, diverticula.
 - **Simple signs:** trabeculation, irregular thick wall, **diverticula**, **bladder stone**, significant PVR. **Upper-tract dilatation means the obstruction is severe.**
 
 ---
@@ -271,7 +321,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Bladder wash / clot evacuation**.
 - **Upsize to a 20–22 Fr three-way catheter with continuous irrigation**.
 - **Correct coagulation**; review antiplatelets with the cardiologist; **tranexamic acid** if required; antibiotics.
-- Persistent bleeding → cystoscopy and clot evacuation / fulguration **(standard answer)**.
 
 ### Prevention
 - **Slow (gradual) decompression** is widely practised. **However, it is a hypothesis, not proven by studies** (trials show no difference). If the examiner asks whether it is evidence-based, say no.
@@ -284,7 +333,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Voided volume < 150 mL**
 - **Age < 50 or > 80 years**
 - **Suspected neurogenic bladder:** CVA, **Parkinson's**, MS, spinal disease, **long-standing / uncontrolled diabetes**
-- **Chronic retention**; before invasive treatment when the diagnosis is unclear, or after failed previous surgery **(standard answer)**
 - **Not needed** in a man with **acute painful retention** and no neurological features.
 
 ---
@@ -309,7 +357,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 | Very large (for example 190 g) | **Open simple prostatectomy** (transvesical / retropubic Millin's); **robotic or laparoscopic simple prostatectomy**; HoLEP in expert hands; **two-stage TURP** (only if you discuss its problems: two anaesthesias, TUR syndrome, bleeding) |
 
 - **Long case (74 y, post-CABG on aspirin, 55 g):** HoLEP, or **monopolar / bipolar TURP** after cardiology fitness (stop aspirin if allowed); **KTP** if antiplatelets cannot be stopped. With all facilities available, **bipolar TURP** was preferred.
-- **Transvesical vs retropubic open prostatectomy (standard answer):** **transvesical (Freyer)** if there is a bladder **stone, diverticulum or large intravesical median lobe**; **retropubic (Millin)** otherwise.
 
 ### Case: Scenario 2 – 66 M, 191 g, failed medical therapy
 
@@ -339,7 +386,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **Prostatic urethral lift (UroLift):** taught that a median lobe is no longer a contraindication. (**Correct:** an obstructive median lobe is still a contraindication for standard UroLift; only the MedLift technique treats selected median lobes.)
 - **Water-vapour thermal therapy (Rezum).**
 - **Ejaculation-preserving TURP:** leave **10–15 mm (1–1.5 cm)** of tissue **just proximal to the verumontanum** (paracollicular tissue) ± preserve the bladder neck. This lowers the risk of retrograde ejaculation but is **not guaranteed**.
-- Others **(standard answer):** Aquablation, iTIND, prostatic artery embolisation.
 
 ### Cystoscopy before BPH surgery
 - **Not indicated just to diagnose BOO** (guidelines).
@@ -379,10 +425,9 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 - **PSA density (PSAD) = PSA ÷ prostate volume (USG). > 0.15 is suspicious** (case: 9.14 ÷ 80 ≈ 0.11).
 - **PSA velocity / doubling time**, repeat PSA.
 - **5-ARI for ≥ 6 months halves PSA, so multiply by 2** to get the true value. A chat question quoted ×2.5 at 6 months. (**Correct:** ×2 after 6 months; some use ×2.3–2.5 only after more than 2 years.)
-- **Alpha-blockers do not change PSA** **(standard answer)**.
 
 ### Infection and PSA
-- **A positive urine culture / prostatitis raises PSA.** Give a **culture-specific antibiotic** (here *E. coli* sensitive to nitrofurantoin), then **repeat PSA** (about 6 weeks later) **(standard answer for timing)**.
+- **A positive urine culture / prostatitis raises PSA.** Give a **culture-specific antibiotic** (here *E. coli* sensitive to nitrofurantoin), then **repeat PSA**.
 - **Never biopsy in the presence of infection.**
 
 ### MRI and biopsy pathway
@@ -502,6 +547,7 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 4. **Constitutional symptoms** (fever, weight loss, bone pain).
 5. Past, drug, family and personal history.
 
+- **Tackle all the problems in sequence for any case**; don't focus only on the urological complaints. **[case sheet]**
 - **Record what the patient actually said first**, then run the IPSS. Do not drift randomly between dysuria, frequency and hesitancy.
 - **Get through history and examination fast** and push the examiner on to investigations and treatment. That is where you score.
 
@@ -517,7 +563,6 @@ Compiled from five BPH / LUTS case-discussion classes (about 14 long and short c
 
 ### Other ways to grade symptoms besides IPSS
 - **IPSS QoL / bother question (0–6):** what the patient would feel if he had to live with these symptoms for life.
-- **CLSS (Core Lower urinary tract Symptom Score)**; ICIQ-MLUTS and DAN-PSS **(standard answer)**.
 - **The degree of bother matters more than the raw score.** Plan management on bother.
 
 ### Negative history: tie it to a diagnosis
@@ -537,7 +582,6 @@ Asking negatives shows the examiner what you are thinking. Group them:
 - **Diabetic drugs:**
   - **SGLT2 inhibitors:** recurrent UTI, genital infection
   - **Pioglitazone:** linked to bladder cancer with long-term use
-  - **Metformin:** no direct LUTS effect; withhold around iodinated contrast (classically stop at the time of contrast and restart 48 h later once renal function is confirmed) **(standard answer)**
 
 ### Differential diagnosis: order matters
 - **Elderly man with LUTS:** BOO due to **benign or malignant prostatic enlargement** first; then **bladder / VUJ stone**, **neurogenic bladder** (hypocontractile detrusor, detrusor overactivity), and only then **stricture**.
@@ -726,6 +770,8 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - **recurrent haematuria** refractory to 5-ARI
   - **renal insufficiency / upper-tract dilatation** due to BPH
 - **Relative:** **bladder stones** (EAU lists them among the complications that indicate surgery), **bladder diverticulum**, bothersome LUTS refractory to medical therapy.
+- **Notebook list [case sheet]:** absolute indications: (1) bothersome symptoms despite medical management, (2) recurrent UTI, (3) recurrent haematuria, (4) AUR (usually 2 failed TWOCs), (5) upper-tract deterioration, (6) diverticulum. Relative: vesical calculus. (Correct: in EAU/AUA, bladder stones are among the absolute indications, and symptoms refractory to medical therapy are usually a relative indication.)
+- **Management: medical, then surgical (read in detail).** **[case sheet]**
 - **An inguinal hernia is not an indication for prostate surgery.**
 - Mnemonic from class: start from the upper tract and work down (renal → bladder → outlet).
 
@@ -808,7 +854,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   1. **Stop the surgery** (secure haemostasis quickly), insert a catheter.
   2. **100% oxygen**, monitor vitals, **measure serum Na**.
   3. **Restrict fluids.** Give **furosemide** (about 1 mg/kg or 20–40 mg IV) for fluid overload; mannitol has also been used.
-  4. **3% hypertonic saline if Na < 120 or with severe symptoms (seizures, coma).** Correct slowly, **≤ 8–10 mmol/L in 24 h**, to avoid osmotic demyelination **(standard answer)**.
+  4. **3% hypertonic saline if Na < 120 or with severe symptoms (seizures, coma).** 
 
 ### Uncontrolled bleeding during TURP: stepwise
 1. **Check equipment and irrigation**; coagulate with the **loop or roller ball**; ask the anaesthetist to **control hypertension** and give **tranexamic acid**.
@@ -874,7 +920,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 - **Early incontinence is common after a large gland** (urine pools in the big fossa and trickles out on standing).
   - **Prevention:** **pelvic floor (Kegel) exercises before surgery**, continued after.
   - Usually resolves in weeks if the external sphincter is intact.
-  - **Urge component:** anticholinergics (oxybutynin, for example 5 mg two or three times daily) **(standard answer for dose)**; imipramine (useful); penile clamp temporarily.
+  - **Urge component:** anticholinergics (oxybutynin); imipramine (useful); penile clamp temporarily.
   - **Reassess at 6 months** (cystoscopy ± UDS). **Persistent at 1 year = post-prostatectomy incontinence**, treated on its own merits (sling / artificial sphincter).
   - The bladder is unstable after a long-standing obstruction is suddenly removed: sometimes overactive, sometimes underactive.
 
@@ -1115,8 +1161,10 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - **Abscess:** **boggy / fluctuant**, locally warm (compared with the surrounding rectal wall), fever with chills.
   - **You cannot clinically separate prostatitis with multiple micro-abscesses from an early abscess.** A non-boggy gland doesn't rule out an abscess.
 - **Risk factors:** elderly, diabetic, instrumentation.
+- **Causes of fever in BOO [case sheet]:** UTI, pyelonephritis, prostatitis or prostatic abscess, epididymo-orchitis. **With a history of fever in any case, ask what treatment and which antibiotics were taken.**
 
 ### Workup and treatment
+- **Notebook reasons for a PSA here [case sheet]:** it shows the response to treatment (in prostatitis), and it rules out malignancy (infection and inflammation are associated with a higher risk of carcinoma prostate).
 - **PSA is not indicated.** It will be high (here 7.24 → fell to 1 after treatment). You may defend it as a way to watch the response, but the risk is an unnecessary biopsy. Monitor fever and symptoms instead.
 - **Admit.** Send **urine culture before antibiotics** (send it even if outside antibiotics were already given). **Start injectable antibiotics.** An elderly diabetic can become septic quickly.
   - **Exam answer:** say exactly what you would write on the chart, not a textbook list.
@@ -1124,11 +1172,13 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
     - **fluoroquinolones**, **trimethoprim–sulfamethoxazole**, tetracyclines, macrolides
     - injectable **cephalosporins**, **aminoglycosides**
     - the class mnemonic was "S F Soft C"
+    - **Notebook list [case sheet]:** oral: tetracycline, erythromycin, fluoroquinolones, Septran (co-trimoxazole), fosfomycin, cephalexin; IV: fluoroquinolones, cephalosporins, aminoglycosides
     - (**Correct, EAU:** a fluoroquinolone if local resistance is low; for a septic patient, IV broad-spectrum penicillin with a beta-lactamase inhibitor or a third-generation cephalosporin ± an aminoglycoside, then de-escalate by culture.)
 - **Supportive care:**
   - **alpha-blocker** (may also help drainage of the prostatic ducts), **NSAIDs**, sitz (hot) baths
   - **tight glucose control**
-- **Catheterise if he is in retention** or has a significant PVR. If he is voiding with a small PVR, give antibiotics and an alpha-blocker. **(Standard answer: SPC is often preferred in acute prostatitis.)**
+- **Catheterise if he is in retention** or has a significant PVR. If he is voiding with a small PVR, give antibiotics and an alpha-blocker.
+  - **Prostatic abscess: SPC for diversion is preferred in our institute**; a per-urethral catheter may block the prostatic ducts and might increase infection. **[case sheet]**
 - **Contraindicated or not useful in acute prostatitis:**
   - **prostatic massage / expressed prostatic secretions** (painful and obsolete; it drains nothing unless there is an opening)
   - **uroflow** (unreliable during infection)
@@ -1136,6 +1186,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - Taught: TRUS is contraindicated in acute prostatitis. (**Correct:** TRUS is not contraindicated, only limited by pain. Avoid prostatic massage and biopsy.)
   - **Faculty correction:** TRUS is **not** contraindicated, only limited by pain. **CT or MRI** if an abscess is suspected.
   - In the case, USG was suboptimal and **MRI showed multiloculated abscesses** replacing the gland.
+  - **Clinical suspicion of prostatitis or abscess with an enlarged prostate on USG: do an MRI of the prostate or pelvis.** **[case sheet]**
 - **On improvement** (afebrile for 24 h): switch to oral antibiotics, discharge, review at 1 week.
 - **He returned with painful AUR** (USG showed 800 mL pre-void): the micro-abscesses had **coalesced into an abscess**, which precipitated the retention.
 
@@ -1148,11 +1199,12 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
 | Distal / peripheral collection | Perineal route; TUR there risks capsular perforation |
 
 - **Decide the approach on pre-operative imaging** (number, size, location).
+- **Notebook rule [case sheet]:** transurethral drainage for a transition-zone abscess with semi-solid contents; transrectal aspiration for a peripheral-zone abscess with liquid contents.
 - **TUR tips:**
   - open the mouths of the cavities without going deep
   - the mouth often lies near the **veru at 5 and 7 o'clock**, near the sphincter, so take care
   - **intra-operative TRUS** helps find a cavity when resection isn't reaching pus
-  - **DRE before and after** resection confirms the boggy area has gone
+  - **DRE before and after** resection confirms the boggy area has gone (intra-operative DRE or TRUS during TUR drainage) **[case sheet]**
 - **Complications:**
   - sepsis
   - bleeding (inflamed tissue)
@@ -1160,6 +1212,8 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - capsular perforation
   - clot or debris causing retention
   - **residual abscess**
+  - Notebook list of post-operative complications after TUR drainage **[case sheet]**: septicaemia, incontinence, haematuria, catheter blockage, residual abscess.
+- **Antibiotics for at least 4 weeks, with alpha-blockers.** **[case sheet]**
 - **Follow up with DRE and USG.** A small residual cavity usually drains through the window or settles with antibiotics; aspirate if symptomatic.
 - **Counsel beforehand that a second drainage may be needed.** This protects you in private practice.
 - **Untreated rupture** into the rectum or perineum → **fistula**, hence timely drainage.

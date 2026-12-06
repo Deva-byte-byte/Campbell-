@@ -406,7 +406,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - AUC on all 3 days is broadly non-diagnostic.
 
 ### PSA
-- **Not while the patient has haematuria, frequency and possible UTI:** PSA will be falsely high (prostatitis can push it up to ~40, and it normalises with treatment).
+- **Not while the patient has haematuria, frequency and possible UTI:** PSA will be falsely high (prostatitis can push it up to ≈40, and it normalises with treatment).
 - In an elderly man with an enlarged, firm prostate, advise PSA (justify by age above 60–65). **[Practicals Cases]** Symptomatic: yes, in all. Asymptomatic: shared decision.
 - **DRE first; PSA only if it would change management.** One examiner told a student who jumped to PSA in a LUTS + bladder tumour case: *"you are digging your grave."*
 - mpMRI prostate is not indicated unless PSA >4 or there is clinical suspicion.
@@ -478,7 +478,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ### Upper tracts
 - **[Practicals Cases]** UTUC in carcinoma bladder 5–8%; prostatic urethral involvement 4–8%; incidental adenocarcinoma prostate in the cystoprostatectomy specimen 25–30%.
-- **[Practicals Cases]** Association: UTUC with carcinoma bladder (i.e. bladder tumour after UTUC) ~25%; carcinoma bladder with UTUC (synchronous/metachronous UTUC after a bladder tumour) ~8%.
+- **[Practicals Cases]** Association: UTUC with carcinoma bladder (i.e. bladder tumour after UTUC) ≈25%; carcinoma bladder with UTUC (synchronous/metachronous UTUC after a bladder tumour) ≈8%.
 - Synchronous UTUC was quoted as 2–4% in another class. (Correct: about 1.8–2% overall, higher with trigonal tumours and CIS.)
 
 ### Contrast and renal function
@@ -600,7 +600,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **CIS:** velvety red patches; biopsy suspicious areas.
   - Bladder wash/barbotage for cytology.
   - **Draw a bladder diagram.**
-- **Estimate size with the resectoscope loop (~1 cm),** not the sheath lumen.
+- **Estimate size with the resectoscope loop (≈1 cm),** not the sheath lumen.
 - **Specimens:** superficial tumour and **deep muscle (detrusor) separately**. Look for perforation. Record macroscopic completeness.
 - **Op note:** record how far the growth was from the ureteric orifice (an examiner asked).
 - After resection: haemostasis, chips evacuated, **22 Fr 3-way Foley**, irrigation.
@@ -708,7 +708,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - Close in layers, wash out well (water), leave a drain.
   - Near the orifice: stent before suturing, or reimplant.
 - **Catheter duration:** extraperitoneal **7 days**; intraperitoneal **at least 14 days** (ideally a cystogram before removal). (Correct: 7–10 days extraperitoneal and 7–14 days for a repaired intraperitoneal tear are acceptable.)
-- **Dissemination:** recurrence/progression non-significantly higher (~1%); occasional intraperitoneal or extravesical seeding reported with high-grade tumours.
+- **Dissemination:** recurrence/progression non-significantly higher (≈1%); occasional intraperitoneal or extravesical seeding reported with high-grade tumours.
 - **No single instillation after perforation** (section 14).
 - **Higher risk with repeated resections of a small-capacity bladder** (e.g. a 60 mL bladder resected every 6 months for recurrent low-grade tumour).
 
@@ -788,7 +788,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Luminal papillary:** FGFR3 mutations/fusions/amplifications; poor chemo response; FGFR inhibitors.
   - **Luminal unstable:** ERBB2 (HER2) alterations.
   - **Luminal-infiltrated and basal-squamous:** high PD-L1, more likely to respond to immunotherapy.
-  - **Neuroendocrine/basal:** p53 mutations; median survival ~1 year vs ~4 years for luminal (as taught).
+  - **Neuroendocrine/basal:** p53 mutations; median survival ≈1 year vs ≈4 years for luminal (as taught).
 - Urinary/tissue biomarkers were flagged as a possible exam question.
 
 ---
@@ -810,10 +810,10 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Steps:** inspect the whole bladder for missed/new lesions; **resect the previous scar** and its surroundings down to muscle; deep muscle biopsy from the base.
 - **Random biopsies:** no routine role now. Keep them for **positive cytology with a normal-looking bladder** and planning before a possible **partial cystectomy**. Previously taken from all walls plus prostatic urethra.
 - **Statistics (know the source, Herr):**
-  - **T1 with no muscle in the first specimen: ~50–60% upstaged to muscle invasion; with muscle present ~25%.**
-  - Ta upstaging quoted as ~27% in one class, and Ta HG 5–15%, T1 ~30% by a student. Another class quoted ~10% upstaging and ~20% residual tumour.
-  - (Correct: residual tumour after T1 TURBT is 17–67%; upstaging to MIBC about 4–25%, up to ~50% when muscle is absent. Figures depend on whether muscle was in the first specimen.)
-- **Institutional data (Tata Memorial, unpublished):** outside T1 HG referrals had ~15% residual at re-TURBT; their own good-quality TURBTs had 0%, so they stopped routine re-TURBT after their own good resections. **In the exam still say you will do re-TURBT.**
+  - **T1 with no muscle in the first specimen: ≈50–60% upstaged to muscle invasion; with muscle present ≈25%.**
+  - Ta upstaging quoted as ≈27% in one class, and Ta HG 5–15%, T1 ≈30% by a student. Another class quoted ≈10% upstaging and ≈20% residual tumour.
+  - (Correct: residual tumour after T1 TURBT is 17–67%; upstaging to MIBC about 4–25%, up to ≈50% when muscle is absent. Figures depend on whether muscle was in the first specimen.)
+- **Institutional data (Tata Memorial, unpublished):** outside T1 HG referrals had ≈15% residual at re-TURBT; their own good-quality TURBTs had 0%, so they stopped routine re-TURBT after their own good resections. **In the exam still say you will do re-TURBT.**
 - **Large low-grade intermediate-risk tumour with muscle present:** the guideline answer is **no re-TURBT**; give intravesical therapy. (One faculty does a check cystoscopy at 6–8 weeks for a 5 cm broad-based tumour; change your answer only if the examiner insists.)
 - **[Practicals Cases] "Stats to know":** re-TURBT figures and the association of urothelial malignancies (see section 6).
 - **Don't volunteer re-epithelialisation physiology** (it is in Sabiston); it invites questions you can't answer.
@@ -932,7 +932,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Mechanism:** binds **fibronectin** on the urothelium → internalised → **Th1-mediated immune response** (T cells, interleukins/cytokines) → tumour cell killing.
 - **Benefit:**
   - Reduces recurrence and progression. **Induction alone reduces recurrence; maintenance is needed to reduce progression.**
-  - A student's figures: ~50% reduction in recurrence at 4–5 years, ~30% in progression at 10 years.
+  - A student's figures: ≈50% reduction in recurrence at 4–5 years, ≈30% in progression at 10 years.
   - (Correct, standard figures: Sylvester 2002 meta-analysis, maintenance BCG reduced progression by 37% (27% overall reduction in odds of progression); Malmström 2009, 32% reduction in recurrence vs MMC with maintenance; vs TURBT alone, about 50–70% reduction in recurrence.)
 - **Predicting response:** urinary cytokine panels (e.g. IL-2) exist but are not used clinically.
 
@@ -947,7 +947,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Induction:** weekly × 6.
 - **Maintenance:** **3 weekly instillations at 3, 6, 12, 18, 24, 30 and 36 months.**
 - **Lamm's schedule is this SWOG schedule.** One class called the Lamm schedule "monthly × 10". (Correct: Lamm = SWOG 3-weekly maintenance; monthly instillations for 10–12 months are an intravesical chemotherapy schedule.) A student named a "Mexican" strain. (Correct: the strains are Moscow-I/Russian, Danish 1331, Tokyo-172, TICE, Connaught, RIVM.)
-- **Classic timeline:** TURBT → 2-week gap → 6 weekly doses (to week 8) → ~4 weeks' rest → **check cystoscopy + cytology at 3 months**.
+- **Classic timeline:** TURBT → 2-week gap → 6 weekly doses (to week 8) → ≈4 weeks' rest → **check cystoscopy + cytology at 3 months**.
 - **Why wait until 3 months:** the immune effect takes 4–6 weeks after completion, and an early cystoscopy shows **BCG cystitis (red patches) mimicking CIS or tumour**. Biopsies then show only BCG cystitis, and NBI fails. Don't call it "tubercle formation"; describe red patches/BCG cystitis.
 - **Adequate BCG = at least 5 of 6 induction doses + at least 2 of 3 doses of the first maintenance course** (or ≥2 of 6 doses of a second induction). One class said 5 of 6 induction alone. (Correct: maintenance doses are part of the definition.)
 - With bad side effects after 5 doses, the 6th can be skipped.
@@ -955,7 +955,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - Most patients get side effects around the 4th–5th dose; a few from the 2nd. Many don't complete even 1 year; with an optimised schedule most complete 1 year and some 3.
 
 ### Dose and strain
-- **80 mg** used (Moscow/Russian strain, also quoted as 10^8–10^9 CFU). **120 mg = Danish 1331 strain**, not available now. (Correct: the dose depends on the strain: TICE ~50 mg (2–8 × 10^8 CFU), Connaught 81 mg, Danish 1331 120 mg; check the Onco-BCG pack insert.)
+- **80 mg** used (Moscow/Russian strain, also quoted as 10^8–10^9 CFU). **120 mg = Danish 1331 strain**, not available now. (Correct: the dose depends on the strain: TICE ≈50 mg (2–8 × 10^8 CFU), Connaught 81 mg, Danish 1331 120 mg; check the Onco-BCG pack insert.)
 - **Producer in India: Serum Institute of India, Pune** (Moscow-I strain), not GSK as a student said.
 - **Prescribe "Onco-BCG".** Don't use paediatric intradermal TB vaccine ampoules: very low dose, more side effects. In the past about 80 vials were broken open per dose; not acceptable now. If you don't know the ampoule strength, say "I don't know"; don't guess.
 - **Reduced dose:** 40 mg (½–⅓) was described as as effective as 80 mg with fewer side effects, and can be given if 80 mg isn't tolerated. (Correct: overstated. CUETO showed ⅓ dose similar in intermediate risk but full dose better in multifocal/high-risk disease; EORTC 30962 showed ⅓ dose didn't significantly reduce toxicity and ⅓ dose for 1 year was suboptimal. Reduce for toxicity or shortage; full dose for high risk.)
@@ -987,7 +987,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Wash hands** with soap and water.
 - **Avoid sex or use a condom.**
 - **Small children should not share the toilet** for 24–48 hours.
-- Precautions for about 48 hours as taught. (Correct: household precautions for urine are mainly for ~6 hours after each instillation; condoms and bleach are advised for about 1 week by AUA/manufacturers. "48 hours" is conservative.)
+- Precautions for about 48 hours as taught. (Correct: household precautions for urine are mainly for ≈6 hours after each instillation; condoms and bleach are advised for about 1 week by AUA/manufacturers. "48 hours" is conservative.)
 - **Report irritative symptoms >48 hours or fever >38.5 °C (101.3 °F).** (A student said "38.5 °F". Correct: it is °C.)
 - Urinalysis and culture on return.
 
@@ -1015,7 +1015,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Nitrofurantoin preferred** for UTI.
   - **Fluoroquinolones reduce BCG efficacy;** avoid them for routine UTI treatment during BCG (examiner-endorsed).
   - **Exception: ofloxacin prophylaxis.** **Ofloxacin 200 mg at 6 h and 18 h after each instillation** (Colombel 2006; AUA data). Only these 2 doses. By 6 hours the bacilli have attached and started the immune response; the quinolone is tuberculostatic, limits toxicity and doesn't kill all the bacilli. Fewer side effects → more patients complete treatment. Not routine in all guidelines.
-- **Restarting:** if symptoms settle within a few days, give 2–3 more days and continue. After severe toxicity and ~3 months of anti-TB treatment, rechallenge may be considered; if symptoms recur, switch to intravesical chemotherapy.
+- **Restarting:** if symptoms settle within a few days, give 2–3 more days and continue. After severe toxicity and ≈3 months of anti-TB treatment, rechallenge may be considered; if symptoms recur, switch to intravesical chemotherapy.
 - **Late toxicity:** chronic BCG cystitis, contracted small bladder.
 
 ---
@@ -1038,18 +1038,18 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **BCG-unresponsive: the first option every time is early radical cystectomy.** Never repeat BCG in BCG-unresponsive disease.
 - **Counselling a patient** ("same disease as before, why remove the bladder now?"): justify with survival figures.
   - Early cystectomy for very high-risk T1 G3 (± CIS): CSS about **90%**.
-  - After treatment of T2N0M0: 5-year CSS/DFS about **70%**; once muscle-invasive about 60% (10-year cancer-specific mortality ~43%).
+  - After treatment of T2N0M0: 5-year CSS/DFS about **70%**; once muscle-invasive about 60% (10-year cancer-specific mortality ≈43%).
   - Once disease is T2, cells have probably already spread; T1 HG node risk is only 5–7%.
   - (Correct: series give about 70–80% RFS for pT2N0 and 80–90% CSS for early cystectomy in high-risk NMIBC; the message is right.)
 - **Bladder-sparing options if unfit or refusing:**
   - **Sequential intravesical gemcitabine + docetaxel:** gemcitabine 1 g, then docetaxel 37.5 mg, weekly × 6 (days 1, 8, 15, 22, 29, 36). The class said "repeat a second cycle after 6 weeks, maintenance 10–12 cycles". (Correct, Iowa/BRIDGE: gemcitabine 1 g in 50 mL for 90 min, then docetaxel 37.5 mg in 50 mL for 2 h, weekly × 6, then monthly maintenance for 2 years if disease-free.)
   - **Device-assisted MMC:** HIVEC, EMDA.
-  - **Pembrolizumab 200 mg IV every 3 weeks for up to 24 months (KEYNOTE-057;** CIS cohort CR ~41%; FDA 2020). "Checkpoint inhibitors are lower down the list"; not commonly used locally.
+  - **Pembrolizumab 200 mg IV every 3 weeks for up to 24 months (KEYNOTE-057;** CIS cohort CR ≈41%; FDA 2020). "Checkpoint inhibitors are lower down the list"; not commonly used locally.
   - **Nadofaragene firadenovec** (Adstiladrin): adenovirus vector IFN-α2b gene therapy (2022).
   - **TAR-200** (gemcitabine-releasing intravesical system; SunRISe trials; "STARS 200" in the transcript); approved 2025.
   - Nogapendekin alfa (N-803) + BCG (2024); cretostimogene under study **(standard answer)**.
 - **Late BCG relapse:** still offer radical cystectomy first; if refused, a **second BCG induction**, or gemcitabine–docetaxel.
-- **Repeat (second) BCG induction:** for Ta/CIS persistent at 3 months after induction (refractory but not yet unresponsive), late relapse, low-grade recurrence after ~1 year. Response 30–60% quoted. (Correct: patients who meet BCG-unresponsive criteria should not get a second induction.)
+- **Repeat (second) BCG induction:** for Ta/CIS persistent at 3 months after induction (refractory but not yet unresponsive), late relapse, low-grade recurrence after ≈1 year. Response 30–60% quoted. (Correct: patients who meet BCG-unresponsive criteria should not get a second induction.)
 - **BCG-intolerant / contraindicated / unavailable (high risk):** intravesical chemotherapy (MMC, gemcitabine, docetaxel, gem–doce), device-assisted MMC.
 
 ### Optimised and device-assisted intravesical chemotherapy
@@ -1098,10 +1098,10 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ### Recurrent low-grade tumours with a small-capacity bladder
 - Example: multiple tumours including the prostatic urethra, resected 3–4 times (always low grade), BCG not tolerated, relapse within 6 months; nocturia 5–6, holds 1 hour, capacity 200 mL; new left hydronephrosis; cytology atypical; report "T1 low grade" → **slide review** (T1 LG is very rare; MRI won't help here).
 - **Management:** counsel for (early) **radical cystectomy**: recurrent disease, BCG failure/intolerance, severe symptoms, small capacity. If refused: MMC, gemcitabine, gem–doce, up to pembrolizumab.
-- **Augmentation cystoplasty in a known bladder tumour patient:** **don't offer it in the exam.** Only very reluctantly after a long tumour-free interval (2–3 years in practice, preferably ~5 years) with negative cystoscopy and cytology. Symptomatic patients usually accept cystectomy.
+- **Augmentation cystoplasty in a known bladder tumour patient:** **don't offer it in the exam.** Only very reluctantly after a long tumour-free interval (2–3 years in practice, preferably ≈5 years) with negative cystoscopy and cytology. Symptomatic patients usually accept cystectomy.
 
 ### Coexisting bladder and prostate cancer (82-year-old fit man)
-- Story: Ta LG intermediate-risk bladder tumour, BCG given; 9-month cystoscopy showed growth at the prostatic urethra; biopsy showed **acinar adenocarcinoma Gleason 3+3, ~10% of tissue** (basal cell markers p63/HMWCK negative, AMACR positive; PSA and NKX3.1 positive = prostatic origin). MRI prostate PI-RADS 2, PSA 2.1, later rising to 15–20.
+- Story: Ta LG intermediate-risk bladder tumour, BCG given; 9-month cystoscopy showed growth at the prostatic urethra; biopsy showed **acinar adenocarcinoma Gleason 3+3, ≈10% of tissue** (basal cell markers p63/HMWCK negative, AMACR positive; PSA and NKX3.1 positive = prostatic origin). MRI prostate PI-RADS 2, PSA 2.1, later rising to 15–20.
 - **Watchful waiting vs active surveillance (must know):**
   - **Watchful waiting:** no repeated PSA/MRI and no metastatic work-up; treat symptoms only.
   - **Active surveillance:** a defined protocol (PSA, DRE, MRI, repeat biopsy) with conversion to radical treatment on progression. ProtecT used "active monitoring".
@@ -1153,7 +1153,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ### Breaking the news and counselling for cystectomy
 - Empathy and sympathy: *"the disease is still confined to the bladder but invades the muscle, so the bladder has to be removed."*
 - Expect about 5 questions: how long will I live; what treatment (surgery/radiation/chemo); side effects (hair, skin); what happens to the urine; choice of diversion.
-- **Overall high-grade complication rate ~25% even in high-volume centres: "1 in 4 will have a severe complication."** (Correct: overall 90-day complications are 50–65%; Clavien ≥III about 20–30%; 90-day mortality 2–3%. "25%" is right only for severe complications.)
+- **Overall high-grade complication rate ≈25% even in high-volume centres: "1 in 4 will have a severe complication."** (Correct: overall 90-day complications are 50–65%; Clavien ≥III about 20–30%; 90-day mortality 2–3%. "25%" is right only for severe complications.)
 - Explain the diversion options and let the patient decide.
 
 ### When to skip NAC and go to upfront cystectomy
@@ -1187,9 +1187,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Cons:** not effective in all; side effects in 15–30%; delays surgery in non-responders; slight fall in QoL during NAC.
 
 ### Benefit [Practicals Cases]
-- **Survival advantage ~5%** (ABC meta-analysis: 5% absolute OS at 5 years, HR 0.86, 14% relative reduction). DFS ~9%.
+- **Survival advantage ≈5%** (ABC meta-analysis: 5% absolute OS at 5 years, HR 0.86, 14% relative reduction). DFS ≈9%.
 - **Pathological advantage: complete response 25–40%** (tumour completely gone).
-- Classes also quoted 8% and "16–20% reduction in death". (Correct: 5% absolute OS at 5 years; ~8–9% has been quoted for 10-year OS in some analyses.)
+- Classes also quoted 8% and "16–20% reduction in death". (Correct: 5% absolute OS at 5 years; ≈8–9% has been quoted for 10-year OS in some analyses.)
 - **Trials:** **SWOG 8710** (neoadjuvant MVAC; established NAC); BA06 30894 (CMV); ABC meta-analysis; **VESPER** (ddMVAC vs GC).
 
 ### Regimens
@@ -1198,7 +1198,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **ddMVAC** (methotrexate, vinblastine, doxorubicin, cisplatin, 2-weekly with G-CSF): preferred for very fit patients.
   - **VESPER:** ddMVAC improved 3-year PFS and OS and local control at RC vs GC; more GI toxicity/asthenia and neutropenia; didn't reduce the cystectomy rate (90% vs 91%). NCCN prefers ddMVAC; EAU/AUA give both category 1.
   - ddMVAC needs: young, PS 0–1, no uncontrolled comorbidity, normal blood counts and biochemistry, normal echo.
-  - (Correct: VESPER used 6 cycles ddMVAC vs 4 GC. The overall 3-year PFS difference was not significant (64% vs 56%, p = 0.066); benefit was in the neoadjuvant subgroup (5-year OS ~66% vs 57%).)
+  - (Correct: VESPER used 6 cycles ddMVAC vs 4 GC. The overall 3-year PFS difference was not significant (64% vs 56%, p = 0.066); benefit was in the neoadjuvant subgroup (5-year OS ≈66% vs 57%).)
 - **Cycles:** usually 4 planned; the medical oncologist **reassesses (repeat CT) after 2 cycles [Practicals Cases]**. Node-positive: 2 cycles, restage, maximum 4 if responding. If 3 are given before surgery, some give the 4th after.
 - **Carboplatin has no role as NAC:** no proven benefit. If cisplatin-unfit, go straight to RC (or EV-pembrolizumab, section 21).
 - **Cystectomy 6–10 weeks after the last NAC cycle** (don't delay beyond 3 months). (Correct: usually within 4–6 weeks of the last cycle when possible.)
@@ -1230,7 +1230,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Exclude AKI and reversible causes** (NSAIDs, nephrotoxins; hydrate); **involve a nephrologist**.
   - **Hydronephrosis:** **[Practicals Cases]** **GFR <60 → PCN insertion → monitor → if GFR >60, cisplatin-based chemo.** PCN of the obstructed kidney may bring creatinine down enough for cisplatin; "not a very wishful option, but done often".
 - **Borderline CrCl 40–60:** faculty said not an absolute contraindication; with the nephrologist's help use GC. Split-dose cisplatin was called "wrong" by one faculty and suggested by another. (Correct: split-dose cisplatin for CrCl 40–60 is used and was allowed in NIAGARA (CrCl ≥40); a recognised but less evidence-based compromise. EAU: CrCl 50–60 case by case.)
-- **Cisplatin needs fast hydration (~1 L/h)**, so cardiac function must be good.
+- **Cisplatin needs fast hydration (≈1 L/h)**, so cardiac function must be good.
 - **Hearing loss** causes ototoxicity and vestibular toxicity (difficulty walking).
 - **Standard cisplatin dose in GC is 70 mg/m² on day 1** (75 was said in class).
 - **[Practicals Cases] If cisplatin-ineligible:** other chemo options, or surgery followed by adjuvant chemo.
@@ -1242,9 +1242,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **NIAGARA:**
   - cT2–T4a N0/1, cisplatin-eligible with **CrCl ≥40** (lower than the traditional 60, to include real-world patients).
   - **Perioperative durvalumab + GC** (4 cycles before surgery, durvalumab for 8 cycles after) vs GC alone.
-  - **EFS improved (~30% lower risk); OS improved (~25% lower risk of death).** Now a standard perioperative option in all guidelines.
+  - **EFS improved (≈30% lower risk); OS improved (≈25% lower risk of death).** Now a standard perioperative option in all guidelines.
   - Needs cisplatin, so not for cisplatin-ineligible patients.
-- **EV-303 (KEYNOTE-905):** **cisplatin-ineligible** patients (about 50% in practice), previously RC + LND and observation only, with fast progression. **Perioperative EV + pembrolizumab vs RC alone: EFS ~60% better, deaths ~50% fewer** (level 1).
+- **EV-303 (KEYNOTE-905):** **cisplatin-ineligible** patients (about 50% in practice), previously RC + LND and observation only, with fast progression. **Perioperative EV + pembrolizumab vs RC alone: EFS ≈60% better, deaths ≈50% fewer** (level 1).
 - **EV-304 (KEYNOTE-B15):** **cisplatin-eligible**; perioperative EV-pembrolizumab vs neoadjuvant GC: EFS and OS benefit; entering guidelines.
 - **Event-free survival:** time from randomisation to the first of:
   - radiographic progression before RC
@@ -1301,8 +1301,8 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Model exam answer:** *"My institutional protocol is a bilateral LND up to the ureteric crossing (external iliac, internal iliac, obturator and presacral nodes); if nodes are enlarged, up to the aortic bifurcation."* The extent can be decided on intra-operative findings.
 - **Evidence:**
   - **SWOG S1011 RCT** and the **LEA trial**: standard bilateral LND is enough; routine extended LND gives no DFS/OS benefit and more morbidity. Extended LND gives better staging.
-  - One class taught equal OS but ~15% better RFS with extended/super-extended. (Correct: outdated; LEA (2019) and SWOG S1011 (2024/25) showed no significant benefit.)
-- **Node count:** no consensus; at least ~16 nodes is acceptable; <10 risks understaging.
+  - One class taught equal OS but ≈15% better RFS with extended/super-extended. (Correct: outdated; LEA (2019) and SWOG S1011 (2024/25) showed no significant benefit.)
+- **Node count:** no consensus; at least ≈16 nodes is acceptable; <10 risks understaging.
 
 ### ERAS (enhanced recovery after surgery)
 - A fast-track protocol with pre-op, anaesthetic and post-op components; read the EAU/European Urology papers on ERAS in RC.
@@ -1335,7 +1335,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 - **Contraindications to continent/orthotopic diversion (combined):**
   - **Bladder neck / urethral involvement; diffuse CIS (prostatic urethra); positive urethral margin**
-  - **Impaired renal function:** creatinine >2 mg/dL / GFR <35–40 as taught. (Correct: EAU uses eGFR <~50–60 mL/min or creatinine >~1.7 mg/dL (150 µmol/L).)
+  - **Impaired renal function:** creatinine >2 mg/dL / GFR <35–40 as taught. (Correct: EAU uses eGFR <≈50–60 mL/min or creatinine >≈1.7 mg/dL (150 µmol/L).)
   - Severe hepatic dysfunction
   - **Prior pelvic radiotherapy**
   - **Inflammatory bowel disease**, Crohn's, short bowel, ileal diverticular disease
@@ -1407,7 +1407,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Drain fluid creatinine** compared with serum and urine.
   - Silent abdomen vs bowel sounds; **erect X-ray abdomen** (multiple fluid levels); electrolytes.
   - Rule out constipation and simple causes; USG/CT if unclear. "Clinical gut feeling decides." Routine USG for every distension was discouraged.
-  - **CT:** contrast still in small bowel, loops <4 cm, no leak = paralytic ileus. Suspect mechanical obstruction if bowel function hasn't returned by ~3 days.
+  - **CT:** contrast still in small bowel, loops <4 cm, no leak = paralytic ileus. Suspect mechanical obstruction if bowel function hasn't returned by ≈3 days.
 - **Ileus management:** Ryles tube aspiration, NBM, fluid and volume management, TPN, correct anaemia and electrolytes (replace potassium after 48 h if NPO and not on TPN). Albumin "for wound healing" was suggested. (Correct: not evidence-based; give nutrition.)
 
 ### Drain fluid creatinine
@@ -1416,7 +1416,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ### Complication cases taught
 - **Small bowel obstruction (post-op day 6, robotic RC + intracorporeal ileal conduit):** pain, distension, vomiting → re-exploration (laparoscopy converted to open for adhesions): SBO related to the stapled side-to-side bowel anastomosis and an **unclosed mesenteric defect** (one side closed, the other not) → resection-anastomosis. **Lesson: close mesenteric defects.**
-- **Acute gastric dilatation / gastroparesis (post-op day ~6):** upper abdominal distension with **constant lower abdominal girth**; NG aspirate 1.2–1.5 L/day; oral contrast didn't pass beyond the jejunum; NG tube readjusted → 800 mL drained. Seen after long major surgery, electrolyte imbalance and neurological disease (Alzheimer's). **Settled conservatively** by day 7–8 (NG decompression, electrolytes).
+- **Acute gastric dilatation / gastroparesis (post-op day ≈6):** upper abdominal distension with **constant lower abdominal girth**; NG aspirate 1.2–1.5 L/day; oral contrast didn't pass beyond the jejunum; NG tube readjusted → 800 mL drained. Seen after long major surgery, electrolyte imbalance and neurological disease (Alzheimer's). **Settled conservatively** by day 7–8 (NG decompression, electrolytes).
 - **Uretero-ileal anastomotic urine leak:**
   - Drain output 1 L/day and conduit 1 L/day; drain creatinine = urine creatinine. CT showed the leak but not the side (the anastomoses lie close together); a **gentle loopogram/contrast study** showed the right anastomosis leaking; conduit intact.
   - **Managed with bilateral PCN** (not just the right): the leak is at the anastomosis, so left-kidney urine would still leak.
@@ -1425,7 +1425,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Urine per rectum (woman, 15 days after ileal conduit):** nothing from the conduit, watery fluid per rectum every 30–60 min; stable, well hydrated. Antibiotic-associated diarrhoea considered first; **rectal fluid creatinine in urine range** → internal fistula from the conduit or ileo-ileal suture line into bowel (behaves like a ureterosigmoidostomy).
   - Options: (a) explore and redo (general surgical principle for anastomotic breakdown); (b) bilateral PCN and wait; (c) wait and watch if well.
   - **Done: (c);** it stopped in 15 days–3 weeks. Very rare; all three are defensible. (Correct: explore if septic or peritonitic; conservative only for a controlled low-output fistula in a stable patient.)
-- **Late right uretero-ileal stricture** (after ~4 cycles of adjuvant chemo for pT4a, right ureteric margin had low-grade dysplasia): right flank pain → USG HUN → **right PCN + antegrade nephrostogram: abrupt cut-off at the anastomosis.**
+- **Late right uretero-ileal stricture** (after ≈4 cycles of adjuvant chemo for pT4a, right ureteric margin had low-grade dysplasia): right flank pain → USG HUN → **right PCN + antegrade nephrostogram: abrupt cut-off at the anastomosis.**
   - **Causes of uretero-ileal stricture:**
     - ischaemia from excessive ureteric dissection/stripping of periureteric (adventitial) tissue
     - tension
@@ -1445,7 +1445,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ## 25. Adjuvant therapy and follow-up after cystectomy
 
 ### Adjuvant therapy
-- **Without NAC, pT3–4 and/or N+ → adjuvant cisplatin-based chemotherapy** (GC or ddMVAC), 3–4 cycles (4 usual). Modest benefit for local and distant recurrence; ABC adjuvant meta-analysis ~5% (HR ~0.82). **[Practicals Cases]** Benefit of adjuvant chemo: 5% survival advantage.
+- **Without NAC, pT3–4 and/or N+ → adjuvant cisplatin-based chemotherapy** (GC or ddMVAC), 3–4 cycles (4 usual). Modest benefit for local and distant recurrence; ABC adjuvant meta-analysis ≈5% (HR ≈0.82). **[Practicals Cases]** Benefit of adjuvant chemo: 5% survival advantage.
 - **No carboplatin** in the adjuvant setting (no proven benefit).
 - **Timing:** taught as within 4–6 weeks ("beyond 6–8 weeks no benefit"). (Correct: no definitive cut-off; EORTC 30994 allowed a start within 90 days.)
 - **pT0 / <pT2 N0 → no adjuvant therapy. pT2 N0 with negative margins → observe.** A student said pT2 needs adjuvant therapy. (Correct: no.)
@@ -1489,7 +1489,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - Partial cystectomy (not well accepted) → TURBT + RT → TURBT + chemo → chemo or RT alone → **trimodality therapy (TMT)**, the most successful.
 - Radical RT was traditionally for patients unfit for or unwilling to have surgery; it evolved into TMT.
 - **TMT = maximal (visibly complete) TURBT + radiotherapy + concurrent radiosensitising chemotherapy.** All three together make standard TMT; anything less gives poorer outcomes.
-- **Tetramodality [Practicals Cases]:** all three + **partial cystectomy of the mapped tumour area with bilateral PLND**. Rationale: ~10% local recurrence and ~2% node positivity after TMT in large series.
+- **Tetramodality [Practicals Cases]:** all three + **partial cystectomy of the mapped tumour area with bilateral PLND**. Rationale: ≈10% local recurrence and ≈2% node positivity after TMT in large series.
 
 ### Patient selection [Practicals Cases]
 - **Solitary tumour, away from the orifices, only T2.**
@@ -1533,13 +1533,13 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ### Evidence: RC vs TMT
 - **No direct RCT** (UK SPARE failed to accrue). Retrospective NCDB/SEER-type series vary by author; **selection determines outcome**.
-- **Large cystectomy series (~1,100 patients): 5-year survival 67%**, attributed to "Hautmann" in class. (Correct: that is Stein et al., USC/Skinner, JCO 2001, 1,054 patients, RFS ~68%, OS ~66%; Hautmann's series is on the ileal neobladder.) Well-selected TMT matches or slightly beats this, but the same selection applied to surgery gives ~85%; heavy selection bias both ways.
+- **Large cystectomy series (≈1,100 patients): 5-year survival 67%**, attributed to "Hautmann" in class. (Correct: that is Stein et al., USC/Skinner, JCO 2001, 1,054 patients, RFS ≈68%, OS ≈66%; Hautmann's series is on the ileal neobladder.) Well-selected TMT matches or slightly beats this, but the same selection applied to surgery gives ≈85%; heavy selection bias both ways.
 - A 2022 ASCO GU presentation showed TMT slightly better. (Correct: the propensity-matched multi-institutional study (Zlotta, Lancet Oncol 2023) showed similar metastasis-free survival.)
 - **RCTs:** **BC2001** (5-FU + MMC + RT vs RT): 5-year bladder cancer-specific survival 58%, 10-year 50%. **BCON:** 3-year OS 59%. Bladder preservation 50–85%.
-- Older North American split course: induction RT ± chemo, then response check; non-responders to early cystectomy. 3-year OS ~60%, 5-year ~50%; too little time for response, so late responders were operated unnecessarily.
+- Older North American split course: induction RT ± chemo, then response check; non-responders to early cystectomy. 3-year OS ≈60%, 5-year ≈50%; too little time for response, so late responders were operated unnecessarily.
 - **NCCN and NICE:** both RC and TMT are primary options to discuss with every patient; ideally the patient sees both a urologist and a radiation oncologist.
 - **Who goes for bladder preservation today (exam line):** *a very well-selected patient, or a patient unfit for surgery.*
-- **Faculty counter-view:** TMT is often an emotional rather than oncological decision. **Salvage cystectomy needed in ~8–10%** and very morbid after radiation (anecdote: post-RT thimble bladder, bilateral HUN, PCNs dislodging, frozen bowel injured at salvage cystectomy). (Correct: most series report salvage cystectomy in 10–30%, e.g. MGH ~29%.)
+- **Faculty counter-view:** TMT is often an emotional rather than oncological decision. **Salvage cystectomy needed in ≈8–10%** and very morbid after radiation (anecdote: post-RT thimble bladder, bilateral HUN, PCNs dislodging, frozen bowel injured at salvage cystectomy). (Correct: most series report salvage cystectomy in 10–30%, e.g. MGH ≈29%.)
 
 ### Counselling and follow-up
 - Patient must be motivated; **compliance with follow-up cystoscopy is non-negotiable.** Warn that salvage RC is needed if TMT fails.
@@ -1555,7 +1555,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ### Locally advanced and node-positive disease (N1–N3)
 - NAC trials mostly included T2–T4a N0 (few N1); **N2/N3 were excluded** and were once regarded as metastatic.
 - **If fit, induction chemotherapy followed by local treatment (RC or RT/CRT) gives better survival than palliative chemotherapy alone.** RT/CRT for those not eligible for surgery after NAC. Reported OS 20–60%.
-- UK series of 100 N+ patients: median OS ~1 year overall; ~1.5 years with radical RT or surgery (fitter cohort). NCCN allows bladder preservation in T3–4/N1 if fit.
+- UK series of 100 N+ patients: median OS ≈1 year overall; ≈1.5 years with radical RT or surgery (fitter cohort). NCCN allows bladder preservation in T3–4/N1 if fit.
 - A student's garbled answer ("node positive: chemoradiation; T4b: palliative cystectomy") was criticised. (Correct: cN1–3 M0 → induction cisplatin chemo, then consolidative RC or CRT in responders; T4b → systemic therapy, palliative RT, or palliative cystectomy/diversion for symptoms.)
 
 ### Case: 74-year-old, cT4a with anaemia and hydronephrosis
@@ -1615,12 +1615,12 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Cisplatin-eligible: gemcitabine–cisplatin**, 4–6 cycles (ddMVAC only for very fit patients; less used palliatively).
 - **Cisplatin-ineligible: gemcitabine–carboplatin.** Carboplatin is used palliatively (less hydration, less renal toxicity).
 - **Platinum-unfit** (CrCl <30, poor PS or cardiac function): **checkpoint inhibitor** (pembrolizumab/atezolizumab, licensed for PD-L1 positive).
-- **After 4–6 cycles with response or stable disease: avelumab maintenance (JAVELIN Bladder 100):** median OS ~22 vs ~14 months (7–8 months benefit). Rationale: median OS with platinum is ~14–15 months, and at progression PS falls so patients can no longer get second-line therapy.
+- **After 4–6 cycles with response or stable disease: avelumab maintenance (JAVELIN Bladder 100):** median OS ≈22 vs ≈14 months (7–8 months benefit). Rationale: median OS with platinum is ≈14–15 months, and at progression PS falls so patients can no longer get second-line therapy.
 - (Correct: this is outdated. Since **EV-302 (2023)**, **enfortumab vedotin + pembrolizumab is the preferred first line regardless of cisplatin eligibility** (median OS 31.5 vs 16.1 months). Alternatives: **nivolumab + GC (CheckMate 901)**, or platinum chemo then avelumab maintenance when EV-pembrolizumab isn't available. First-line single-agent IO is now limited to platinum-ineligible patients, and atezolizumab first line was withdrawn in the US.)
 
 ### History of chemotherapy for metastatic disease
 - 1980s: single-agent cisplatin.
-- **MVAC beat cisplatin:** median OS 12.5 vs 8.2 months (Loehrer 1992); toxic, treatment-related deaths ~3–5%.
+- **MVAC beat cisplatin:** median OS 12.5 vs 8.2 months (Loehrer 1992); toxic, treatment-related deaths ≈3–5%.
 - **GC vs MVAC (von der Maase 2000/2005):** similar OS (14.0 vs 15.2 months), less toxicity → GC became the palliative standard; MVAC moved to the neoadjuvant setting.
 - **ddMVAC** (2-weekly with G-CSF, EORTC 30924): higher CR and better 5-year OS (21.8% vs 13.5%) than classic MVAC.
 - Cisplatin-unfit → carboplatin; carboplatin-unfit → immunotherapy.
@@ -1629,7 +1629,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Progression during/after platinum, no prior IO:** **pembrolizumab** (KEYNOTE-045: OS benefit vs chemo, regardless of PD-L1); nivolumab (CheckMate 275, single arm). Atezolizumab and durvalumab post-platinum indications were withdrawn.
 - **PD-L1 is an imperfect biomarker:** PD-L1 ≥1% do better and benefit rises with level, but PD-L1-negative patients also benefit.
 - **Platinum rechallenge** if the interval since platinum is ≥6 months (as taught), then avelumab if responding. (Correct: EAU suggests rechallenge when progression is >12 months after perioperative cisplatin; <12 months is platinum-refractory.)
-- **After platinum and IO: enfortumab vedotin (EV-301):** ORR 41% vs 18%, OS 12.9 vs 9.0 months. EV-201: ORR ~44% (platinum + IO-pretreated), ~52% in cisplatin-ineligible.
+- **After platinum and IO: enfortumab vedotin (EV-301):** ORR 41% vs 18%, OS 12.9 vs 9.0 months. EV-201: ORR ≈44% (platinum + IO-pretreated), ≈52% in cisplatin-ineligible.
   - **Mechanism:** antibody to **Nectin-4** → internalised → lysosomal cleavage of the linker → **MMAE** (microtubule disruptor) → mitotic arrest. The class also named SN-38. (Correct: SN-38 is the payload of sacituzumab govitecan (Trop-2), whose UC indication was withdrawn in 2024 after TROPiCS-04 failed.)
   - **Toxicity:** peripheral neuropathy, hyperglycaemia, skin rash (including SJS/TEN, boxed warning), ocular events.
 - **Unaffordable IO/EV:** **taxanes** (paclitaxel/docetaxel), vinflunine.
@@ -1640,10 +1640,10 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   4. Best supportive care if declined.
 
 ### FGFR and HER2
-- **FGFR alterations in ~20%,** mainly FGFR3 (luminal papillary). Test FGFR3 (and HER2) ideally only in patients who can afford targeted drugs.
+- **FGFR alterations in ≈20%,** mainly FGFR3 (luminal papillary). Test FGFR3 (and HER2) ideally only in patients who can afford targeted drugs.
 - **FGFR fusions are detected only by FISH, RT-PCR or NGS with an RNA fusion panel;** not every NGS tests fusions, so check with the lab. Multiple partners (FGFR3–TACC3, FGFR3–BAIAP2L1, FGFR2–BICC1, FGFR2–CASP7); only kinase-domain alterations are drivers (constitutive MAPK signalling).
-- **Erdafitinib:** phase 2 ORR ~40%, PFS ~5.5 months, OS ~13.8 months.
-  - **Toxicity in ~72%:** **hyperphosphataemia**, stomatitis, diarrhoea, nail/skin changes, **eye toxicity** (central serous retinopathy) → ocular examination.
+- **Erdafitinib:** phase 2 ORR ≈40%, PFS ≈5.5 months, OS ≈13.8 months.
+  - **Toxicity in ≈72%:** **hyperphosphataemia**, stomatitis, diarrhoea, nail/skin changes, **eye toxicity** (central serous retinopathy) → ocular examination.
   - Counsel on cost/benefit: 4 in 10 respond, PFS <6 months.
   - The class said "no randomised data". (Correct: **THOR (2023)** randomised erdafitinib vs chemo after IO: OS 12.1 vs 7.8 months, ORR 46% vs 12%. Current label: FGFR3 alterations only, after ≥1 line including a PD-(L)1 inhibitor.)
   - FGFR3-altered tumours are biologically favourable, so single-arm results overestimate benefit. Rogaratinib had low response; vofatamab + pembrolizumab ORR 32%.
@@ -1678,9 +1678,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 | Risk factors | Behaves like | 5-year recurrence / progression (as taught) | Management |
 |---|---|---|---|
-| 0 | Low risk | ~38.5% / <5% | Observation, office fulguration, **chemoablation**, or single course of intravesical chemo |
+| 0 | Low risk | ≈38.5% / <5% | Observation, office fulguration, **chemoablation**, or single course of intravesical chemo |
 | 1–2 | Intermediate | — | **Intravesical chemotherapy** induction ± maintenance (or BCG) |
-| ≥3 | High risk | ~78% / ~17% | **Intravesical BCG** induction + maintenance (or chemo) |
+| ≥3 | High risk | ≈78% / ≈17% | **Intravesical BCG** induction + maintenance (or chemo) |
 
 - (Correct: IBCG recommends **intravesical chemotherapy or BCG** for 1–2 factors and **BCG (induction + 1 year maintenance)** for ≥3 factors; the lecture slide said "intravesical chemotherapy" for both.)
 
@@ -1692,15 +1692,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ### Recurrent low-grade, low-risk tumours: avoiding repeated TURBT
 - Options: **office fulguration** of small recurrences, **active surveillance**, or **chemoablation** (intravesical chemotherapy given to ablate rather than resect).
 - **DaBlaCa-13 (Danish, JCO 2022):** **short-term intensive MMC — three instillations a week for 2 weeks** — vs TURBT for recurrent low-grade tumours: well tolerated, few needed a procedure over 2 years.
-- **UGN-102** (FDA-approved): **mitomycin in a reverse-thermal hydrogel, 75 mg**: liquid when cold, **gels at body temperature** and stays 6–8 hours, so voiding doesn't wash it out. **ATLAS** (RCT vs TURBT alone — criticised because TURBT alone without adjuvant intravesical therapy is not standard) and **ENVISION** (single-arm phase 3, 6 weekly instillations): good 3-month complete response, **~80% durable at 1 year**, more but tolerable side effects, discontinuation <3–4%. **Very costly, not available in India**, and for a disease often manageable by fulguration or observation — still a question mark.
+- **UGN-102** (FDA-approved): **mitomycin in a reverse-thermal hydrogel, 75 mg**: liquid when cold, **gels at body temperature** and stays 6–8 hours, so voiding doesn't wash it out. **ATLAS** (RCT vs TURBT alone — criticised because TURBT alone without adjuvant intravesical therapy is not standard) and **ENVISION** (single-arm phase 3, 6 weekly instillations): good 3-month complete response, **≈80% durable at 1 year**, more but tolerable side effects, discontinuation <3–4%. **Very costly, not available in India**, and for a disease often manageable by fulguration or observation — still a question mark.
 
 ### BCG failure and newer agents (names to know)
-- **BCG failure carries ~40% risk of progression to MIBC**; don't miss the window for cystectomy.
+- **BCG failure carries ≈40% risk of progression to MIBC**; don't miss the window for cystectomy.
 - **Adequate BCG = at least 5 of 6 induction doses + at least 2 maintenance doses** (EAU: 2 of 3 doses of the first maintenance course).
 - Practical categories: **BCG-refractory** (no response, persistent/immediate recurrence), **BCG-relapsing** (initial response, then recurrence months/years later), **BCG-intolerant** (could not complete adequate BCG because of toxicity); **BCG-unresponsive** is the trial category (refractory + early relapse). Definitions in section 17.
 - **Gemcitabine–docetaxel** (sequential intravesical) is the alternative actually used (BCG-unresponsive and even BCG-naïve); **BRIDGE trial** (BCG vs Gem/Doce in high-grade NMIBC) awaited.
 - **Nadofaragene firadenovec:** adenovirus vector delivering the **interferon alfa-2b gene** into urothelial cells; **75 mL single instillation every 3 months**.
-- **TAR-200:** pretzel-shaped intravesical device placed cystoscopically, with an osmotic pump releasing **gemcitabine** for ~3 weeks per device over up to 12 weeks (**SunRISe** trials); **TAR-210** releases **erdafitinib** (an **FGFR inhibitor**; the lecture said "EGFR") (**MoonRISe** trials).
+- **TAR-200:** pretzel-shaped intravesical device placed cystoscopically, with an osmotic pump releasing **gemcitabine** for ≈3 weeks per device over up to 12 weeks (**SunRISe** trials); **TAR-210** releases **erdafitinib** (an **FGFR inhibitor**; the lecture said "EGFR") (**MoonRISe** trials).
 - **Immunotherapy with BCG** to improve efficacy: **durvalumab, atezolizumab, sasanlimab** (2025 data). Promising, but **not used in practice and not yet in guidelines**.
 - **Early vs timely cystectomy:** **early** = for **very high-risk T1/NMIBC** before progression; **timely** = for **T2 (MIBC)**, where other modalities could be tried but cystectomy is offered without delay.
 - **Very high-risk T1 HG is as dangerous as high-volume T3b prostate cancer** (a comparison made by Kamat): don't waste time with new agents in BCG-refractory/very high-risk disease — **the exam answer is radical cystectomy**.
@@ -1764,7 +1764,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 - **Investigations:** urine 10–12 pus cells, plenty of RBCs; **cytology SHGUC (Paris category 4)**; USG: 2.5 × 2.5 cm polypoidal lesion left posterolateral wall; a second USG/Doppler called a **31 × 18 mm avascular echogenic area "query clot"**; **CTU: 16 × 22 × 10 mm enhancing pedunculated mass with a 5 mm stalk on the posterior wall, no shift on prone images** → tumour, not clot.
 - **Antiplatelets:** stop clopidogrel only with **cardiology clearance** (continue aspirin); PT/INR.
-- **TURBT: T1 HG with scanty muscle** → **high risk** → **re-TURBT at ~4 weeks** (scar only) → **BCG induction + maintenance for 3 years**.
+- **TURBT: T1 HG with scanty muscle** → **high risk** → **re-TURBT at ≈4 weeks** (scar only) → **BCG induction + maintenance for 3 years**.
 - **Course:** BCG fever (managed per section 16); **high-grade recurrence at 6 months = BCG-unresponsive → radical cystectomy**.
 
 ### Case 2: 58-year-old, nodal recurrence after radical cystectomy and adjuvant GC
@@ -1835,11 +1835,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Two lesions** (inferior wall near the right VUJ; posterolateral) → **complete TURBT, no SI (multifocal, suspected invasion)** → **cT2 N0**.
 - **Creatinine 1.8:** **don't call him cisplatin-ineligible on one creatinine** — measure CrCl (Cockcroft–Gault/24-hour urine), involve the nephrologist; options: GC if eligible, **EV-pembrolizumab** if affordable, otherwise upfront RC or TMT (sections 20–21, 26).
 
-### Case 5: ~74-year-old, RC + ileal conduit without NAC, pT2b N1, early pelvic recurrence
+### Case 5: ≈74-year-old, RC + ileal conduit without NAC, pT2b N1, early pelvic recurrence
 
 > **Ideal case sheet — Case 5: post-cystectomy early recurrence**
 >
-> **Chief complaint:** ~74-year-old male, **post radical cystectomy + ileal conduit** (late December) for MIBC, now **3–4 months later** with pelvic/perineal symptoms [details not stated].
+> **Chief complaint:** ≈74-year-old male, **post radical cystectomy + ileal conduit** (late December) for MIBC, now **3–4 months later** with pelvic/perineal symptoms [details not stated].
 >
 > **History of presenting illness:** **creatinine 1.8 mg/dL that did not fall** (hence conduit, not neobladder); **no NAC**; no tumour spillage at surgery; **final pathology pT2b N1** (not "ypT0" — "y" only after neoadjuvant therapy); no adjuvant therapy.
 >
@@ -1876,7 +1876,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Provisional diagnosis & differentials:** carcinoma bladder → upper-tract tumour → BPE bleeding (unlikely, small gland) → stone/UTI.
 
-- **Investigations:** creatinine 1.13, calcium 9.9, HbA1c 6.7, **PSA 1.2**; USG: circumferential irregular wall thickening (9 mm) and a **28 × 23 × 35 mm left lateral wall mass**, small prostate (~20 cc); CECT: **single 23 × 23 × 17 mm enhancing lesion, fat planes preserved, no nodes; small right kidney (7.6 cm)**.
+- **Investigations:** creatinine 1.13, calcium 9.9, HbA1c 6.7, **PSA 1.2**; USG: circumferential irregular wall thickening (9 mm) and a **28 × 23 × 35 mm left lateral wall mass**, small prostate (≈20 cc); CECT: **single 23 × 23 × 17 mm enhancing lesion, fat planes preserved, no nodes; small right kidney (7.6 cm)**.
 - **TURBT: pT1 LG** but the report said "submitted tissue free of tumour" without stating whether **muscularis propria was present — the report must state it** → **re-TURBT: deep muscle free** → **pT1 LG**.
 - **Risk:** EAU 2021 puts T1 LG in high risk only with **≥2 of: age >70, multiple tumours, size ≥3 cm** → he has only age → **intermediate risk** (the student was faulted for calling him high risk without counting factors). → BCG (or an alternative if contraindicated).
 
@@ -1939,14 +1939,14 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Personal / family history:** no addictions, no family history of malignancy (second version: smoker "6 pack-years", alcohol).
 >
-> **General & systemic examination:** normal; PR ~70, BP ~130/90.
+> **General & systemic examination:** normal; PR ≈70, BP ≈130/90.
 >
 > **Local examination:** abdomen normal (CT later showed small bilateral inguinal hernias); **DRE: prostate grade 2–3, smooth, firm, mobile**.
 >
 > **Provisional diagnosis & differentials:** lower-tract source: **carcinoma bladder (commonest in the elderly with painless haematuria)** → bleeding from the prostate (median lobe, benign or malignant) → upper-tract tumour.
 
 - **Investigations:** urine 15–20 pus cells, innumerable RBCs, culture sterile; **cytology negative**; uroflow voided 160–220 mL with Qmax <15 (BOO); USG prostate 66–74 g; **CTU: single broad-based enhancing 4.7 × 2.0 × 4.7 cm left posterolateral wall mass with peripheral calcification, close to (not involving) the left VUJ, no HUN, no nodes**.
-- **TURBT under GA with muscle relaxation** (lateral wall → obturator jerk; if unfit for GA, spinal + obturator block); complete resection including deep muscle; record **distance from the left orifice**; **MMC 40 mg within ~15 minutes**.
+- **TURBT under GA with muscle relaxation** (lateral wall → obturator jerk; if unfit for GA, spinal + obturator block); complete resection including deep muscle; record **distance from the left orifice**; **MMC 40 mg within ≈15 minutes**.
 - **HPE: pTa LG, deep muscle uninvolved** → **intermediate risk (age >70, >3 cm, but solitary)** → **BCG induction + 1 year maintenance; no re-TURBT** (one faculty would do a check cystoscopy at 6–8 weeks for a 5 cm broad-based tumour, but the guideline answer is BCG).
 - **Follow-up:** three negative check cystoscopies with negative biopsies; at **9 months a prostatic growth biopsied = Gleason 3+3 adenocarcinoma** → double-malignancy counselling by life expectancy (see CA prostate notes, case 24; section 18 here).
 
@@ -1965,7 +1965,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 > **Provisional diagnosis & differentials:** carcinoma bladder (papillary, low-intermediate looking).
 
 - **USG:** 2.2 × 1 cm vascular polypoidal growth, left posterolateral wall; cytology negative; CT: lesion near but not involving the left VUJ.
-- **Cystoscopy:** single papillary tumour with fronds, **narrow (pedunculated) base, ~2 cm** (sized against the ~1 cm loop), away from the orifice → **en-bloc resection**; **SI MMC appropriate** (looked low/intermediate).
+- **Cystoscopy:** single papillary tumour with fronds, **narrow (pedunculated) base, ≈2 cm** (sized against the ≈1 cm loop), away from the orifice → **en-bloc resection**; **SI MMC appropriate** (looked low/intermediate).
 - **HPE: high grade, detrusor absent → re-TURBT** mandatory; then **BCG induction** (alternatives: intravesical MMC, device-assisted chemotherapy).
 
 ### Case 11: large tumour above the bladder neck with a sarcomatoid focus
@@ -2008,7 +2008,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **USG:** focal thickening left inferolateral wall, **new moderate left HUN** (absent 2 months earlier), negligible PVR; **cytology: atypical cells**.
 - **Cystoscopy:** 3.5 cm mass resected to muscle; **fibrosis around the left orifice**; **RGP: no filling defect** → **DJ stent** (save the kidney despite theoretical seeding); multiple biopsies; prostatic urethra clear.
 - **HPE "T1 low grade" → slide review** (T1 LG is very rare; MRI won't help).
-- **Plan:** counsel **early radical cystectomy** (recurrent, BCG failure/intolerance, severe symptoms, small capacity); if refused: MMC, gemcitabine, gem–doce, pembrolizumab. **No augmentation cystoplasty** with active/high-risk tumour (only after a long tumour-free interval, practically 2–3 and preferably ~5 years).
+- **Plan:** counsel **early radical cystectomy** (recurrent, BCG failure/intolerance, severe symptoms, small capacity); if refused: MMC, gemcitabine, gem–doce, pembrolizumab. **No augmentation cystoplasty** with active/high-risk tumour (only after a long tumour-free interval, practically 2–3 and preferably ≈5 years).
 
 ### Case 13: 66-year-old security guard, haematuria after TURP + cystolithotripsy + VIU → cT3a MIBC
 
@@ -2059,7 +2059,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **USG:** multiple broad-based lesions on the left lateral wall, dome and inferior wall; kidneys normal → with large multiple tumours and gross haematuria, **CTU before TURBT**; chest CT after histology.
 - **TURBT: HG invasive papillary UC with detrusor invasion (on review), LVI.** **DTPA GFR 67 mL/min** (done outside; no routine role — useful only for cisplatin planning); PET-CT done before referral.
 - **RC → pT2b N0 (0/29), margins clear → observation** (no adjuvant indication).
-- **POD ~6: upper abdominal distension, NG aspirate 1.2–1.5 L/day, contrast not beyond the jejunum → acute gastric dilatation**; NG repositioned, settled by day 7–8. **Lower girth constant + upper distension = stomach, not mechanical obstruction.** Ileus also blamed on **drinking excess water early** (advise 15–20 mL every half hour).
+- **POD ≈6: upper abdominal distension, NG aspirate 1.2–1.5 L/day, contrast not beyond the jejunum → acute gastric dilatation**; NG repositioned, settled by day 7–8. **Lower girth constant + upper distension = stomach, not mechanical obstruction.** Ileus also blamed on **drinking excess water early** (advise 15–20 mL every half hour).
 
 ### Case 15: 84-year-old, tumour over both orifices, creatinine 7.8 → bilateral PCN → haemostatic RC
 
@@ -2075,7 +2075,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **General & systemic examination:** **pallor (Hb 7)**, hydration, acidotic breathing, oedema, ECOG **(standard answer)**.
 >
-> **Local examination:** bilateral renal angles, bladder; DRE **prostate ~78 g** **(standard answer for the DRE findings)**.
+> **Local examination:** bilateral renal angles, bladder; DRE **prostate ≈78 g** **(standard answer for the DRE findings)**.
 >
 > **Provisional diagnosis & differentials:** **carcinoma bladder involving both ureteric orifices → bilateral HUN → obstructive renal failure (AKI on ? CKD)**; DD BOO from the prostate with bilateral back-pressure.
 
@@ -2104,7 +2104,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Provisional diagnosis & differentials:** carcinoma bladder (tobacco) with BPE → bleeding from BPE → UTI → stone.
 
-- **Investigations:** Hb 9.8, creatinine 0.73, **PSA 2.9**; USG prostate ~78 cc with IPP, one 14 × 12 mm lesion; **cytology AUC (Paris 3) × 3 = broadly non-diagnostic**; **CTU: multiple enhancing lesions (largest 2 × 1 cm posterior wall), perivesical fat preserved** — USG showed one, CT several.
+- **Investigations:** Hb 9.8, creatinine 0.73, **PSA 2.9**; USG prostate ≈78 cc with IPP, one 14 × 12 mm lesion; **cytology AUC (Paris 3) × 3 = broadly non-diagnostic**; **CTU: multiple enhancing lesions (largest 2 × 1 cm posterior wall), perivesical fat preserved** — USG showed one, CT several.
 - **TURP + TURBT in one sitting** (large gland, bothersome LUTS, small tumours) → **deep biopsy HG UC infiltrating deep muscle = MIBC; no re-TURBT**.
 - Metastatic work-up negative → **RC + PLND + ileal conduit; NAC should be offered first** (section 20).
 
@@ -2173,7 +2173,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Small single tumour (<3 cm) with negative cytology and no gross haematuria can go straight to TURBT; with gross haematuria the exam answer is CTU** (section 6).
 - **SI MMC:** only for presumed low/intermediate risk — **solitary, <3 cm, papillary, primary or recurrence rate ≤1/year**; not after extensive resection or perforation.
 - **TURBT: HG papillary Ta, multifocal.** The student first called it low risk. **(Correct: any HG tumour is at least high risk — EAU high risk for HG Ta; AUA high risk for HG Ta >3 cm or multifocal.)**
-- **Re-TURBT at 2–6 weeks** (residual tumour in up to half; **upstaging in ~30%** of T1; for HG Ta re-TURBT is optional if detrusor was present but taught here).
+- **Re-TURBT at 2–6 weeks** (residual tumour in up to half; **upstaging in ≈30%** of T1; for HG Ta re-TURBT is optional if detrusor was present but taught here).
 - **BCG induction 80 mg weekly × 6, then SWOG maintenance** (3, 6, 12, 18, 24, 30, 36 months; 3 weekly instillations each). Class said "**Lamm schedule = monthly × 10**". **(Correct: Lamm's schedule IS the SWOG 3-weekly maintenance; monthly instillations are an intravesical chemotherapy schedule.)** Strain called "Mexican". **(Correct: Moscow-I (Russian), Danish 1331, Tokyo-172, TICE, Connaught.)**
 - **Pre-BCG checks:** no gross haematuria, no traumatic catheterisation, UTI treated, 2 weeks after TURBT, no active TB, not immunosuppressed; urine routine before each dose.
 - **LUTS during BCG:** grade cystitis (section 16); **check PVR**; an **alpha-blocker** helps; anticholinergic for storage symptoms.
@@ -2186,7 +2186,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 66-year-old male, **TURP + TURBT in 2023**, now with **severe right flank pain** × [duration not stated].
 >
-> **History of presenting illness:** TURBT HPE **LG papillary UC with minimal lamina propria invasion**; **BCG induction given**; now right colic, no haematuria; storage LUTS with **bladder capacity ~250 mL**.
+> **History of presenting illness:** TURBT HPE **LG papillary UC with minimal lamina propria invasion**; **BCG induction given**; now right colic, no haematuria; storage LUTS with **bladder capacity ≈250 mL**.
 >
 > **Negative history:** fever (infected obstruction), lithuria, haematuria (recurrence), weight loss, bone pain **(standard answer)**.
 >
@@ -2257,7 +2257,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 > **Ideal case sheet — Case 23 (scenario): frail elderly patient with a bleeding tumour**
 >
-> **Chief complaint:** 84–85-year-old with **recurrent haematuria with clots** from a ~2 cm tumour [details scenario-based].
+> **Chief complaint:** 84–85-year-old with **recurrent haematuria with clots** from a ≈2 cm tumour [details scenario-based].
 >
 > **History / negatives / past history:** transfusions needed, clot retention, comorbidities, frailty **(standard answer)**.
 >
@@ -2291,7 +2291,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | 58 M, recurrence after RC (pT3a N1, 1/14 nodes) + adjuvant GC × 6 | Retroperitoneal/common iliac nodes on PET; urinoma, leg oedema | Cisplatin-unfit → **nivolumab**, response; enlarging node with negative FNAC → excision biopsy benign; common iliac = N3, retroperitoneal = M1a |
 | 60 M, single episode of painless haematuria + right staghorn | Sessile right wall mass, possible muscle invasion | **PCNL + TURBT same sitting** → MIBC → robotic RC + ileal conduit (no NAC; should have been offered) → pT3 N0 (0/21), LVI+ → **seizure from brain metastasis** at 1.5 years |
 | 77 M smoker (40 pack-years), storage LUTS + haematuria, creatinine 1.8 | Two lesions (inferior wall near right VUJ, posterolateral) | Complete TURBT, no SI (multifocal) → **cT2N0** → don't call cisplatin-ineligible on one creatinine; CrCl/nephrologist; EV-pembro if affordable, else RC or TMT |
-| ~74 M, RC + ileal conduit for MIBC, creatinine 1.8 | pT2b N1, no NAC | Conduit chosen over neobladder (age, creatinine); **pelvic/perineal recurrence in 2–3 months**; lesson: NAC/perioperative IO, adjuvant in N1 |
+| ≈74 M, RC + ileal conduit for MIBC, creatinine 1.8 | pT2b N1, no NAC | Conduit chosen over neobladder (age, creatinine); **pelvic/perineal recurrence in 2–3 months**; lesson: NAC/perioperative IO, adjuvant in N1 |
 | 82 M, T1 LG | Single <3 cm tumour; report silent on muscle | **Report must state muscle**; re-TURBT negative → pT1 LG → **intermediate risk** (only 1 risk factor) |
 | 70 M, tumour at left VUJ with HUN | Thermal artefact, "suspicious for deep muscle invasion" | **Slide review** confirmed MIBC → staging → RC + PLND + diversion with NAC discussion; keep URS/stent ready at TURBT |
 | 74 M, haematuria, Hb 6.6, tachycardia | Multiple tumours, cT4a, left HUN, nodes, vertebral fractures, effusions | Admit; tap the effusion; GC × 2 → restage → RC + ileal conduit + urethrectomy |
@@ -2339,33 +2339,33 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | VI-RADS 3 | About two-thirds invasive — still needs TURBT |
 | Terminal haematuria site | Bladder neck, trigone, prostate |
 | 1 pack-year | 20 cigarettes/day for 1 year |
-| Smoking and bladder cancer | ~50% of cases; risk 2–4× (class: 2–6×) |
+| Smoking and bladder cancer | ≈50% of cases; risk 2–4× (class: 2–6×) |
 | Aromatic amines | 2-naphthylamine, 4-aminobiphenyl, benzidine |
 | Acetylator status at risk | Slow acetylators (NAT2) |
 | Paris system categories | 7 (non-diagnostic, NHGUC, AUC, SHGUC, HGUC, LGUN, other) |
-| Cytology sensitivity | High grade ~86–90%, low grade ~14–16% |
+| Cytology sensitivity | High grade ≈86–90%, low grade ≈14–16% |
 | Cytology sample | Not early morning; ambulatory; whole void ≥25 mL; 3 days |
 | Minimum voided volume for uroflow | 150 mL |
 | Clot vs tumour on Doppler | Clot avascular (and usually mobile) |
 | CT after TURBT | Wait ≥3–4 weeks (post-TURBT T3 artefact, reactive nodes) |
-| VI-RADS cut-off | ≥3 (sensitivity ~83–90%, specificity ~86–90%) |
+| VI-RADS cut-off | ≥3 (sensitivity ≈83–90%, specificity ≈86–90%) |
 | MRI timing | Before TURBT (post-TURBT/BCG inflammation) |
 | Bone scan agent; better agent | Tc-99m MDP; F-18 NaF PET |
 | Bone scan indication | Raised ALP, bone pain, or a bony lesion on CT |
-| Monopolar TURBT setting | ~100/60–70 W cut/coag, thin loop |
+| Monopolar TURBT setting | ≈100/60–70 W cut/coag, thin loop |
 | Irrigant for monopolar TURBT | Sterile water (glycine for TURP); saline for bipolar |
 | Obturator jerk prevention | GA + relaxant, obturator block, less filling, short bursts, bipolar/laser |
 | NBI wavelengths | 415 nm (blue) and 540 nm (green) |
-| NBI CIS sensitivity | >90% vs ~55% white light |
+| NBI CIS sensitivity | >90% vs ≈55% white light |
 | En-bloc size limit | <3 cm |
 | Catheter after perforation | Extraperitoneal 7 days; intraperitoneal ≥14 days |
 | Re-TURBT timing | 2–6 weeks |
-| T1 without muscle, upstaging at re-TURBT | ~50% (Herr); ~25% with muscle |
+| T1 without muscle, upstaging at re-TURBT | ≈50% (Herr); ≈25% with muscle |
 | EAU clinical risk factors | Age >70, multiple tumours, ≥3 cm |
 | T1 LG becomes high risk with | ≥2 risk factors |
 | SI drug and dose | MMC 40 mg in 20–50 mL; 1–2 h dwell |
 | SI timing | Within 24 h, ideally first few hours |
-| SI benefit | ~35% relative reduction in recurrence; no effect on progression |
+| SI benefit | ≈35% relative reduction in recurrence; no effect on progression |
 | SI alternatives | Gemcitabine 2 g, epirubicin 50 mg, doxorubicin 50 mg |
 | BCG start | 2–4 weeks after TURBT |
 | SWOG maintenance | 3 weekly at 3, 6, 12, 18, 24, 30, 36 months |
@@ -2387,8 +2387,8 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | T3a vs T3b | Microscopic vs macroscopic perivesical invasion |
 | T4a | Prostatic stroma, seminal vesicles, uterus, vagina |
 | N3 | Common iliac nodes |
-| Incidental prostate cancer at cystoprostatectomy | ~25–30% |
-| NAC benefit | ~5% absolute OS at 5 years (ABC); pCR 25–40% |
+| Incidental prostate cancer at cystoprostatectomy | ≈25–30% |
+| NAC benefit | ≈5% absolute OS at 5 years (ABC); pCR 25–40% |
 | NAC trials | SWOG 8710, BA06 30894, VESPER |
 | Galsky criteria | ECOG ≥2, CrCl <60, hearing ≥G2, neuropathy ≥G2, NYHA ≥III |
 | NIAGARA CrCl cut-off | ≥40 mL/min |
@@ -2406,7 +2406,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | Haemostatic RT | 8 Gy single fraction (21 Gy/3#) |
 | First-line metastatic (current) | EV + pembrolizumab (EV-302) |
 | Avelumab maintenance trial | JAVELIN Bladder 100 |
-| FGFR alteration frequency | ~20% (FGFR3) |
+| FGFR alteration frequency | ≈20% (FGFR3) |
 | Erdafitinib toxicities | Hyperphosphataemia, central serous retinopathy, stomatitis, nail changes |
 | EV target and payload | Nectin-4; MMAE |
 

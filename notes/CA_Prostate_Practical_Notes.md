@@ -634,7 +634,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### Special scenarios
 - **On DAPT after a recent angioplasty, unfit now:** start ADT and wait 3–4 months; reassess with the cardiologist; **don't give up on surgery** just because of the angioplasty. For obstruction on antiplatelets that cannot be stopped, **laser prostatectomy (green light/PVP, HoLEP, ThuLEP)** is safest (also with pacemakers), rather than TURP.
-- **After previous TURP:** wait ~3 months; MRI first; cystoscopy on the table to locate ureteric orifices.
+- **After previous TURP:** wait ≈3 months; MRI first; cystoscopy on the table to locate ureteric orifices.
 - **Stone plus prostate cancer (61-year-old, 3+3, left staghorn):** treat the **stone first (PCNL)**: the stone can damage the kidney or get infected during 7–10 days of catheterisation after RP, whereas low-risk cancer will not progress in a few weeks. Lower-pole stone with intermediate-risk cancer: treat in the 4–6-week gap after biopsy, or after RP; both are defensible. One later procedure does not affect continence if the sphincter and bladder neck are preserved.
 
 ---
@@ -698,7 +698,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### Adjuvant vs early salvage vs salvage RT
 - **Adjuvant RT:** given to everyone with adverse pathology **with undetectable PSA**, once continence is achieved. Problem: **over-treats about 35–40%** who would never recur, and adds **double toxicity** (66 Gy after nerve-sparing RP usually destroys the nerves → ED).
-- **Salvage RT (late):** at PSA 0.5–1 or higher; in the PSMA era (India from ~2015) many such patients turned out to be metastatic already. "Salvage" itself means too late.
+- **Salvage RT (late):** at PSA 0.5–1 or higher; in the PSMA era (India from ≈2015) many such patients turned out to be metastatic already. "Salvage" itself means too late.
 - **Early salvage RT:** at PSA **≥0.1–0.2** and rising, before 0.5. **RAVES, RADICALS-RT and GETUG-AFU 17**, and the **ARTISTIC meta-analysis**, showed **early salvage is non-inferior to adjuvant RT** and spares many men RT. Dose about **64–66 Gy** to the prostate bed.
   - **RAVES:** trigger PSA ≥0.2. **RADICALS-RT:** PSA ≥0.1 or three consecutive rises. **GETUG-AFU 17:** PSA ≥0.2. **RADICALS-HD** looked at ADT duration with post-op RT.
 - **Adjuvant RT is still considered** for a small group: **pT3 with multifocal/extensive positive margins, SV invasion, GG4–5**, where disease is clearly left behind. Even then wait for continence (2–3 months); give ADT meanwhile if needed.
@@ -797,7 +797,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - FSH rises after orchiectomy (no feedback); its cardiovascular effect is unknown because orchiectomy is rarely studied in the West (same in the notebook **[case sheet]**).
 
 ### GnRH (LHRH) agonists
-- **Continuous (non-pulsatile) stimulation → initial LH/FSH surge (flare) for about 1–3 weeks → pituitary receptor down-regulation (about 1 week) → testosterone falls to castrate level in 2–4 weeks.** Synthetic agonists are about 100× more potent and degrade slowly. Notebook: sustained release of GnRH (compared with natural pulsatile release) → down-regulation of pituitary GnRH receptors → fall in LH and FSH, so agonists act at the level of the pituitary; **flare lasts 15–20 days; castrate levels in 2–3 weeks**. **[case sheet]**
+- **Continuous (non-pulsatile) stimulation → initial LH/FSH surge (flare) for about 1–3 weeks → pituitary receptor down-regulation (about 1 week) → testosterone falls to castrate level in 2–4 weeks.** Synthetic agonists are about 100× more potent and degrade slowly. Notebook: sustained release of GnRH (compared with natural pulsatile release) → down-regulation of pituitary GnRH receptors → fall in LH and FSH, so agonists act at the level of the pituitary; **flare lasts 15–20 days; castrate levels in 2–3 weeks**; others: goserelin, triptorelin (margin note "HGT"). **[case sheet]**
 - **Flare** can worsen bone pain, precipitate retention or turn impending cord compression into complete paralysis. **Avoid agonists alone when immediate castration is needed.**
 - **Flare cover: bicalutamide 50 mg daily, started on the day of injection (or up to a week before) and continued 2–4 weeks**, not lifelong (notebook: bicalutamide 50 mg OD × 28 days **[case sheet]**). The faculty: "2 weeks prior" has no literature basis.
 - Drugs (mnemonic **LGBT**: Leuprolide, Goserelin, Buserelin, Triptorelin):
@@ -824,14 +824,14 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | Temporary ADT (with RT, intermittent) | **Agonist or antagonist** |
 | None of the above | Patient preference and affordability **[case sheet]** |
 
-- **How to decide (notebook):** patient factors: (1) ECOG, (2) blood thinners, (3) cardiac history, (4) financial aspects; disease factors: (1) impending cord compression, (2) severe voiding LUTS (avoid agonists). **[case sheet]**
+- **ADT options (notebook):** orchidectomy, agonist (leuprolide), antagonist (degarelix). **How to decide:** patient factors: (1) ECOG, (2) blood thinners, (3) cardiac history, (4) financial aspects; disease factors: (1) impending cord compression, (2) severe voiding LUTS (avoid agonists). **[case sheet]**
 - Unless there is a compelling indication, **offer all three options with pros and cons**. Remember ADT is just one of many expensive treatments over years; patients need money for the rest.
 - All methods share the **side effects of low testosterone** (section 23).
 - **Orchiectomy vs medical castration, agonist vs antagonist** as debated in the ward class (irreversibility, cost, speed, flare, compliance, financial toxicity): section 26.
 
 ### Other / old options
 - **Bicalutamide 150 mg monotherapy:** not recommended for M1 disease now. **Ketoconazole, Honvan (fosfestrol), oral oestrogens:** old (notebook: bicalutamide and ketoconazole not recommended nowadays **[case sheet]**); oral oestrogen causes **thromboembolism** (first-pass hepatic effect).
-- **Transdermal oestradiol patches (PATCH / STAMPEDE comparison, presented as recent in class):** oestrogen suppresses GnRH by negative feedback → castration, but keeps oestrogen levels up, so **avoids hot flushes, bone loss, metabolic changes and cognitive effects** that come from oestrogen loss (80% of male oestrogen comes from testosterone). Transdermal route avoids hepatic first pass, so **no excess thrombosis**. In **non-metastatic locally advanced** men, **metastasis-free survival and castration rates were similar** to LHRH agonists; **hot flushes about half as common (vs ~89%)**; main side effect **gynaecomastia**. Cheap; data for metastatic disease awaited.
+- **Transdermal oestradiol patches (PATCH / STAMPEDE comparison, presented as recent in class):** oestrogen suppresses GnRH by negative feedback → castration, but keeps oestrogen levels up, so **avoids hot flushes, bone loss, metabolic changes and cognitive effects** that come from oestrogen loss (80% of male oestrogen comes from testosterone). Transdermal route avoids hepatic first pass, so **no excess thrombosis**. In **non-metastatic locally advanced** men, **metastasis-free survival and castration rates were similar** to LHRH agonists; **hot flushes about half as common (vs ≈89%)**; main side effect **gynaecomastia**. Cheap; data for metastatic disease awaited.
 
 ### Timing and duration
 - **Start ADT immediately** in metastatic disease, especially high volume/symptomatic (meta-analyses: better OS, fewer skeletal events; modest increase in side effects). Deferral possible only in a carefully selected low-volume, slowly recurring, short-life-expectancy patient.
@@ -1054,7 +1054,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 - **Notebook lines for mCRPC:** first line (1) docetaxel, (2) abiraterone, (3) enzalutamide, (4) sipuleucel-T (bone-only disease); second line (1) cabazitaxel, (2) abiraterone, (3) enzalutamide, (4) lutetium-177, radium-223 (bone metastases only). F/U of metastatic disease: 3-monthly PSA and DRE → if progression, repeat PSMA PET and serial PSA → mCRPC → docetaxel / enzalutamide / sipuleucel-T. **[case sheet]** (Correct: radium-223 is for symptomatic bone-only metastases without visceral disease; Lu-177-PSMA is for PSMA-positive mCRPC after ARPI + taxane and is not restricted to bone metastases; PARP inhibitors for HRR mutations.)
 - **Docetaxel rechallenge:** medical oncologists put another drug between two chemotherapies so cells regain sensitivity; no firm guideline.
-- **Average OS gain in CRPC is small (about 2–4 months with each agent: abiraterone, docetaxel, enzalutamide)**, far smaller than adding the same drugs in HSPC (where ADT alone ~30 months → triplet ~60 months). So: **use intensive therapy early (HSPC) in fit patients; in CRPC, give these drugs only if the patient is fit enough to tolerate them.** Fitness falls as disease progresses.
+- **Average OS gain in CRPC is small (about 2–4 months with each agent: abiraterone, docetaxel, enzalutamide)**, far smaller than adding the same drugs in HSPC (where ADT alone ≈30 months → triplet ≈60 months). So: **use intensive therapy early (HSPC) in fit patients; in CRPC, give these drugs only if the patient is fit enough to tolerate them.** Fitness falls as disease progresses.
 - **Radium-223** is an alpha emitter for bone metastases; it can suppress marrow and limit later chemotherapy; not with visceral metastases.
 - **Sipuleucel-T:** autologous dendritic-cell immunotherapy; OS benefit, no PSA response; not available in India.
 - **MSI-H** occurs in about 3–5% of prostate cancers. (Correct: the oncologist quoted 10–15%.)
@@ -1084,14 +1084,14 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | Modality | Role in prostate cancer |
 |---|---|
 | **TRUS** | Prostate volume, guides biopsy; alone it has low specificity for cancer |
-| **CT** | No role in primary T staging; used for nodes (size criterion ~1 cm), inferior to bone scan for bone and to MRI locally |
+| **CT** | No role in primary T staging; used for nodes (size criterion ≈1 cm), inferior to bone scan for bone and to MRI locally |
 | **mpMRI** | **Modality of choice for local staging** (zone, EPE, SV, NVB, rectum, bladder neck); limited for nodes; useful for local recurrence |
 | **Bone scan (Tc-99m MDP)** | Bone metastases (osteoblastic) |
 | **FDG PET** | Very limited (see below) |
 | **PSMA PET-CT** | One-stop staging: prostate, nodes, SV, bone, marrow, viscera; also restaging at BCR |
 
 ### Bone scan
-- **Tc-99m MDP (methylene diphosphonate)** is a **bisphosphonate/hydroxyapatite analogue**: it is incorporated into hydroxyapatite crystals and the collagen matrix where there is **osteoblastic activity**. Imaging starts **about 2.5–3 hours after injection** so that MDP fixes to bone and the soft-tissue background clears (compare DMSA at ~2 hours).
+- **Tc-99m MDP (methylene diphosphonate)** is a **bisphosphonate/hydroxyapatite analogue**: it is incorporated into hydroxyapatite crystals and the collagen matrix where there is **osteoblastic activity**. Imaging starts **about 2.5–3 hours after injection** so that MDP fixes to bone and the soft-tissue background clears (compare DMSA at ≈2 hours).
 - Prostate cancer metastases are **predominantly osteoblastic**, so the bone scan works well and is **more sensitive than CT** for bone metastases. Anterior and posterior whole-body images are taken.
 - **Low specificity:** any osteoblastic activity lights up — **healing fractures, trauma, degenerative disease, Paget's**. Ask about trauma.
 - **False negatives:** **purely lytic metastases without an osteoblastic rim (e.g. RCC, myeloma)** and **early marrow-only deposits**. So in RCC the bone scan may be falsely negative; always ask which type of metastasis the primary produces.
@@ -1132,7 +1132,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **After the report:** risk-stratify (Gleason 4+4 = GG4 = **high risk** whatever the T1 substage); **mpMRI after about 4 weeks** (class answer: wait 3–4 weeks for post-TURP changes to settle; the TURP removes only the transition zone, so the MRI looks at the peripheral zone and the residual gland) for local staging; **PSMA PET-CT** for metastases (it can be done straight away if the patient does not want to wait); **cardiac fitness** (2D echo) in a diabetic hypertensive.
 - **T1a, GG1, life expectancy <10 years: watchful waiting** (83-year-old case). **T1a in a young man / T1b / any GG ≥2:** treat as for localised disease (RP or RT ± ADT) after MRI and PSMA.
 - **RP after TURP:** wait about **3 months** (some say 4–12 weeks); expect **adhesions, a wide bladder neck, difficult planes, and ureteric orifices close to the resected bladder neck** (cystoscopy on table). Robotic RP was favoured in class for the small, adherent post-TURP gland (better vision and suturing) — a preference, not proven superiority.
-- **RT after TURP:** wait ~8 weeks; **LDR brachytherapy is unsuitable after TURP**.
+- **RT after TURP:** wait ≈8 weeks; **LDR brachytherapy is unsuitable after TURP**.
 - **Should ADT be started on seeing the biopsy/TURP report while waiting for RP?** **No**, if definitive treatment is planned within the usual 4–6 weeks. Some centres give one injection when surgery will be delayed, but an **agonist makes the planes fibrotic** (degarelix less so) — avoid.
 - **Counselling a high-grade (GG4) organ-confined patient before RP:** "MRI and PSMA show the disease confined to the prostate, and surgery aims to remove it; but with a high Gleason score there is a chance of **microscopic spread already present**, so you may need **adjuvant/salvage RT ± ADT** later." Survival predictions come from **nomograms (MSKCC, Partin tables, CAPRA)**, not from memory.
 
@@ -1145,7 +1145,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **The rule:** if the gland must be resected, **do the channel TURP before RT, not after** (section 14).
 
 ### Localised cancer with retention, RT planned
-- **ADT (orchiectomy or medical) + alpha-blocker → trial without catheter after about 4–6 weeks** (ADT relieves obstruction in about half); **if TWOC fails → channel TURP → wait ~8 weeks → RT** (section 14).
+- **ADT (orchiectomy or medical) + alpha-blocker → trial without catheter after about 4–6 weeks** (ADT relieves obstruction in about half); **if TWOC fails → channel TURP → wait ≈8 weeks → RT** (section 14).
 - Debate: in a **low-risk** man for whom ADT is not otherwise indicated, a single ADT dose may not shrink the gland enough; **intermediate/high-risk patients receive ADT with RT anyway**, so start it first and then decide on TURP.
 - **RP vs RT in localised disease:** outcomes of ADT, RT and RP are similar for the first 6–10 years, so **RP only if life expectancy is >10 years**; otherwise RT + ADT (ADT potentiates RT; duration 0 / 6 months / 18–36 months by risk group).
 
@@ -1158,8 +1158,8 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Single bone metastasis from prostate cancer:** M1b, **low volume** → ADT + ARPI (± RT to the prostate) — see castration choice below and section 21.
 
 ### Choosing castration in this patient (class debate)
-- **Agonist:** cheaper, 3-monthly, less painful injection, injection-site reaction ~1%; but **flare** (needs anti-androgen cover: bicalutamide, not enzalutamide) and **3–4 weeks to castration**. Most urologists still use agonists, mainly for cost.
-- **Antagonist (degarelix):** **castrate in 72–96 hours, no flare**, monthly injection, injection-site reaction ~40%; costly. Use it when there are **metastases in the spine or weight-bearing bones, impending cord compression, or impending retention**. (The class quoted PSA failure 14% with agonists vs 8–9% with antagonists, and "CVS-wise both similar"; correct the last point: **fewer cardiac events with antagonists in men with pre-existing cardiovascular disease** — section 19.)
+- **Agonist:** cheaper, 3-monthly, less painful injection, injection-site reaction ≈1%; but **flare** (needs anti-androgen cover: bicalutamide, not enzalutamide) and **3–4 weeks to castration**. Most urologists still use agonists, mainly for cost.
+- **Antagonist (degarelix):** **castrate in 72–96 hours, no flare**, monthly injection, injection-site reaction ≈40%; costly. Use it when there are **metastases in the spine or weight-bearing bones, impending cord compression, or impending retention**. (The class quoted PSA failure 14% with agonists vs 8–9% with antagonists, and "CVS-wise both similar"; correct the last point: **fewer cardiac events with antagonists in men with pre-existing cardiovascular disease** — section 19.)
 - **Orchiectomy:** **irreversible, low (one-time) cost, castrate within hours, no flare, no anti-androgen cover, ideal for emergencies (impending pathological fracture, cord compression)**; psychologically less acceptable. **Medical castration:** reversible, but recurrent cost, flare (agonist) and compliance.
 - **Decide by economics, urgency and compliance:** a patient from a small village who may not return for injections → **orchiectomy**. Remember **financial toxicity** in every cancer.
 
@@ -1178,7 +1178,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Templates:** limited (obturator only, obsolete) → standard (obturator + external iliac) → **extended (+ internal iliac; the standard whenever PLND is done)**. "Standard PLND for low/intermediate risk" was corrected: **if a PLND is done, it should be extended**.
 - **Frozen section of nodes during RP? No.** The PLND is **diagnostic and prognostic (staging)**, not a reason to abandon the RP. (In the past a positive frozen node meant abandoning RP and giving ADT; today you complete the RP and ePLND, and node-positive patients get adjuvant therapy as indicated.)
 - **pT3a pN1 on the final report:** class answer was "adjuvant EBRT ± brachytherapy boost + long-term ADT (2–3 years)". (Correct: **EAU pN1 options are observation (≤2 microscopic nodes and PSA <0.1), adjuvant ADT, or adjuvant RT to bed/pelvis + ADT**; there is no brachytherapy boost after RP. Long-term ADT ≈ 18–36 months, short-term = 6 months.) **pN0** with adverse features → observation with early salvage RT on PSA rise (section 16).
-- **Timing of post-op RT:** after **continence returns** (bladder must hold urine for planning): **adjuvant at ~3–6 months**; **RADICALS-RT and RAVES/GETUG-AFU 17 (and ARTISTIC)**: early salvage ≈ adjuvant, so most men are observed and treated at PSA ≥0.1–0.2.
+- **Timing of post-op RT:** after **continence returns** (bladder must hold urine for planning): **adjuvant at ≈3–6 months**; **RADICALS-RT and RAVES/GETUG-AFU 17 (and ARTISTIC)**: early salvage ≈ adjuvant, so most men are observed and treated at PSA ≥0.1–0.2.
 - **Practice-changing trial for localised disease: ProtecT** (active monitoring vs RP vs RT; equal prostate-cancer mortality).
 - **Testosterone therapy after cured prostate cancer** (asked in a testis class): no proven link between TRT and developing prostate cancer.
 
@@ -1587,7 +1587,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 - **Investigations:** Hb 11.8, TLC 7450, creatinine 0.6; **PSA 4.5 → 7.2**; urine routine (culture only if pus cells/bacteria); **uroflow: Qmax 12.6 mL/s, prolonged voiding** (obstruction vs detrusor underactivity — can't distinguish without pressure-flow); **PVR was not recorded (a gap)**; USG volume about 90 g.
 - **"Suspicious nodule" is not a clinical finding.** **There is a nodule or there is no nodule.** A hard nodule must be investigated, irrespective of PSA. (Examiner's words: if you say "suspicious", you are not sure of your own examination.)
-- **With a nodule + rising PSA after antibiotics → mpMRI directly** (most faculty); f/t PSA and PSA density are not needed when there is a nodule. **Without a nodule** (clinically benign 90 g gland, PSA rising after antibiotics): repeat PSA in **4–6 weeks** (no fixed rule; 2–3 weeks to 3 months were all suggested) or f/t PSA; in the exam two PSA values ~3 months apart, rising >80% after antibiotics, already justify MRI. Rule out infection and other causes before ordering an MRI just because it is available.
+- **With a nodule + rising PSA after antibiotics → mpMRI directly** (most faculty); f/t PSA and PSA density are not needed when there is a nodule. **Without a nodule** (clinically benign 90 g gland, PSA rising after antibiotics): repeat PSA in **4–6 weeks** (no fixed rule; 2–3 weeks to 3 months were all suggested) or f/t PSA; in the exam two PSA values ≈3 months apart, rising >80% after antibiotics, already justify MRI. Rule out infection and other causes before ordering an MRI just because it is available.
 - **MRI report:** prostate 92 g; **1.1 × 1.0 × 1.2 cm T2-hypointense lesion in the right anterior transition zone at the base, mild high-b-value signal with low ADC, early enhancement and wash-out**; PZ normal; capsule intact, NVB and SV normal → **PI-RADS 3 (equivocal)**.
 - **PI-RADS 3 decision:** use **PSA density** — **biopsy if PSAD >0.15** (EAU risk-calculator approach) (Correct: the class quoted a PSAD threshold of **0.8**; the cut-off is **0.15**; here PSAD = 7.2/92 ≈ 0.08). **But with a palpable nodule corresponding to the lesion side, biopsy** (older teaching: palpable nodule = biopsy, which many examiners still hold). Without a nodule, a safe answer is repeat PSA at 4–6 weeks and biopsy if it stays up; either is defensible with counselling. **Zone does not change the PI-RADS 3 rule.**
 - **Outcome:** biopsy **benign** → symptomatic with suboptimal flow → **TURP** (cancer reasonably excluded, so "nobody is wrong in doing a TURP"); HPE awaited. If no surgery: **repeat PSA at 3 (–6) months** for an anxious patient; if it rises (e.g. to 12) → **MRI-targeted (fusion) repeat biopsy**.
@@ -1614,11 +1614,11 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 - **Investigations:** Hb 13, TLC 9000, creatinine 1.1, **PSA 3.2 (on dutasteride → double it)**; USG **7 × 6 × 5.6 cm, 136 cc**.
 - **TWOC or surgery?** Decide on IPP, retention volume, previous symptoms and medication; at least one TWOC on an alpha-blocker (silodosin 8 mg) is reasonable; after repeated failures → surgery.
-- **Should an MRI be done before open prostatectomy?** The panel's view: **no** — with a benign DRE and a corrected PSA of ~6.4 in a 136 g gland (low PSA density), there is no suspicion of cancer; open/enucleation specimens are examined anyway; USG suffices to plan (median lobe → transvesical vs retropubic). **MRI only if something points to cancer** (nodule, nodes on USG, PSA out of proportion). The MRI was done anyway and showed an **18 × 12 mm hypointense left PZ nodule with heterogeneous enhancement, PI-RADS 4**.
+- **Should an MRI be done before open prostatectomy?** The panel's view: **no** — with a benign DRE and a corrected PSA of ≈6.4 in a 136 g gland (low PSA density), there is no suspicion of cancer; open/enucleation specimens are examined anyway; USG suffices to plan (median lobe → transvesical vs retropubic). **MRI only if something points to cancer** (nodule, nodes on USG, PSA out of proportion). The MRI was done anyway and showed an **18 × 12 mm hypointense left PZ nodule with heterogeneous enhancement, PI-RADS 4**.
 - **PI-RADS 4 → biopsy, not PSMA PET.** PSMA is a staging test after histology; it does not replace biopsy (chronic prostatitis can be PSMA-avid). If the patient refuses biopsy and asks for "PSMA and surgery if negative", explain that it is against the recommendation, document it, and in the exam **stick to the guideline answer: biopsy**. Examiners deliberately tempt you with such shortcuts.
 - **Biopsy: chronic prostatitis** (a cause of a PI-RADS 4 lesion and PSA rise).
-- **Definitive treatment for a 136 g gland in retention:** counsel for **open (transvesical/retropubic) prostatectomy** after cystoscopy, or **enucleation (HoLEP/ThuLEP)**, laparoscopic/robotic simple prostatectomy; refer to a higher centre if not available. In the class he had a **TURP**; after catheter removal he went into retention from **clots**, passed them and then voided well. (Correct: TURP is not the exam answer above ~80 g.)
-- **MISTs for large glands (theoretical question):** Rezum and UroLift are for **<80 g** (Rezum can be used in larger glands with more injections, longer catheterisation, more dysuria); **Aquablation** (water jet; two passes for >150 g) and **prostatic artery embolisation** (slow, erratic shrinkage over ~3 months) are the only MISTs for large glands; **iTind** (temporary implantable nitinol device, 5–7 days, pressure necrosis at 12, 5 and 7 o'clock; for glands <60 g; ~70% response at 5 years).
+- **Definitive treatment for a 136 g gland in retention:** counsel for **open (transvesical/retropubic) prostatectomy** after cystoscopy, or **enucleation (HoLEP/ThuLEP)**, laparoscopic/robotic simple prostatectomy; refer to a higher centre if not available. In the class he had a **TURP**; after catheter removal he went into retention from **clots**, passed them and then voided well. (Correct: TURP is not the exam answer above ≈80 g.)
+- **MISTs for large glands (theoretical question):** Rezum and UroLift are for **<80 g** (Rezum can be used in larger glands with more injections, longer catheterisation, more dysuria); **Aquablation** (water jet; two passes for >150 g) and **prostatic artery embolisation** (slow, erratic shrinkage over ≈3 months) are the only MISTs for large glands; **iTind** (temporary implantable nitinol device, 5–7 days, pressure necrosis at 12, 5 and 7 o'clock; for glands <60 g; ≈70% response at 5 years).
 - **Lessons:** correct the PSA for 5-ARIs; MRI only when cancer is suspected; PI-RADS 4 → biopsy; don't let the examiner talk you out of the guideline.
 
 ### Case 21: 62-year-old, incidental Gleason 4+4 on TURP chips
@@ -1639,7 +1639,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 >
 > **Provisional diagnosis & differentials:** **carcinoma prostate, Gleason 4+4 (GG4), detected on TURP chips (cT1a/T1b by % of chips)** — high risk.
 
-- **What should have been done before TURP:** PSA 7.9 with PSAD ~0.16 → **mpMRI (± f/t PSA)** before surgery.
+- **What should have been done before TURP:** PSA 7.9 with PSAD ≈0.16 → **mpMRI (± f/t PSA)** before surgery.
 - **Now:** high risk → **mpMRI after 3–4 weeks** (local staging of the residual gland: margins, SV, fat planes, candidacy for RP) + **PSMA PET-CT** (can be done immediately). MRI: PZ bilateral mid-gland T2 hypointensity without restriction = PI-RADS 1; **TZ lesion at base/mid gland adjacent to the TURP defect with low ADC and early enhancement = PI-RADS 5**. No metastases.
 - **Options:** **RP + ePLND** (life expectancy >10 years, fit) or **RT (IMRT/IGRT; VMAT is a delivery technique) + ADT (18–36 months)**; survival similar, side-effect profiles differ. After RP, **salvage RT is easy**; after RT, **salvage RP is difficult**. BCR definitions: **after RT nadir + 2; after RP PSA ≥0.2 confirmed** (Correct: the class said "more than 0.25").
 - **ADT while waiting?** Not if RP/RT follows in 3–4 weeks (fibrosis with agonists).
@@ -1667,7 +1667,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Investigations:** Hb 14, **TLC 14,440**, creatinine 1.2, **PSA 2.3**, urine **WBC 8200/hpf**, culture **E. coli** (catheter colonisation; treat if symptomatic or before instrumentation). Phoenix not yet met (nadir 0.78 + 2 = 2.78).
 - **Imaging:** **PSMA PET-CT** (CT if not available).
 - **Bladder drainage:** **suprapubic catheter** (less infection, avoids urethral damage) rather than channel TURP: **irradiated rigid urethra may not take a large resectoscope; landmarks lost; high risk of sphincter injury and incontinence; recurrence will re-obstruct**.
-- **Side question — localised cancer, RT chosen, in retention:** ADT + alpha-blocker → TWOC at 4–6 weeks (ADT relieves ~50%); if it fails → **channel TURP before RT** → RT after healing (section 26).
+- **Side question — localised cancer, RT chosen, in retention:** ADT + alpha-blocker → TWOC at 4–6 weeks (ADT relieves ≈50%); if it fails → **channel TURP before RT** → RT after healing (section 26).
 - **Lessons:** biochemical "recurrence" only after definitive therapy with the correct definition; in a man on ADT a rising PSA is progression; do surgery before RT, not after.
 
 ### Case 23: Ward class — X-ray pelvis with a lytic pubic lesion; single synchronous metastasis
@@ -1825,7 +1825,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | 67 M, PSA 47, hard nodular grade 3, MRI PI-RADS 4 + SV | 5+5, 10/12 cores; PSMA multiple bone mets | High-volume mHSPC; MRI justified only for local staging (PSA not in hundreds); systematic 12-core enough; triplet if fit; genetics if affordable |
 | 71 M, hard fixed gland, rectal mucosa fixed (T4), PSA 41 | 5+5; non-regional nodes only | Skip MRI; biopsy; baseline PSMA to judge response; low-volume M1a: ADT + abiraterone; RT to prostate only if rectum is free |
 | 68 M, high-risk 4+5, pT3b, non-focal margins ≥3 mm, pN0 (11 nodes) | ypT3b (prior agonist doses) | Adjuvant vs early salvage RT; PSA at 6 weeks; EAU pN1 options; BCR and PSA persistence definitions; EMBARK |
-| 74 M, frequency/urgency/nocturia, right nodule, PSA 4.5 → 7.2 after antibiotics (case 19) | MRI PI-RADS 3 right anterior TZ, 92 g (PSAD ~0.08); uroflow Qmax 12.6 | "Nodule or no nodule"; IPSS with sub-scores; PI-RADS 3 → biopsy if PSAD >0.15 (Correct: class said 0.8) or a nodule; biopsy benign → TURP; >80 g → enucleation/open in the exam |
+| 74 M, frequency/urgency/nocturia, right nodule, PSA 4.5 → 7.2 after antibiotics (case 19) | MRI PI-RADS 3 right anterior TZ, 92 g (PSAD ≈0.08); uroflow Qmax 12.6 | "Nodule or no nodule"; IPSS with sub-scores; PI-RADS 3 → biopsy if PSAD >0.15 (Correct: class said 0.8) or a nodule; biopsy benign → TURP; >80 g → enucleation/open in the exam |
 | 67 M, retention, 136 g gland, PSA 3.2 on dutasteride (case 20) | MRI (not needed) PI-RADS 4 left PZ | Double PSA on 5-ARI; MRI only if cancer suspected; **PI-RADS 4 → biopsy, not PSMA**; chronic prostatitis; TURP done; MISTs for large glands (Aquablation, PAE, iTind) |
 | 62 M, DM/HTN, TURP elsewhere (PSA 7.9, 50 g) (case 21) | Gleason 4+4 on chips; MRI TZ PI-RADS 5 beside TURP defect; PSMA negative | MRI should have preceded TURP (PSAD 0.16); MRI at 3–4 weeks + PSMA; RP + ePLND (robotic) vs RT + ADT; no ADT while waiting; BCR ≥0.2 (Correct: class said 0.25) |
 | 58 M, 1 year after RT + LHRH agonist, catheter for 6 months (case 22) | PSA 0.78 → 2.3; E. coli; TLC 14,440 | Phoenix not met (2.78); rising PSA on ADT = progression; PSMA PET; **SPC rather than TURP after RT**; channel TURP before RT |
@@ -1862,8 +1862,8 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | ADC strongly favouring cancer | <500 (markedly low <600) |
 | Wait after biopsy for MRI | ≥6 weeks |
 | Wait after biopsy for RP | 4–6 weeks |
-| Wait after TURP for RP | ~3 months (MRI first) |
-| Wait after TURP before RT | ~8 weeks (2–3 months) |
+| Wait after TURP for RP | ≈3 months (MRI first) |
+| Wait after TURP before RT | ≈8 weeks (2–3 months) |
 | Trials for MRI before biopsy | PROMIS, PRECISION, 4M, MRI-FIRST |
 | PSMA vs conventional (proPSMA) | Accuracy 92% vs 65% |
 | Why not FDG PET | Low glucose metabolism; only for NE/small-cell |
@@ -1914,7 +1914,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | Lu-PSMA trials | VISION, TheraP (PSMAfore pre-taxane) |
 | Cabazitaxel trial | CARD |
 | PARP trials | PROfound, TRITON, PROpel, TALAPRO-2, MAGNITUDE, AMPLITUDE (mHSPC) |
-| Germline DNA-repair mutation rate (M1) | ~12% (1 in 8), BRCA2 commonest |
+| Germline DNA-repair mutation rate (M1) | ≈12% (1 in 8), BRCA2 commonest |
 | Zoledronic acid: osteoporosis vs CRPC | 5 mg yearly vs 4 mg every 3–4 weeks |
 | Denosumab: osteoporosis vs CRPC | 60 mg 6-monthly vs 120 mg 4-weekly |
 | Commonest zoledronate side effect | Acute-phase reaction (fever, myalgia) |
@@ -1927,7 +1927,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | PI-RADS 4 in a benign-feeling gland | Biopsy, not PSMA PET |
 | "Suspicious nodule" | Not a finding: nodule or no nodule |
 | Cancer on TURP chips | T1a ≤5%, T1b >5% of resected tissue |
-| MRI after TURP / RP after TURP | ~4 weeks / ~3 months |
+| MRI after TURP / RP after TURP | ≈4 weeks / ≈3 months |
 | MDP bone scan mechanism | Hydroxyapatite (bisphosphonate) analogue taken up at osteoblastic activity; image at 2.5–3 h |
 | False-negative bone scan | Purely lytic deposits (RCC, myeloma), early marrow disease |
 | False-positive bone scan | Fractures, trauma, degenerative disease, Paget's |
