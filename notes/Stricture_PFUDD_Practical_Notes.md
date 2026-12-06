@@ -606,25 +606,26 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Extra instruments: Turner-Warwick ring retractor, nasal speculum, bone chisel, hammer, bone punch/nibbler, bone wax, Haygrove's staff/metal sounds (from above and below), fine curved and straight mosquitoes, flexible cystoscope.
 
 ### Steps
-1. **Incision:** midline vertical perineal incision from the penoscrotal angle to about 1 cm above the anal verge, or inverted-Y/lambda incision — **no difference in results** between them; use your institutional choice.
-2. Incise Colles' fascia; **divide bulbospongiosus in the midline** and reflect it; identify the bulbar urethra over a catheter from below.
-3. **Mobilise the bulbar urethra circumferentially** distally up to the penoscrotal junction (further mobilisation causes chordee); preserve at least one bulbar artery where possible (split-and-roll technique; Jordan vessel-sparing where possible).
+1. **Incision:** midline vertical perineal incision from the penoscrotal angle to about 1 cm above the anal verge, or inverted-Y/lambda incision — **no difference in results** between them (equal results in studies); use your institutional choice. **[case sheet]**
+2. Skin → subcutaneous tissue → incise Colles' fascia → perineal fat → identify **bulbospongiosus, divide/split it in the midline** and retract laterally; identify the bulbar urethra over a catheter from below (straight urethral dilator or Foley, preferably silicone). **[case sheet]**
+3. **Mobilise the bulbar urethra circumferentially** distally up to the penoscrotal junction (further mobilisation causes chordee); preserve at least one bulbar artery where possible (split-and-roll technique — also used in RPLND; Jordan vessel-sparing where possible). Notebook: mobilise proximally up to the strictured area and distally up to the penoscrotal junction — **do not go above the suspensory ligament**. **Gap that bulbar mobilisation alone can fill ≈3 cm.** **[case sheet]**
+   - **Urethral lengths (notebook):** penile 12 ± 1.6 cm; bulbar 7.5 ± 1.4 cm; membranous 2.5 ± 0.6 cm; prostatic 3.4 ± 1.1 cm; total 25.5 ± 3.2 cm (margin note: 12–14, 7–8, 2 and 4 cm). **[case sheet]**
 4. Divide the urethra at the distal end of the fibrosis (bougie from below to locate it).
 5. **Proximal end:** pass a sound/flexible scope through the SPC tract into the posterior urethra and cut down on it. If the proximal end is not palpable **do not dissect blindly** — puncture with a spinal needle while watching through the scope from the SPC side; blind cutting can go beside the urethra (false track).
+   - **Ways to identify the proximal urethral segment (notebook):** (1) Haygrove's dilator from above, (2) suprapubic scope (light/tip of the scope as guide), (3) blindly — not preferred, (4) **Hosaini's technique** — a needle passed under SP-scopy, then a guide wire, and dissection traced along the guide wire. **[case sheet]**
 6. **Excise all fibrous scar** (and callus/bone fragments) until healthy, bleeding, supple urethral mucosa; confirm proximal urethra on endoscopy (**verumontanum seen**) before suturing; cystoscopy here also avoids anastomosing to a false passage.
 7. **Sequential manoeuvres to gain length (as needed):**
    - (a) Bulbar mobilisation (uses urethral elasticity).
-   - (b) **Separation of the corporal bodies (crural separation)** — shortens the path; beware the dorsal penile arteries and nerves on the inner side of the crura.
-   - (c) **Inferior pubectomy** (wedge from the inferior pubic arch) — also removes callus.
-   - (d) **Supracrural rerouting** of the urethra around one corpus.
-   - (e) If still short: abdominoperineal/transpubic approach.
-8. **Spatulation:** proximal end dorsally and distal end ventrally (or vice versa) for a wide oblique anastomosis; overlap of about 1 cm.
+   - (b) **Separation of the corporal bodies (crural separation)** — shortens the path (notebook: fills ≈2 cm of gap); beware the dorsal penile arteries and nerves on the inner side of the crura. **[case sheet]**
+   - (c) **Inferior pubectomy** (wedge from the inferior pubic arch) — also removes callus; done **subperiosteally — elevate the periosteum first to avoid injury to the dorsal penile vessels**. **[case sheet]**
+   - (d) **Supracrural (supracorporeal) rerouting** of the urethra around one corpus. **[case sheet]**
+   - (e) If still short: abdominoperineal/transpubic approach (total pubectomy, omental wrapping). **[case sheet]**
+   - **How to know mobilisation is adequate (notebook):** (1) **2 cm overlap** of the cut edges (tension-free), (2) bleeding from the edges with supple mucosa. **[case sheet]**
+8. **Spatulation:** proximal end dorsally and distal end ventrally (or vice versa) for a wide oblique anastomosis; overlap of about 1 cm. The notebook writes distal urethra spatulated at 6 o'clock (ventrally) and proximal urethra at 12 o'clock (dorsally). **(Correct: most texts describe dorsal spatulation of the distal bulbar end and ventral spatulation of the proximal end.)** **[case sheet]**
 9. **Anastomosis:** 6–8 interrupted 4-0/5-0 absorbable sutures (e.g. at 11, 1, 3, 5, 7, 9 o'clock); some take 5 and 7 o'clock (posterior) first, pass the catheter, then complete the rest over the catheter. Tag sutures with alternate straight and curved mosquitoes and number them to keep the orientation. **Tie the ventral stitch last** so the catheter does not get entangled (otherwise difficult removal, fistula). Knots: inside or outside the lumen — inside is acceptable (absorbable suture sheds into the lumen); some prefer outside (foreign body reaction otherwise).
+   - **Notebook:** Vicryl 3-0 or 4-0 at 6 or 8 places (12, 6, 10, 2, 4, 8 o'clock). Suturing outside-in → inside-out leaves the knots outside; recent studies favour knots inside (outside knots act as a foreign body and cause fibrosis). **After anastomosing, a single check scopy can be done.** **[case sheet]**
 10. Urethral artery at 11 and 1 o'clock posterolaterally at the bladder-neck/posterior urethra junction needs control.
-11. **Catheter: 14 Fr silicone** (small catheter avoids pressure on the anastomosis) + SPC; drain; layered closure of bulbospongiosus and Colles' fascia.
-
-### Failure on the voiding trial after surgery (Pratik Shah)
-- Stone or bone fragments, anastomosis under tension, undiagnosed underactive detrusor, anastomosis to a false passage, obstruction at the anastomosis, scar not completely excised.
+11. **Catheter: 14 Fr silicone** (small catheter avoids pressure on the anastomosis; leaves a gap for the secretions of the accessory glands and avoids pressure necrosis) + SPC; drain; layered closure of bulbospongiosus and Colles' fascia. **[case sheet]**
 
 ### Abdominoperineal approach (if needed)
 - Lower midline; bladder opened; total or partial pubectomy (transpubic); omental wrap between rectum and urethra in fistula cases.
@@ -633,7 +634,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ## 17. Complications, causes of failure, catheter and follow-up
 
-### Causes of failure of urethroplasty (class + Pratik Shah)
+### Causes of failure of urethroplasty
 - **Anastomosis under tension** (main cause), incomplete excision of scar/callus/fibrosis.
 - Anastomosis to a false passage (inadequate visualisation — prevent with scopy).
 - **Ischaemia: injury to both bulbar arteries** (one can be sacrificed; both → bulbar necrosis). The urethra has a dual blood supply: bulbar arteries proximally and the dorsal penile arteries retrogradely via the glans, so if dorsal arteries are good both bulbar arteries can occasionally be sacrificed. In associated hypospadias, dorsal artery injury or vascular insufficiency this backup is lost — hence pre-operative Doppler in complex cases.
@@ -644,23 +645,30 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 ### Complications
 - **Early:** bleeding, haematoma, infection, wound breakdown, urine leak/fistula, **positional injuries from prolonged lithotomy** (compartment syndrome, common peroneal nerve neuropraxia, rhabdomyolysis).
 - **Late:** re-stenosis (PFUDD: 5–10% at the anastomosis, often managed endoscopically), **ED** (pre-existing post-trauma ED is common; after repair new ED is small), incontinence (<5%; continence after PFUDD repair depends on the bladder neck), chordee, penile shortening, post-void dribble, sacculation/diverticulum.
-- **Post-trauma ED correlates with:** gap length, lateral displacement of the urethra, wide symphyseal separation; mechanisms: cavernosal nerve injury, arterial insufficiency, venous leak, corporal injury. Most respond to PDE5 inhibitors.
+- **Post-trauma ED correlates with (de-novo predictors of ED after PFUI):** long urethral gap, lateral (prostatic) displacement, pubic symphysis diastasis **[case sheet]**; mechanisms: cavernosal nerve injury, arterial insufficiency, venous leak, corporal injury. Most respond to PDE5 inhibitors.
 
 ### Catheter after urethroplasty
-- **Ideal 4 weeks (maximum 6 weeks)** for PFUDD/EPA; about 3 weeks after BMG. Keeping it longer than 6 weeks adds nothing.
-- **Pericatheter urethrogram (study) is selective, not routine:** indicated if removing the catheter early (e.g. 3 weeks), in complex/redo repairs, or if there was infection/inflammation before surgery. If a leak is seen, re-catheterise for another 1–2 weeks. Say "it is our institutional protocol" if your unit does it routinely.
-- After catheter removal: clamp the SPC, check voiding, stream, symptoms and PVR; remove the SPC if voiding well (about 1 week later).
+- **Ideal 4 weeks (maximum 6 weeks)** for PFUDD/EPA; about 3 weeks after BMG. Keeping it longer than 6 weeks adds nothing (studies show no improvement in success and a higher risk of infection). **[case sheet]**
+- **Pericatheter urethrogram (study) is selective, not routine:** indicated if removing the catheter early (e.g. 3 weeks), in complex/redo repairs, or if there was infection/inflammation before surgery. If a leak is seen, re-catheterise for another 1–2 weeks. Say "it is our institutional protocol" if your unit does it routinely. Notebook: pericatheter study (peri-urethrogram) ensures adequate healing — done in complex cases. **[case sheet]**
+- After catheter removal: clamp the SPC, check voiding (physically see the stream), UFR with PVR and symptom assessment; remove the SPC if voiding well (about 1 week later). **[case sheet]**
 
 ### Definition of success
 - No further instrumentation needed (main definition).
 - Symptom-free (IPSS improved, <10 in class figures), **Qmax >15 mL/s**, no significant PVR.
-- Normal RGU/MCU, sterile urine.
+- Normal RGU/MCU, sterile urine (no infection).
+- Notebook: able to void satisfactorily; no symptoms; Qmax >15; no significant PVR; no infection. **[case sheet]**
 
 ### Follow-up protocol (no consensus; class plan)
 - Clinical history, IPSS, uroflowmetry, ultrasound PVR every 3 months in the first year; RGU/urethroscopy if symptoms or Qmax fall.
 - Then yearly; **substitution (graft/flap) urethroplasty needs long follow-up (yearly up to 15 years)** because late recurrences are more common than after EPA.
 - Class phrasing: 3-monthly for year 1, 6-monthly to 2 years, yearly to 5 years; substitution yearly up to 15 years.
+- **Notebook follow-up:** non-invasive — symptom assessment, UFR with PVR; invasive — RGU, calibration, scopy. **Duration:** anastomotic urethroplasty → 3-monthly for 2 years, then annually till 5 years; substitution urethroplasty → 3, 6 and 12 months, then annually till 15 years. **[case sheet]**
 - **Urodynamics, if needed, after urethroplasty** (not before) — the obstruction itself alters detrusor pressures.
+
+### Failure after PFUI repair and bulbar urethral necrosis [case sheet]
+- **Early failure → redo urethroplasty. Late failure → urethroscopy → assess → VIU or redo urethroplasty.**
+- **Bulbar urethral necrosis** — due to compromised bulbar arterial supply, caused by the PFUI itself or during progressive perineal urethroplasty. Treatment needs vascularised flaps: **prepuce present → pedicled preputial flap, tubularised; prepuce absent → end-to-end if possible → penile skin island flap → entero-urethroplasty.**
+- **Mechanism of continence:** 85% of patients have intact sphincter function — at the bladder neck or at the external urethral sphincter; incontinence ≈0–10%.
 
 ---
 

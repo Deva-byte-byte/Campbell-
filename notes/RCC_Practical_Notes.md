@@ -276,12 +276,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ## 4. Interpreting the presentation: pain, haematuria, the classic triad, paraneoplastic syndromes, differentials
 
 ### Why a renal mass causes pain
-- Capsular stretch.
-- Intratumoural haemorrhage, or spontaneous bleeding into the perinephric space.
-- Clot colic.
-- Distension or obstruction of the collecting system (a lower polar mass or nodes compressing the ureter).
+- Capsular stretch (stretching of the renal capsule). **[case sheet]**
+- Intratumoural (intrarenal) haemorrhage, or spontaneous bleeding into the perinephric space.
+- Clot colic or stone colic. **[case sheet]**
+- Distension (PCS dilatation) or obstruction of the collecting system (a lower polar mass or nodes compressing the ureter).
 - Extravasation.
 - Invasion of the surrounding muscles or nerve roots, which causes a dragging pain in locally advanced disease.
+- Inflammation of the kidney. **[case sheet]**
+- Compression of the surrounding nerves by an enlarged kidney. **[case sheet]**
 - Do not say "perirenal nerves": that only opens further questions.
 - A non-obstructing renal stone does not cause pain until it moves.
 
@@ -290,13 +292,12 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Haematuria does not mean collecting system invasion.** Tumour can bleed into the nephron and tubules.
 - **Urine with pus cells but no RBC after an episode of gross haematuria:** the clot has passed and an upper tract source is more likely. A bladder source usually leaves microscopic haematuria.
 - **Worm-like (vermiform) clots** suggest an upper tract source (ureteric cast). Amorphous clots suggest a bladder source.
-- **(standard answer) Blood and the urinary stream:**
-  - Initial haematuria: urethra or meatus.
-  - Terminal haematuria: bladder neck or prostatic urethra.
-  - Total haematuria: bladder or upper tract. **(standard answer)**
+- **In RCC with haematuria, look on the CT at the relation of the tumour to the PCS.** A tumour near the PCS is likely to open the PCS at surgery. If PCS involvement is suspected, do an RGP and keep a ureteric catheter, or do a check flexible ureteroscopy. (The notebook leaves "tumour away from the PCS" and "causes of haematuria in RCC" as open questions.) **[case sheet]**
+- Only about 10% of patients with prostatomegaly have haematuria (noted with a query in the notebook). **[case sheet]**
 
 ### The classic triad
 - Flank pain, haematuria and a palpable mass. Seen in about 10–15% of patients, and it means advanced disease.
+- The notebook calls it the **"too-late triad"** of RCC (flank pain, haematuria, lump), seen in only 10%. **[case sheet]**
 
 ### Paraneoplastic syndromes (examiner favourite)
 
@@ -342,17 +343,12 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - RCC (paraneoplastic renin).
   - Adrenal tumours (phaeochromocytoma, Conn's, Cushing's).
   - CKD caused by hypertension.
-- **(standard answer) Why other symptoms occur in RCC (standard answer):**
-  - Cough or breathlessness: effusion, lung metastases, pulmonary embolism (more often with bland thrombus).
-  - Seizures: vascular brain metastases with perilesional oedema or haemorrhage. Clear cell RCC is more prone to brain metastases.
-  - Abnormal gait: spinal metastasis.
-  - Bone pain: osteolytic lesions of the femur, pelvis and axial skeleton.
-
 ---
 
 ## 5. Basic investigations and ultrasound (including CEUS and elastography)
 
 ### Basic tests
+- **Urine routine and microscopy, urine culture and sensitivity, complete blood count, renal function test.** **[case sheet]**
 - CBC: Hb, TLC, neutrophils, platelets (paraneoplastic changes and IMDC).
 - Renal function, electrolytes.
 - Urine routine/microscopy and culture.
@@ -361,12 +357,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - HbA1c if the patient is diabetic.
 - PT/INR before surgery.
 - PSA in an older man with haematuria. The USPSTF advice is about **screening** asymptomatic men. A man with haematuria or urological symptoms is being evaluated, so PSA is part of that work-up (opportunistic testing, not screening).
+  - Notebook rule: serum PSA in all men with prostate-related symptoms; in asymptomatic men, screening PSA is a shared decision. **[case sheet]**
+- **Imaging sequence (notebook):** flank pain only – ultrasound first, then triple-phase contrast-enhanced CT of the abdomen and pelvis. Gross haematuria – urine cytology, serum PSA and CT-IVU directly. **[case sheet]**
 - **Don't order tests you cannot justify.** ALP is justified for bone pain; a metabolic panel or calcium needs a reason.
 - **Urine cytology:**
   - Not needed for a typical solid cortical mass.
   - Useful when the mass is central or near the collecting system and UTUC versus RCC infiltrating the PCS is uncertain.
   - It is part of the standard haematuria panel.
-  - Collect a post-ambulatory, freshly voided sample (not the first morning sample, in which cells degenerate overnight), at least 25 ml, on 3 consecutive days.
+  - Collect a post-ambulatory, freshly voided sample (not the first morning sample, in which cells degenerate overnight), at least 25 ml, on 3 consecutive days. Send the complete voided sample, not a midstream sample. **[case sheet]**
+  - The notebook gives the reason for avoiding the early-morning sample as "we are looking for malignant cells, not RBCs (which will be haemolysed)". **(Correct:** the main reason is that exfoliated cells degenerate during the prolonged overnight dwell in bladder urine.**)** **[case sheet]**
 
 ### Ultrasound or CT first? (the class debate)
 - **For ultrasound first:** ultrasound is an extension of the clinical examination. It is bedside, cheap and available, and it tailors the CT: a stone needs only an NCCT KUB, while a tumour needs a triphasic CT ± angiography, and a small tumour needs a CT planned for partial nephrectomy.
@@ -387,8 +386,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Bladder and post-void residual. In one case a PVR of 314 ml was found and should not be missed.
 
 ### Ultrasound appearances
-- **RCC:** heterogeneous solid mass of mixed echogenicity, often hypo- or isoechoic, with calcification, central necrosis and internal vascularity. Small masses are usually well defined.
-- **AML:** homogeneously hyperechoic (fat), no necrosis, with posterior acoustic shadowing **(standard answer)**. Small RCCs can also be hyperechoic, so CT is still needed.
+- **RCC:** heterogeneous solid mass of mixed echogenicity, often hypo- or isoechoic, with calcification, central necrosis and internal (increased) vascularity. Small masses are usually well defined; poorly defined margins may or may not be present. **[case sheet]**
+- **AML:** homogeneously hyperechoic (fat), no necrosis. Small RCCs can also be hyperechoic, so CT is still needed.
 - **Static ultrasound images cannot distinguish clot from mass.** A static film cannot be read like the dynamic study.
 
 ### Contrast-enhanced ultrasound (CEUS) and elastography
@@ -419,7 +418,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Excretory (delayed) | 5–8 min (up to 15 min) | Collecting system, relation of tumour to PCS, filling defects (UTUC) |
 
 - **Recognise the venous phase:** the aorta and IVC enhance equally.
-- **Enhancement >15–20 HU** (comparing non-contrast and nephrographic phases) means an enhancing solid mass, which suggests malignancy. "A solid enhancing mass is malignant until proved otherwise." About 80–90% of solid enhancing masses are malignant.
+- **Enhancement >15–20 HU** (comparing non-contrast and nephrographic phases) means an enhancing solid mass, which suggests malignancy (the notebook gives >15 HU enhancement on contrast injection) **[case sheet]**. "A solid enhancing mass is malignant until proved otherwise." About 80–90% of solid enhancing masses are malignant.
 - **Early enhancement and washout in RCC:** neoangiogenesis (HIF-driven), with abnormal vessels lacking a normal capillary bed and AV shunting, so contrast arrives early and drains fast.
 
 ### How to read a renal mass CT (do it in TNM order)
@@ -445,6 +444,20 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 8. **Contralateral kidney:** presence, size, function (excretion), stones, cysts, scars, duplex system.
 9. **Nephrometry score at the end,** if partial nephrectomy is being planned.
 
+- **Notebook order for describing a renal mass on CT (go in sequence: T, N, M):** **[case sheet]**
+  1. Anatomical details of the mass: size, number, location, complexity.
+  2. Vascularity of the mass and the vessels supplying it.
+  3. Compression or invasion of the PCS.
+  4. Enhancement in the arterial phase.
+  5. Lymph node involvement.
+  6. Any metastases on the abdomen–pelvis images.
+  7. Tumour thrombus.
+  8. Opposite kidney.
+  9. Adrenal involvement.
+  10. Necrosis.
+  11. Calcification.
+  12. Any special characteristics of the tumour.
+
 - Take a few minutes, relax and read the CT carefully.
 - When only a few films are shown, call them "representative images".
 - If you cannot see something (e.g. nodes), be honest.
@@ -453,7 +466,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **"Renal vein involvement" is not the same as "renal vein thrombus"** (tumour growing in the lumen). The wording of the radiology report matters.
 - **Calcification** suggests RCC over AML. Necrosis, calcification, an irregular margin, absent pseudocapsule, intratumoural haemorrhage, nodes and large size suggest an aggressive tumour that needs a wider margin.
 - **CT limitation:** CT may over- or under-read capsular and perinephric fat invasion.
-- **Contrast CT does not measure function.** It shows vascularity and excretion only. For split function use a DTPA (or MAG3) renogram. **(standard answer; known correction)**
+- **(Correct:** contrast CT does not measure function. It shows vascularity and excretion only. For split function use a DTPA (or MAG3) renogram.**)**
 
 ### Ball versus bean (radiology lecture)
 
@@ -477,8 +490,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Venous thrombus | Common | Rare |
 | Clinical | Lump, flank pain; haematuria less often | Haematuria early and frequent, cytology positive |
 
-- **(Correct:** the class said that RCC does not distort the renal shape and TCC does. It is the other way round: UTUC infiltrates while preserving the reniform shape (bean), and RCC deforms the contour (ball).**)**
-- Calcification is said to be central in RCC and peripheral in UTUC, but this is unreliable. **(standard answer)**
+- **Notebook version of RCC versus TCC on CT:** **[case sheet]**
+  - RCC: generally does not distort the renal shape; capsulated; calcification present; clear cell RCC strongly enhancing; starts in the cortex.
+  - TCC: invades and distorts the renal shape and the PCS; no capsule; usually no calcification; moderately enhancing; starts in the PCS.
+- **(Correct:** the class (and the notebook) said that RCC does not distort the renal shape and TCC does. It is the other way round: UTUC infiltrates while preserving the reniform shape (bean), and RCC deforms the contour (ball).**)**
 - **When the features overlap (T3, central masses):** use cytology, cystoscopy, ureteroscopy with biopsy, or percutaneous biopsy. If the cytology or biopsy shows urothelial carcinoma, cystoscopy is needed (bladder). Cystoscopy has no role in RCC.
 
 ### Solid renal masses: the differential (radiology lecture)
@@ -517,12 +532,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | IV | T4 any N M0, or any T any N M1 |
 
 - **Say "T3b, Mayo level II", not "T2",** for an IVC thrombus below the liver.
-- **(standard answer) Changes from the 6th to 7th TNM edition (standard answer):**
-  - T2 was split into T2a and T2b.
-  - Contiguous adrenal involvement moved to T4 and non-contiguous adrenal involvement to M1.
-  - Renal vein involvement moved from T3b to T3a.
-  - N2 was abolished (N0/N1 only).
-
 ### Histological subtypes and cell of origin
 
 | Subtype | Cell of origin | Notes |
@@ -536,20 +545,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Translocation (Xp11/TFE3) RCC | — | Young patients, nodal disease |
 
 - **Infiltrative variants of RCC:** collecting duct, sarcomatoid, medullary. Most other RCCs have a pseudocapsule.
-- **Cystic degeneration** occurs in 10–20% and carries a better prognosis than solid RCC. **(standard answer)**
 - **Multilocular cystic RCC** is now called *multilocular cystic renal neoplasm of low malignant potential*. It looks like Bosniak III/IV.
 - **Sarcomatoid differentiation:** distinguish pure renal sarcoma from sarcomatoid RCC. Sarcomatoid RCC carries a poor prognosis; immunotherapy works particularly well.
 - **IHC for a metastatic deposit of unknown origin:** PAX8, CA-IX, CD10, RCC marker. For an oncocytic tumour: CK7, CD117, Hale's colloidal iron (to exclude chromophobe).
-
-### Prognostic factors (standard answer)
-- **Clinical:**
-  - Symptomatic (classic triad) presentation versus incidental detection.
-  - Cachexia, paraneoplastic syndrome.
-  - Site of metastasis (brain and liver worst).
-  - Raised ESR/CRP, neutrophilia, anaemia, thrombocytosis, raised LDH, raised ALP.
-- **Anatomical:** size, stage, nodes, venous involvement.
-- **Histological:** ISUP grade, subtype, LVI, tumour necrosis, sarcomatoid or rhabdoid features, capsular invasion.
-- **Molecular:** CA-IX, VEGF, p53 and others (research).
 
 ### Post-operative risk scores
 
@@ -580,6 +578,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 - **h suffix:** the tumour touches the main renal artery or vein (hilar).
 - **Polar lines** are drawn at the lips of the hilum, the point where the medial cortex involutes (the upper and lower hilar lips). They divide the kidney into thirds.
+- **Know the RENAL nephrometry score in detail.** **[case sheet]**
 - **Score 4–6 = low complexity, 7–9 = intermediate, 10–12 = high.** At one institute every radiology report carries a RENAL score.
 - **Why the a/p suffix matters:** it guides the approach (a posterior tumour suits a retroperitoneal approach) and indicates complexity.
 
@@ -601,14 +600,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   6. Tumour size.
   - Plus the a/p face.
 - **Score 6–7 low, 8–9 intermediate, ≥10 high complexity.**
-- PADUA is essentially the RENAL elements plus renal sinus and collecting system involvement and the medial/lateral rim.
+- PADUA is essentially the RENAL elements plus renal sinus and collecting system involvement and the medial/lateral rim ("nephrometry score + renal sinus fat involvement"). **[case sheet]**
 
 ### C-index (centrality index)
-- C-index = distance from the tumour centre to the kidney centre ÷ tumour radius.
+- C-index = distance from the tumour centre to the kidney centre ÷ tumour radius. The notebook puts it correctly: the higher the C-index, the less complex the tumour. **[case sheet]**
 - **A lower C-index means a more central, more complex tumour.** A C-index of 0 means the tumour centre coincides with the kidney centre.
 - **(Correct:** the class stated the opposite. A lower C-index means more central and more complex.**)**
 
 ### Other scores (know the names)
+- The notebook lists PADUA, Zonal NePhRO, the centrality index and ABC as scores to know in detail. **[case sheet]**
 - Zonal NePhRO.
 - DAP (diameter–axial–polar).
 - ABC (arterial-based complexity: the order of arterial branch that must be controlled).
@@ -637,12 +637,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **CT and MRI are equal for detecting a thrombus.** MRI is better for IVC wall invasion and for the upper limit when CT is unclear. MRI is poorer for nodes and lungs.
 - **Best investigation for a thrombus:** MRI > CT > Doppler ultrasound. Doppler shows only the level.
 - **If the IVC is normal and the thrombus is only in the renal vein on a good multiphase CT, MRI is not needed.**
-- **(standard answer) Dual-energy (spectral) CT iodine maps** can also solve equivocal enhancement.
 
 ### FDG PET-CT
-- **No role in primary diagnosis or staging of a renal mass.** FDG is excreted in the urine, uptake is low in low-grade ccRCC, chromophobe and papillary tumours, and inflammation gives false positives. Avoid blanket statements.
+- **No role in primary diagnosis or staging of a renal mass.** FDG is excreted in the urine, so the tumour cannot be told apart from normal renal parenchyma **[case sheet]**; uptake is low in low-grade ccRCC, chromophobe and papillary tumours, and inflammation gives false positives. Avoid blanket statements.
 - **Uses:**
-  - Aggressiveness/sarcomatoid change and prognosis (SUV >8 = poor prognosis, per Pratik Shah).
+  - Aggressiveness/sarcomatoid change and prognosis.
   - Metastatic disease and recurrence.
   - Treatment response.
   - Tumour versus bland thrombus.
@@ -658,8 +657,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Category | Indications |
 |---|---|
 | Absolute | Tumour in a solitary kidney (anatomical or functional); bilateral tumours |
-| Relative | Predicted future GFR compromise: diabetes, hypertension, previous renal surgery (nephrolithotomy, PCN), contralateral stone or chronic pyelonephritis, borderline raised creatinine, elderly patient facing radical nephrectomy |
+| Relative | Predicted future GFR compromise (opposite kidney at risk, where partial nephrectomy is indicated): diabetes, hypertension, previous renal surgery (nephrolithotomy, PCN), contralateral stone, chronic pyelonephritis or VUR, borderline raised creatinine, elderly patient facing radical nephrectomy |
 
+- The notebook gives the same absolute (solitary kidney, bilateral disease) and relative (diabetes/hypertension, chronic pyelonephritis, stone disease, VUR) indications. **[case sheet]**
 - **Not mandatory** for a unilateral suspicious mass with normal creatinine. A suspicious lesion must be treated anyway, and the choice between radical and partial is not decided by DTPA.
 - Say "not mandatory, individualised, to optimise perioperative management". Do not make rigid statements.
 - **Where DTPA helps:**
@@ -686,6 +686,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Brain imaging only if there are symptoms.
 - **AUA/NCCN:** a chest X-ray is acceptable for low-risk small masses; CT chest for higher risk. NCCN adds "additional work-up as indicated".
 - For a cT1a mass say "CT chest (institutional protocol)". That is the safe answer.
+- **Notebook metastatic work-up:** HRCT chest; ESR, CRP, LDH; serum calcium. **[case sheet]**
 - **Metastatic RCC:**
   - Document the full burden of metastases (number and sites).
   - Evaluate bone even if ALP is normal (bone scan, NaF PET or PET-CT).

@@ -59,16 +59,17 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 ## 2. The standard paediatric case sheet: history
 
 ### Opening line
-- *"Mother of a [age]-year-old male/female child, resident of [place], brings the child with complaints of … for … ."*
+- *"Mother of a [age]-year-old male/female child, resident of [place], brings the child with complaints of … for … ."* Case-sheet form: *"Master / Baby [name], a [age in years / months / days]-old male/female child, brought by mother / father / relative, has come from [place], with chief complaints of …"* — always state **who gave the history**. [case sheet]
+- **Chief complaints in a reflux / UTI child:** (1) UTI — fever usually; (2) LUTS, crying while urinating (older children); (3) flank pain; (4) failure to thrive. [case sheet]
 - **Ask the weight early.** Every drug dose and the MCU volume depend on it; the examiner will ask the antibiotic dose.
 
 ### History of presenting illness: the urinary complaints
 | Symptom | What to ask |
 |---|---|
-| **Fever** | Onset, duration, continuous or intermittent, grade, chills and rigors, diurnal variation, response to antibiotics/antipyretics, number of episodes, hospital admissions |
+| **Fever** | Onset, duration, continuous or intermittent, grade, chills and rigors, diurnal variation, associated pyuria / burning micturition, response to antibiotics/antipyretics (which antibiotic), number of episodes, hospital admissions [case sheet] |
 | **Pain** (loin, lower abdomen) | Site, onset, character (dull/colicky), radiation, relation to voiding, relief with analgesics |
 | **Burning / crying while voiding** | Infant: excessive crying while passing urine, pulling at the penis/prepuce; child: dysuria, frequency |
-| **Storage LUTS** | Frequency, urgency (the child rushes to the toilet, leaks a few drops, does holding manoeuvres), urge incontinence, nocturia, enuresis |
+| **Storage LUTS** (toilet-trained child — ask both storage and voiding) [case sheet] | Frequency, urgency (the child rushes to the toilet, leaks a few drops, does holding manoeuvres), urge incontinence, nocturia, enuresis |
 | **Voiding LUTS** | Stream (projectile or dribbling), straining, intermittency, ballooning of prepuce, retention, time taken to void |
 | **Incontinence** | Continuous (day and night, "she is always wet") vs intermittent; with normal voiding in between (→ ectopic ureter) |
 | **Haematuria, pyuria, lithuria** | |
@@ -77,8 +78,11 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 
 - **Eliciting urgency from the mother:** "whenever the child has a desire to pass urine she rushes to the bathroom, sometimes leaks a few drops, and does holding manoeuvres (crossing legs, squatting, Vincent's curtsy)."
 - **Eliciting constipation:** ask the **nature and frequency of stools** (subjective) and give the **Bristol stool chart** (objective; type 1 hardest, type 7 liquid, type 4 normal). **Holding manoeuvres do not indicate constipation**; they indicate urgency.
-- **Previous episodes:** were there similar episodes? Admission? Which investigations, which antibiotic, what diagnosis? Any reports? (Most often the answer is "fever, antibiotic, injection" with no documents.)
+- **Previous episodes:** were there similar episodes? Admission? Which investigations, which antibiotic (dosage schedule if possible), what diagnosis? Any reports? **Any breakthrough UTI while on medication?** (Most often the answer is "fever, antibiotic, injection" with no documents.) [case sheet]
 - **Treatment taken:** prophylaxis, CIC, Deflux, surgery (valve fulguration, circumcision).
+- **History of the cause** [case sheet]: back swelling (meningomyelocele); spinal surgery, trauma or deformity; symptoms of a neurological deficit (neurogenic bladder); straining, poor stream (bladder outlet obstruction — PUV); dysfunctional voiding with constipation (BBD); other congenital anomalies (syndrome); catheterisation / instrumentation.
+- **History of complications** [case sheet]: recurrent UTI (pyuria, haematuria); ARF / CRF — pedal oedema, facial puffiness, decreased output, nausea, vomiting, anorexia; delayed developmental milestones; failure to thrive.
+- **Rule out other causes of fever** [case sheet]: cough / cold (URTI); abdominal pain / diarrhoea; boils on the body.
 
 ### Negative history (say these as negatives)
 - **No haematuria, lithuria, urgency, incontinence, retention, poor stream, straining or dribbling** (lower tract pathology, valves).
@@ -90,29 +94,64 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 - **No contact with TB** — and in a 5-year-old **GU TB is very unusual** (it takes 10–15 years to develop): don't ask about evening rise of fever unless you can justify it.
 
 ### Antenatal, birth and developmental history
-- **Antenatal scans:** hydronephrosis, oligohydramnios, bladder size, keyhole sign; any intervention.
+- **Antenatal scans:** USG done or not — normal or hydronephrosis; oligohydramnios, bladder size, keyhole sign; antenatal complications; any intervention. [case sheet]
 - **Maternal history:** diabetes, obesity, antiepileptic drugs, folic acid intake (neural tube defects); siblings with reflux (reflux is familial).
-- **Birth:** term/preterm, mode of delivery, cried immediately, passed urine within 24 hours, NICU stay, birth weight.
+- **Birth:** term/preterm, mode of delivery (vaginal / CS — indication), first / second order of birth, cried immediately, passed urine within 24 hours, NICU stay, birth weight, any obvious congenital deformity or swelling over the back at birth. [case sheet]
+- **Postnatal:** any illness in the postnatal period, feeding, failure to thrive, recurrent UTI. [case sheet]
 - **Milestones, immunisation, feeding**, growth.
 
 ### Past, family and personal history
-- Previous UTIs, hospitalisation, surgery (circumcision: religious or for phimosis; valve fulguration; Deflux).
-- **Family history** of reflux, renal disease, dialysis.
-- Diet, fluid intake, sleep, school.
+- Previous UTIs (similar complaints), hospitalisation, surgery (circumcision: religious or for phimosis; valve fulguration; Deflux); any surgical illness or comorbidity (rare at this age). [case sheet]
+- **Immunisation** up to date. [case sheet]
+- **Family history** of reflux, renal disease, dialysis; order of birth, siblings and **sibling history (important — reflux is familial)**. [case sheet]
+- **Personal history:** diet (vegetarian), fluid intake, sleep, school; playful, normal feeds; **bowel habits in detail (important)** — Bristol stool chart, constipation, faecal soiling, incontinence, frequency; bladder habits. [case sheet]
+- **Summarise the history.** [case sheet]
+
+### PUV case sheet: history by age group [case sheet]
+- **Neonate:** excessive crying while voiding; intermittent stream; poor stream; fever, failure to thrive; poor feeding, decreased weight gain; recurrent vomiting; lethargy, poor muscle tone; pyuria; decreased output.
+- **Toddler:** diurnal enuresis; LUTS (weak stream, intermittency, nocturia, straining); incontinence, stone; CKD history, UTI; developmental milestones; constipation.
+- **Young adult:** obstructive LUTS.
+- **Antenatal history:** any prenatal USG, urology consultation or intervention (oligohydramnios, IUGR); **at what gestational age it was detected (important for prognosis)**.
+- **Natal and postnatal history:** first / second order of birth; full-term / preterm; delivery vaginal / CS (indication); immediate cry; **first void when**; any obvious congenital deformity at birth; abnormal facial appearance, respiratory distress (need for ventilation / NICU), generalised or facial oedema, any abdominal mass at birth.
+- **Treatment history:** any circumcision; relief of symptoms after treatment.
+- **Family history:** any similar history in siblings. **Immunisation and developmental history.**
 
 ---
 
 ## 3. The standard paediatric case sheet: examination
 
-- **General:** weight and height (plot on the growth chart), nutrition, pallor, oedema, hydration, **blood pressure** (renal scarring causes hypertension), pulse (a pulse of 100 at 5 years can be normal; children run faster rates), temperature, respiratory rate. Is the child active, playful, recognising the mother?
-- **Abdomen:** palpable kidney (hydronephrosis, MCDK), **palpable bladder / suprapubic fullness**, tenderness, renal angle tenderness, faecal loading.
-- **Back and spine:** **dimple, tuft of hair, lipoma, sinus, scar** (spina bifida occulta); **absent gluteal folds or flat buttocks = sacral agenesis**; asymmetric gluteal cleft.
-- **Lower limbs:** gait, muscle wasting, foot deformity (high arch, club foot), limb length asymmetry, reflexes, perianal sensation, anal tone (neurogenic bladder).
-- **Genitalia (male):** circumcised or not (ritual or surgical), **phimosis, ballooning**, meatal position (hypospadias, epispadias), **meatal stenosis** (post-circumcision scarring is obvious clinically), testes in the scrotum.
-- **Genitalia (female):** **labial fusion / labial adhesions** (a treatable cause of UTI picked up only on examination), perineal hygiene (poor hygiene → recurrent UTI), **urine trickling from the introitus** (ectopic ureter), prolapsed ureterocele.
+- **General:** conscious, cooperative, oriented (older child); playful, irritable or lethargic — is the child active, recognising the mother? Build and nourishment; **weight and height** (plot on the growth chart — adequate for age / stunted / small); pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, other CKD signs (no need to detail); hydration; **blood pressure** (renal scarring causes hypertension); pulse (a pulse of 100 at 5 years can be normal; children run faster rates); temperature; respiratory rate. [case sheet]
+- **Systemic examination:** CVS, RS, CNS — NAD (CVS: rule out associated anomalies; CNS: rule out neurogenic bladder). [case sheet]
+- **Abdomen:** inspection — shape, umbilicus, fullness, quadrant movement, scars, sinus, **flabbiness of the abdominal wall (important — prune belly)**; palpation — tenderness, mass, palpable kidney (hydronephrosis, MCDK), hepatosplenomegaly, **palpable bladder / suprapubic fullness**, renal angle tenderness, faecal loading, **muscle tone of the abdominal wall (important)**; percussion / auscultation normal; hernial orifices free. [case sheet]
+- **Back and spine:** scars, deformity, defects, tenderness; occult dysraphism — **swelling, dimple, tuft of hair, lipoma, sinus** (spina bifida occulta); **coccyx palpable or not (rule out sacral agenesis)**; **absent gluteal folds or flat buttocks = sacral agenesis**; gluteal cleft normal and symmetric or asymmetric. [case sheet]
+- **Lower limbs / neurological examination:** gait, muscle wasting, foot deformity (high arch, club foot), limb length asymmetry; motor, sensory, reflexes — normal or abnormal; perianal sensation, anal tone (neurogenic bladder). [case sheet]
+- **Genitalia (male):** penis midline; prepuce — circumcised or not (ritual or surgical), **phimosis, ballooning**, hygiene; meatal position (hypospadias, epispadias), **meatal stenosis** (post-circumcision scarring is obvious clinically); scrotum — rugosity, development; both testes normal and in the scrotum. [case sheet]
+- **Genitalia (female):** labia majora / minora, external urethral meatus, hymen, any discharge [case sheet]; **labial fusion / labial adhesions** (a treatable cause of UTI picked up only on examination), perineal hygiene (poor hygiene → recurrent UTI), **urine trickling from the introitus** (ectopic ureter), prolapsed ureterocele.
 - **Watch the child void** (or ask the mother for a video): projectile or dribbling stream, crying, straining. Parents often bring a video of the child voiding — a visual uroflow.
-- **Per rectum** only if justified (faecal impaction, anal tone in neurogenic bladder), with the little finger and consent.
+- **Per rectum** only if justified, with the little finger and consent: faecal loading / soiling, anal tone, perianal sensation / bulbocavernosus reflex (if neurogenic bladder is suspected). [case sheet]
 - **Present what you found, not a list of what is absent.** Saying "no hooded prepuce" in a circumcised child invites irritation.
+
+### PUV case sheet: examination [case sheet]
+- **General:** conscious, cooperative, playful, irritable, lethargic; **classic facies of PUV — Potter facies**, deformed / bowed limbs, dimples over the knees.
+- **Build and nourishment; height and weight** against the expected values:
+
+| Age | Height | Weight |
+|---|---|---|
+| Birth | 50 cm | Birth weight |
+| 5 months | — | Double the birth weight |
+| 1 year | 75 cm | Triple |
+| 2 years | — | 4 times |
+| 3 years | — | 5 times |
+| 4.5 years | 100 cm | — |
+| 5 years | — | 6 times |
+| 7 years | — | 7 times |
+| 10 years | — | 10 times |
+
+- **BP (important)**; pallor; gait; **osteodystrophy (rickets)**; CRF — pedal oedema, facial puffiness; skin — pale, pink, dry, moist, wrinkled. CVS, CNS, RS — NAD.
+- **Per abdomen:** routine; mass palpable or not (flank, bladder); **ascites (important)**; describe a vesicostomy / ureterostomy if present.
+- **Vesicostomy:** size; site — midline, [x] cm from the umbilicus / pubic symphysis; draining clear urine or not; surrounding skin — puckered, scarred, excoriated, dry, wrinkled, scratch marks.
+- **Ureterostomy:** size; site — unilateral / bilateral, in the mid-axillary line, [x] cm from the subcostal margin or the pelvic bone; surrounding skin as above.
+- **External genitalia:** circumcision done or not; rest as in the other case sheets. DRE if indicated. **Spine and neurological examination:** normal.
 
 ---
 
@@ -1231,7 +1270,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 | Grade IV reflux? | Moderate dilatation/tortuosity of ureter, moderate PCS dilatation, blunt fornices, papillary impressions kept |
 | Filling vs voiding reflux? | Early-filling (low-pressure) reflux resolves less and gets more breakthrough UTI |
 | What is UDR? | Ureteric diameter in false pelvis ÷ L1–L3 distance; high = less resolution |
-| When DMSA after UTI? | 8–12 weeks at least (scar: 4–6 months); acute photopenia ≠ scar |
+| When DMSA after UTI? | 8–12 weeks at least; acute photopenia ≠ scar |
 | Scar vs acute photopenia? | Scar is peripheral with contour loss and volume loss |
 | RIVUR result? | Prophylaxis halves recurrent UTI; no effect on scarring |
 | Deflux composition? | Dextranomer microspheres in hyaluronic acid gel; ~17–23% absorbed by 3 months |
@@ -1239,14 +1278,12 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 | Reimplant for bilateral reflux? | Cohen cross-trigonal (bilateral extravesical → retention) |
 | Disadvantage of Cohen? | Difficult later retrograde ureteric access |
 | Contraindications to anti-reflux surgery? | Untreated secondary reflux: neurogenic bladder, BBD, BOO, DO, trabeculated bladder, active infection |
-| Commonest cause of death in PUV? | Pulmonary hypoplasia |
 | Key sign of PUV on USG? | Keyhole sign |
 | Indirect MCU signs of PUV? | Trabeculated sacculated bladder, BN hypertrophy (notch), hypertrophied interureteric bar, reflux |
 | Causes of dilated posterior urethra in a child? | PUV, neurogenic bladder, prune belly, bulbomembranous stricture, stone, Hinman |
-| Positions for valve incision? | 5 and 7 o'clock (± 12); 4-8-12 also quoted |
+| Positions for valve incision? | 5 and 7 o'clock (± 12) |
 | SPC vs vesicostomy? | SPC has a tube; vesicostomy (Blocksom) sutures the dome to the skin, no tube |
 | Causes of persistent dilatation after fulguration? | Poor compliance, reflux, polyuria, residual valve, VUJ obstruction (<5%) |
-| Nadir creatinine predicting good outcome in PUV? | <0.8 mg/dL at 1 year |
 | What is VURD? | Valves, unilateral reflux, dysplasia — a pop-off |
 | Megaureter cut-off? | ≥7 mm |
 | Commonest megaureter without reflux? | Non-obstructed non-refluxing |
@@ -1263,14 +1300,13 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 | Ectopic ureter sites in males? | Posterior urethra, bladder neck, seminal vesicle, vas, ejaculatory duct — above the sphincter |
 | Continuous wetting with normal voiding in a girl? | Ectopic ureter or ureterovaginal fistula |
 | How far to dissect an ectopic ureter? | Only to the bladder; leave the distal stump |
-| Ureterocele incision? | Small transverse incision at the most dependent part |
 | Prune belly triad? | Deficient abdominal muscles, urinary tract dilatation, bilateral UDT |
 | Hypospadias triad? | Ventral meatus, chordee, dorsal hood |
 | Chordee test? | Gittes artificial erection |
 | Chordee <30°? | Dorsal plication (Nesbit/Baskin) |
 | Who is Asopa? | Prof. H.S. Asopa of Agra — preputial tube urethroplasty |
 | Hypospadias + undescended testis? | DSD until proved otherwise |
-| Timing of hypospadias repair / orchidopexy? | 6–12 months / 6–18 months |
+| Timing of hypospadias repair / orchidopexy? | 6–12 months / after 6 months, before 18 months [case sheet] |
 
 ---
 

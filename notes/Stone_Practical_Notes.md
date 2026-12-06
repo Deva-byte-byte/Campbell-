@@ -513,7 +513,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   3. Uraemic encephalopathy.
   4. Anuria or oliguria.
   5. Azotaemia.
-  - Mnemonic AEIOU, written in the notebook as A = anuria, E = electrolyte imbalance, I = intoxication, O = fluid overload, U = uraemia or azotaemia (Correct: the classic AEIOU is Acidosis, Electrolytes, Intoxication, Overload, Uraemia).
+- **Mnemonic AEIOU [case sheet]:** written in the notebook as A = anuria, E = electrolyte imbalance, I = intoxication, O = fluid overload, U = uraemia or azotaemia (Correct: the classic AEIOU is Acidosis, Electrolytes, Intoxication, Overload, Uraemia).
 
 ---
 

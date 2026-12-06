@@ -612,13 +612,12 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Obturator, external iliac, internal iliac** nodes on both sides, ideally up to where the **ureter crosses the common iliac** (some go to the common iliac bifurcation). **Presacral nodes** matter more in bladder cancer. Send each side separately.
 - Count should be **≥10–14**; fewer means an inadequate dissection (or an inadequate pathologist).
 - Indication: risk of node involvement >5% on nomogram (Briganti / MSKCC); not in low risk.
-- **Boundaries and templates** (superior common iliac bifurcation/ureteric crossing, lateral genitofemoral nerve, inferior deep circumflex iliac vein/node of Cloquet, floor obturator nerve; limited → standard → extended → super-extended), **no frozen section of nodes**, and the RP-specimen OSCE: section 26.
+- **Boundaries and templates** (superior common iliac bifurcation/ureteric crossing, lateral genitofemoral nerve, inferior deep circumflex iliac vein/node of Cloquet, floor obturator nerve; limited → standard → extended), **no frozen section of nodes**, and the RP-specimen OSCE: section 26.
 
 ### Nerve sparing
 - **Pre-operative SHIM (IIEF-5)** score: documents potency; if he is not sexually active, nerve sparing is unnecessary (some literature says it also helps continence; the faculty doubts it).
 - **Avoid nerve sparing** (at least on that side) with **cT3/EPE on MRI**, **PNI on the ipsilateral biopsy**, **high-volume GG4–5**, palpable disease at the posterolateral margin. A small internal/TZ lesion even in high grade may allow nerve sparing on the other side. **Never at the cost of oncological outcome**; the decision is pre-operative (MRI, biopsy) and confirmed on the table.
 - **Techniques:** **intrafascial and interfascial** dissection are nerve-sparing; **extrafascial is not**. Use **cold scissors**, avoid thermal energy (even bipolar), control bleeders with **sutures/clips**. **NeuroSAFE:** intra-operative frozen section of the posterolateral margin, sparing progressively until margins are negative. **Hood technique** (anterior tissue preservation) aids continence/potency but raises positive margins if used in every patient.
-- **Outcome:** erections recover in roughly 60–80% after bilateral and noticeably fewer after unilateral nerve sparing in younger men by 1–2 years (standard answer; read the exact figures).
 - **Penile rehabilitation:** daily **tadalafil/sildenafil for all**, not only after nerve sparing. It keeps the cavernosal sinusoids healthy and prevents atrophy until further treatment; it does not by itself produce erections. Most will need combination therapy (PDE5i, vacuum device, intracavernosal injections, prosthesis).
 
 ### Continence
@@ -753,13 +752,13 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 ## 18. Metastatic hormone-sensitive disease (mHSPC): work-up and volume
 
 ### Diagnosis
-- **Biopsy all patients** (proof of cancer and its type), usually a **limited biopsy** (a few cores from each lobe) or a metastatic site. No pre-biopsy MRI when PSA is in hundreds and the gland is clinically malignant.
-- **Biopsy first, then PSMA PET.**
+- **Biopsy all patients** (proof of cancer and its type; notebook: limited cores for (1) diagnosis and (2) a neuroendocrine component **[case sheet]**), usually a **limited biopsy** (a few cores from each lobe) or a metastatic site. No pre-biopsy MRI when PSA is in hundreds and the gland is clinically malignant.
+- **Biopsy first, then PSMA PET.** (Notebook: PSA >100 / significantly raised → MRI or not? No MRI; TRUS biopsy with limited cores → PSMA PET. **[case sheet]**)
 - **Fitness work-up** with staging: CBC, RFT, LFT, sugar, lipids, ECG, 2D-echo, testosterone, and in the elderly a **comprehensive geriatric assessment (CGA)** / G8 / mini-COG (mostly done by medical oncology).
 
 ### Volume: CHAARTED (the one to use)
-- **High volume:** **≥4 bone metastases with ≥1 outside the vertebral column and pelvis (appendicular skeleton), and/or visceral metastases** (lung, liver).
-- **Low volume:** everything else.
+- **High volume:** **≥4 bone metastases with ≥1 outside the vertebral column and pelvis (appendicular skeleton), and/or visceral metastases** (lung, liver; even one visceral metastasis **[case sheet]**).
+- **Low volume:** everything else (including any number of nodes **[case sheet]**).
 - **Nodes (even non-regional M1a) do not count towards volume**: three bone mets plus lots of distant nodes is still low volume. CHAARTED was defined on CT + bone scan; we apply it to PSMA PET by convention.
 
 ### Risk: LATITUDE (know it, not used to decide volume)
@@ -767,12 +766,12 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **STAMPEDE** took all metastatic patients without a volume definition.
 
 ### Other definitions
-- **Oligometastatic** usually means ≤5 metastases (used in all cancers); guidelines avoid it in prostate cancer. Prefer "low volume".
+- **Oligometastatic** usually means ≤5 metastases (used in all cancers); guidelines avoid it in prostate cancer. Prefer "low volume" (notebook: best to avoid the term "oligometastatic" when stratifying HSPC **[case sheet]**).
 - **Synchronous (de novo)** metastatic vs **metachronous/oligorecurrent** after previous RP/RT.
 
 ### Features that suggest neuroendocrine prostate cancer (NEPC)
-- **Visceral-only metastases**, **PSMA-negative** lesions, **low PSA for the disease burden**, Gleason 9–10, **rapid progression after an initial ADT response**. Ask the pathologist to recheck; add **FDG PET**; treat with **etoposide–platinum chemotherapy** if NE predominates.
-- **PSA non-secretors** do worse than high-PSA patients; PSA is a poor marker for following them.
+- **Visceral-only metastases**, **PSMA-negative** lesions (multiple metastases with no PSMA uptake **[case sheet]**), **low PSA for the disease burden**, Gleason 9–10, **rapid progression after an initial ADT response** **[case sheet]**. Ask the pathologist to recheck; add **FDG PET**; treat with **etoposide–platinum chemotherapy** if NE predominates.
+- **PSA non-secretors** do worse than high-PSA patients; PSA is a poor marker for following them. Notebook: **high PSA + lots of metastases → good prognosis; low PSA + lots of metastases → poor prognosis**. **[case sheet]**
 
 ### Counselling
 - Explain the diagnosis, treatment plan and **prognosis**: metastatic prostate cancer is not like metastatic bladder cancer; most patients live **several years**, and we can predict better after seeing the PSA response at 3–7 months.
@@ -783,62 +782,63 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### The androgen axis
 - **Hypothalamus → GnRH (pulsatile) → pituitary LH and FSH → LH acts on Leydig cells → testosterone** (FSH on Sertoli cells) → testosterone acts on androgen receptors in prostate and metastases.
-- **95% of testosterone comes from the testes, about 5% from the adrenals** (and some intratumoral synthesis).
+- **95% of testosterone comes from the testes, about 5% from the adrenals** (and some intratumoral synthesis). This is the rationale for bilateral orchidectomy. **[case sheet]**
 - **Huggins (1941)** showed prostate cancer is androgen-dependent and disseminated disease regresses with castration (Nobel Prize 1966). ADT normalises PSA in about 90% and improves quality of life within days.
 - Every level of the axis can be blocked: **GnRH antagonist (pituitary receptor), GnRH agonist (receptor down-regulation), orchiectomy (testes), anti-androgens (androgen receptor), abiraterone (adrenal/intratumoral synthesis)**.
 
 ### Castrate level
-- **Testosterone <50 ng/dL (1.7 nmol/L)**; ideally **<20 ng/dL** (deeper suppression linked to better outcomes, but no level-1 proof). (Correct: the class said "50 ng/mL"; the unit is ng/dL.)
+- **Testosterone <50 ng/dL (1.7 nmol/L)**; ideally **<20 ng/dL** (same in the notebook **[case sheet]**) (deeper suppression linked to better outcomes, but no level-1 proof). (Correct: the class said "50 ng/mL"; the unit is ng/dL.)
 - **Testosterone is not a tumour marker.** Check it when **PSA fails to fall or rises** (to confirm castration before calling CRPC). Not needed routinely after bilateral total orchiectomy (it will be castrate unless a subcapsular orchiectomy left tissue).
 
 ### Bilateral orchiectomy
-- **Fastest: castrate within about 6–12 hours (max 24 hours).** Cheapest, one-time cost, under local anaesthesia.
-- Downsides: **permanent** (no intermittent ADT possible), wound infection/haematoma, psychological impact.
+- **Fastest: castrate within about 6–12 hours (max 24 hours; notebook: within 6 hours).** Cheapest (economical, one-time cost), under local anaesthesia. **[case sheet]**
+- Downsides: **permanent castration** (no intermittent ADT possible), wound infection/haematoma, psychological issues (can try subcapsular/epididymis-sparing). **[case sheet]**
 - **Subcapsular / epididymis-sparing orchiectomy** preserves contour; a haematoma within the tunica gives a "testis" feel. Rarely done now; risk of residual Leydig tissue. Patients wanting the look can have a **prosthesis**.
-- FSH rises after orchiectomy (no feedback); its cardiovascular effect is unknown because orchiectomy is rarely studied in the West.
+- FSH rises after orchiectomy (no feedback); its cardiovascular effect is unknown because orchiectomy is rarely studied in the West (same in the notebook **[case sheet]**).
 
 ### GnRH (LHRH) agonists
-- **Continuous (non-pulsatile) stimulation → initial LH/FSH surge (flare) for about 1–3 weeks → pituitary receptor down-regulation (about 1 week) → testosterone falls to castrate level in 2–4 weeks.** Synthetic agonists are about 100× more potent and degrade slowly.
+- **Continuous (non-pulsatile) stimulation → initial LH/FSH surge (flare) for about 1–3 weeks → pituitary receptor down-regulation (about 1 week) → testosterone falls to castrate level in 2–4 weeks.** Synthetic agonists are about 100× more potent and degrade slowly. Notebook: sustained release of GnRH (compared with natural pulsatile release) → down-regulation of pituitary GnRH receptors → fall in LH and FSH, so agonists act at the level of the pituitary; **flare lasts 15–20 days; castrate levels in 2–3 weeks**. **[case sheet]**
 - **Flare** can worsen bone pain, precipitate retention or turn impending cord compression into complete paralysis. **Avoid agonists alone when immediate castration is needed.**
-- **Flare cover: bicalutamide 50 mg daily, started on the day of injection (or up to a week before) and continued 2–4 weeks**, not lifelong. The faculty: "2 weeks prior" has no literature basis.
+- **Flare cover: bicalutamide 50 mg daily, started on the day of injection (or up to a week before) and continued 2–4 weeks**, not lifelong (notebook: bicalutamide 50 mg OD × 28 days **[case sheet]**). The faculty: "2 weeks prior" has no literature basis.
 - Drugs (mnemonic **LGBT**: Leuprolide, Goserelin, Buserelin, Triptorelin):
-  - **Leuprolide:** 7.5 mg monthly, **22.5 mg 3-monthly**, 30 mg 4-monthly, **45 mg 6-monthly** (also a 6-monthly SC form).
+  - **Leuprolide:** 7.5 mg monthly, **22.5 mg 3-monthly** (SC/IM **[case sheet]**), 30 mg 4-monthly, **45 mg 6-monthly** (also a 6-monthly SC form).
   - **Triptorelin:** 3.75 mg monthly, **11.25 mg 3-monthly** (not 22.5).
   - **Goserelin:** 3.6 mg monthly, **10.8 mg 3-monthly** (implant). (Correct: the class said goserelin has only one dose.)
   - Buserelin also as nasal spray.
-  - Cost about ₹40–60,000 a year.
+  - Cost about ₹40–60,000 a year (same in the notebook **[case sheet]**).
 - Long-term efficacy = orchiectomy.
 
 ### GnRH antagonists
-- **Block the GnRH receptors on the pituitary** (no flare): LH falls about 84% in 24 hours. (Correct: one answer said they "block GnRH production in the hypothalamus".)
-- **Degarelix:** **240 mg loading (2 × 120 mg SC, abdominal wall) then 80 mg monthly SC.** Castrate in **about 96% by day 3** (CS21). (Correct: one speaker said "within 10 days".) Injection-site reactions in about 33–40%. Costliest: about ₹1.5 lakh in year 1, about ₹1 lakh/year after.
-- **Relugolix** (oral; HERO trial): **360 mg loading then 120 mg daily**; faster castration, faster recovery on stopping, fewer MACE than leuprolide in HERO. Available in India (cost quoted about ₹5–10,000/month).
-- **Cardiovascular risk:** agonists cause an FSH surge, postulated to cause plaque rupture. Pooled data (2014, >2000 men): **no difference in men without CVD; fewer cardiac events/deaths with antagonists in men with pre-existing CVD.** Not fully settled (PRONOUNCE inconclusive).
+- **Block the GnRH receptors on the pituitary** (no flare): LH falls about 84% in 24 hours **[case sheet]**. (Correct: one answer said they "block GnRH production in the hypothalamus".)
+- **Degarelix:** **240 mg loading (2 × 120 mg SC, abdominal wall) then 80 mg monthly SC.** Castrate in **about 96% by day 3** (CS21). (Correct: one speaker and the notebook said "castrate in 90% within 10 days".) Injection-site reactions in about 33–40%, given SC on the anterior abdominal wall, more common with the loading dose **[case sheet]**. Costliest: about ₹1.5 lakh in year 1, about ₹1 lakh/year after **[case sheet]**.
+- **Relugolix** (oral; HERO trial): **360 mg loading then 120 mg daily**; faster castration, faster recovery on stopping, fewer MACE than leuprolide in HERO. Available in India (cost quoted about ₹5–10,000/month; notebook ₹10,000/month **[case sheet]**).
+- **Cardiovascular risk:** agonists cause an FSH surge, postulated to cause plaque rupture (higher risk in men with known CV events; so with significant CV risk an antagonist is preferred **[case sheet]**). Pooled data (2014, >2000 men): **no difference in men without CVD; fewer cardiac events/deaths with antagonists in men with pre-existing CVD.** Not fully settled (PRONOUNCE inconclusive).
 - **Switching degarelix → agonist** (to save cost after a month): **no bicalutamide cover needed**, because LH/FSH are already suppressed.
 
 ### Choosing the castration method
 | Situation | Choice |
 |---|---|
-| Impending/actual cord compression, large gland with severe LUTS/retention, need for immediate castration | **Orchiectomy or degarelix** (orchiectomy only if biopsy-proven; otherwise degarelix; bicalutamide 150 mg as a bridge if nothing affordable) |
-| Pre-existing cardiovascular disease | **Antagonist** preferred (or orchiectomy) |
+| Impending/actual cord compression, large gland with severe LUTS/retention, need for immediate castration | **Orchiectomy or degarelix** (orchiectomy only if biopsy-proven; otherwise degarelix; bicalutamide 150 mg as a bridge if nothing affordable) **[case sheet]** |
+| Pre-existing cardiovascular disease | **Antagonist** preferred (or orchiectomy; notebook: antagonists > orchidectomy) **[case sheet]** |
 | Permanent castration intended, cost a concern | **Orchiectomy** acceptable |
 | Temporary ADT (with RT, intermittent) | **Agonist or antagonist** |
-| None of the above | Patient preference and affordability |
+| None of the above | Patient preference and affordability **[case sheet]** |
 
+- **How to decide (notebook):** patient factors: (1) ECOG, (2) blood thinners, (3) cardiac history, (4) financial aspects; disease factors: (1) impending cord compression, (2) severe voiding LUTS (avoid agonists). **[case sheet]**
 - Unless there is a compelling indication, **offer all three options with pros and cons**. Remember ADT is just one of many expensive treatments over years; patients need money for the rest.
 - All methods share the **side effects of low testosterone** (section 23).
 - **Orchiectomy vs medical castration, agonist vs antagonist** as debated in the ward class (irreversibility, cost, speed, flare, compliance, financial toxicity): section 26.
 
 ### Other / old options
-- **Bicalutamide 150 mg monotherapy:** not recommended for M1 disease now. **Ketoconazole, Honvan (fosfestrol), oral oestrogens:** old; oral oestrogen causes **thromboembolism** (first-pass hepatic effect).
+- **Bicalutamide 150 mg monotherapy:** not recommended for M1 disease now. **Ketoconazole, Honvan (fosfestrol), oral oestrogens:** old (notebook: bicalutamide and ketoconazole not recommended nowadays **[case sheet]**); oral oestrogen causes **thromboembolism** (first-pass hepatic effect).
 - **Transdermal oestradiol patches (PATCH / STAMPEDE comparison, presented as recent in class):** oestrogen suppresses GnRH by negative feedback → castration, but keeps oestrogen levels up, so **avoids hot flushes, bone loss, metabolic changes and cognitive effects** that come from oestrogen loss (80% of male oestrogen comes from testosterone). Transdermal route avoids hepatic first pass, so **no excess thrombosis**. In **non-metastatic locally advanced** men, **metastasis-free survival and castration rates were similar** to LHRH agonists; **hot flushes about half as common (vs ~89%)**; main side effect **gynaecomastia**. Cheap; data for metastatic disease awaited.
 
 ### Timing and duration
 - **Start ADT immediately** in metastatic disease, especially high volume/symptomatic (meta-analyses: better OS, fewer skeletal events; modest increase in side effects). Deferral possible only in a carefully selected low-volume, slowly recurring, short-life-expectancy patient.
 - **Continuous ADT is standard in M1 and lifelong** (continue ADT even after progression to CRPC).
-- **Intermittent ADT:** **SWOG 9346** (metastatic) **failed to prove non-inferiority** (median OS 5.8 vs 5.1 years, upper limit crossed 1.2) and showed no significant reduction in adverse events, although trials count patients with side effects rather than time spent with them. Erectile function and libido were preserved only for the first 3–9 months. The non-metastatic intermittent trial (mostly T3–T4 after RT) showed non-inferiority. So **intermittent ADT is only for patients on injections with a deep PSA response (e.g. <0.1–1 at 3–6 months) who are troubled by side effects**: drug holiday, restart at a PSA threshold (e.g. 10–20) or radiological progression. Not after orchiectomy; not in patients without side effects.
+- **Intermittent ADT:** **SWOG 9346** (metastatic) **failed to prove non-inferiority** (median OS 5.8 vs 5.1 years, upper limit crossed 1.2) and showed no significant reduction in adverse events, although trials count patients with side effects rather than time spent with them. Erectile function and libido were preserved only for the first 3–9 months. The non-metastatic intermittent trial (mostly T3–T4 after RT) showed non-inferiority. So **intermittent ADT is only for patients on injections with a deep PSA response (e.g. <0.1–1 at 3–6 months) who are troubled by side effects**: drug holiday, restart at a PSA threshold (e.g. 10–20) or radiological progression. Not after orchiectomy; not in patients without side effects. The notebook agrees: intermittent ADT is not practised unless there are severe side effects of ADT. **[case sheet]**
   - Schedules: **fixed** (e.g. 6 months on) or **maximal response** (stop once PSA nadir is stable).
-- **Combined androgen blockade** (ADT + bicalutamide beyond flare cover): **obsolete**. Replaced by ARPIs.
+- **Combined androgen blockade** (ADT + bicalutamide beyond flare cover; agonist + antiandrogen or orchidectomy + antiandrogen): **obsolete**, not recommended nowadays **[case sheet]**. Replaced by ARPIs.
 
 ---
 
