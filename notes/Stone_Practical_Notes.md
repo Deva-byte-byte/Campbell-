@@ -2129,3 +2129,179 @@ Usual duration: 1–3 weeks (4–6 after perforation).
   - **Consent:** residual stone, multiple tracts, bleeding, transfusion, open conversion.
 
 ---
+
+## 27. OSCE spotters on stones
+
+| Spotter | What to say |
+|---|---|
+| **Forgotten encrusted DJ on X-ray** | Retained encrusted stent; grade it (FECal, KUB grading, VGES); culture and antibiotics for 5–7 days; NCCT; plan: bladder coil (cystolithotripsy), then shaft (URS alongside), then renal coil (PCNL); never pull; prevention steps (section 19) |
+| **Tubeless PCNL picture** | No nephrostomy (DJ or ureteric catheter only); totally tubeless = neither. Criteria: uneventful procedure (no bleeding, no perforation, complete clearance), not stone size. Benefits: less pain, less leak, early discharge |
+| **PCNL sheath sizes** | Standard ≥24 Fr; mini <24 Fr; ultra-mini 11–13 Fr; super-mini 10–14 Fr with suction; micro 4.85 Fr (16 G all-seeing needle) |
+| **CT with gas in the collecting system** | EPN class 1; risk factors (uncontrolled diabetes + obstruction; papillary necrosis is the commonest obstruction in diabetics); organisms (E. coli, Klebsiella, Proteus); resuscitation, antibiotics, glucose control, DJ or PCN; PCD for collections; nephrectomy rarely now. Exclude air from RGP or PCN, and fistula |
+| **Ureteric catheter** | 70 cm, marked every 5 cm (some every cm), 3–8 Fr (up to 10). Tips: open-ended, closed tapered, whistle, cone (Chevassu, Braasch bulb), flexi-tip, dual-lumen, balloon, illuminated. **Diagnostic uses:** RGP (radiolucent stone, filling defect, anatomy, PCS before PCNL, injury or extravasation), selective urine cytology or culture, fistula identification. **Therapeutic uses:** guidewire or stent placement, opacifying or distending the PCS for PCNL, drainage after URS, identifying the ureters at gynaecological or colorectal surgery (≥6 Fr palpable; illuminated), passed alongside during VIU |
+| **Angled hydrophilic guidewire 0.035"** | Classify by tip (straight, angled, J), coating (PTFE vs hydrophilic), core (stainless steel vs nitinol), stiffness (standard, stiff such as Amplatz Super Stiff, hybrid such as Sensor). **Angled glidewire** for difficult intubation: lateral or ectopic orifice, reimplanted ureter, ureterocele, retrocaval ureter, impacted stone, tortuous ureter |
+| **Bladder stone (child, 4 cm)** | Primary or endemic stone; **PCCL** (avoids urethral trauma and stricture), SPC for 1 day; adult options by size (section 16) |
+| **Mauermayer stone punch, Hendrickson lithotrite, Otis urethrotome** | Punch: through the continuous-flow sheath, 0° telescope, square jaws. Hendrickson: introduced blindly, 70° telescope, crushing blades (museum now). Otis: up to 45 Fr, calibrate the urethra and set it +4 Fr to cut the narrowest part (meatus, anterior urethra). Precautions: full bladder, don't catch mucosa, dilate the urethra 20–26 Fr. Modern alternatives: Ho:YAG through a cystoscope or laser bridge, ultrasonic, pneumatic |
+| **6-year-old: ultrasound gross HDN, thin cortex, internal echoes, TLC 19,000** | **Pyonephrosis** (likely PUJO ± stone; ureter not seen). Resuscitate, IV antibiotics after culture, **PCN**; later DTPA or EC scan (± MCU if reflux suspected). Avoid CT in children unless needed; PCN output and a nephrostogram also give function |
+| **IVU: large (about 5 × 5 cm) left renal pelvic stone in an extrarenal pelvis, contrast passing into the ureter** | Not PUJO (a stone fitting the pelvis or PUJ). **Four options:** PCNL, open, laparoscopic or robotic pyelolithotomy (ESWL and RIRS are poor). ECIRS not needed (single pelvic component). Superior-calyx pros and cons (section 13) |
+| **Post-PCNL day-1 hypotension and fever** | Sepsis vs haemorrhage vs chest (hydrothorax); the full approach in section 14; the sepsis bundle in section 8 |
+| **Specimen: smooth, soft, triangular tissue from a 72-year-old diabetic woman** | **Sloughed papilla** first, stone second; POSTCARDS; presentation; treatment (section 9) |
+| **RGP: guidewire to the middle calyx, multiple filling defects in all calyces, extravasation along the wire** | Filling defects = debris, clots, sloughed papillae, pus flakes or fungal balls; extravasation = forniceal rupture or false passage. In an infected system, **RGP is not routine** (indications in section 8) |
+| **Non-functioning hydronephrotic kidney (DTPA) with a PUJ or upper ureteric stone and a renal stone, paper-thin cortex** | **Nephrectomy** (laparoscopic or open). Combine CT + DTPA. No role for a PCN trial with a paper-thin cortex. With an extra lower ureteric stone: nephroureterectomy down to the stone, or URS + nephrectomy |
+
+---
+
+## 28. All the cases at a glance
+
+| Case | Key findings | Management and lesson |
+|---|---|---|
+| 1. 28 M, left upper ureteric 11 mm, 1456 HU | Afebrile, normal counts and creatinine | URS (semi-rigid, flexible back-up); ESWL only for ≤10 mm, <1000 HU; anti-retropulsion; tight ureter → DJ and return; mini-PCNL backup |
+| 2. 54 M, LUTS + left upper ureteric 15 mm, 1630 HU, extravasation | Tortuous ureter, calyceal stones, diverticular bladder | Straighten the ureter, URS with flexible back-up; mini-PCNL justified for one sitting; extravasation = forniceal rupture, not infection |
+| 3. 45 F diabetic, 6.4 mm proximal ureteric, infected | TLC 15,500, ketones, closed pyonephrosis | PCN vs DJ (equal); URS in an infected system is not the exam answer |
+| 4. 73 M diabetic, left VUJ 9 mm, urosepsis, EF 22% | Pleural effusion on CT | Cystoscopy + look at the efflux, then DJ vs URS; URS + DJ led to **Candida sepsis** and hyponatraemia |
+| 5. 50 F, right VUJ 15.7 mm, urosepsis | Stabilised for 5 days, then URS | **Subcapsular haematoma** (Page kidney risk); aspiration and pigtail; contrast CT for complications |
+| 6. 34 M, bilateral ESWL same day on ultrasound report | Bilateral steinstrasse, creatinine 6.9 | Bilateral DJ, or PCN; URS later; NCCT before ESWL (HU, SSD) |
+| 7. 30 F, bilateral stones, right mid-ureteric stricture + stone, Pseudomonas | Same-sitting bilateral surgery, then bleeding | Should have drained and staged; **pseudoaneurysm from the puncture → nephrectomy**; angioembolisation is the answer |
+| 8. 52 F, left upper ureteric + right staghorn, TLC 28,000 | Good function on both sides | Drain left first (exam answer); right DJ won't drain a staghorn; done: left URS + right PCNL in stages |
+| 9. 28 M, right upper ureteric 15 mm + left staghorn + left lower ureteric | Calcium borderline high, PTH normal | Right URS first; left ECIRS or mini-PCNL; no DJ for a non-dilated staghorn |
+| 10. 57 M, right staghorn + bladder stone + BPE, creatinine 1.5 | eGFR-based contrast decision | Bladder stone first, then multi-tract PCNL; Alken and Amplatz steps; low-dose CT for clearance; angioembolisation for clot retention |
+| 11. 55 M diabetic, bilateral large stones, creatinine 2, HbA1c 10.5 | DTPA right 18, left 22 | Purulent urine → stop, multiple PCNs; staged right PCNL then left; RGP in lithotomy; clear one kidney at a time |
+| 12. Recurrent former, left PUJ + pelvic stones, right lower-pole stones | Redo, dilated, thin kidney | Left PCNL (not RIRS) with Alken metal dilators; right RIRS if calibrated; delayed bleeding → clots → pseudoaneurysm → angioembolisation |
+| 13. 29 M, right complete duplex, stones in both moieties | Upper-moiety stone hidden by polyps | Lower moiety cleared; **ureterolithotomy** for the upper; common-sheath reimplant if a stricture follows |
+| 14. 69 M diabetic, impacted right upper ureteric 14.8 mm, poor function, creatinine 1.6 | ESWL failed ×3 | PCN then mini-PCNL, or laparoscopic ureterolithotomy; left RIRS; NAC not recommended |
+| 15. 58 F diabetic, left EPN class 2 + papillary necrosis | Resistant organism, fosfomycin-sensitive | DJ + antibiotics + glucose control → RIRS at stent removal: matrix stone cleared |
+| 16. 70 F dengue, right pyonephrosis + left AKI | Platelets falling | Left DJ, right PCN (ideal); bilateral DJ done; later right nephrectomy |
+| 17. 46 M, forgotten right DJ (3 years) + bilateral stones, creatinine 2.1 | Sepsis | Left DJ + right PCN, then staged PCNL + antegrade URS + left URS; two ureteric catheters trick; ECIRS ideal |
+| 18. 28 M, forgotten left DJ (2 years) | Encrusted coils, migrated lower coil | Communication; graded one-anaesthesia plan; PCNL + URS + DJ; DTPA at 3 months |
+| 19. 77 M, BPE + 3 cm bladder stone | Qmax 13.7, PVR 110 | Cystolithotripsy ± TURP (justify); BOO until proven otherwise |
+| 20. 36 M, 8.3 cm bladder stone, thick wall, haematuria | Cystoscopy limited | Open cystolithotomy → growth → **SCC** → radical cystectomy; exclude malignancy before open surgery |
+| 21. Elderly M, chronic retention + bilateral stones, creatinine 6.48, K high | Ureters dilated below the stones too | Correct K, catheter, post-obstructive diuresis watch; bilateral PCN better than URS; UDS timing |
+| 22. X-ray: urethral stone with AUR | Below the pubic rami = membranous or bulbar | One push-back attempt or SPC; urethroscopic laser; native vs migrant |
+| 23. X-ray: left staghorn, low kidney, right density at L2 | Scoliosis | Staghorn ≠ PUJO; why painless; lateral film or CT for the right density; PCNL or nephrectomy by function |
+
+---
+
+## 29. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| First investigation for colic | Ultrasound (extension of the examination); NCCT is the gold standard |
+| Colic with a normal ultrasound | 15–20% still have a stone on CT |
+| Why is staghorn pain mild? | Parenchyma has no pain fibres; slow growth gives no acute capsular stretch |
+| Radiolucent stones | Uric acid, xanthine, 2,8-DHA, matrix, indinavir |
+| Stone invisible on CT | Indinavir (and some matrix) |
+| Vertebral body height and HU as references | About 3.5 cm; about 1000 HU |
+| HU measurement | Bone window, magnified, ROI in 2–3 places |
+| ESWL limits | ≤10 mm (ureter), HU <1000, SSD <10 cm |
+| ESWL absolute contraindications | Pregnancy, coagulopathy, untreated UTI, distal obstruction, aneurysm |
+| Optimal shock rate | 60–90 per minute; ramping |
+| Steinstrasse with fever | PCN, then URS |
+| Contrast CT and function | No function (vascularity only); split function needs DTPA or MAG3 |
+| Extravasation in acute obstruction | Forniceal rupture from high pressure, not infection |
+| eGFR threshold for contrast risk | <30 high risk (30–45 risk factor) |
+| NAC for contrast nephropathy | Not recommended; isotonic hydration |
+| CKD G3a / G3b | 45–59 / 30–44 |
+| Significant bacteriuria with a catheter or on antibiotics | 10²–10⁴ CFU/mL |
+| PCN vs DJ in infected obstruction | Equal efficacy; PCN if sick; DJ if coagulopathy or low platelets |
+| PCN size for thick pus | 12–14 Fr (up to 18) |
+| Huang–Tseng class 2 | Gas in the renal parenchyma |
+| Huang–Tseng class 4 | Bilateral EPN or EPN in a solitary kidney |
+| POSTCARDS | Pyelonephritis, Obstruction, Sickle cell, TB, Cirrhosis, Analgesics/alcohol, Renal transplant, Diabetes, Systemic vasculitis |
+| Commonest cause of obstruction in a diabetic | Papillary necrosis |
+| Anti-retropulsion devices | Stone Cone, N-Trap, Accordion, BackStop gel, basket |
+| BackStop | Reverse-thermosensitive gel, solid at body temperature, dissolved with ice-cold saline |
+| Sheath for a 6/7.5 Fr scope that passes | 9.5/11.5 Fr |
+| Sheath for an 8 Fr scope that passes | 10/12 or 12/14 Fr |
+| Tight ureter | DJ and come back in 1–2 weeks; never force |
+| Predictors of a good ureter | Female, elderly, previous URS or stent, lower ureteric stone |
+| Traxer grade 3 | Full-thickness injury with fat visible |
+| Dusting settings | Low energy, high frequency, long pulse |
+| Fragmenting settings | High energy, low frequency, short pulse |
+| TFL wavelength / Ho wavelength | 1940 nm / 2120 nm |
+| Moses effect | First sub-pulse makes a vapour bubble, second passes through it: less retropulsion |
+| Safe laser power in the kidney | Low (about 6–10 W), gravity irrigation, outflow via sheath, intermittent firing |
+| FANS | Flexible and navigable suction access sheath |
+| Mini-PCNL | <24 Fr |
+| Super-mini PCNL | 10–14 Fr with a suction sheath |
+| Micro-PCNL | 4.85 Fr all-seeing needle |
+| Tract size decided by | Infundibular width (and stone bulk) |
+| Alken dilator steps | 3 Fr (9 to 30) |
+| Amplatz dilator steps | 2 Fr |
+| Making 28 Fr | Alken 27, then Amplatz 28 dilator, then 28 Fr sheath |
+| Parallax | Needle tip in the PCS moves with the calyx when the C-arm is rotated |
+| Best single access for complex stones | Middle calyx (about 70% clearance) |
+| Superior-calyx risk | Pleural injury (hydrothorax or pneumothorax), not lung injury |
+| Second-tract methods | Pre-placed wires, contrast via an occluded Amplatz, ultrasound, stone-guided, endoscopy-guided |
+| PCNL time limit | About 90 minutes, then stage |
+| Nephrostomy indications after PCNL | Second look, perforation, infection, bleeding |
+| Tubeless criteria | Uneventful procedure, complete clearance, no bleeding or perforation |
+| Pre-PCNL antibiotics with a positive culture | Culture-specific for 5–7 days |
+| Pseudoaneurysm bleeding | Intermittent, delayed, severe |
+| AV fistula bleeding | Continuous, lower grade |
+| Treatment for both | Selective angioembolisation (conventional angiography first, not CT angiography) |
+| Leak after nephrostomy removal | Catheter, check stent position, anticholinergics, lie on the other side; heals if no distal obstruction |
+| Weigert–Meyer | Upper moiety inferomedial (obstructs, ureterocele); lower moiety superolateral (refluxes) |
+| Common-sheath reimplant | Duplex ureters share blood supply |
+| Partial vs complete staghorn | Pelvis + ≥2 calyces vs pelvis + all calyces (≥80%) |
+| Guy's score IV | Complete staghorn, or any stone with spina bifida |
+| S.T.O.N.E. | Size, Tract length, Obstruction, Number of calyces, Essence (HU) |
+| Bilateral stones: order | Obstructed or infected, then symptomatic, then easier or better-functioning |
+| Bladder stone in an elderly man | BOO until proven otherwise |
+| Bladder wall thickness, abnormal | >3–5 mm at 250–300 mL fill |
+| Huge bladder stone + haematuria | Contrast CT, cytology, cystoscopy: exclude SCC |
+| PCCL in children | Avoids urethral trauma; SPC for 1 day |
+| Urethral stones: native vs migrant | Formed in situ (stricture, diverticulum) vs passed from above (commonest) |
+| Narrowest part of the male urethra | External meatus (fossa navicularis); the membranous urethra is also narrow |
+| Forgotten stent grading | FECal, KUB, VGES |
+| Commonest cause of a forgotten stent | Patient not told |
+| Nephrectomy for a non-functioning kidney | DRF <10–15% with a thin cortex, symptoms or infection |
+| 24-hour urine timing | ≥2–3 weeks after stone-free, on the home diet |
+| Uric acid stones | Dissolve with potassium citrate (urine pH 6.5–7) |
+| Cystinuria urine pH target | >7.5, fluids >3.5 L |
+| Uroflow equivocal Qmax | 10–15 mL/s; voided volume ≥150 mL |
+| Sepsis bundle | Lactate, cultures, antibiotics within 1 h, 30 mL/kg crystalloid, vasopressors to MAP ≥65, source control |
+
+---
+
+## 30. Exam technique
+
+**Presenting the case**
+- **Take the complaints in sequence and evaluate each completely** before the next. Then give the negative history **grouped by disease in one line each**.
+- **State examination findings specifically**, with real values. Don't say "if" and don't say "vitals stable".
+- **Don't be too specific in the provisional diagnosis** ("right obstructive uropathy probably due to urolithiasis"). But when LUTS go with flank pain, **say "lower ureteric or VUJ stone"**, not just "stone disease".
+- **Differentials commonest first**, and only relevant ones. No RCC for pain + fever; no PUJO at 58.
+- **Avoid irrelevant questions** (jaundice, headache) unless they complete the abdominal history. Stay with the diagnosis and lead to investigations.
+- **Always examine before investigating**, including the hernial orifices, external genitalia, urethra, DRE and a neurological examination.
+
+**Investigations**
+- **Nothing is "routine".** Name each test and why. **Every investigation must change management.**
+- **Read reports with an inference in one line.** Say "creatinine marginally elevated", not "alarming". Say "right kidney", never "one of the kidneys".
+- **Read X-rays with a system**: type, preparation, centring, bones, soft tissue, densities. Say "film", not "plate". Don't miss the bones.
+- **For CT choose NCCT or contrast, and justify the choice.** Use eGFR. Don't call it "CT IVU" and don't say contrast CT shows function.
+- If not all the films are shown, **ask for them**.
+
+**Management**
+- **Infection first: drain, don't operate.** If there is fever, high TLC, renal-angle tenderness, raised creatinine or pus, say DJ or PCN, and never a definitive procedure.
+- **Give real options and justify each** (PCN vs DJ, URS vs ESWL vs mini-PCNL). Consent for all and for the backup (PCN, staging).
+- **Standard answer first, alternatives if asked:** prone PCNL before ECIRS or supine; semi-rigid URS with flexible back-up. "A few places do X, but my standard answer is Y."
+- **Never say:**
+  - "No RGP" or "no safety wire" before URS or PCNL.
+  - "Core the stone and pass a DJ through it."
+  - "Lasix" for retropulsion.
+  - "Observe" for a deteriorating post-operative patient.
+  - "Lung injury" (say pleural injury).
+  - "PCN" for the tube after PCNL (say nephrostomy tube).
+- **Say "mini-PCNL" for ureteric stones; "tortuous", not "kinked".**
+- **Lead the examiner:** stop at the point you want to be asked about (e.g. "flexible URS").
+- **Bleeding after PCNL:** conservative first if mild. **Fresh, repeated bleeding means angiography + embolisation directly.** CT angiography first wastes time and contrast.
+- **Read the examiner's hints.** If the same scenario is repeated ("he has come back again with clots"), the examiner is steering you to the next step (pseudoaneurysm, angioembolisation).
+- **Post-operative sepsis:** recite the bundle in order. Don't just keep giving fluid.
+- **Medicolegal sense:**
+  - Get a DTPA baseline in previously operated, thin or hydronephrotic kidneys.
+  - Document stent placement and give reminders.
+  - Communicate calmly with patients who have a forgotten stent, without accepting blame or being rough.
+  - **Answer telephone scenarios diplomatically** (nearest urologist).
+
+**Attitude**
+- PCNL and stone cases "distinguish the urologist": there is no scope for error in stone or BPE cases.
+- Keep smiling, keep presenting, and don't get nervous when corrected. Give maximum information in minimum sentences (each case gets 15–20 minutes).

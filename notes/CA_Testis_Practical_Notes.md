@@ -1093,22 +1093,18 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - Success = sudden pain relief, testis descends to a lower position with a vertical lie, Doppler flow returns. **Proceed to fixation anyway** (on the same admission) — the anomaly persists and retorsion can occur; residual twist is common.
 
 ### Exploration
-- **Midline scrotal raphe incision** (allows both sides through one incision) or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour, any haemorrhagic fluid, and the bell-clapper anomaly.
+- **Midline scrotal raphe incision** or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour, any haemorrhagic fluid, and the bell-clapper anomaly.
 - **Detort** and assess viability after **10–15 minutes** wrapped in **warm saline swabs**, with **100% oxygen** by the anaesthetist; papaverine/lignocaine to the cord was discussed (not standard).
-- **Viability tests:** return of colour, bleeding from the cut surface. **Mizuno/Arda tunica albuginea incision:** incise the tunica and watch the time to fresh arterial bleeding — grade I immediate (< 10 min, keep), grade II within 10 min (keep, may atrophy), grade III none in 10 min (remove) **(standard answer)**. Tunica albuginea **fasciotomy with a tunica vaginalis flap** can relieve compartment pressure in a borderline testis **(standard answer)**.
-- **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
+- **Viability tests:** return of colour, bleeding from the cut surface. **Mizuno/Arda tunica albuginea incision:** incise the tunica and watch the time to fresh arterial bleeding — grade I immediate (< 10 min, keep), grade II within 10 min (keep, may atrophy), grade III none in 10 min (remove) **(standard answer)**. Tunica albuginea **fasciotomy with a tunica vaginalis flap** can relieve compartment pressure in a borderline testis **(standard answer)**. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
 - **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand that orchidectomy may be needed.
 - **Always fix the contralateral testis** in the same sitting (the anomaly is usually bilateral).
-- Late presentation (> 24–48 h) with a clinically dead testis: still explore — orchidectomy and contralateral fixation.
+- Late presentation (> 24–48 h): still explore — orchidectomy and contralateral fixation. Counsel: fertility is usually preserved with one normal testis; a salvaged testis may atrophy (review at 3–6 months); a prosthesis can be offered later.
 
 ### Orchidopexy: the suture debate
 - **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, not four — posteriorly lie the vessels and the epididymis, so a posterior stitch risks injury. Take care with the **lower-pole stitch** (vas and epididymal tail).
 - The class discussion: one view used **Prolene 4-0, three-point**; the counter-view was that non-absorbable sutures cause sinuses and granulomas and that **Vicryl three-point fixation is enough** because adhesions form within about 90 days.
 - **(standard answer)** There is **no consensus** on the suture material. Most surgeons and texts (Campbell-Walsh, EAU paediatric guidelines) use **fine non-absorbable suture (e.g. 4-0/5-0 Prolene) with three-point fixation**, because **retorsion has been reported after fixation with absorbable sutures**. A **dartos (subdartos) pouch** fixation is an accepted alternative, and many combine the pouch with sutures. Sutures go through the tunica albuginea only superficially (avoid tubules); avoid the posterior aspect.
-- **Neonatal torsion:** usually extravaginal and non-salvageable; explore (prompt surgery if postnatal onset; elective/early for prenatal) with orchidectomy and contralateral fixation **(standard answer)**.
-
-### Post-operative counselling
-- Fertility is usually preserved with one normal testis; a salvaged testis may atrophy (follow up at 3–6 months clinically/USG); prosthesis can be offered later after orchidectomy.
+- **Neonatal torsion:** extravaginal, rarely salvageable; explore with contralateral fixation **(standard answer)**.
 
 ---
 
