@@ -1003,7 +1003,8 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - **TLC 13,400** is non-specific (stress leucocytosis); a raised count does not mean infection.
 - **Basic investigations (CBC, creatinine, urine)** are still sent: to detect superinfection of a long-standing torsion, and as the pre-anaesthetic work-up.
 - **First steps at the bedside:** give analgesia and explain to the parents; examine the **normal side first**, then the affected side gently.
-- **Cremasteric reflex** is absent in about 30% of normal people, so its absence alone does not make the diagnosis.
+- **Cremasteric reflex** is absent in about 30% of normal people, so its absence alone does not make the diagnosis. It is most active at 3–7 years of age.
+- **Salvage is high if the testis is untwisted within 6 hours**; explore on clinical grounds without waiting for a Doppler.
 - **Consent:** scrotal exploration ± orchidectomy and fixation of the opposite testis.
 - **Elderly man with recurrent scrotal pain:** Doppler showed flow, he was treated as orchitis, and at surgery it was a torsion with superinfection — in the elderly or doubtful case MRI helps; in the young, explore.
 
@@ -1027,7 +1028,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - **Doppler:** absent or reduced intratesticular flow compared with the normal side (class report: diminished flow, minimal fluid, heterogeneous patchy parenchyma, bulky epididymis); **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late, non-viable testis. Reduced (not absent) flow can occur in partial torsion — still explore.
 - Doppler is useful in **doubtful cases** and for **medico-legal documentation**; a normal Doppler does not exclude intermittent/partial torsion.
 - **MRI** is an option in equivocal cases when time allows (rarely practical); scintigraphy is historical.
-- **Negative exploration is acceptable** (rates up to 30–40% are accepted); a missed torsion is not.
+- **Negative exploration is acceptable** (rates up to 30–40% are accepted); a missed torsion is not. If exploration shows epididymitis and no torsion, close: **no orchidopexy**.
 
 ---
 
@@ -1035,7 +1036,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 ### Manual detorsion (bridge, not a substitute for surgery)
 - Under analgesia, rotate the testis **outwards — medial to lateral, like "opening a book"** — i.e. viewed from the foot end facing the patient, the **right testis is turned anticlockwise and the left clockwise**. **(Correct:** "right clockwise, left anticlockwise" is the reverse; most torsions twist medially, so detorsion is lateral. About one-third twist laterally, so if pain worsens, rotate the other way.**)**
-- Often too painful for the child: make a single gentle attempt only if he tolerates it; success is low (one surgeon's salvage ≈ 3%). Detorsion under anaesthesia without fixing at the same time is pointless.
+- Do it **while the theatre is being prepared**, and only early, **before oedema** sets in. Often too painful for the child: make a single gentle attempt only if he tolerates it; success is low (one surgeon's salvage ≈ 3%). Detorsion under anaesthesia without fixing at the same time is pointless.
 - Success = sudden pain relief, testis descends to a lower position with a vertical lie, Doppler flow returns. **Proceed to fixation anyway** (on the same admission) — the anomaly persists and retorsion can occur; residual twist is common.
 
 ### Exploration
@@ -1092,6 +1093,12 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - Investigations: CBC, urine routine and culture, urethral swab/NAAT in young men, blood sugar; Doppler (increased flow, abscess, testicular infarction).
 - **Orchidectomy through the scrotal approach is acceptable** for a destroyed or abscessed testis because malignancy is not suspected.
 - **Specimen description:** testis and epididymis with cord stump; enlarged, oedematous, with areas of necrosis/pus; tunica thickened. Contrast with the tumour specimen (cord long, inguinal approach, solid cut surface).
+
+### Post-TURP epididymo-orchitis (ward case)
+- Mainly **haematogenous**, not reflux along the vas (the old routine vasectomy with prostatectomy has been abandoned).
+- **CRP:** < 6 mg/L is normal; repeat at 48 h to judge the response.
+- Watch for an **abscess**: fluctuation → Doppler ultrasound.
+- With chronic retention, keep the catheter about 3 weeks; if the examiner leads towards an SPC, accept it (easier to defend than a long-term urethral catheter); then trial without catheter.
 
 ---
 

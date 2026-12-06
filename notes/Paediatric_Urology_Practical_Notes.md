@@ -127,7 +127,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 - **Lower limbs / neurological examination:** gait, muscle wasting, foot deformity (high arch, club foot), limb length asymmetry; motor, sensory, reflexes — normal or abnormal; perianal sensation, anal tone (neurogenic bladder). [case sheet]
 - **Genitalia (male):** penis midline; prepuce — circumcised or not (ritual or surgical), **phimosis, ballooning**, hygiene; meatal position (hypospadias, epispadias), **meatal stenosis** (post-circumcision scarring is obvious clinically); scrotum — rugosity, development; both testes normal and in the scrotum. [case sheet]
 - **Genitalia (female):** labia majora / minora, external urethral meatus, hymen, any discharge [case sheet]; **labial fusion / labial adhesions** (a treatable cause of UTI picked up only on examination), perineal hygiene (poor hygiene → recurrent UTI), **urine trickling from the introitus** (ectopic ureter), prolapsed ureterocele.
-- **Watch the child void** (or ask the mother for a video): projectile or dribbling stream, crying, straining. Parents often bring a video of the child voiding — a visual uroflow.
+- **Watch the child void** (or ask the mother for a video): projectile or dribbling stream, crying, straining. Parents often bring a video of the child voiding — a visual uroflow. A good **projectile stream practically excludes PUV**.
 - **Per rectum** only if justified, with the little finger and consent: faecal loading / soiling, anal tone, perianal sensation / bulbocavernosus reflex (if neurogenic bladder is suspected). [case sheet]
 - **Present what you found, not a list of what is absent.** Saying "no hooded prepuce" in a circumcised child invites irritation.
 
@@ -1273,7 +1273,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 | When DMSA after UTI? | 8–12 weeks at least; acute photopenia ≠ scar |
 | Scar vs acute photopenia? | Scar is peripheral with contour loss and volume loss |
 | RIVUR result? | Prophylaxis halves recurrent UTI; no effect on scarring |
-| Deflux composition? | Dextranomer microspheres in hyaluronic acid gel; ~17–23% absorbed by 3 months |
+| Deflux composition? | Dextranomer microspheres in hyaluronic acid gel; ≈17–23% absorbed by 3 months |
 | Endoscopic treatment up to which grade? | Up to grade III (avoid for IV–V, diverticulum) |
 | Reimplant for bilateral reflux? | Cohen cross-trigonal (bilateral extravesical → retention) |
 | Disadvantage of Cohen? | Difficult later retrograde ureteric access |

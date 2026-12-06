@@ -175,8 +175,9 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 - After imaging: *"Right PUJ obstruction with infected hydronephrosis, with preserved/poor function."* Use "poorly functioning" until the renogram proves "non-functioning".
 
 ### Basic urine tests [case sheet]
-- **Sample for urine routine/microscopy and culture:** fresh, clean-catch, midstream.
+- **Sample for urine routine/microscopy and culture:** fresh, clean-catch, midstream, in a sterile container (in women, with the legs apart). **Many squamous cells mean contamination: recollect.**
 - **Dipstick:** nitrites — detect bacteria (nitrates converted to nitrites); peroxidase test — haemoglobin; leucocyte esterase — suggests WBCs.
+- **Nitrite positive** (Gram-negative bacteria convert nitrate to nitrite) → send a culture. **Leucocyte esterase alone** means pyuria only: recollect properly or look for inflammation.
 
 ---
 
@@ -196,7 +197,7 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 - High insertion of the ureter (usually secondary rather than primary).
 
 **Extrinsic:**
-- Crossing (lower-polar) vessels. Know the terms **accessory / aberrant vessel** and the **anteriorly crossing posterior segmental vessel**. [case sheet] The vessel often accompanies an intrinsic lesion; the dilated pelvis drapes over it.
+- Crossing (lower-polar) vessels. Know the terms **accessory / aberrant vessel** and the **anteriorly crossing posterior segmental vessel**. [case sheet] In the class case discussion, the preferred word in a report or answer was **"crossing" vessel, not "aberrant"**; always look for one on imaging in a suspected PUJO. The vessel often accompanies an intrinsic lesion; the dilated pelvis drapes over it.
 - Bands, adhesions, kinks.
 
 **Acquired/secondary:**
@@ -525,7 +526,7 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 - Advantages: direct vision, no PCNL morbidity. Contraindications: >2 cm stricture, renal stones, very large pelvis needing reduction, non-dependent PUJ.
 
 ### Acucise (cutting-wire balloon) endopyelotomy
-- Fluoroscopic; catheter over a glide wire to the PUJ; 3-cm balloon inflated with ~0.5 mL dilute contrast to position at the PUJ; **cutting wire directed laterally and posteriorly**; activated at 75–100 W for about 5 s while 2 mL contrast inflates the balloon (the stricture is incised as the balloon inflates); balloon kept inflated 10 min for tamponade; RGP confirms extravasation; DJ stent.
+- Fluoroscopic; catheter over a glide wire to the PUJ; 3-cm balloon inflated with ≈0.5 mL dilute contrast to position at the PUJ; **cutting wire directed laterally and posteriorly**; activated at 75–100 W for about 5 s while 2 mL contrast inflates the balloon (the stricture is incised as the balloon inflates); balloon kept inflated 10 min for tamponade; RGP confirms extravasation; DJ stent.
 
 ### Endoballoon dilatation and rupture
 - Retrograde 24–30 Fr balloon dilatation; rarely used now – success only about 30–40%.
@@ -672,7 +673,7 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 - Poor surgical technique (tension, non-dependent anastomosis, twisting, inadequate excision of the abnormal segment).
 - Irreparable pelvicalyceal system / PUJ ischaemia leading to restenosis.
 - **Anastomotic leak → urinoma → inflammation and fibrosis.**
-- **Missed crossing vessel** (crossing vessels found in up to ~62% in some series).
+- **Missed crossing vessel** (crossing vessels found in up to ≈62% in some series).
 - Stent malfunction; inflammation (e.g. diabetes, infection).
 - Prolonged dry anastomosis (PCN without stent).
 - Most failures present within the first **2 years**.

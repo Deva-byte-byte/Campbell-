@@ -354,7 +354,7 @@ Compiled from the class transcripts (the case-discussion classes that dealt with
 >
 > **General examination:** **Febrile 101 °F, pulse 120/min, BP 100/64 mm Hg**; pallor (Hb 6.4); weight, height (growth), oedema.
 >
-> **Local examination:** Abdomen — no lump, bladder not palpable after voiding; **uncircumcised**; per rectum normal (tone). Spine — no swelling, dimple, tuft of hair, sinus; gluteal folds present; lower-limb neurology, saddle sensation, BCR, anal wink (standard answer) — all normal.
+> **Local examination:** Abdomen — no lump, bladder not palpable after voiding; **uncircumcised**; per rectum normal (tone). Spine — no swelling, dimple, tuft of hair, sinus; gluteal folds present; lower-limb neurology, saddle sensation, BCR, anal wink [case sheet] — all normal.
 >
 > **Provisional diagnosis & differentials (commonest first):** Recurrent febrile UTI / pyelonephritis secondary to **lower urinary tract dysfunction** — non-neurogenic (dysfunctional voiding / **Hinman syndrome** / BBD) > **occult neurogenic bladder** (spina bifida occulta, sacral agenesis, tethered cord) > PUV (late presentation) > primary VUR > primary bladder neck obstruction / primary bladder hypertrophy.
 

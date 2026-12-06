@@ -250,6 +250,19 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Suprapubic catheter/cystostomy under vision.
 - Catheterisation in difficult cases (wire + catheter over it).
 
+### Haemorrhagic (radiation) cystitis with clots (cystoscopic answer)
+1. **Resuscitate:** vitals, Hb, coagulation profile, cross-match.
+2. **22–24 Fr three-way catheter**, bladder wash-out, then continuous bladder irrigation.
+3. If bleeding persists or clots recur: **cystoscopic clot evacuation** in theatre.
+- **Don't fulgurate a radiation bladder with a loop or roller ball:** the wall is thin and friable, so the electrode goes deep, risks perforation, and the bleeder restarts and needs repeated touching. The exam answer is **argon plasma coagulation** (very superficial coagulation). If no argon is available, point-coagulate only the obvious bleeder, once.
+- **Next steps after clot evacuation:**
+  - Intravesical **alum 1%** (takes about 24 h; wait 24–48 h to judge it).
+  - **Hyperbaric oxygen** only for recurrent, intermittent bleeding without clot retention (it does not work in the acute bleed).
+  - Oral chlorophyll supplement (500–750 mg daily, can be lifelong; turns stool/urine greenish), as taught.
+  - **Tranexamic acid** as an adjunct only: it is a supportive drug, not the first answer, and it does not make clots impossible to evacuate (one unit had found clots hard after it).
+  - Refractory bleeding → **embolisation of the anterior division of the internal iliac arteries**; urinary diversion is the last resort.
+  - Formalin: class said "no role today" **(Correct: guidelines still list intravesical formalin as a last-resort option for refractory haemorrhagic cystitis, under anaesthesia after a cystogram excludes reflux. Alum 1% is about 10 g per litre, not "5 g in 5 L")**.
+
 ---
 
 ## 8. Flexible graspers and rigid biopsy forceps
@@ -313,6 +326,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - **Sterilisation:** autoclave; plasma; peracetic acid for consecutive cases.
 > - **Complications:** bleeding, extravasation, false passage, sepsis, recurrence; ED; blade breakage; sphincter injury.
 > - **Viva points:** why a passive working element; which telescope; where to cut; fluid; how to stop bleeding; how to tell a VIU sheath from a cystoscope sheath.
+
+- **DVIU can be done in two ways:** with a cold knife (Sachse) or with a laser (laser urethrotomy).
 
 ### Working element
 - **Always passive** (thumb-operated): at rest the blade stays inside the sheath; you push with the thumb to advance it, and it cuts on the controlled return.
@@ -624,6 +639,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 - **Advantages of a syringe (active suction):** active rather than passive suction removes large clots; no need to fill the device with fluid every time. **Disadvantages of the Toomey:** must be emptied whenever pieces collect or they go back; glass barrel; the piston can fall out and break.
 - **Boiling a Toomey syringe:** the piston contains air and floats, so the part above water is not sterilised. Keep both parts under water (fill them) so that both sink and boil properly.
+- **Clot retention after PCNL/URS (bladder clot ≈70 mL on USG):** three-way catheter, wash-out and irrigation are first aid. If clots keep coming back, do an **early cystoscopic clot evacuation** (and remove the DJ at the same sitting if it is due), so the patient is not returning every 2 hours for wash-outs.
+- **Floating three-way balloon trick (practical, not for the exam):** for small bladder clots managed conservatively, fill the balloon with about half water and half air (≈15 mL water + 10–15 mL air). The balloon floats in the supernatant, the drainage eyes stay above the clots at the bladder neck, and urokinase in the urine lyses small clots while slow irrigation runs.
 
 ---
 
@@ -666,6 +683,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Transurethral** for single stones smaller than ≈2–3 cm: laser (Ho:YAG/TFL) and evacuation, or pneumatic lithotripsy through a nephroscope/sheath. The instrument should not stay in the urethra for long.
 - **Suprapubic percutaneous (PCCL)** for large or multiple stones and for **children** (spares the urethra): Amplatz sheath, nephroscope, pneumatic/laser.
 - **Open cystolithotomy** for very large stones or with other open surgery.
+- **Transurethral pneumatic lithotripsy:** there is a dedicated instrument that passes through a **25 Fr sheath** and has a channel for the lithoclast rod (the name was not recalled in class).
 - **Laser vs pneumatic:** pneumatic is faster for large hard stones; laser is slow for large calcium oxalate stones, but most bladder stones are infection or uric-acid stones that dust well even with laser. A practical combination: laser to make holes (roughen a large round stone) → lithoclast to break → evacuate → crusher for the remaining pieces. Stone density and energy source decide.
 
 ---
@@ -684,6 +702,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ### Rigid vs semi-rigid
 - The outer metal is the same. **Rigid** scopes used a **rod-lens system**: bending breaks the rods. **Semi-rigid** scopes use **fibre-optic bundles**: they can bend to some extent without breaking the fibres. (A class answer that "semi-rigid has less air gap between the rods" is wrong: it has no rods.)
+
+### Uses from the urethra upwards (taught)
+- **Diagnostic:** urethral stricture (site, length and whether it can be passed, without damaging the urethra so later treatment is easier); prostatic enlargement; bladder-neck contracture; trigone and ureteric orifices (are they adequately open); ureter up to the PUJ for a mass or stricture in haematuria. **It cannot show the calyces.**
+- **Therapeutic (lower tract):** laser incision of a urethral stricture; fulguration of posterior urethral valves in a child when no paediatric resectoscope is available (difficult: the scope is long and the penis/urethra short); dilation of the ureteric orifice over a wire or ureteric catheter; serial ureteric dilation; removal of VUJ and ureteric stones.
+- **Ureteric mass:** don't name "fulguration" as the treatment without qualifying it: biopsy comes first, and fulguration is only for selected low-risk tumours.
 
 ### Fibre size in the ureter
 - **200 µm vs 365 µm:** the 365 µm fibre is stiffer (good tip stability, less oscillation, faster fragmentation), but it produces a **bigger cavitation (vapour) bubble** and spreads more energy to the ureteric wall: a cause of strictures even when "I was only on the stone".
@@ -762,6 +785,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Logic (intuitive, "American", positive) vs anti-logic (European, counter-positive):** lever down → tip down (logic) or lever down → tip up (anti-logic).
 - **Three movements:** **macro-rotation** (wrist), **micro-rotation** (left hand twisting the shaft), **in-and-out** movement.
 - **Single-use digital scopes:** no reprocessing and no repair cost; in the exam be ready to describe both kinds.
+- **Passive deflection to reach a hidden lower calyx:** with the scope already fully deflected, push it further so it bends against the wall. In the class video this showed missed lower-calyceal stones and the narrow neck of a calyceal diverticulum behind them.
+- **Laser near the mucosa / thinned cortex:** holmium penetrates 0.3–0.4 mm and TFL 0.1–0.2 mm; firing on the mucosa makes only a tiny puncture (≈200 µm × 0.4 mm). Energy injures structures outside the kidney only if the cortex is thinner than that. Cutting through intrarenal adhesions from previous procedures is usually harmless.
+- **Hugely dilated, poorly functioning system:** RIRS is hard ("catching a small fish in a big ocean"): moving between calyces is difficult, fragments hide in mucosal folds, and dust clears poorly because the kidney drains poorly. PCNL is easier in a dilated system. If RIRS must be done (e.g. a high-risk patient), use a **suction access sheath** to decompress the system and clear dust.
 
 ---
 
@@ -770,7 +796,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > **Instrument card — Ureteral access sheath (UAS)**
 > - **Identify:** "ureteral access sheath, 10/12 Fr, 45 cm, hydrophilic, with dilator (obturator)".
 > - **Parts:** inner dilator/obturator with tapered tip (Luer lock at the hub for contrast, ratchet lock to the sheath funnel); outer sheath (hydrophilic coat, radio-opaque tip marker, wire-reinforced); proximal funnel.
-> - **Sizes:** inner/outer **9.5/11.5, 10/12, 10.7/12.7 (Cook), 12/14, 14/16 Fr**; lengths **35 and 45 cm** standard (shorter, e.g. 28 cm, for children; range 20–55 cm).
+> - **Sizes:** inner/outer **9.5/11.5, 10/12, 10.7/12.7 (Cook), 12/14, 14/16 Fr**; lengths **35 and 45 cm** standard (35 cm normally in women; 28 cm for children; range 20–55 cm).
 > - **Uses:** repeated atraumatic access for flexible URS; better outflow → lower intrarenal pressure and temperature; fragment retrieval; protects the scope from buckling; UTUC biopsy.
 > - **Assembly and use:** over a stiff wire (zebra/Amplatz) under fluoroscopy, tip **just below the PUJ**; remove the dilator.
 > - **Sterilisation:** single use (supplied sterile).
@@ -781,12 +807,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - A **9.5/11.5** sheath suits **fibre-optic** scopes; a **digital** scope (7.5–9.5 Fr) needs at least **10/12** (or 10.7/12.7).
 - **Calibration rule:** if a **6/7.5 Fr semi-rigid URS** passes smoothly, a **9.5/11.5–10/12 sheath** usually goes; if an **8/9.8 Fr URS** goes, a **12/14** sheath goes. If only a 4 Fr goes and a 6 Fr does not, you may try backloading the scope, but stenting is safer.
 - The URS must go in **completely** (the shaft widens proximally; at the VUJ the mucosa blanches); then the sheath usually follows. A **new** sheath goes in more easily than a reused one. If it stops midway, a shorter sheath can still give stability; if the ureter is tight, stent and come back.
-- Access sheaths are used in primary (non-stented) cases too, after calibration; pre-stented ureters take them easily.
+- Access sheaths are used in primary (non-stented) cases too, after calibration. **Ureters likely to take a sheath easily (compliant):** previous URS, elderly patients, pre-stented ureters, and ureters with a lower-ureteric stone (already dilated above it).
+- **Bilateral or contralateral small stone:** stents are not needed routinely before RIRS now that scopes are smaller and sheaths better. Counsel that you will calibrate the ureter; if it takes the sheath, finish in one stage; if it is tight, stent and come back.
 - **Sheathless RIRS** is practised by some.
 
 ### FANS (flexible and navigable suction access sheath)
 - The distal part is flexible so it follows the scope into the calyx; it **goes across the PUJ** (traditional sheaths stay below it).
 - **Parts:** shaft, separate **suction side channel**, central working port with a rubber valve, and a **slit-like opening** on the handle that you cover with a finger to apply suction (uncover to stop).
+- **Lengths:** 40 cm and 50 cm.
 - **Connection:** tube from the side channel to the suction bottle/machine; suction about **150 mmHg**; irrigation set slightly higher than routine.
 - **Use:** continuous suction during dusting (clears the "snow-storm" and keeps pressure low), or selectively off while lasering; at the end, retrieval: withdraw the scope slowly and fragments follow it into the sheath.
 - **Concerns:** long-term effect of a large sheath across the PUJ (stricture), radiation needed to navigate, the sheath getting stuck, difficulty controlling suction (low → poor clearance; high → the system collapses and fragments don't come out). Still under evaluation; it has allowed 2.5–3 cm stones to be attempted.
@@ -795,6 +823,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Standard exam answer:** up to **2 cm, non-lower-pole** (pelvic, upper or middle calyx). A 2 cm lower-pole stone can be a real challenge.
 - **Volume matters more than diameter:** 2.5 × 2 × 1.5 cm may equal a "4 cm" stone. Ask the radiologist for **stone volume** and **HU measured in bone window**.
 - Hard stones (> 1000–1200 HU) dust slowly; one faculty limits RIRS to ≈15 mm unless HU < 800, and to 12 mm if 1200–1400 HU. Choose a stone you can finish in **about 1 hour of laser time**; otherwise stage, or choose mini-PCNL.
+- **Stone hardness and dusting time:** stones < 600 HU dust very easily and quickly; > 1200 HU need much more effort and time. Shape matters as much as diameter: 2 × 1 × 0.5 cm can be attempted, 2 × 1 × 2 cm is a problem. **Multiple large stones should not be attempted by RIRS.**
 - **Lower-pole anatomy for a lower-pole stone:** **infundibulopelvic angle**, **infundibular length** and **infundibular width** (not just "simple or compound calyx"). Width > 5 mm is favourable. Class quoted a long infundibulum as > 1.5 cm **(Correct: the commonly used cut-off is infundibular length > 3 cm (Elbahnasy), with IPA < 30–45° and width < 5 mm unfavourable)**.
 - Reposition lower-pole stones to an upper/middle calyx (with a basket) before lasering.
 
@@ -807,6 +836,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Equipment: stuck sheath/scope, deflection won't reverse, broken fibre, broken/trapped basket in the PCS | Stent symptoms, urinoma | |
 
 - **Bleeding during RIRS:** diffuse red field (congested mucosa, sheath or wire trauma) → gentle irrigation and wait; a little contrast helps the blood settle and shows extravasation. A visible spurter (e.g. after incising a diverticular neck) → defocused laser from a distance (difficult and risky). Bleeding with clear vision but a perirenal collection/urinoma → control irrigation. If vision is lost, stent and come back after a few days.
+  - **Vision lost:** place a DJ stent, abandon, and put in a **22–24 Fr three-way Foley** (clot retention is common). With real active bleeding, keep the patient in theatre for a while after catheterisation rather than shifting him; a clot evacuation may be needed.
+  - **Never raise irrigation pressure to "stop" bleeding:** it only hides the bleeding, which restarts when pressure falls. Keep gravity irrigation (about 20–40 mL/min was quoted). Bleeding that settles with high pressure and returns as soon as irrigation is reduced is a **danger sign: stop the procedure**.
+  - **Bleeding is often caused by excess intrarenal pressure**, especially in congested or dilated systems. It can mean **forniceal rupture**, or even rupture of a grossly hydronephrotic kidney, with a large retroperitoneal haematoma (one patient with a 2 L haematoma developed sepsis and died). Get an ultrasound on day 2 if the vital signs are not settling or haematuria comes and goes.
+  - **Pressure-sensing scopes:** after a forniceal rupture the sensor reads a low intrarenal pressure because fluid is escaping, not because pressure is safe. Don't keep increasing irrigation because "the pressure is normal".
 - **Air bubble in an anterior lower calyx** hiding the stone: stop irrigation and **aspirate** so the calyx collapses and the stone falls in front of you; repeat two or three times. Air bubbles also help identify anterior calyces. (In the semi-rigid era the same trick brought a pelvic stone down.)
 - **Positioning tip:** tilt the table so the calyx you are working in is **non-dependent** (e.g. left lower calyx: head down, left side up; upper calyx: slightly head up) so dust drains out and fragments don't hide behind it.
 
@@ -846,6 +879,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - A new digital flexible scope has a **pressure sensor** in the tip.
 
 ### Pressure and temperature in RIRS
+- **Three reasons irrigation is needed in URS/RIRS:** clear vision, keeping the ureter open (it collapses without flow), and keeping intrarenal temperature down.
+- Gravity alone gives the needed 30–35 mL/min only when the channel is empty; with an instrument in the channel some pressurisation is necessary.
 - Keep **intrarenal pressure low**: a student's "< 20 cm water" was not accepted as the answer; the point is to irrigate only enough for vision.
 - **Gravity bottle ≈80 cm** with intermittent boosts; no continuous high pressure.
 - **Irrigation of about 30–35 mL/min** is needed to stop intrarenal temperature rising; zero or low irrigation lets the temperature rise fast. Balance flow (vision, temperature) against pressure (infection); "sub-optimal vision with low pressure" is no longer the advice.
@@ -880,7 +915,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ### Basket stuck with a stone (taught)
 - **Old method:** dismantle the handle, cut the basket wires, remove the scope, go back alongside the basket, break the stone, then remove the basket and stone (or open).
-- **Today:** use the **correct size basket**. With a **1.7 Fr basket** a **200 µm laser fibre passes alongside it in the same channel**, even in a 6 Fr URS: laser the stone in the basket (lowest energy; don't hit the wires) until it releases. "Try it in your next case."
+- **Today:** use the **correct size basket**. With a **1.7 Fr basket** a **200 µm laser fibre passes alongside it in the same channel**, even in a 6 Fr URS: laser the stone in the basket at the **lowest possible energy** (any hit on the wires breaks the basket) until it releases. "Try it in your next case."
 
 ### Anti-retropulsion devices and manoeuvres
 | Device | Features |
@@ -899,11 +934,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Properties:** **coherence** (waves in phase in time and space), **collimation** (parallel, no divergence), **monochromatic** (single wavelength).
 - **Pulsed vs continuous wave:** pulsed delivers bursts of energy (good for stones, harder to control in soft tissue); continuous wave delivers constant output (stable, easy to control, good for soft tissue).
 - **Continuous-wave lasers:** Tm:YAG, KTP/green light, diode, Nd:YAG; **pulsed:** Ho:YAG; TFL can work in pulsed or continuous mode.
+- **Applications of lasers in urology:** soft-tissue incision (urethral stricture, posterior urethral valves, endopyelotomy, bladder-neck contracture) with Ho:YAG and Nd:YAG; resection/ablation (BPH, urothelial tumours); lithotripsy.
+- **Laser–tissue temperatures (as taught):** coagulation at about 100 °C; vaporisation at about 300 °C. With holmium in BPH: enucleation, ablation or resection (HoLEP/HoLAP/HoLRP).
 
 ### Holmium:YAG
 - Wavelength **2100 nm** (class said "210 nm") **(Correct: 2100 nm, i.e. 2.1 µm, in the infrared)**; absorbed by water within **0.4 mm** of the fibre tip; photothermal (thermomechanical) action; works in contact and near-contact.
+- **Stone mechanism:** the class described plasma formation between the fibre tip and the stone, creating an acoustic shock wave that breaks it along fracture lines **(Correct: holmium lithotripsy is mainly photothermal. Water in and around the stone is superheated, and the vapour bubble collapses with little shock wave. Plasma/shock-wave lithotripsy describes pulsed-dye/Q-switched Nd:YAG (FREDDY) lasers)**.
 - Generator: a flash lamp pumps a YAG crystal doped with holmium ions between two mirrors; photons are reflected back and forth and amplified ("pumping") and exit through one opening. The flash lamp is fragile, so a holmium machine must be moved carefully.
-- **Heat:** most energy is lost as heat (only a little is absorbed as laser light); water cooling/refrigeration is needed, so machines are bulky. Class teaching: each cavity gives about **30 W**, so machines are 30, 60, 90 or 120 W; a "100 W" laser is really 90 W with software tweaks.
+- **Heat:** most energy is lost as heat (only a little is absorbed as laser light); water cooling/refrigeration is needed, so machines are bulky. Class teaching: each cavity gives about **30 W**, so machines are 30, 60, 90 or 120 W; a "100 W" laser is really 90 W with software tweaks. Each cavity overheats, which originally capped output at about 30 W; high-power machines combine several cavities into one output and need a **vapour-compression refrigeration** system.
 - **Contact and non-contact:** fragmentation is in contact (pin the stone against the wall and fire); dusting and pop-dusting are non-contact; HoLEP dissection works best slightly away from the tissue (beginners tend to touch it).
 
 ### Thulium lasers
@@ -913,7 +951,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ### Settings
 - **Three settings: energy (J), frequency (Hz), and pulse width (short/long)**. Power (W) = energy × frequency. Frequency is essentially **speed**. Pulse width is the most important today.
-- **Pulse width:** **short pulse = fragmentation**; long pulse = dusting and popcorning. Machines offer fixed modes (fragmentation, dusting, popcorn, ablation) which are preset pulse widths.
+- **Pulse width:** **short pulse = fragmentation**; long pulse = dusting and popcorning. Machines offer fixed modes (fragmentation, dusting, popcorn, ablation) which are preset pulse widths; on new machines **every mode is long-pulse except fragmentation, the only short-pulse mode**.
 - **Hammer analogy:** short pulse = short, powerful hammer stroke → breaks into pieces; long pulse, kept slightly away → dusting.
 
 | Technique | Settings (classical) | Fibre position |
@@ -923,9 +961,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | **Chipping** | Moderate | Edge of the stone, held steady; small chips |
 | **Pop-dusting** | Low energy, high frequency | Near but not touching; fragments in a **small closed calyx** |
 | **Pop-fragmentation** | High energy (≈1.2 J), medium frequency (≈15 Hz) | As above, for hard (> 1000 HU) fragments |
+- Textbook settings quoted: dusting low energy (≈0.5 J), high frequency; fragmentation high energy, low frequency; popcorning "high energy and high frequency". Popcorn really has two settings: **pop-fragmentation** (high energy, medium/high frequency, ≈1.2 J × 15 Hz) for hard stones > 1000 HU, and **pop-dusting** (low energy, high frequency) for low-HU stones.
 - **Popcorning works only in a small calyx**, never in the renal pelvis or ureter; it needs a few minutes; don't overdo it.
 - **Ureter:** fragmentation only, lowest energy, **work from the centre of the stone outwards**; no dusting/popcorning; some advise avoiding TFL in the ureter (holmium is safer). **Kidney:** from the periphery to the centre.
-- **"Taste the stone":** start low (e.g. 0.4 J at 30–40 Hz with holmium; TFL starts around 1 J × 6 Hz ≈ 6 W, or 0.1–0.6 J); soft uric-acid stones (HU 350–400) break at low energy, so step down; hard calcium oxalate/phosphate stones need more energy, so step up. If nothing happens at low energy/high frequency, the stone is hard: raise the energy (e.g. 1.2 J × 15 Hz), then return to low energy/high frequency to dust the pieces.
+- **"Taste the stone":** start low (e.g. 0.4 J at 30–40 Hz with holmium; TFL starts around 1 J × 6 Hz ≈ 6 W, or 0.1–0.6 J). Holmium heats the fluid less than TFL, so with holmium the frequency can go up to about 60 Hz with energy as low as 0.1 J (0.1 J × 60 Hz dusts well); the 1 J × 6 Hz start belongs to TFL. Soft uric-acid stones (HU 350–400) break at low energy, so step down; hard calcium oxalate/phosphate stones need more energy, so step up. If nothing happens at low energy/high frequency, the stone is hard: raise the energy (e.g. 1.2 J × 15 Hz), then return to low energy/high frequency to dust the pieces.
 - **Power limits:** kidney **≤ 15–20 W** total (Traxer's latest advice; earlier 25 W; some now say 6–10 W: "you are baking the kidney"); frequency not above ≈25 Hz in some recommendations; ureter **≤ 6–8 W**.
 - **Temperature depends more on frequency than on energy:** at high frequency many pulses hit only the fluid and heat it. TFL's water absorption is about 4 times holmium's.
 - **5 seconds on, 5 seconds off** (stop–start lasing) lets irrigation cool the system and the dust settle.
@@ -954,7 +993,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Time limit:** finish an endourological procedure in **≤ 60 min** (one expert's outer limit for RIRS: 80 min; large stones sometimes extended up to 2 h, not advised); reassess at 50 min (a Nadiad study showed infective complications rise beyond 60 min); stage rather than prolong. Complex PCNL may take up to 2 h.
 - **Dust first, then fragment and retrieve** a few pieces for **stone analysis**; there is no "clinically insignificant residual fragment" (1–2 mm fragments still bring patients back to emergency); bulky debris is undesirable (CROES data).
 - Pick up fragments through an access sheath if the stone doesn't dust; do a check-RIRS at stent removal (3 weeks) rather than a CT if not stone-free on day 1.
-- A 5 Fr stent after popcorning helps fragments pass (allow 2–3 weeks).
+- A 5 Fr stent after popcorning helps fragments pass (allow 2–3 weeks). After ESWL, 2–4 mm fragments mostly cleared, which is why small fragments left after popcorning may still pass; but current studies aim for complete stone-free status.
+- **Laser haemostasis (spurter in the kidney):** use the **haemostasis mode** (TFL) or long pulse at about 1 J and about 10 Hz (class figure garbled as "1–10"; haemostasis needs more frequency). Keep the fibre **defocused, a little away from the bleeder**, never touching it: touching makes it bleed more. A **Bugbee electrode** is a little safer than the laser, but coagulating in the kidney is risky (you can go deep). In PCNL prefer tamponade/nephrostomy; in RIRS wait about 5 minutes first.
 - Large stone volume → staged RIRS or mini-PCNL; volume matters more than diameter; multiple big stones should not be attempted by RIRS.
 
 ### Other intracorporeal lithotripters
@@ -1092,7 +1132,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Material: polyurethane, silicone, metallic.
   - Duration: short-duration vs long-lasting (6 months–1 year).
   - Sizes 3–7 Fr; lengths 16–28 cm.
-- **Older insertion trick:** straighten the stent on the stiff end of a guide wire and pass it like a ureteric catheter. Now it is passed over a guide wire.
+- **Older insertion trick:** straighten the stent on the stiff end of a guide wire and pass it like a ureteric catheter. Now it is passed over a guide wire. A stent **closed at one end** can still be used by cutting off the closed tip so it passes over a wire.
 - **Look at the imaging before stenting:** a pelvic or horseshoe kidney needs a shorter stent, and the C-arm operator needs to know where to focus.
 
 ### Steps of DJ stenting (what to say)
@@ -1113,6 +1153,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 |---|---|---|
 | Stones, papillary necrosis, clots, fungal ball | Ureteric tumour, stricture (TB, radiation, iatrogenic) | RPF, retroperitoneal/pelvic tumours, nodes, pregnancy |
 - Also: after URS/PCNL/ESWL of large stones; **pyeloplasty, reimplantation, ureteric injury repair**, transplant; pre-operative identification in pelvic surgery; urinary fistula; infected obstructed kidney. (Write the indications down once systematically so you remember them.)
+- **Diagnostic DJ trial (adult with a dilated PUJ, unclear whether the pain comes from it; equivocal renogram, preserved function):** if the pain goes with the stent, this strongly supports pyeloplasty (examiners prefer "operate" over "remove the stent and observe"); if pain persists for about a month, look for another cause. **Adults only:** in a child with doubtful obstruction, follow up with ultrasound and a repeat renogram instead.
+- **Avoid a pre-operative stent when pyeloplasty is planned:** it inflames the ureter and pelvis and makes surgery harder. Stent first only if infection needs drainage.
+- **Grossly dilated kidney:** a DJ (or other drainage) for 4–6 weeks followed by a repeat renogram gives a truer split function.
 
 ### Complications (from common to rare)
 - **Stent-related symptoms** (frequency, urgency, dysuria, suprapubic pain, flank pain on voiding from reflux; practically every second patient), UTI, haematuria.
@@ -1204,6 +1247,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Ultrasound-guided:** probe on the back, moving laterally then downwards; the first fluid-filled cavity seen is the dilated posterior calyx; a puncture guide helps; confirm with contrast and wire. Some Japanese and Chinese surgeons do the whole procedure without fluoroscopy; it needs great experience (judging overshoot is hard); not for the exam.
 - **Endoscopy-guided (ECIRS):** flexible ureteroscope in the target calyx; the needle is seen entering the centre of the papilla; a through-and-through wire; the dilator stops just inside the papilla, so no overshoot.
 
+### Puncture planning and practical points
+- **Plan the puncture from the plain X-ray KUB:** compare stone density with bone, count the ribs, see the stone shape. On CT always look at the **liver and spleen** (and retrorenal colon) so they come to mind when you puncture.
+- **RGP is a standard step of PCNL** (omit only with a purely ultrasound-guided technique). Even with ultrasound puncture keep a ureteric catheter, because dilation is still done under fluoroscopy.
+- **RGP technique tips:**
+  - **Save a plain (pre-contrast) fluoroscopy image** on the second monitor (some take it after the needle is positioned). Once contrast is in it is easy to lose which calyx holds the stone.
+  - **Do the RGP in lithotomy and video it:** contrast reaches the dependent calyces first, and in the prone position the posterior calyces may not fill. Let minimal contrast puddle into the posterior calyces to locate them.
+- **Thin, dilated or redo kidney:** use a **fresh, sharp needle with a sharp tap**. A blunt needle pushes the thin parenchyma ahead of it instead of entering.
+- **Bloody aspirate on puncture:** if blood keeps coming despite flushing from below, **don't dilate that tract**. Withdraw and make another puncture.
+
 ---
 
 ## 30. Tract dilators: fascial, Amplatz, Alken, balloon, screw; Amplatz sheath
@@ -1231,6 +1283,13 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - **Viva points:** why the bead is 9 Fr; why the rings; reusable; continuous tamponade.
 
 - **Why the bead is 9 Fr:** the first (9 Fr) dilator fits snugly and cannot go beyond it, so it does not overshoot. The ring inside the distal end of each dilator lets it slide on from your end but stops it going further than the previous one.
+- **Every Alken dilator must be present and used in sequence; none may be skipped.** Each tube has a stop at its back end so it cannot override the next; if one is missing the set is useless and can **core out a biopsy of the kidney**.
+- **Advantages (as taught):** tamponade is kept; the metal is rigid, so the guide wire does not buckle and the tract stays straight, with no false passage and less bleeding.
+- **Redo/fibrotic or thin dilated kidney:** prefer Alken metal dilators: they keep constant tamponade and the tract is less likely to be lost (wire and sheath slip easily in a thin parenchyma).
+- **Fascia too tough for fascial dilators:**
+  - Use the **Alken cannula with its half-sheath**: dilate the fascia with the metal cannula, advance the half-sheath, remove the cannula, pass the guide rod through the half-sheath, then remove the half-sheath.
+  - Or **reverse the guide rod**: pass its conical (non-beaded) end first to open the fascia, withdraw, turn it round, and reinsert the beaded end.
+  - **Never say "artery forceps"** to open the fascia in the exam.
 
 > **Instrument card — Amplatz dilators and sheath**
 > - **Identify:** "Amplatz renal dilator set (PTFE) with Amplatz working sheath".
@@ -1243,6 +1302,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - **Viva points:** Alken vs Amplatz vs balloon; bevelled sheath.
 
 - Class: some surgeons dilate in **a single step** with a large Amplatz dilator; it bleeds a lot and is not advised. The single Amplatz dilator is used routinely for **under-dilation** after regular dilation, and for a **relook through an established tract** (slide the sheath over it).
+- **Disadvantages (as taught):** the guide is stiff, so if the path has a kink it is hard to follow and the tract must be straight; there is bleeding each time a dilator is removed.
+- **Cobra (guide) catheter + Amplatz:** possible, but then fascial/Amplatz dilators are used, not metal ones. The guide rod belongs to the Alken system ("Alken metal telescopic dilator").
 - **Bevelled end:** can compress a bleeder without blocking vision; one side extends further into a non-dilated calyx; easy repositioning; but the eddy-current (vacuum) effect for fragment removal is harder, so straight-ended sheaths are made for mini-PCNL.
 
 > **Instrument card — Balloon dilator**
@@ -1272,6 +1333,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Needs space in the calyx | Less | **Yes**: the conical tip needs room; if the stone fills the calyx the terminal millimetres are not dilated and the sheath stays outside | Tip just inside the calyx |
 | Reuse | **Reusable, autoclavable** | Single use | Single use, costly |
 | Wire kinking | Possible | Less | Less |
+
+### Calibrating the infundibulum and sheath position
+- **Calibrate the infundibulum:** lay a metal (Alken) dilator on the abdomen beside the infundibulum you plan to cross and compare on fluoroscopy, to estimate the Amplatz size it will take.
+- **The Amplatz sheath need not cross the infundibulum into the pelvis.** If the calyx is dilated and roomy, keep the sheath in the calyx and work into the pelvis with the scope. Cross a narrow infundibulum only if necessary (most are narrower than a 24–26 Fr sheath and will tear). The final size is decided on the table, not from pre-operative imaging.
 
 ### Safety wire in PCNL
 - Through the same puncture, never a second puncture: after the first wire, pass an **Alken cannula (≈9 Fr)** or a dual-lumen catheter over it, then a second wire; dilate over one (the working wire); the other stays outside the sheath as the **safety wire**.
@@ -1313,8 +1378,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 - **Choosing:** stone bulk and infundibular width. A large bulk needs a larger tract so big pieces can be removed; around **3 cm** is a reasonable cut-off between mini and standard (one faculty: staghorn or > 3.5 cm → standard). Mini-PCNL suits children, secondary tracts in staghorns and ≈2 cm stones. A 15 mm impacted stone with high HU in a dilated system → mini-PCNL, not standard (a big sheath for a small stone is not justified).
 - **Micro-PCNL:** a tiny tract, but low irrigation and poor vision, no fragment retrieval, no moving between calyces, no stent: only for a small stone (e.g. lower calyx) to be dusted and left to pass.
-- **Ultra-mini set:** for stones up to about 2 cm or secondary stones after the primary tract; the outer-sheath side channel is for **suction**.
-- **Flexible nephroscopy** at the end needs a tract of **at least 16 Fr** and enough space in the pelvis for the scope to bend.
+- **Ultra-mini set:** for stones up to about 2 cm or secondary stones after the primary tract. **3.5 Fr telescope**; the **inner sheath has two channels** (one for irrigation, one working channel for the laser); the **outer sheath (11–13 Fr)** side channel is for **suction**.
+- **Flexible nephroscopy** at the end needs a tract of **at least 16 Fr** and enough space in the pelvis for the scope to bend. The bending segment is long, so from a lower- or middle-calyx tract a flexible nephroscope or ureteroscope is of little use for reaching adjacent calyces; it works better from an upper-calyx tract or retrogradely through the ureter.
+- **LithoClast Trilogy (single probe):** the outer pneumatic component cracks the stone, the inner ultrasonic component reduces it further, and simultaneous suction evacuates the fragments. The class's choice to **prevent fragments migrating into small, hard-to-reach calyces** in a complex stone (e.g. HU > 1000).
 
 ---
 
@@ -1331,7 +1397,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### Anaesthesia and position
 - **GA preferred** (controls respiration, breath-hold during puncture, stable kidney); spinal acceptable. Insist on GA for long cases (staghorn: prone chest compression for a long time), supracostal/upper-calyx punctures (spinal wears off, pain) and high-lying kidneys.
 - Prone or supine PCNL.
-- **Ureteric catheter:** tie it to the Foley with silk and wrap both in a sterile towel; when turning prone (3–4 people; head and legs; upper limbs rotated, not abducted) make sure neither the Foley nor the ureteric catheter is pulled out (pulling the Foley pulls the ureteric catheter with it). Padding as per routine.
+- **Ureteric catheter:** tie it to the Foley with silk and wrap both in a sterile towel; when turning prone (3–4 people; head and legs; upper limbs rotated, not abducted) make sure neither the Foley nor the ureteric catheter is pulled out (pulling the Foley pulls the ureteric catheter with it). Padding as per routine: no bolster or sandbag is needed, only cotton padding.
 - **C-arm position:** for prone PCNL keep the C-arm on the **same side as the kidney** (you will turn the patient); ideally at the **head end** so upper and lower punctures are both visible; mobile monitors make this flexible.
 
 ### Steps (student's answer; mostly right)
@@ -1350,12 +1416,55 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Pus on puncture:** abandon, drain with a nephrostomy/pigtail, come back after a few days. Proceed only if the urine was already treated with antibiotics for days, culture is sterile/insignificant and stone load is small. "Wherever you see pus, abandon and come out."
 - **Fragments pushed outside the collecting system through a perforation:** don't chase them; small fragments can be left (explain the opacity on later X-rays; they may cause fibrosis); finish quickly or place a nephrostomy and come out.
 - **Duration:** about 90 min maximum (stop earlier if bleeding).
+- **Pus in a closed calyx** may not drain through the ureteric catheter at cystoscopy and shows up only at puncture: drain it with a small pigtail/nephrostomy and return after 2–3 days.
+- **Pus from the ureteric catheter or turbid urine on puncture (exam answer):** don't proceed. Drain and come back; don't "watch whether it clears" in the exam.
+  - **Gentle dilute-contrast RGP first:** if the whole system fills and drains, a DJ may suffice. If calyces don't fill or show filling defects (debris, old clots, pus flakes, fungal balls), place PCNs. With thick pus, up to **three separate PCNs** (one per major calyx group) may be needed for a staghorn.
+  - PCN drainage has not been proven superior to DJ drainage, but a PCN can be larger bore and keeps evacuating.
+  - Send cultures; return when counts and creatinine settle (about a week).
+- **Bilateral stents in a unilateral infection:** stenting the clean side too can carry infection to the uninfected kidney. If only one side is infected, drain that side (PCN) and don't stent the other, especially if it is to be operated in the next few days. Stent both sides only if both are infected or obstructed.
+- **Gross bleeding suspected:** stop, place a nephrostomy, clamp it, stabilise, and plan the next procedure, possibly through a different puncture.
+
+### Staghorn and complex stones
+- **Staghorn complexity (how to answer):**
+  - Unilateral or bilateral; stone size, shape, density, composition and volume; partial (pelvis + one calyx) vs complete (pelvis + all calyces); the pelvicalyceal anatomy.
+  - Name a score: **Guy's stone score** or the CROES nomogram. A higher score means a more complex PCNL and a lower stone-free rate. Class wording of the grades was muddled **(Correct: Guy's grade I = solitary stone in mid/lower pole or simple pelvic stone; II = solitary stone in upper pole, multiple stones in a simple-anatomy kidney, or solitary stone in abnormal anatomy; III = multiple stones in abnormal anatomy, calyceal diverticulum stone or partial staghorn; IV = complete staghorn, or any stone in spina bifida/spinal injury)**.
+  - Use it to counsel: number of tracts, staging, possible relook, transfusion, residual stones.
+- **Plain X-ray KUB is still mandatory with USG and CT:** it gives the whole stone morphology on one static film and helps puncture planning. Ultrasound sees one part at a time ("blind men and the elephant"), and CT reconstructions are computer-generated. **CT is still required for complex stones**; X-ray plus USG is not enough.
+- **Improving the stone-free rate in a staghorn (how to answer):**
+  - Choose the calyx that gives the most access (usually an **upper calyx**, which reaches the upper calyx, renal pelvis, lower calyx and upper ureter). In complex stones a **middle-calyx puncture** often clears most of the stone (≈70%).
+  - **Pre-place wires** in peripheral calyces with larger stones so they can be dilated if needed (more standard or mini tracts).
+  - **Flush small calyceal stones into the pelvis** by injecting saline through an initial puncture needle (no dilation needed).
+  - **Flexible nephroscopy** (needs a tract of at least 16 Fr and a pelvis roomy enough for the scope to bend).
+  - **ECIRS:** the flexible ureteroscope only moves stones with a basket into the pelvis near the Amplatz sheath ("passing the ball"); they are removed or broken through the nephroscope.
+  - **ESWL** at the end for small residual stones.
+- **Several 7–8 mm calyceal stones plus one 2 cm stone:** PCNL with a flexible scope to bring the small stones into the pelvis, flushing through a needle, or supine ECIRS planned from the start.
+- **ECIRS vs prone PCNL for staghorn:** ECIRS can save a puncture and dilation, but with a large upper/middle-calyx load a supine upper-calyx puncture is difficult and risks organ injury. The exam answer is **standard prone PCNL**; mention ECIRS/supine only if asked for options.
+- **Bilateral stones, which side first:** the symptomatic side, the better-functioning side, or the side with the lesser/easier load (clearing one kidney protects it, builds confidence, and leaves the other to be done at ease). With equal function and little load, both sides can be done at one sitting.
+- **Pre-operative antibiotics for staghorn/infected stones:**
+  - Pus cells usually persist in staghorn urine; don't wait for the urine to clear. Operate under antibiotic cover (e.g. oral fluoroquinolone for 5–7 days, or 24 h IV) as per institutional protocol.
+  - Send renal-pelvis urine and **stone culture** at surgery.
+  - A sterile bladder-urine culture in an obstructed system does not mean the kidney is sterile: renal-pelvis and bladder cultures are often discordant, and any growth in renal-pelvis urine is significant.
+- **Checking clearance at the end of PCNL:**
+  - Endoscopy: rigid nephroscope, then a **flexible nephroscope** for calyces at an acute angle.
+  - Fluoroscopy (shows radio-opaque stones only).
+  - **Antegrade/retrograde contrast** through the ureteric catheter **with the Amplatz sheath clamped/blocked** to outline every calyx.
+- **Residual-stone assessment after staghorn PCNL:** X-ray KUB. If doubt remains, NCCT the next day while the nephrostomy is still in, so a missed fragment can be removed through the **same tract (second look)** before discharge. Small residual fragments can be dealt with by RIRS when the DJ is removed.
+
+### Redo PCNL in a dilated, previously operated kidney
+- **Functional scan:** if CT shows reasonable function a DTPA is not strictly needed. Many still get one as a baseline for counselling and medicolegal protection ("my kidney was lost because of your operation").
+- **Expected problems:**
+  - Fibrosis makes puncture and dilation difficult.
+  - Distorted anatomy.
+  - Bleeding (scarred vessels; a thin parenchyma gives little support/tamponade).
+  - Wire and sheath slip out.
+  - Stones migrate in the large system.
 
 ### Nephrostomy, tubeless PCNL and tube removal
 - **Indications for a nephrostomy after PCNL:** planned relook (residual stone), significant pelvic/parenchymal injury or perforation, bleeding (for drainage), infection.
 - **A nephrostomy does not tamponade the tract:** a 24 Fr Amplatz sheath has an outer diameter of ≈26–27 Fr, and a 20 Fr tube cannot tamponade a 27 Fr tract. Its role is drainage.
 - **Tubeless PCNL** (no nephrostomy; "totally tubeless" = no stent either): single tract, stone ≈2–3 cm, complete clearance, no significant bleeding, no perforation, no infection or previous pyonephrosis, no relook planned.
 - **Order of removal:** remove the nephrostomy first (or the Foley first and watch nephrostomy output; if > 500 mL keep the nephrostomy); the tract closes in **2–3 hours** if there is no distal obstruction, so remove the Foley once there is no soakage; DJ removed after 14–21 days. Keep the Foley until any leak stops, to avoid reflux up the stent.
+- **Nephrostomy size:** depends on why you are placing it and at what stage you stopped. **12 Fr** is enough to drain infected urine; frank, thick pus needs 14 Fr (up to 18 Fr). If you stop after dilation, use a tube matching the tract dilated. Usually 12, at most 14 Fr for a drainage-only PCN.
 - **Nephrostomy falls out early:** reinsertion is difficult before the tract is established (the muscle planes close); easier after 72 h.
 
 ### Leak after PCNL
@@ -1367,6 +1476,12 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### Delayed bleeding: pseudoaneurysm and AV fistula
 - **Pseudoaneurysm:** rupture of an arterial wall contained by clot; more proximal (artery only); bleeds when the clot dislodges. **AV fistula:** abnormal communication between artery and vein, more distal. Call it a fistula, not a "malformation".
 - **Management:** if bleeding recurs (second episode), repeated clot retention, or haemoglobin falls despite conservative care, go **straight to conventional angiography with super-selective embolisation**. Don't do a CT angiogram first (two procedures, extra contrast, delay); **DSA is purely diagnostic**; the treatment is endovascular embolisation. First episode: antibiotics (secondary haemorrhage), hydration, observe.
+- **Pseudoaneurysm vs AV fistula by bleeding pattern:** a pseudoaneurysm gives **intermittent** sudden gross haematuria (clot forms and dislodges); an AV fistula gives repeated, more **continuous** bleeding. AVFs typically show once the oedema settles (about day 7). Both are treated by embolisation.
+- **Delayed dark (old-blood) haematuria a week or more after PCNL with Hb down only about 1 g/dL:**
+  - Don't rush to angiography. Admit, keep blood ready, hydrate, give antibiotics and observe.
+  - **Ultrasound** for bladder/PCS clots, stent position, residual stones and perinephric/retroperitoneal collection.
+  - Evacuate bladder clots.
+  - If bleeding with clots **recurs a second time** with nothing else on USG, go straight to **angioembolisation** without a CT angiogram.
 - No angiography in a small town: stabilise and **transfer the patient, going with him yourself**, to an angiography centre; exploration (a purse-string suture at the puncture site, or partial/total nephrectomy if torrential and the other kidney is normal) is the last resort.
 
 ---
@@ -1385,6 +1500,18 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 - **The inner lumen of a 24 Fr two-way is larger than that of a 24 Fr three-way** (part of the cross-section goes to the irrigation channel).
 - **Three-way after TURP:** balloon inflated to ≈**30–50 mL** depending on the prostate size (class answer), with traction for haemostasis.
+
+### Foley balloon inflated in the urethra (severe bleeding after a ward catheterisation, little urine drained)
+- **Decompression haematuria vs urethral balloon injury:** a large volume drained and then bleeding suggests decompression haematuria; bleeding after only 5–10 mL drained suggests the balloon was inflated in the urethra. Ask whoever catheterised about resistance or trauma.
+- **Standard answer:** cystoscopy (flexible if the patient is in ICU), a guide wire into the bladder, a three-way catheter over it, and perineal compression.
+- **A balloon felt in the perineum should not be deflated immediately**: the ruptured spongiosum bleeds heavily once it is deflated.
+- **Blind repeat catheterisation is unwise:** the rupture is wide and usually just distal to a narrowing, so a blind wire or catheter tends to enter the false passage and coil there.
+- **Emergency:** relieve the distended bladder by **suprapubic needle aspiration or trocar SPC**, apply a perineal pressure dressing, and later do the definitive procedure under vision. Account for anticoagulants/antiplatelets.
+- **Before an SPC in casualty, scan the bladder** to exclude a bladder mass.
+- **Practical (not for the exam):** a catheter can be railroaded over a wire passed through it (the class mentioned an 18 G needle and an introducer/dilator; the exact method was not clear).
+
+### Post-TURP epididymitis with chronic retention (1.5 L)
+- Keep the catheter about 3 weeks. For the exam, if the examiner leads towards an SPC, **accept the SPC**: it is easier to defend than a long-term urethral catheter (ascending infection, discomfort). Then trial without catheter; CIC and urodynamics if it fails.
 
 ---
 
@@ -1687,5 +1814,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - **Avoid answers examiners dislike**: dilating a PCNL tract with stone forceps, frusemide before URS, "normal" PCNL, Albarran as routine, dilation with the Otis.
 > - **Numbers win marks**: Fr sizes, colour codes, lengths, Cidex times, laser wavelengths, power limits, stent duration.
 > - **Know what you use**: practical tricks (Pathfinder on the leg, syringe bung, LP needle, wire friction test) show you work in theatre, but give the textbook answer first.
+
+**In the clinical/short-case viva:**
+- **Defend what you said first.** If you chose ultrasound first for colic, justify it (available in casualty, extension of examination, no radiation, pregnancy excluded) rather than switching to NCCT because the examiner asks about CT.
+- **Use exact terms:** "pelviureteric junction obstruction", not "obstructive uropathy"; "previous urological procedures (URS, stone surgery)", not "urethral instrumentation" (even a Foley is urethral instrumentation).
+- **Name the drug, dose and route, not "broad-spectrum antibiotics"** (e.g. cefuroxime 1.5 g IV 12-hourly, paracetamol 1 g). It shows confidence and steers the viva.
+- **Don't open a can of worms:** saying "I will confirm the grade on sonography" invites a question on sonographic grading systems. Stick to what you can defend.
+- **Start a short case as you would on the ward:** vital signs, what you will start, what you will send. The examiner wants to know the patient is safe with you.
+- **Standard answer first, alternatives only if asked:** prone PCNL (not ECIRS or US-only PCNL); PCNL, not RIRS, for a 17 mm pelvic stone with multiple calyceal stones in a dilated system (RIRS ideal < 2 cm).
+- **Don't comment on PUJO from a CT when the stone is sitting at the PUJ:** secondary stones from a PUJO are multiple, rounded and free-floating in the calyces.
 
 ---

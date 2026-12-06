@@ -348,6 +348,15 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 ### Ward case
 - Young man with deep penile swelling and discharge after a procedure (an attempted intervention and closure elsewhere); ultrasound/MRI: multiple echogenic foci (gas) in both corpora with breach of the tunica and spongiosum involvement. **Incision and dependent drainage** of both corpora (communicating), pus culture, catheters placed proximally for **continuous irrigation**, antibiotics; urethral catheter 4–6 weeks because of a corporo-spongiosal communication; later evaluate erections — corporal fibrosis makes a prosthesis difficult; use a **vacuum device for 6–12 months** to reduce fibrosis before implantation.
 
+### Fournier's gangrene (ward case)
+- **Aggressive debridement in one go**, until bleeding edges are reached.
+- **Antibiotics covering aerobes and anaerobes**; control the diabetes.
+- **The testes are spared** (separate blood supply).
+- **SPC only if there is a urethral nidus or stricture.**
+- Dressings for 3–6 weeks.
+- **Closure:** secondary healing, scrotal flaps (if ≥ 40–50% of the scrotum remains) or grafts; thigh pouches for the testes are debated (they stretch the cord).
+- **Severity scores:** FGSI, modified FGSI, LRINEC.
+
 ---
 
 ## 14. All the cases at a glance

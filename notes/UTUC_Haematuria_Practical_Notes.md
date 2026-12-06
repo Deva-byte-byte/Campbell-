@@ -152,6 +152,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Coagulation:** PT/INR and APTT.
 - **Urine cytology:** see section 6.
 - **PSA:** in men in the appropriate age group with haematuria. This is evaluation, not screening.
+- **Drug history that matters:** **metformin** is withheld around iodinated contrast; **SGLT2 inhibitors** predispose to UTI and genital infection.
+
+### Microscopic haematuria: AUA risk strata (haematuria class)
+| Risk | Age | RBC/hpf | Smoking | Work-up |
+|---|---|---|---|---|
+| **Low** | Men < 40, women < 50 | 3–10 | < 10 pack-years | Repeat urinalysis |
+| **Intermediate** | Men 40–59, women 50–59 | 11–25 | 10–30 pack-years | Cystoscopy + ultrasound |
+| **High** | ≥ 60 | > 25 | > 30 pack-years | Cystoscopy + CT urography |
+- Any history of **gross haematuria** puts the patient in the high-risk group.
 
 ### Ultrasound
 - Gives the status of the upper tracts (hydronephrosis, mass, stone).
@@ -197,7 +206,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Send the complete voided sample, not a midstream sample. **[case sheet]**
 - The notebook gives the reason for avoiding the early-morning sample as "we are looking for malignant cells, not RBCs (which will be haemolysed)". **(Correct:** the main reason is that exfoliated cells degenerate during the prolonged overnight dwell in bladder urine.**)** **[case sheet]**
 - In the class case, 40–50 ml of urine was collected on days 1, 2 and 3.
-- **Ask whether the patient is still bleeding before sending cytology.** A sample taken during active bleeding is of little use; send it once the haematuria has settled.
+- **Ask whether the patient is still bleeding before sending cytology.** A sample taken during active bleeding is of little use; send it once the haematuria has settled. If it must be sent during active bleeding, the sample needs **centrifugation**.
 
 ### Voided versus barbotage
 - **Barbotage (bladder wash) or selective upper tract washing/barbotage yields more cells** and gives better results than voided urine.
