@@ -119,16 +119,14 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 - **Spermatic cord:** examine **standing, with and without Valsalva**; then lying down to see whether the veins decompress.
   - **Varicocele:** dilated tortuous veins along the cord, **"bag of worms" on inspection** (not on palpation — saying "bag of worms on palpation" is contradictory), impulse on Valsalva, decompresses on lying down.
   - Get above the swelling? Testis separately palpable? Transillumination? Cough impulse? Hernial orifices?
-- **Inguinal region:** hernia, scars.
 - **DRE:** prostate (prostatitis — boggy, tender), seminal vesicles (normally not palpable; palpable = abnormal, e.g. obstruction), midline cyst **(standard answer)**.
 - Do not over-describe: a varicocele "palpable up to the superficial inguinal ring with a thrill on coughing" is very unusual — describe what you actually feel.
 
-### Clinical grading (say it)
+### Clinical grading (Dubin–Amelar) — say it
 - **Grade 0 (subclinical):** not visible or palpable, detected only on ultrasound/Doppler.
 - **Grade I:** palpable only with Valsalva.
 - **Grade II:** palpable at rest, not visible.
 - **Grade III:** visible through the scrotal skin at rest.
-- (Dubin–Amelar.)
 
 ---
 
@@ -519,3 +517,213 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 - Pain: counsel that it may persist (neuropathic) even after technically correct surgery.
 
 ---
+
+## 20. Case 1: 34M left grade 3 varicocele, fructose-positive azoospermia, raised FSH
+
+> **Ideal case sheet — Case 1: Left varicocele with primary infertility**
+>
+> **Chief complaint:** 34-year-old male, married for 6 years, with inability to father a child, a swelling of the left hemiscrotum × 2 years and an intermittent dragging pain × 6 months.
+>
+> **History of presenting illness:**
+>
+> - Swelling noticed 2 years ago in the left hemiscrotum, gradually increasing, extending up to the root of the scrotum; **disappears on lying down and reappears on standing/walking/activity**; no increase on coughing.
+> - Pain on and off for 6 months, dull and dragging, localised to the left hemiscrotum, worse on prolonged standing, relieved by lying down; no specific triggers.
+> - **Infertility:** married 6 years, unprotected regular intercourse, marriage consummated; wife 30 years with regular cycles and a normal fertility work-up; healthy sexual life, no ED or ejaculatory problems.
+>
+> **Negative history:** no fever, dysuria, urethral discharge, UTI, STD (epididymo-orchitis/MAGI); no cough impulse, irreducible lump, constipation or chronic cough (hernia); no trauma; no flank pain, haematuria (renal/ureteric cause; a renal mass causing a secondary varicocele); no right-sided swelling; no recurrent chest/sinus infections (Kartagener/CF) **(standard answer)**; no loss of libido, gynaecomastia, change in shaving frequency (hypogonadism) **(standard answer)**.
+>
+> **Past / surgical / personal / family history:** no previous scrotal/inguinal surgery, undescended testis, mumps orchitis, torsion; no DM, HTN; no drugs (testosterone, steroids); no alcohol, smoking or other addictions; mixed diet, normal sleep, no stress; no family history of infertility.
+>
+> **General & systemic examination:** normal; secondary sexual characters well developed; no gynaecomastia; abdomen soft, no mass; BP normal; DRE normal.
+>
+> **Local examination:** left hemiscrotum hangs lower; visible dilated tortuous veins along the left cord (bag of worms on inspection), decompressing on lying down; skin normal. On palpation, dilated tortuous veins along the left cord, impulse on Valsalva; can get above; testis separately palpable; no cough impulse; hernial orifices normal. **Testes: right ~ 14 mL, left ~ 12 mL (slightly smaller)**, normal consistency; epididymis not distended; **both vasa palpable**. Right: a few minimally dilated veins palpable at rest.
+>
+> **Provisional diagnosis & differentials:** left grade III varicocele with right grade II varicocele, with primary infertility; (left indirect inguinal hernia; lymph varix; lipoma of the cord — excluded clinically).
+
+### Work-up
+- **Urine routine/microscopy and culture, CBC, creatinine, random blood sugar; semen analysis (two samples); FSH, LH, testosterone ± prolactin, TSH; USG abdomen and pelvis; scrotal Doppler.**
+- **Doppler:** left varicocele, **Sarteschi grade 4** (veins dilated even supine, sustained reflux); right grade 1; left testis smaller (long axis ~ 4.1 cm — below the 4.5–4.6 cm threshold). The report did not state vein diameters or reflux duration properly.
+- **Hormones:** **FSH 16 IU/L (raised)**, LH raised, **testosterone ~ 400 ng/dL (normal)**.
+- **Semen:** normal volume, **fructose positive, azoospermia** (count not reported because there were no sperm; the report must state that the pellet was centrifuged and the WHO edition).
+- **Impression:** fructose-positive azoospermia with raised FSH → **testicular (non-obstructive) failure**, possibly secondary to the long-standing varicocele. Repeat the semen analysis.
+- **Is it intrinsic or due to the varicocele?** Non-invasive: **karyotype** and **Y chromosome microdeletion (AZF)** — positive means intrinsic. Klinefelter is unlikely: testes 12–14 mL and testosterone 400 (Klinefelter testes are < 4 mL with poor virilisation). CFTR is not indicated (vas present, fructose positive).
+- **Testicular biopsy:** **occasional (immotile) sperm** seen → some chance of sperm appearing in the ejaculate after repair; any sperm found are frozen.
+
+### Management and counselling
+- Low but real chance of success (azoospermic, small testes); with pain, a large grade III varicocele and occasional sperm on biopsy → **microsurgical subinguinal varicocelectomy** (left, and right if clinical), with the biopsy/sperm freezing in the same sitting since he is being operated for pain anyway.
+- IVF/ICSI with the frozen sperm can proceed in parallel (wife 30); recheck semen at **3 and 6 months, up to 1 year**.
+- **Patient's questions:** "Will I need surgery sooner or later?" — yes (see section 15). "Will it make me impotent?" — not directly; long-term testosterone fall is possible after 45–50; repair preserves testicular function.
+- **Done in class video:** retroperitoneal high ligation on the left (non-microscopic) — the internal spermatic vein and an external spermatic vein below it were hooked, cut, and the back-flow from the distal end demonstrated, then ligated.
+
+### Lessons
+- Find the real complaint (infertility).
+- Name the investigations; order USG abdomen (missed ureteric stone story).
+- State testicular size and compare sides; grade the varicocele clinically.
+- Know how to read the semen report and that azoospermia needs a centrifuged pellet.
+
+---
+
+## 21. Case 2: 21M twin with a left varicocele (brother operated)
+
+> **Ideal case sheet — Case 2: Left varicocele in an unmarried young man**
+>
+> **Chief complaint:** 21-year-old unmarried male who came to the OPD for advice about a swelling on the left side of the scrotum; his **twin brother** developed pain and heaviness in both testes for two months, was diagnosed with bilateral varicocele and underwent microsurgical varicocelectomy.
+>
+> **History of presenting illness:** swelling of the left scrotum, duration and progression; whether it disappears on lying down; any dragging pain (none — asymptomatic); any right-sided swelling **(standard answer)**.
+>
+> **Negative history:** no trauma, fever, chills, LUTS, infections (epididymo-orchitis); no developmental/congenital anomalies; no previous surgery; no cough impulse (hernia); no abdominal lump or flank pain (secondary varicocele) **(standard answer)**.
+>
+> **Past / personal / family history:** twin brother with bilateral varicocele (operated); no undescended testis, mumps, drugs; addictions to be asked **(standard answer)**.
+>
+> **General & systemic examination:** normal; abdominal examination (masses) **(standard answer)**.
+>
+> **Local examination (photograph):** scrotum normal, rugosity normal; **visible vein on the left** in the standing position; right normal. Examine standing and supine; palpation: dilated tortuous veins, impulse on Valsalva, decompression on lying; testicular size both sides; vas and epididymis; penis.
+>
+> **Provisional diagnosis & differentials:** left clinical grade III varicocele (visible); (hernia, lymph varix).
+
+### Discussion
+- **Say "bag of worms on inspection"**, not on palpation.
+- **Do not say "I will confirm the grade on sonography"** — clinical grading is what matters; sonographic grading opens a difficult line of questioning.
+- **Investigation:** semen analysis (and testicular size). Result: **normal semen parameters**.
+- **Plan:** no surgery now — unmarried, no pain, normal semen. **Periodic review**: clinical examination, watch the testicular size (confirm with ultrasound if a difference appears) and repeat semen analysis at that time or when planning a family. "Regular" means periodic evaluation, not frequent tests.
+- **Absolute indications to intervene** in young men: **testicular size difference (> 20%, 1.5 SD) on scrotal ultrasound** and **deranged semen parameters**; others (e.g. pain) are relative.
+- Bilateral grade III varicocele with normal LH/FSH and good testicular size and deranged semen → operate.
+- **Types of surgery to offer:** open (inguinal, subinguinal, high retroperitoneal), laparoscopic, microscopic; with facilities, **microsurgical subinguinal**. Eponyms: **Palomo** (retroperitoneal, above the deep ring), **Ivanissevich** (inguinal), **Goldstein** (subinguinal); also embolisation.
+- Common sense with sound basics solves most exam problems.
+
+---
+
+## 22. Case 3: 25M primary infertility, bulky cord without impulse (lymph varix)
+
+> **Ideal case sheet — Case 3: Bulky spermatic cord in an infertile man**
+>
+> **Chief complaint:** 25-year-old male, married for 2½ years, with primary infertility.
+>
+> **History of presenting illness:** duration of unprotected intercourse, consummation, coital frequency and timing; wife's evaluation (all other parameters normal); any scrotal swelling or pain **(standard answer)**.
+>
+> **Negative history:** as for infertility (section 2): no mumps, undescended testis, inguinal surgery, drugs, heat exposure; no filarial fever/lymphoedema (lymphatic causes) **(standard answer)**.
+>
+> **General & systemic examination:** normal **(standard answer)**.
+>
+> **Local examination:** spermatic cord feels **bulky**, but **no impulse on Valsalva**; testes and vasa to be documented.
+>
+> **Provisional diagnosis & differentials:** **lymph varix (lymphatic varix) of the cord**; varicocele; lipoma of the cord; encysted hydrocele of the cord.
+
+### Discussion
+- USG reported "dilated tubular structures of about 3 mm".
+- A clinical varicocele is often diagnosed wrongly here. Know the entity of **lymph varix**; without diligent examination it is mistaken for a varicocele.
+- **The sonologist must document**: the dilated structures contain **blood**, diameter **> 3 mm**, and **reflux on Valsalva**. Unless these are fulfilled, a varicocele is not diagnosed clinically or sonographically. Reports should give number of veins, diameter at rest and after Valsalva, and reflux — not just "grade 2/grade 4 varicocele".
+- Management: no varicocelectomy; infertility work-up as usual.
+
+---
+
+## 23. Short scenarios: 15M incidental varicocele; young man with scrotal pain; bilateral varicocele
+
+### 15-year-old boy with an incidental varicocele
+
+> **Ideal case sheet — 15M incidental left varicocele**
+>
+> **Chief complaint:** 15-year-old boy who noticed a swelling in the left scrotum (incidental; no pain).
+>
+> **History of presenting illness:** duration, whether it disappears on lying down, pain/heaviness, sports, growth and pubertal development **(standard answer)**.
+>
+> **Negative history:** no pain, trauma, fever (orchitis); no abdominal lump, haematuria (secondary varicocele — Wilms/renal tumour) **(standard answer)**.
+>
+> **General & systemic examination:** Tanner stage; abdomen.
+>
+> **Local examination:** grade of varicocele (standing/Valsalva/supine); **testicular volume on both sides** (orchidometer and ultrasound).
+>
+> **Provisional diagnosis:** left adolescent varicocele.
+
+- First ask the chief complaint: incidental or orchialgia.
+- Incidental: explain and reassure; the decision in adolescents is based on **testicular size**, not on semen analysis (which may not be possible or appropriate). Compare volumes; follow up; watch for a fall in size on the affected side (the most important factor) and an increase in the varicocele.
+- Intervene for a significant persistent size difference (**> 20%**; see the correction in section 16) or abnormal semen if available.
+
+### Young man with scrotal pain (photograph of a Palomo operation)
+- Techniques by route: **supra-inguinal (retroperitoneal), inguinal, subinguinal, scrotal** (scrotal is obsolete — risk to the artery) **(standard answer for the last point)**.
+- **Indications:** symptomatic varicocele (chronic orchialgia), infertility, **occupational requirement (military, police recruitment)**, hypogonadism/ED with low testosterone (now accepted, as varicocele lowers testosterone).
+- **Varicocelectomy in azoospermia:** when FSH/LH are normal, testicular volume normal, grade II or above, and **the female factor is normal**.
+- **No surgery** if there is a **turgid epididymis** or an **abnormal vas** (obstruction).
+
+### Bilateral varicocele with deranged semen
+- Same grade on both sides with deranged parameters → **operate both at the same sitting**; there is no need for an interval (the concern about initial fall in count or artery injury does not apply with good microsurgical technique).
+
+---
+
+## 24. All the cases at a glance
+
+| Case | Presentation | Key findings | Diagnosis | Management | Lesson |
+|---|---|---|---|---|---|
+| 1. 34M | Married 6 years, left swelling 2 years, dragging pain 6 months | Left grade III, right grade II; left testis smaller; Sarteschi 4; FSH 16, LH high, T 400; fructose-positive azoospermia; biopsy occasional sperm | Varicocele with NOA (secondary testicular failure) | Karyotype/AZF; biopsy + sperm freezing; microsurgical varicocelectomy; ICSI in parallel; semen at 3, 6, 12 months | Find the real complaint; read the semen report; biopsy timing |
+| 2. 21M twin | Unmarried, asymptomatic; twin operated | Visible left varicocele; normal semen | Left grade III varicocele | Observe; periodic clinical/USG size and semen | Bag of worms on inspection; avoid sonographic grading |
+| 3. 25M | Primary infertility 2½ years | Bulky cord, no Valsalva impulse; 3 mm channels | Lymph varix | No varicocelectomy; full infertility work-up | Blood + > 3 mm + reflux needed to call a varicocele |
+| 4. 15M | Incidental left varicocele | Testicular volumes | Adolescent varicocele | Reassure, follow testicular size | Decide on size (> 20%), not semen |
+| 5. Young man | Scrotal pain (Palomo photograph) | — | Symptomatic varicocele | Approaches and indications | Occupational and hypogonadism indications; turgid epididymis/abnormal vas = no surgery |
+| 6. Bilateral | Bilateral same-grade varicocele, deranged semen | — | Bilateral varicocele | Both sides at one sitting | Microsurgery spares the artery |
+
+---
+
+## 25. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Define infertility | No conception after 12 months of regular unprotected intercourse |
+| Fertile window for a 28-day cycle | Days 10–18 from the first day of menses |
+| Significant smoking/alcohol for fertility | > ~ 10 cigarettes/day or ~ 3 pegs/day for 3–12 months |
+| WHO 6th lower reference limits | Volume 1.4 mL, 16 million/mL, total 39 million, total motility 42%, progressive 30%, vitality 54%, morphology 4% |
+| Abstinence before semen analysis | 2–7 days |
+| How many samples? | At least two |
+| Low volume, fructose negative, acidic pH | CBAVD (vas absent) or ejaculatory duct obstruction (vas present) |
+| Low volume, fructose positive | Retrograde ejaculation, incomplete collection, hypogonadism — check post-ejaculate urine |
+| Prolonged liquefaction | MAGI (prostatitis, vesiculitis, epididymitis) — antibiotics |
+| Cryptozoospermia | Sperm only in the centrifuged pellet |
+| Normal morphology criteria | Strict (Kruger/Tygerberg) ≥ 4% |
+| Total asthenozoospermia with normal count | Primary ciliary dyskinesia (Kartagener)/flagellar defect |
+| Vitality tests | Eosin–nigrosin, hypo-osmotic swelling test |
+| FSH > 2 × normal | Primary testicular failure |
+| Genetic tests in NOA | Karyotype and Y microdeletion (AZF) |
+| CFTR testing when? | Absent vas (CBAVD); test the partner too |
+| AZF deletion with no chance of retrieval | Complete AZFa or AZFb |
+| Klinefelter testis volume | < 4 mL (often 1–3 mL) |
+| TRUS indication | Fructose-negative low-volume azoospermia with palpable vasa (EDO) |
+| Role of MRI in infertility | None (investigational) |
+| Biopsy fixative | Bouin's (not formalin) |
+| Histology with poor prognosis after repair | Early maturation arrest, Sertoli-cell-only |
+| Best retrieval method in NOA | Micro-TESE |
+| Testicular size threshold for impaired spermatogenesis | Long axis < 4.5–4.6 cm; volume < 15 mL |
+| Measure testicular volume | Prader orchidometer, Seager caliper, USG (L × W × H × 0.52/0.71); Foley balloon comparison in practice |
+| Clinical grades of varicocele | 0 subclinical; I Valsalva; II palpable; III visible |
+| Ultrasound criteria for varicocele | Veins > 3 mm, blood-filled, reflux on Valsalva |
+| Why left-sided | Right-angle entry into the left renal vein, absent valves, nutcracker, loaded colon, higher hydrostatic column |
+| Mechanisms of damage | Heat, venous hypertension/hypoxia, oxidative stress, reflux of adrenal/renal metabolites |
+| Indications in infertility | Clinical varicocele, abnormal semen, normal/marginal FSH, normal female partner (testicular discrepancy supports) |
+| Contraindications | Subclinical, normal semen, turgid epididymis/abnormal vas, very high FSH, abnormal female partner |
+| Adolescent indications | > 20% volume difference on USG, abnormal semen (relative: pain, bilateral, peak retrograde flow > 38 cm/s) |
+| Lowest recurrence approach | Microsurgical subinguinal (~ 1–2%) |
+| Recurrence after retroperitoneal ligation | 11–30% (collaterals) |
+| Collaterals missed by high ligation | External spermatic (cremasteric), gubernacular, periarterial (venae comitantes) |
+| Palomo / Ivanissevich / Goldstein | Retroperitoneal / inguinal / subinguinal |
+| Structures preserved in microsurgery | Testicular artery, vas with vasal vessels, cremasteric artery, lymphatics |
+| Artery identification | Visual, micro-Doppler, papaverine or lignocaine, keep BP up, 31G needle prick |
+| Tie only or tie and cut? | Tie and cut with a gap |
+| Commonest complication of non-microsurgical repair | Hydrocele |
+| When to repeat semen after repair | 3 months; for azoospermia 3, 6 and up to 12 months |
+| Bilateral varicocele with deranged semen | Both sides in one sitting |
+
+---
+
+## 26. Exam technique
+
+- **Take a varicocele case as a normal case** — full details of each complaint (swelling, pain), then personal history: marital status, children, fertility concerns. When the examiner hints that something is missing, think of **infertility**.
+- **Ask everything; report only what is significant** — not a long list of negatives.
+- **Always state testicular size** on both sides and how you measured it (orchidometer; Foley balloon comparison if no orchidometer — never "compared to the Foley bulb").
+- **Grade the varicocele clinically**; say "bag of worms on inspection". **Avoid volunteering sonographic grading.**
+- **Do not say "routine investigations"** — name urine routine, CBC, creatinine, blood sugar, semen analysis, FSH/LH/testosterone, USG abdomen (the missed ureteric stone).
+- **Justify Doppler** if asked: documentation/medico-legal, testicular volume, other pathology (microlithiasis, tumour, epididymal obstruction).
+- **Read a semen report systematically:** abstinence, volume, pH, liquefaction, fructose, concentration (pellet centrifuged?), total count, motility grades, morphology (criteria), vitality, leucocytes, WHO edition.
+- **Know the indications** (four or five criteria) and the contraindications; mention the female partner every time.
+- **Counsel realistically:** pain may not resolve; in azoospermia the aim is better ART outcomes, not guaranteed natural conception.
+- **Answer the patient's questions directly** ("Will I need surgery?", "Will it cause impotence?") with a clear yes/no and reasons.
+- In adolescents, decide on **testicular size** and semen (if obtainable), and mention medico-legal value of a semen sample.
+- If you have not done microsurgical varicocelectomies, still know the practical artery-identification manoeuvres — they are commonly asked.
+- Use common sense built on sound basics; pause and think before answering.

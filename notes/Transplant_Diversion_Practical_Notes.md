@@ -170,3 +170,190 @@ Compiled from the ward-round and OSCE classes (a post-transplant patient with pe
 - **Bladder before transplant (standard answer):** in PUV/neurogenic bladder, assess capacity and compliance with UDS/VCUG; augment or plan CIC before or after transplant; a defunctioned bladder often recovers.
 
 ---
+
+## 8. Urinary diversion: types and the case sheet
+
+### Types (taught as a one-liner)
+- **Incontinent:** ileal conduit (commonest), colon conduit, cutaneous ureterostomy (single-stoma/bilateral), nephrostomy.
+- **Continent cutaneous (catheterisable pouches):** Kock pouch, **Indiana pouch**, **Mainz pouch**, Miami pouch, colonic or ileal pouches.
+- **Orthotopic neobladder:** Studer, Hautmann, T-pouch, W-pouch.
+- **Rectal reservoirs:** ureterosigmoidostomy, Mainz II (sigma-rectum pouch).
+- **Contraindications to a neobladder (class):** positive urethral margin, prostatic stromal invasion with positive apex/urethral frozen section (stromal involvement alone is no longer an absolute contraindication), **creatinine >2.5 mg/dL** (or eGFR <35–40 — reabsorption causes metabolic acidosis with cardiac and bone effects), inability to self-catheterise, poor manual dexterity/cognition, liver dysfunction, inflammatory bowel disease, previous pelvic radiotherapy (relative) **(standard answer for the eGFR and other items)**.
+- **Organ-preserving cystectomy in women:** young women whose family is not complete, tumour away from the posterior wall and bladder neck with negative margins — uterus and vagina also give a support for the neobladder.
+
+### Case sheet points for a patient with diversion
+- Original disease (bladder cancer — stage, histology; neurogenic bladder; trauma), date and type of diversion, surgical events, post-operative course, follow-up compliance (**loss to follow-up for 2 years is a red flag**).
+- Symptoms: stoma output (reduced/absent), stoma appearance, flank pain, fever, abdominal pain/distension, vomiting, change in bowel habits, mucus, haematuria, parastomal swelling, skin problems, bone pain, tiredness (acidosis), B12 deficiency symptoms, metastasis symptoms.
+- Examination: stoma (colour — dusky/black = ischaemia, retraction, stenosis, prolapse, **parastomal hernia** — soft, compressible, reducible or not, cough impulse), skin, abdomen (tenderness, guarding, rebound — **perforation vs obstruction**), renal angles, urethra (in men with retained urethra — discharge, recurrence), DRE.
+
+---
+
+## 9. Early complications of diversion: leak, how to confirm it, why stents and catheters
+
+### Early complications (standard answer)
+- Urine leak (ureteroileal anastomosis, pouch suture line), bowel anastomotic leak, ileus, obstruction, wound infection/dehiscence, stomal ischaemia/necrosis, pyelonephritis, sepsis, DVT/PE, lymphocele, metabolic (hyperchloraemic acidosis).
+
+### Day-4 urine leak: how to confirm (class answer structure)
+- **Clinical:** urine output via the stoma/catheter falls while the **drain output rises or stays high**; drain fluid looks clear like urine (serous fluid is yellow/turbid); check the **position of the ureteric stents** (bedside X-ray/inspection — displaced or not draining), whether the pouch catheter is blocked.
+- **Biochemical:** **drain fluid creatinine compared with serum** (urine has a much higher creatinine; see correction in Section 4).
+- **Radiological:** **loopogram (conduit) or pouchogram/cystogram (neobladder)** first — safer, avoids contrast nephropathy; **CT IVU** if those are inconclusive (or delayed CT phases).
+- If most of the urine comes through the drain and little via the pouch/conduit, either both ureters have necrosed or (more often) the pouch/conduit is leaking; if output is partly via the conduit, one ureteroileal anastomosis is likely the problem.
+- A catheter in the pouch does not exclude a leak — check whether it drains; equal drainage via drain and catheter suggests a problem above the pouch/conduit (ureteric anastomosis).
+- **Management:** ensure stents and pouch catheter drain (flush/replace), keep the drain, **PCN** (bilateral if needed) for persistent ureteroileal leaks, conservative in most; re-operation for large leaks with peritonitis or ureteric necrosis **(standard answer)**.
+
+### Why stents and a catheter/tube in the conduit or pouch (class discussion)
+- **Bowel ileus** in the early post-operative period: the bowel segment does not propel urine (no peristalsis) → urine stagnates in the conduit → reflux into the upper tracts, infection, pressure on the anastomosis.
+- **Mucus** from the bowel can block the outflow; stomal oedema can obstruct.
+- Keeps the conduit/pouch decompressed and protects the ureteroileal anastomoses while they heal; measures output from each kidney (stents).
+- Remove once bowel function returns (bowel sounds, oral intake) — typically 7–14 days for stents (institutional); **neobladder catheter ~2–3 weeks after a pouchogram** **(standard answer)**. The pouch must be irrigated regularly to clear mucus.
+
+### Lymph node dissection extent (asked in the same class)
+- Level 1: up to the common iliac bifurcation (standard); level 2: up to the aortic bifurcation (extended); level 3: up to the inferior mesenteric artery (super-extended). **Recommended/commonest template: extended LND.**
+
+---
+
+## 10. Late complications of diversion
+
+| Complication | Notes (standard answer) |
+|---|---|
+| Ureteroileal stricture | 3–10%; left side commoner (tunnelled under sigmoid mesentery); hydronephrosis, rising creatinine; endoscopic dilatation/stent or open revision (better results) |
+| Stomal stenosis, retraction, prolapse | Revision |
+| **Parastomal hernia** | Commonest late stomal problem; can cause conduit obstruction/kinking; mesh repair |
+| Conduit/pouch stones | Infection, mucus, metabolic changes, staples |
+| Pyelonephritis, reflux | Especially non-refluxing anastomosis failures |
+| **Metabolic** | Ileum/colon: **hyperchloraemic hypokalaemic metabolic acidosis**; jejunum: hyponatraemic hypochloraemic hyperkalaemic acidosis; stomach: hypochloraemic metabolic alkalosis |
+| Vitamin B12 deficiency | Loss of terminal ileum (>60 cm resected or many years) — check B12 annually after 5 years |
+| Bone demineralisation, growth retardation | Chronic acidosis |
+| Bile acid malabsorption, diarrhoea | Loss of ileum/ileocaecal valve |
+| Renal function deterioration | Obstruction, reflux, infection |
+| **Malignancy** | **Ureterosigmoidostomy: adenocarcinoma at the anastomosis (risk up to 100–500×) — annual colonoscopy from 10 years**; also in augmentations |
+| Neobladder specific | Incontinence (night-time), retention/hypercontinence (women), pouch rupture |
+| **Spontaneous perforation/rupture** | Commoner in neobladders/augmented bladders than conduits — see Case 2 |
+| Urethral recurrence | Follow-up of retained urethra (wash cytology, urethroscopy) |
+
+---
+
+## 11. Case 2 – 72M ileal conduit with no output, peritonitis and parastomal hernia
+
+> **Ideal case sheet — Case 2: Perforation of an ileal conduit**
+>
+> **Chief complaint:** 72-year-old man with radical cystoprostatectomy, left nephroureterectomy and ileal conduit 2 years ago, presenting with abdominal pain and distension for 7 days, **no output from the ileal conduit for 3 days**, and altered sensorium for 2 days.
+>
+> **History of presenting illness:** sudden onset generalised abdominal pain, increasing, with distension, nausea and vomiting, aggravated on movement, partly relieved by medication; conduit output decreased and stopped; confused, not oriented, no seizures or focal deficit. Original surgery for muscle-invasive bladder cancer involving the right ureteric orifice with a non-functioning left kidney. **Lost to follow-up for 2 years.**
+>
+> **Negative history:** no seizures, focal deficits (stroke); no haematuria; no previous episodes of obstruction.
+>
+> **Past history:** hypertension; no ischaemic heart disease.
+>
+> **General & systemic examination:** BMI 30.2; tachycardia; GCS 13/15, disoriented; decreased air entry with bilateral basal crepitations.
+>
+> **Local examination:** previous scar; generalised tenderness with **rebound tenderness and guarding**; **parastomal soft, compressible, non-reducible swelling** (parastomal hernia); bowel sounds absent.
+>
+> **Investigations:** **creatinine 6.58 mg/dL, potassium 6.1, urea only 45**, procalcitonin 8.61.
+>
+> **Provisional diagnosis & differentials:** perforation peritonitis — **perforation of the ileal conduit (urinary peritonitis)** in a solitary kidney, with parastomal hernia; differentials: bowel perforation, adhesive intestinal obstruction, obstructed parastomal hernia, conduit obstruction with urosepsis.
+
+### Clinical reasoning taught
+- Guarding, rigidity, distension and pain = **perforation** rather than obstruction.
+- Conduit problems present with: decreased/absent conduit output, signs of urinary ascites/peritonitis, raised creatinine, sepsis.
+- **Why creatinine 6.58 with urea 45?** Absorption of intraperitoneal urine (creatinine reabsorbed from the peritoneum) plus sepsis-related AKI plus chronic obstruction/reflux; disproportionately low urea against high creatinine points to urine absorption rather than intrinsic renal failure.
+- **Order of investigation:** resuscitate first (tachycardia, sepsis, hyperkalaemia), antibiotics dosed for renal function, then **loopogram first** in a patient with a conduit and acute abdomen (bowel contrast can overlap and hide a conduit leak), then CT with oral contrast; if CT is done, it must include **delayed phases**, otherwise extravasation is missed.
+- **Ultrasound:** right kidney 11 × 6.2 cm with moderate hydronephrosis and dilated proximal ureter; collection with thin septa and low-level echoes.
+- **CT:** dilated ileal conduit (3.6 cm) in the right iliac fossa with **focal narrowing at the anterior abdominal wall**; **leak of excreted contrast from the dilated conduit into the peritoneum**; 13 × 4 × 9.8 cm collection in the right hypogastric region; right hydroureteronephrosis with delayed excretion.
+
+### Causes of conduit/neobladder perforation (list for the exam)
+- Obstruction of the distal conduit (stomal stenosis, **parastomal hernia**, adhesions/bands compressing the loop) → overdistension → perforation of the proximal part.
+- Trauma (catheterisation, **during a loopogram**).
+- Chronic ischaemia, intramural infection.
+- Spontaneous rupture (neobladder/augmentation more prone than conduits; even normal bladders rupture with intramural infection).
+
+### Management
+- Peritonitis with contrast leak → **no option but exploration** (conservative management with drainage and antibiotics reported only in carefully selected cases with minimal extravasation).
+- **Problems to address:** sepsis and hyperkalaemia (dialysis if needed — one session was done), the perforated conduit, the parastomal hernia, the solitary kidney's drainage.
+- Options at laparotomy: drain urine, washout; if the conduit is gangrenous/unsalvageable in peritonitis → **cutaneous ureterostomy** (quick, avoids new anastomoses in sepsis) or PCN; repair/re-anastomosis only if tissues allow (clinical call); keep operative time short.
+- **Class answer:** explore, wash out, **ureterostomy** (or PCN beforehand/at the same time to divert the solitary kidney). Many preferred PCN first to stabilise.
+- **What happened:** dialysis once; laparotomy found frank pus and a gangrenous ileal conduit with parastomal hernia → **ureterocutaneostomy (cutaneous ureterostomy)**; did well.
+
+---
+
+## 12. Case 3 – Day-4 drain output of 1 litre after cystectomy and diversion (viva scenario)
+
+> **Ideal case sheet — Case 3: Suspected urine leak after radical cystectomy and urinary diversion**
+>
+> **Chief complaint:** patient on post-operative day 4 after radical cystectomy with ileal conduit or orthotopic neobladder, with **1 litre of drain output** in 24 hours.
+>
+> **History:** type of diversion, stents (one or both), conduit/pouch catheter present and draining, oral intake and bowel sounds (ileus), fever, abdominal pain/distension, colour of drain fluid.
+>
+> **Negative history:** no fever, peritonism (contained leak); no vomiting/distension (bowel leak, ileus); no fall in total urine output.
+>
+> **Examination:** vitals, abdomen (tenderness, distension), stoma (colour, oedema), stents (position, draining), drain fluid appearance.
+>
+> **Provisional diagnosis & differentials:** urine leak from the ureteroileal anastomosis or the pouch/conduit; differentials: lymphatic leak (lymphorrhoea after extended LND), serous/ascitic fluid, bowel anastomotic leak.
+
+### Answer (as structured in class)
+- **Clinical:** compare urine output (stoma/stents/catheter) with drain output; urine-like clear fluid vs serous; check stent and catheter positions and patency.
+- **Biochemical:** drain fluid creatinine vs serum creatinine (urine leak → drain creatinine much higher than serum; **(Correct:** see Section 4 — use a clearly raised ratio, not a 15–18% rise**)**).
+- **Radiological:** loopogram/pouchogram/cystogram first; CT IVU if inconclusive and renal function allows.
+- **Management:** flush/replace blocked stents or catheter, keep the drain, PCN for persistent leaks, treat sepsis; most heal conservatively.
+- Written answer tip: in 2 minutes write "clinical (outputs, colour, stents), biochemical (drain creatinine vs serum), radiological (loopogram/pouchogram, CT IVU)" — that earns full marks.
+
+### Related case: faecal discharge per urethra after cystectomy
+- See *Fistula notes, Case 9*: rectal injury repaired at cystectomy → recto-urethral fistula with faecal collection on day 15–18 → laparotomy, washout and diverting ileostomy.
+
+---
+
+## 13. All the cases at a glance
+
+| No. | Patient | Key findings | Diagnosis | Management |
+|---|---|---|---|---|
+| 1 | 52M (48M), transplant day 20, no stent | Penile/scrotal/suprapubic oedema, ↓ output, creatinine 0.9→2.2, TLC 12,900; Doppler normal; mild HN; MRU leak into pelvis and scrotum | Urine leak from ureteric anastomosis | Catheter, scrotal support, antibiotics, alpha-blocker; PCN if worse; ureteroureterostomy to native ureter if repair needed; settled with catheter |
+| 2 | 72M, ileal conduit 2 years, solitary right kidney, lost to follow-up | No conduit output, peritonitis, parastomal hernia, creatinine 6.58 with urea 45, K 6.1; CT conduit leak | Ileal conduit perforation with urinary peritonitis | Resuscitate, dialysis, laparotomy; gangrenous conduit → cutaneous ureterostomy |
+| 3 | Day 4 after cystectomy + diversion | Drain 1 L/day | Suspected urine leak | Clinical, biochemical, radiological confirmation; stents/catheter patency; PCN |
+| – | NM class transplant scans | Normal graft; obstructive curve; equivocal curve | – | Anterior acquisition; baseline scan; rejection vs ATN vs leak patterns |
+
+---
+
+## 14. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Commonest site of urine leak after transplant | Ureterovesical anastomosis |
+| Commonest cause of transplant ureteric leak/stenosis | Distal ureteric ischaemia |
+| Why ureteric ischaemia in transplant | Ureter supplied only from renal hilum |
+| Leak vs lymphocele on fluid analysis | Urine: creatinine much higher than serum; lymph: creatinine ≈ serum, lymphocytes |
+| First step for a transplant urine leak | Urethral catheter (decompress bladder) ± PCN; drain collection |
+| Why not retrograde stent first | Difficult access to transplant neo-orifice; may disrupt the leaking ureter |
+| Definitive repair options | Redo reimplant; ureteroureterostomy/ureteropyelostomy to native ureter |
+| Lymphocele treatment | Aspiration ± sclerotherapy; laparoscopic peritoneal fenestration if recurrent |
+| When remove catheter after transplant | Day 5–7 (unit protocol) |
+| When remove drain | After catheter removal, output <50 mL/day |
+| Renogram acquisition for transplant | Anterior |
+| ATN on renogram | Perfusion and uptake preserved, excretion poor |
+| Acute rejection on renogram | Reduced perfusion |
+| Leak on renogram | Tracer outside the kidney–ureter–bladder path |
+| Wait before transplant after high-risk cancer | ~3–5 years disease-free (most recurrences in first 2–3 years) |
+| Types of continent diversion | Neobladder (Studer, Hautmann), Indiana, Mainz, Miami, Kock pouches |
+| Neobladder creatinine limit (class) | >2.5 mg/dL contraindicates |
+| Metabolic abnormality with ileal conduit | Hyperchloraemic hypokalaemic metabolic acidosis |
+| Jejunal conduit metabolic abnormality | Hyponatraemic, hypochloraemic, hyperkalaemic acidosis |
+| Malignancy risk with ureterosigmoidostomy | Adenocarcinoma at anastomosis; annual colonoscopy from 10 years |
+| First test for a suspected conduit leak | Loopogram (then CT with delayed phases) |
+| Why stents/tube in conduit early | Ileus (no peristalsis), mucus, protect anastomosis, prevent reflux/infection |
+| Causes of conduit perforation | Distal obstruction (stenosis, hernia, band), trauma (loopogram), ischaemia, infection, spontaneous |
+| High creatinine with low urea after diversion leak | Peritoneal absorption of urine |
+| Extent of LND recommended | Extended (to aortic bifurcation) |
+
+---
+
+## 15. Exam technique
+
+- In any transplant complication, **ask the operative details** (stent or not, peritoneum opened, events, times) and the **catheter/drain removal days** — the examiner expects it.
+- Give a **time-wise list** of complications (early vs late) when asked "what complications can occur after transplant".
+- **Rule out medical causes in parallel** (rejection, calcineurin toxicity — drug levels) while treating the surgical one.
+- Think of the **three clues** for a leak: falling output, rising creatinine, swelling/collection.
+- **Catheter first, PCN second, stent if easy, repair if persistent**; for repair mention the native ureter.
+- For diversions, **resuscitate before imaging**, dose antibiotics by renal function, and ask for a **loopogram first** in an acute abdomen with a conduit; CT must include delayed phases.
+- Structure "how will you confirm a urine leak" as **clinical – biochemical – radiological**.
+- Know the metabolic complications by bowel segment and the ureterosigmoidostomy cancer risk — common one-liners.
+
+---
