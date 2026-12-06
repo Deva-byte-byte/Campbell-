@@ -566,6 +566,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 **Medical expulsive therapy (MET)**
 - **Indication: stones 5–10 mm**, not impacted, with controlled pain, no infection, no urinoma or pyelonephritis. Works best for the lower ureter but can be given for stones anywhere in the ureter.
 - **Never offer MET for a 2 mm stone:** stones < 5 mm pass on their own (ureteric lumen ≈6 mm; narrowest at the PUJ, iliac crossing and VUJ, ≈4–5 mm).
+- **Colic with a small stone (class case: 29-year-old woman, 5 mm PUJ stone, 990 HU, culture negative):**
+  - **No antibiotics** without fever, raised TLC or CRP, renal tenderness or sepsis (a "prophylactic" course is not justified).
+  - **Perinephric fat stranding = acute obstruction** (pyelolymphatic backflow from high pelvic pressure): not pyelonephritis, not coagulative necrosis and **not an indication for antibiotics**; it is absent in slow obstruction such as PUJO.
+  - **No IV "hydrotherapy" or forced oral fluids** unless the patient is vomiting: extra fluid raises pelvic pressure, a column of urine above the stone hampers peristalsis, and forniceal rupture has been reported. The obstructed kidney's blood flow falls (delayed dense nephrogram), so extra fluid is filtered by the other kidney anyway.
+  - Analgesics, MET, ultrasound at ≈1 week to see whether the stone has moved; **come back at once with pain, fever or vomiting**.
+  - A stone sitting at the PUJ does not mean PUJO: in PUJO the secondary stones are multiple, round and free-floating in the calyces. Don't diagnose PUJO on CT; get a renogram later if in doubt.
+  - **How long to wait:** an asymptomatic, compliant patient with no rising HDN and no infection can wait as long as the stone keeps moving; a stone that has not moved in 2–3 weeks is unlikely to pass. The risk is loss to follow-up and a silently lost kidney.
+  - **Indications to intervene:** infection/fever (absolute), pain not controlled by medication, rising HDN, failure to progress, patient preference. Passage rates fall from the lower to the mid to the upper ureter (one paper ≈60%, 50%, 40% for 6 mm stones); MET for an upper ureteric stone > 8 mm is less successful but may be tried in a motivated patient.
+  - **Intervention:** calibrate with a 6/7.5 Fr semi-rigid scope; flexible URS (RIRS) for an upper ureteric or renal stone (a semi-rigid scope alone for the upper ureter is the wrong exam answer). In the class case a 4.5 Fr scope pushed the stone back with TFL and RIRS was needed. **Don't forget ESWL** for a small upper ureteric or renal (non-lower-pole) stone, especially in the young.
 - Alpha-receptors are densest in the distal ureter and trigone: be ready to defend an alpha-blocker for a PUJ or upper ureteric stone (it relaxes the lower ureter and helps passage). Know the passage rates by site and size and the expulsion nomograms.
 
 **Choice of treatment for a ureteric stone (afebrile, normal counts and creatinine)**
