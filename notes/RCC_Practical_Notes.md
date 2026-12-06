@@ -1867,3 +1867,770 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - A high-complexity (10p) tumour can still be managed with PN in expert hands.
 
 ---
+
+## 26. Class cases 9–14: complex decisions, renal vein/IVC thrombus and bilateral tumours
+
+### Case 9 – A 50-year-old woman: 3.4 cm right upper pole mass, RENAL 7p, with an ejection fraction of 15% (AS, then ablation)
+
+> **Ideal case sheet — Case 9: right upper pole renal mass (cT1a), RENAL 7–8p, with severe asymptomatic cardiomyopathy**
+>
+> **Chief complaint:** 50-year-old woman with c/o right flank pain × 3 months.
+>
+> **History of presenting illness:**
+> - Pain: gradual onset, dull, non-radiating, posterolateral below the ribs.
+> - No haematuria or lump.
+>
+> **Negative history:**
+> - Stone: no colic or stone passage.
+> - PUJO: no intermittent pain after fluid load (unlikely at this age).
+> - TB: no fever or weight loss.
+> - Right upper quadrant: no dyspepsia, jaundice or pancreatitis.
+> - Colon: no altered bowel habit.
+> - Metastasis: no cough or bone pain.
+> - Cardiac: no breathlessness, orthopnoea or palpitations (she was asymptomatic despite EF 15%).
+>
+> **Past / personal / family history:** ask organ-wise about familial cancers (kidney, ureter, bladder, prostate, testis): VHL, HLRCC, HPRC, Cowden, BHD, TSC, Lynch, HBOC.
+>
+> **General & systemic examination:** KPS 90; vitals normal; CVS examination (heart failure signs).
+>
+> **Local examination:** abdomen normal; DRE normal, no blood on glove (as recorded).
+>
+> **Provisional diagnosis & differentials (commonest first):** urolithiasis; renal cystic disease; renal mass; PUJO (unlikely); TB; non-urological right flank causes (cholecystitis, pancreatitis, hepatic mass, right colonic mass).
+
+- **Bloods:** Hb 14.6, TLC 6480, creatinine normal, urine RBC 0–1.
+- **Outside ultrasound:** heterogeneous hypoechoic mass with necrosis. On ultrasound, AML is hyperechoic and homogeneous with posterior acoustic shadowing.
+- **Imaging plan:** triphasic CECT abdomen-pelvis. For the chest, a CXR is acceptable for a small mass (low metastatic risk), but CT chest is more sensitive and detects about 26–30% more lesions.
+- **Chance of benign histology:** 3.6 cm mass, 20–30% benign (class: 25–30%).
+- **CT reading sequence:** section 6.
+- **CT report:**
+  - Right upper pole posterior, partially exophytic, well-defined 3.3–3.4 cm mass abutting the upper calyx.
+  - Intense heterogeneous arterial enhancement with central necrosis.
+  - Thin accessory right renal artery; no venous thrombus.
+  - Bilateral cortical scarring; left duplex system with a common opening.
+  - **RENAL 7–8p**; "neoplastic".
+  - Judge nearness to the PCS on the excretory phase.
+- **PADUA and C-index** were explained (section 8). Nephrometry is only for partial.
+- **Bosniak 2019** was revised (section 10).
+- **If the patient asks "why not biopsy?":** a solid enhancing mass (>15–20 HU) is about 80% malignant. Give the biopsy indications.
+- **DTPA:** not mandatory; individualised.
+- **Honest answer:** open PN (confident); if the patient wants MIS, refer to a higher centre.
+- **Surgical points discussed:**
+  - Types of PN.
+  - Incision: never subcostal; 11th/12th rib; thoracoabdominal for a large upper pole tumour.
+  - The retroperitoneal plane anterior to the psoas fascia.
+  - Clamping the artery ± vein.
+  - Cold ischaemia rationale.
+  - Two-layer renorrhaphy (no interlocking).
+  - Ureteric catheter and dye test.
+- **The twist:**
+  - The pre-operative 2D echo showed **EF 15%** (asymptomatic) → cardiology work-up and optimisation (cardiomyopathy). EF was 22% after 2 months.
+  - Options: AS (cT1a, comorbid; biopsy first).
+  - At 3 months the mass had **grown to 4.2 cm** → metastatic re-evaluation.
+  - GA was very high risk → **thermal ablation** (RFA, cryo or MWA), even though the mass was slightly over 4 cm.
+  - SBRT is emerging, not standard.
+  - **No radical nephrectomy for T1:** CKD leads to cardiovascular mortality.
+  - AS eligibility (class): "AUA only 2 cm".
+    - **(Correct:** AUA allows AS for <2 cm as an option for all patients, and for <4 cm in comorbid patients. EAU allows it for cT1a in comorbid or elderly patients.**)**
+  - Treatment here was deferred because of patient factors, not tumour factors.
+- **Lessons:**
+  - Pre-operative cardiac assessment changes the plan.
+  - Know the hierarchy: PN, then ablation or AS, then SBRT.
+
+### Case 10 – A 74-year-old man: 8.7 cm left mass with renal vein tumour thrombus, retroaortic vein and a solitary lung metastasis
+
+> **Ideal case sheet — Case 10: left renal mass with renal vein tumour thrombus (cT3a N0), solitary lung metastasis**
+>
+> **Chief complaint:** 74-year-old man with c/o mild dull left flank pain × 1 month and painless haematuria × 4 days.
+>
+> **History of presenting illness:**
+> - Haematuria: total, intermittent, painless, amorphous clots.
+> - Dull flank pain; no lump noticed.
+>
+> **Negative history:**
+> - Stone: no colic.
+> - Bladder: no LUTS.
+> - Venous involvement: no leg oedema or varicocele.
+> - Metastasis: no cough, haemoptysis, bone pain or headache.
+> - Constitutional: no weight loss or fever.
+> - Bleeding: no anticoagulants.
+>
+> **Past / personal / family history:** **hypothyroid on thyroxine 50 µg × 10 years**; HbA1c 7 (diabetic); smoking history to be recorded.
+>
+> **General & systemic examination:** pallor, nodes, oedema; chest normal.
+>
+> **Local examination:** **left renal angle tenderness; left kidney palpable, ballotable** (ballotable = a relatively smaller mass on a pedicle), bimanually palpable; check for a non-reducing varicocele.
+>
+> **Provisional diagnosis & differentials (commonest first):** left renal malignancy (RCC); UTUC; stone with a palpable kidney (unusual – XGP); renal cystic disease; TB.
+
+- **Urine:** haematuria.
+- **CT (outside, representative images, plus the report):**
+  - Left midpole mass 5.3 × 8.7 × 5.8 cm with intense heterogeneous arterial enhancement and venous washout, peritumoural neovascularity and central necrosis.
+  - Supplied by midpolar branches of the main renal artery + a 7 mm accessory renal artery inferiorly, partly encased.
+  - Infiltrates the midpole calyx and encases/displaces the pelvis (seen on CTU).
+  - **Tumour thrombus in the left renal vein, dilating it over 8 cm.** The distal 1.5 cm of the renal vein near the IVC opacifies normally.
+  - **Retroaortic accessory renal vein.**
+  - Perinephric collaterals (an indirect sign of renal vein thrombus).
+  - 5.8 × 4.5 cm simple exophytic cyst at the upper pole.
+- **Staging:** **cT3a N0**, M pending chest CT. RENAL score is not needed (large mass, thrombus).
+- **Biology:** HIF drives angiogenesis, which explains the enhancement, collaterals and early washout.
+- **Answer:** "I would do an **open left radical nephrectomy**". Mention the incision; let the examiner ask about lap/robotic; if the patient wants advanced technology, involve a senior.
+- **Incision:** midline transperitoneal (medial mass, 8 cm, abnormal vessels and collaterals). Mobilise the left colon medially; no Mattox needed.
+  - Don't plan exposure of the right side when the thrombus is confined to the left renal vein, to the left of the aorta. Restrict the dissection to your side.
+  - Take the artery first (reduces collaterals). Beware the retroaortic vein.
+  - An IVC thrombus (subhepatic) would need proximal, distal and contralateral control.
+- **Solitary 2.5 cm right lower lobe lung metastasis:** radical nephrectomy + metastasectomy (wedge resection or lobectomy).
+- **LND:** only for palpable or visible nodes; the other criteria are debated (>10 cm, necrosis, T3/T4, sarcomatoid, high grade).
+  - EORTC 30881 (class said 30882) showed no benefit in cN0.
+  - **(Correct:** EORTC 30881.**)**
+  - Drainage: left para-aortic/pre-aortic; right interaortocaval/paracaval. Template: crus to aortic bifurcation/IMA.
+- **Post-op:** ISUP 3 ccRCC, pT3a, lung metastasis resected → **M1 NED** → adjuvant pembrolizumab (KEYNOTE-564). Know the absolute OS benefit (4-year OS about 91% versus 86%).
+- **Lessons:**
+  - Look for collaterals and venous anomalies.
+  - Use a midline incision with a renal vein thrombus.
+  - A solitary metastasis calls for complete resection + adjuvant IO.
+
+### Case 11 – A 57-year-old man: 9.4 cm left mass with a 4 cm renal vein tumour thrombus
+
+> **Ideal case sheet — Case 11: left renal mass with renal vein tumour thrombus (cT3a, Mayo level 0)**
+>
+> **Chief complaint:** 57-year-old man with c/o pain in the left flank × 1 month and intermittent painless haematuria with clots × 1 month.
+>
+> **History of presenting illness:**
+> - Haematuria: intermittent, painless, with clots.
+> - Dull flank pain.
+>
+> **Negative history:**
+> - Stone: no colic.
+> - Bladder: no LUTS.
+> - Venous involvement: no leg oedema or non-reducing varicocele.
+> - Metastasis: no cough, bone pain or weight loss.
+> - Bleeding: no anticoagulants.
+>
+> **Past / personal / family history:** comorbidities, smoking, family history (standard answer: record).
+>
+> **General & systemic examination:** normal.
+>
+> **Local examination:** abdomen normal; no lump; external genitalia: no varicocele.
+>
+> **Provisional diagnosis & differentials (commonest first):** left renal mass (RCC); UTUC; stone; cystic disease.
+
+- **Ultrasound** (static images; CT is dynamic): well-defined large lobulated heterogeneous mid and lower pole mass, about 9 × 8 cm.
+- **Triphasic CT + CT chest:**
+  - 9.4 × 7.1 × 10 cm heterogeneously enhancing mid/lower pole mass, partly exophytic; fat planes maintained.
+  - Suspicious involvement/encasement of the lower calyx and pelvis; mild perinephric fat stranding.
+  - **Tumour thrombus in the left renal vein, 4 cm long, up to the mid renal vein; no IVC extension.**
+  - Accessory renal artery supplying the tumour.
+- **RCC versus UTUC:** section 6. If the cytology or biopsy is urothelial, cystoscopy is needed; for RCC cystoscopy has no role.
+- **Management:** counselling; **open left radical nephrectomy through a midline incision**, controlling the renal vein proximal to the thrombus first.
+  - Flank is acceptable only if the thrombus is at the hilum.
+  - Steps:
+    1. Midline incision; mobilise the left colon medially.
+    2. Hilar dissection; ligate the artery first.
+    3. Satinsky clamp on the renal vein proximal to the thrombus (or an IVC side clamp).
+    4. Divide the vein and oversew the stump; avoid spilling the thrombus.
+- **LND:** only for gross nodes. Blute criteria (≥2 → LND): grade 3/4, sarcomatoid, ≥10 cm, pT3/pT4, necrosis. Template from the crus to the aortic bifurcation/common iliac.
+- **Level III thrombus steps** were taught here (section 18).
+- **Mayo levels:** the class version (renal vein 1, infrahepatic 2, retrohepatic 3, supradiaphragmatic 4).
+  - **(Correct:** Mayo has level 0 = renal vein only and level I = IVC ≤2 cm above the ostium.**)**
+- **Lessons:**
+  - Control the renal vein proximal to the thrombus before handling the kidney.
+  - Ligate the artery first.
+
+### Case 12 – A 60-year-old man: haematuria with serpiginous clots; right mass with IVC thrombus, Mayo level II
+
+> **Ideal case sheet — Case 12: right renal mass with infrahepatic IVC tumour thrombus (cT3b, Mayo level II)**
+>
+> **Chief complaint:** 60-year-old man with c/o haematuria with serpiginous clots × 7 days.
+>
+> **History of presenting illness:**
+> - Haematuria: intermittent, painless, total, with worm-like (serpiginous) clots.
+> - Occasional burning micturition.
+>
+> **Negative history:**
+> - Stone: no colic.
+> - Venous involvement: no leg oedema, abdominal wall veins or varicocele.
+> - Metastasis: no cough, bone pain or weight loss.
+> - Renal failure: no oedema.
+> - Bleeding: no anticoagulants.
+>
+> **Past / personal / family history:** **hypertensive on telmisartan 40 mg**; non-smoker; no family history of renal tumours or syndromes.
+>
+> **General & systemic examination:** **pulse 98** (tachycardia with haematuria – admit); BP; pallor.
+>
+> **Local examination:** **right renal angle fullness; ill-defined 8 × 5 cm right flank mass, irregular, firm, ballotable, moves with respiration, cannot get above it.**
+>
+> **Provisional diagnosis & differentials (commonest first):** "suspicion of upper tract malignancy" (not "malignant cause") – RCC versus UTUC; stone; renal cystic disease.
+
+- **Hypertension and urology** is a favourite viva topic (section 4).
+- **Investigations:** CBC, RFT, urine routine, **urine cytology** (do not say "malignant cytology"), ultrasound.
+  - Cytology: post-ambulatory sample (avoid the first morning sample), 3 consecutive days.
+  - The Paris system was discussed (see the UTUC file).
+- **Urine:** RBC 8–10; culture no growth.
+- **Ultrasound:** right kidney enlarged (16.8 × 10.1 cm), distorted and heterogeneous; prostate 50 cc (BPH grade 2).
+- **Admit** (tachycardia + haematuria) and do a triphasic CT.
+- **CT:**
+  - Lobulated heterogeneous enhancing mass involving the entire right kidney (12 × 5 × 6 cm), mid/lower pole, extending into the PCS.
+  - **Thrombus from the right renal vein extending into and partially occluding the infrahepatic IVC** → **cT3b, Mayo level II.**
+  - Early enhancement and washout (neovascularity, AV shunting).
+- **TNM 8** was revised (section 7). The thrombus terminology (extension, invasion, infiltration, compression; tumour versus bland) is in section 18.
+- **Best investigation for a thrombus:** MRI > CT > Doppler.
+- **Surgery:**
+  - Counselling, PAC, 2D echo (atrial thrombus), intraoperative TEE.
+  - **Right radical nephrectomy + IVC thrombectomy** through a Chevron or midline incision.
+  - Steps:
+    1. Kocher manoeuvre + Cattell–Braasch.
+    2. Ligate the renal artery first (interaortocaval).
+    3. Clamp the infrarenal IVC, the left renal vein, then the suprarenal IVC.
+    4. Cavotomy; remove the thrombus intact ("split and roll"; Satinsky, Dormia, Fogarty/Foley balloon).
+    5. Close with 4-0/5-0 Prolene.
+    6. De-air before the last suture.
+  - **Unclamping order:** the class gave confused versions.
+    - **(Correct:** commonly infrarenal first, then contralateral renal vein, then suprarenal; textbooks differ, and de-airing is the key.**)**
+  - **Wall invasion:** resect; primary closure if ≥50% of the lumen remains; otherwise a patch (bovine pericardium) or PTFE graft; ligation if chronically occluded with collaterals.
+- **Neoadjuvant therapy:** no role (guideline).
+- **Adjuvant:** if R0, review the pathology. High risk (pT3b, grade 3–4) → adjuvant pembrolizumab.
+- **Genetic testing:** not needed (age 60, no family history, unilateral, unifocal, no syndromic features).
+- **Follow-up (class):** CT at 3 months; 6-monthly CBC, RFT and ultrasound; CT at 12, 18 and 24 months; yearly CXR, or CT chest if symptoms.
+  - **(Correct:** EAU high risk – CT at 3–6 months, 6-monthly to 3 years, yearly to 5 years, then every 2 years.**)**
+- **Lessons:**
+  - Stage precisely ("T3b, Mayo level II").
+  - Know the order of clamping and the de-airing step.
+
+### Case 13 – A 70-year-old man: right mass with a level III IVC thrombus completely occluding the IVC
+
+> **Ideal case sheet — Case 13: locally advanced right renal mass with level III (retrohepatic) IVC tumour thrombus, raised creatinine**
+>
+> **Chief complaint:** 70-year-old man with c/o right flank pain and haematuria, with weight loss and weakness × 3–4 months.
+>
+> **History of presenting illness:**
+> - Flank pain, haematuria.
+> - **Weight loss** (quantify) and weakness.
+> - Ask about leg swelling and abdominal wall veins (complete IVC occlusion).
+>
+> **Negative history:**
+> - Metastasis: no cough, haemoptysis, bone pain or headache.
+> - Jaundice and pancreatic symptoms (mass near the pancreatic head): none.
+> - Renal failure: no oliguria or puffiness (creatinine 1.9).
+> - Bleeding: no anticoagulants.
+>
+> **Past / personal / family history:** **diabetic; smoker for 30 years** (record pack-years).
+>
+> **General & systemic examination:** cachexia, pallor, pedal oedema, abdominal wall collaterals, chest examination.
+>
+> **Local examination:** **palpable right flank lump 12 × 10 cm**; renal angle fullness; check for varicocele.
+>
+> **Provisional diagnosis & differentials (commonest first):** locally advanced right RCC with IVC thrombus; UTUC; adrenal carcinoma; retroperitoneal sarcoma.
+
+- **Creatinine 1.9.**
+- **Ultrasound:**
+  - Right kidney mid/lower pole lobulated heterogeneous mass with cystic/necrotic change, extending into the precaval space and compressing the pancreatic head; portal vein not separately seen.
+  - **IVC distended by heterogeneous tumour thrombus.**
+  - Bilateral raised cortical echogenicity (medical renal disease).
+- **Imaging with creatinine 1.9:**
+  - NCCT is not useful.
+  - Contrast CT can be done with hydration (eGFR >30; 1.9 is not an absolute contraindication).
+  - **MRI/MR angiography is best for the level and wall invasion.** The NSF risk with group II gadolinium is very low; avoid if eGFR <30. MRI is poorer for nodes and lungs.
+  - Doppler gives only the level.
+- **Thrombus:** intrahepatic, infradiaphragmatic (**level III**) reaching just below the diaphragm; involves the left renal vein ostium; **IVC completely occluded** (collaterals).
+  - **T3b** (T3c if above the diaphragm or invading the wall).
+- **Surgery (multidisciplinary):** midline/Chevron incision. Team: HPB surgeon (liver mobilisation, Pringle), cardiothoracic surgeon with bypass on standby, vascular surgeon with a graft.
+  - Steps:
+    1. Renal artery first, interaortocaval (shrinks the tumour and collaterals); ligate the large collaterals early.
+    2. Dissect outside Gerota's fascia (avoid the long retroperitoneal venous collaterals).
+    3. Ligate the posterior lumbar veins.
+    4. Loops on the IVC above the thrombus, the left renal vein and the infrarenal IVC; take the right adrenal vein (remove the adrenal).
+    5. Cavotomy around the renal vein ostium; thrombectomy.
+    6. Refill (de-air) the IVC before the last suture; release the clamps in sequence.
+  - **Complete occlusion with good collaterals:** the infrarenal IVC can be ligated or resected (the collaterals carry the flow); take care.
+  - **Blood loss:** can be huge (15–20 units in one case); 300–400 ml in an experienced team.
+- **MRI predictors of wall invasion:** section 18. If present, keep a graft (PTFE/Dacron) and a vascular surgeon ready.
+- **Post-op:** monitoring, fluids, renal function (the contralateral vein was involved), early mobilisation, chest physiotherapy.
+  - **Day 4: systolic BP 70 with a clear drain** → pulmonary embolism first (tumour or bland); emergency (high mortality): 2D echo, CTPA.
+  - DVT prophylaxis: LMWH extended to 4–6 weeks; stockings or pneumatic compression.
+- **pT3b N0/x** → adjuvant pembrolizumab for 1 year (17 cycles), which improves OS (KEYNOTE-564).
+- **In this case the patient refused surgery.**
+- **Lessons:**
+  - A level III thrombus is an MDT operation.
+  - Be honest about your experience.
+  - Suspect PE with post-operative hypotension.
+
+### Case 14 – A man with bilateral flank pain and haematuria: bilateral 8 cm solid-cystic renal masses
+
+> **Ideal case sheet — Case 14: synchronous bilateral renal masses (~8 cm each)**
+>
+> **Chief complaint:** adult man with c/o bilateral dull flank pain × 1 month and on-and-off painless total haematuria with clots.
+>
+> **History of presenting illness:**
+> - Pain: dull, gradual, both flanks.
+> - Haematuria: intermittent, total, painless, with clots.
+>
+> **Negative history:**
+> - Stones: no colic or stone passage.
+> - Bladder/prostate: no LUTS (bladder mass obstructing both ureters, prostate, urethra – think of the whole tract).
+> - Metastasis: no cough, bone pain or weight loss.
+> - Renal failure: no oliguria or oedema.
+> - Syndromes: no family history of renal tumours, VHL features, skin lesions or pneumothorax.
+>
+> **Past / personal / family history:** hypertension (BP recorded as 180/70 – recheck); family history for hereditary RCC.
+>
+> **General & systemic examination:** KPS 90; BP high.
+>
+> **Local examination:** flank fullness/masses; DRE.
+>
+> **Provisional diagnosis & differentials (commonest first):** bilateral stones; bilateral cystic disease (ADPKD); bilateral renal tumours (sporadic or hereditary RCC); bladder mass obstructing both ureters; bilateral AML.
+
+- **Haematuria panel:** CBC, creatinine, electrolytes, urine microscopy, cytology, ultrasound.
+- **Ultrasound:**
+  - Bilateral solid-cystic masses: right upper 8.4 × 6.6 cm, left lower 6.6 × 6.3 cm, with cystic spaces, irregular septa and peripheral vascularity.
+  - Something at the bladder base (clot versus tumour).
+- **CT:**
+  - Bilateral heterogeneously enhancing solid-cystic masses: right upper pole 8.5 × 6.9 × 6.7 cm, left interpolar 8.2 × 7.7 × 7.3 cm.
+  - PCS normal; no hydronephrosis, nodes or thrombus.
+  - Differential: AML.
+- **Approach:**
+  1. Metastatic work-up (CT chest, LFT, ALP).
+  2. NSS is desirable (bilateral = imperative). Assess nephrometry for each side, **DTPA (absolute indication)**, how much functional parenchyma will remain (≥20–30% of one kidney to avoid dialysis), ischaemia/reperfusion injury and vessel involvement.
+  3. Cystoscopy for the bladder-base finding.
+- **Options counselled:**
+  1. Bilateral radical nephrectomy + dialysis (with nephrology), with transplant after about 2 years disease-free.
+  2. Biopsy, then (if ccRCC) neoadjuvant IO/TKI (e.g. axitinib) for 3–5 months to downsize for NSS.
+  3. Staged PN on one side + radical on the other.
+- **What was done:** **bilateral radical nephrectomy** (the patient did not want residual disease).
+- **Which side first:** the class said the larger/complex side first, citing better survival.
+  - **(Correct:** most texts advise doing the PN first on the side most suited to NSS, then the other side after recovery. Practice varies.**)**
+  - If cystoscopy shows bleeding from one orifice, operate on that side first.
+- **Transplant after bilateral nephrectomy:** low-grade ccRCC, wait 1–2 years disease-free; avoid with aggressive pathology.
+- **Neoadjuvant targeted therapy to enable NSS:** individualised, not standard.
+- **Lessons:**
+  - Bilateral tumours mean DTPA, an MDT and a nephrology opinion.
+  - Counsel about dialysis and transplant.
+  - Consider genetic testing.
+
+---
+
+## 27. Class cases 15–20: metastatic and recurrent RCC
+
+### Case 15 – A 50-year-old woman: 12 × 11 cm left renal mass with a lung nodule (intermediate risk, IMDC)
+
+> **Ideal case sheet — Case 15: large left renal mass with lung metastasis (synchronous metastatic RCC)**
+>
+> **Chief complaint:** 50-year-old woman with c/o pain in the left abdomen × 1 month and slightly reduced appetite.
+>
+> **History of presenting illness:**
+> - Pain: dull, left abdomen/flank.
+> - Appetite loss; quantify any weight loss.
+>
+> **Negative history:**
+> - Chest: no cough, haemoptysis or breathlessness.
+> - Bone: no bone pain or fractures.
+> - CNS: no headache or seizures.
+> - Liver: no jaundice.
+> - Haematuria: none.
+> - Venous involvement: no leg oedema.
+>
+> **Past / personal / family history:** comorbidities, smoking.
+>
+> **General & systemic examination:** KPS (for IMDC), pallor, nodes; chest examination.
+>
+> **Local examination:** **lump in the left lumbar region: firm, ballotable, moves with respiration** (not fixed; retroperitoneal/renal origin, locally mobile).
+>
+> **Provisional diagnosis & differentials (commonest first):** left RCC; UTUC; adrenal carcinoma; retroperitoneal sarcoma; lymphoma.
+
+- **Investigations:** urine, ultrasound, multiphasic CECT.
+- **CT:** large heterogeneously enhancing left renal mass, 12 × 11 cm, involving the whole kidney; **lung nodule (right lower lobe).**
+- **Metastatic disease → complete metastatic work-up:**
+  - Burden: number and sites.
+  - Evaluate bone even if ALP is normal (bone scan / NaF PET / PET-CT); in localized disease only if ALP is high or there is bone pain.
+- **IMDC:** platelets and neutrophils high → intermediate risk (2 factors, plus the diagnosis-to-treatment interval, which is always under 1 year in synchronous disease).
+- **Plan:**
+  - Counselling and MDT tumour board.
+  - **Upfront IO-based combination,** assess the response, then **deferred CN**.
+  - CN first if the patient insists.
+- **A solitary metastasis** (if this proves to be one) calls for CN + metastasectomy (R0/NED), then adjuvant pembrolizumab (KEYNOTE-564 M1 NED).
+  - A few nodules in one lobe: nephrectomy + lobectomy.
+  - Use the term "palliative systemic therapy".
+- **Trials:** CARMENA, SURTIME, the EAU algorithm and the first-line combinations (sections 20–21). Know the cost (IO about ₹3–3.5 lakh per cycle).
+- **Lessons:**
+  - Choose the treatment by disease burden, fitness and IMDC risk.
+  - Use the terms upfront and deferred CN.
+
+### Case 16 – A 39-year-old man: pain and difficulty walking; destructive left iliac bone metastasis from a renal primary
+
+> **Ideal case sheet — Case 16: metastatic RCC presenting with a bone metastasis (left iliac/acetabulum)**
+>
+> **Chief complaint:** 39-year-old man, non-smoker, with c/o pain in the left hip and difficulty in walking × 2 months.
+>
+> **History of presenting illness:**
+> - Pain: progressive, worse at night, bone pain.
+> - Limp; swelling of the upper thigh.
+>
+> **Negative history:**
+> - Cord compression: no weakness, numbness, or bowel/bladder dysfunction.
+> - Chest: no cough or haemoptysis.
+> - CNS: no headache or seizures.
+> - Urinary: no haematuria or flank pain.
+> - Hypercalcaemia: no thirst, constipation or confusion.
+>
+> **Past / personal / family history:** young patient – family history of renal cancer (hereditary syndromes).
+>
+> **General & systemic examination:** pallor; spine tenderness; neurological examination of the lower limbs.
+>
+> **Local examination:** **vague tender 4.4 × 5 cm mass in the upper thigh;** abdomen – renal mass not palpable.
+>
+> **Provisional diagnosis & differentials (commonest first):** bone metastasis from an unknown primary (RCC, lung, thyroid, breast, prostate); primary bone tumour; myeloma; lymphoma.
+
+- **MRI:** erosive, destructive left iliac lesion with soft tissue 6.7 × 5 × 6.9 cm extending to the acetabulum.
+- **Biopsy:** metastatic poorly differentiated carcinoma, ?renal origin → **review the biopsy with IHC** (PAX8, CA-IX, CD10, RCC marker) to confirm the site.
+- **Disease mapping:** CECT chest/abdomen/pelvis (PET-CT optional).
+- **CT:**
+  - Left kidney upper/mid pole mass, 6.6 × 5 cm.
+  - Lung nodules (largest 23 mm).
+  - Large iliac mass, 18 × 15 cm, involving the acetabulum.
+  - Multiple bone and lung metastases.
+- **IMDC needs bloods:** CBC (Hb, neutrophils, platelets), corrected calcium, LFT/LDH.
+- **Do not use "high/low volume" in RCC.** Say "multiple sites, unresectable".
+- **If the biopsy is inconclusive:** multiple cores from the primary and a metastasis.
+- **Plan:**
+  - Systemic therapy (IO + TKI).
+  - CN only for palliation (symptomatic primary), or if all disease is resectable.
+- **Bone care:**
+  - Analgesics, calcium and vitamin D, denosumab or zoledronic acid.
+  - Palliative RT.
+  - Orthopaedic fixation if needed.
+  - Cord compression: decompression + RT (for quality of life).
+- **Lessons:**
+  - Confirm the primary with IHC.
+  - Map the disease.
+  - Get the IMDC bloods.
+
+### Case 17 – A 32-year-old man: 17 cm left renal mass with bulky coeliac/SMA nodes (papillary type 2)
+
+> **Ideal case sheet — Case 17: young man with a large left renal mass and bulky retroperitoneal nodes (cT2b N1)**
+>
+> **Chief complaint:** 32-year-old businessman with c/o left flank pain × 1 month, loss of appetite × 15 days and weakness × 7 days.
+>
+> **History of presenting illness:**
+> - Pain: dull heaviness, non-colicky.
+> - No haematuria.
+> - Anorexia and weakness of recent onset; quantify weight loss.
+>
+> **Negative history:**
+> - Lymphoma: no fever, night sweats, pruritus or nodes elsewhere.
+> - Testicular tumour (retroperitoneal nodes in a young man): no testicular swelling.
+> - Metastasis: no cough, bone pain or jaundice.
+> - Bowel obstruction: no vomiting or obstipation.
+> - Syndromes: no family history of renal cancer, no skin or uterine leiomyomas (HLRCC).
+>
+> **Past / personal / family history:** non-smoker; occasional alcohol.
+>
+> **General & systemic examination:** pallor, nodes (supraclavicular), **testicular examination** (standard answer).
+>
+> **Local examination:** **ill-defined left flank lump 10 × 8 cm, firm, moves with respiration, ballotable, bimanually palpable; fullness of the left renal angle; loss of resonance.**
+>
+> **Provisional diagnosis & differentials (commonest first):** left RCC with nodal metastases (papillary type 2/FH-deficient, translocation RCC, collecting duct); lymphoma; UTUC; adrenal carcinoma; metastatic testicular tumour (retroperitoneal nodes).
+
+- **Ultrasound:** 14.7 × 7.7 cm solid-cystic mass in the left retroperitoneum; kidney not separately seen.
+- **CECT abdomen, pelvis AND chest:**
+  - 17 × 10 × 8 cm heterogeneously enhancing solid-cystic left renal mass.
+  - **Multiple necrotic conglomerate nodal masses** around the coeliac axis, SMA, precaval and para-aortic regions.
+  - **cT2b N1.**
+- **A young patient with bulky nodes:** think of papillary type 2/HLRCC (FH-deficient), translocation (Xp11) RCC, collecting duct carcinoma, lymphoma, UTUC, ACC.
+- **PET-CT** is reasonable (aggressive tumour), but if asked "CECT or PET" say CECT.
+- **Biopsy indicated:** diagnostic dilemma (lymphoma? whole kidney replaced, bulky nodes). If lymphoma, surgery is not indicated.
+- **Nodal mass around the coeliac axis/SMA** is technically very difficult.
+  - MDT. If resectable with minimal accessory procedures: upfront radical nephrectomy + en-bloc nodal excision (R0).
+  - If it would need a Whipple or pancreatectomy: neoadjuvant systemic therapy, reassess, operate if it responds (no guideline for neoadjuvant therapy).
+- **What was done:** radical nephrectomy + en-bloc para-aortic nodal mass excision.
+- **HPE:** **papillary RCC type 2, pT3 N1 M0.**
+- **Follow-up:** imaging in the same modality as pre-op; first imaging at 3 months (high risk).
+- **N1** → medical oncology for adjuvant IO (KEYNOTE-564 was mostly clear cell; non-clear cell data are limited).
+- **Outcome:**
+  - The patient received sunitinib and had a metastatic relapse at about 6 months on PET.
+  - Papillary type 2 is aggressive; consider FH-deficient/HLRCC and do NGS of the tumour.
+  - Life expectancy is now 2–3 years or more with IO/TKI.
+- **Lessons:**
+  - In a young patient with a renal mass, think hereditary or aggressive histology.
+  - Biopsy when lymphoma is possible.
+
+### Case 18 – A 68-year-old man: right renal mass, haematuria with clot retention, and lung metastases (palliative nephrectomy)
+
+> **Ideal case sheet — Case 18: right renal mass with active haematuria and clot retention; bilateral lung metastases**
+>
+> **Chief complaint:** 68-year-old man with c/o haematuria and flank pain × 5 days, with discomfort and burning at micturition.
+>
+> **History of presenting illness:**
+> - Haematuria: intermittent, painless, total, with amorphous clots.
+> - Pain: acute, intermittent flank pain (stated as left; right flank mass found – clarify the side).
+> - Suprapubic discomfort and dysuria (incomplete emptying/clot).
+> - Previous episodes and their treatment.
+>
+> **Negative history:**
+> - Trauma: none.
+> - Constitutional/metastatic: no weight loss, facial puffiness, breathlessness, oedema, jaundice, backache, bone pain or headache.
+> - Obstruction: no nausea or vomiting.
+> - Infection: no fever.
+> - Bleeding: no anticoagulants.
+> - Bowel: no constipation.
+> - LUTS before this episode: none.
+>
+> **Past / personal / family history:** **chronic smoker, 35 pack-years**; comorbidities; family history of stones (RTA, cystinuria, hypercalciuria, hyperoxaluria) and of RCC syndromes (gene list).
+>
+> **General & systemic examination:** **pulse 118, BP 114/64, RR 24** (tachycardia = early sign of significant active bleeding); KPS 70; pallor.
+>
+> **Local examination:** **right renal angle and suprapubic fullness; tender palpable bladder 7 × 7 cm; ill-defined 7 × 7 cm right flank mass, irregular, firm, ballotable, moves with respiration;** DRE: prostate, induration or fixity of the bladder base, rectal deposits.
+>
+> **Provisional diagnosis & differentials (commonest first):** right renal mass with haematuria and clot retention; stone disease intermittently obstructing; malignancy (RCC/UTUC, or bladder/VUJ mass); cystic disease; TB; BOO lower.
+
+- **Emergency principle:** "I will examine and investigate, and side by side resuscitate and relieve the retention."
+- **Clot retention:**
+  1. 3-way Foley (22–24 Fr), bladder wash with a Toomey syringe, CBI.
+  2. If a catheter cannot be passed: guide-wire assisted insertion; else SPC after ultrasound confirms there is no bladder mass.
+  3. If the catheter is in but not draining: confirm the position, Toomey evacuation, then emergency cystoscopic clot evacuation (don't wait till morning).
+- **Bloods:** Hb 9.9, creatinine 1.5, coagulation normal. Urine: haematopyuria, proteinuria, acidic.
+- **Ultrasound:**
+  - Right kidney: large heterogeneous solid mass 9.2 × 9.2 cm, lobulated, with cystic areas and calcific specks, mid and lower pole, exophytic posteriorly; hilar vessels poorly seen; mild hydronephrosis; ?PCS invasion.
+  - Bladder clot 75–80 cc; prostate 27–28 g.
+- **What was done:** bladder wash and 3-way catheter. Retention recurred twice in the night (bladder washes). Cystoscopic clot evacuation the next morning; CT after hydration.
+- **CT:**
+  - Right mid/lower pole heterogeneously enhancing mass 9.6 × 9.7 × 8.9 cm (RCC), nephrometry 11.
+  - Filling defects in the PCS (clots) with tumour extension into the pelvis; no renal vein/IVC thrombus.
+  - Mild diffuse bladder wall thickening; subcentimetre reactive nodes.
+  - **Multiple enhancing pulmonary nodules in both lower lobes and the right middle lobe = lung metastases.** These were missed in class. Always look at the lung bases.
+- **Work-up:**
+  - CT chest (multiple bilateral nodules); PET-CT for baseline (not a guideline requirement); IMDC bloods.
+  - **DTPA justified:** creatinine 1.5 and CN planned. Split function R 47.3%, L 52.7%; GFR R 25, L 26 (total about 51 mL/min = CKD G3a).
+  - So after nephrectomy he would be left with a GFR of about 26 (G4).
+- **Counselling:** in lay language with empathy – cancer of the right kidney spread to the lungs; bleeding → palliative nephrectomy if fit; IO can be nephrotoxic (immune nephritis); nephrology opinion; risk of dialysis.
+- **Decision:**
+  - Without bleeding: KPS 70 (<80) → systemic therapy primarily; CN not indicated.
+  - **With bleeding:** palliative nephrectomy (symptom control). This differs from cytoreductive nephrectomy (debulking >90%, good PS). Deferred CN is per SURTIME/CARMENA.
+- **What was done:** **right radical (palliative) nephrectomy.**
+- **HPE:** ccRCC, WHO/ISUP grade 2, margins negative, **pT2a**, Nx; background chronic tubulointerstitial disease (explains the CKD).
+  - Always ask the pathologist to report the non-neoplastic parenchyma.
+  - Peritumoural chronic pyelonephritic change explains loss of function and adherent perinephric fat (contrast with a donor nephrectomy).
+- **Lessons:**
+  - Resuscitate first.
+  - Read the lung bases.
+  - Distinguish palliative from cytoreductive nephrectomy.
+
+### Case 19 – A 70-year-old man: right 11th rib metastasis 4 years after radical nephrectomy
+
+> **Ideal case sheet — Case 19: solitary late recurrence (right 11th rib/chest wall) after radical nephrectomy for ccRCC**
+>
+> **Chief complaint:** 70-year-old man, post right radical nephrectomy (2019), with c/o fullness in the right flank/posterior chest × [duration].
+>
+> **History of presenting illness:**
+> - Swelling: progressive, painless or aching.
+> - Follow-up history: imaging gap of 2 years.
+>
+> **Negative history:**
+> - Chest: no cough, haemoptysis or breathlessness.
+> - Other bones: no bone pain elsewhere.
+> - CNS: no headache or seizures.
+> - Constitutional: no weight loss.
+> - Contralateral kidney/haematuria: no symptoms.
+>
+> **Past / personal / family history:** **right radical nephrectomy 2019 – ccRCC grade 1, clear margins;** about 4 years without recurrence; comorbidities.
+>
+> **General & systemic examination:** KPS; scar; nodes; chest.
+>
+> **Local examination:** posterolateral chest wall/flank mass (size, fixity to ribs, tenderness).
+>
+> **Provisional diagnosis & differentials (commonest first):** solitary distant metastasis of RCC (rib); local recurrence; primary chest wall tumour (chondrosarcoma); myeloma; another primary.
+
+- **Ultrasound:** 5 × 12 cm mass.
+- **PET-CT:** destructive lesion with metabolically active soft tissue along the right 11th rib, 10.8 × 5.8 cm.
+- **Biopsy:** ccRCC confirmed (IHC).
+  - The pathology report had a side error; always check the report.
+- **This is a distant (solitary) metastasis rather than a local recurrence.**
+- **Solitary resectable metastasis:** R0 resection with a thoracic surgeon (chest wall resection + reconstruction).
+  - Unresectable: IO or IO + TKI first.
+- **After R0 = M1 NED:** adjuvant pembrolizumab (KEYNOTE-564) versus observation.
+- **Lessons:**
+  - Late metastases occur, so follow-up gaps are dangerous.
+  - A solitary metastasis with a long disease-free interval is the ideal metastasectomy candidate.
+
+### Case 20 – A 63-year-old woman: locally advanced right renal mass with a contralateral (left) obstructing PUJ stone
+
+> **Ideal case sheet — Case 20: right locally advanced renal mass with left obstructing pelviureteric junction calculus**
+>
+> **Chief complaint:** 63-year-old woman with c/o dull aching right flank pain × 3 months, progressive abdominal distension × 1 month, intermittent total haematuria with worm-like clots, and loosening of clothes (weight loss) × 20–30 days.
+>
+> **History of presenting illness:**
+> - Pain: dull, insidious.
+> - Haematuria: total, on and off, vermiform clots.
+> - Distension: progressive.
+> - Weight loss: quantify (missed in class).
+>
+> **Negative history:**
+> - Trauma: none (missed in class – ask).
+> - Drug history: no blood thinners (missed – ask; check PT/aPTT).
+> - Stone: no colic or stone passage.
+> - Metastasis: no cough, bone pain or jaundice.
+> - Renal failure: no oliguria or oedema.
+>
+> **Past / personal / family history:** **hypertensive.**
+>
+> **General & systemic examination:** pallor (Hb 7.6); oedema; nodes.
+>
+> **Local examination:** **right renal angle fullness; right kidney palpable.**
+>
+> **Provisional diagnosis & differentials (commonest first):** right upper tract malignancy (worm-like clots, dull pain, weight loss) – RCC or UTUC; haemorrhage into a hydronephrotic kidney; cyst haemorrhage/ADPKD; bladder cancer obstructing the ureter. Above 60 years, haematuria is more often malignant.
+
+- **Bloods:** Hb 7.6, Na 129 (hyponatraemia), urine RBC 100–120; cytology when not bleeding.
+- **Ultrasound:**
+  - **Left moderate hydronephrosis with a left PUJ calculus** + small bilateral renal calculi.
+  - Right kidney: central echogenic hypervascular midpole lesion.
+  - Bladder mildly thickened/trabeculated.
+  - Don't miss a stone on CT that the ultrasound reported.
+- **Imaging request:** always specify the area and "triphasic CT – tumour (renal mass) protocol"; recognise the phase. The outside CT was incomplete (2 films, venous phase) → repeat triphasic CECT thorax + abdomen + pelvis.
+- **CT:**
+  - Large soft-tissue mass in the anterior right kidney involving the hilum, renal pelvis and lower pole.
+  - Renal vein involved; IVC adherent but patent.
+  - Heterogeneous enhancement with central necrosis/haemorrhage; trapped hilar fat; hypervascular.
+  - Gerota's fascia involved (?cT4); 10 × 7.7 × 9 cm.
+  - Enlarged hilar and right paracaval nodes.
+- **"Renal vein involvement" is not the same as "renal vein thrombus".**
+- **MRI** only if the thrombus level or wall invasion is unclear.
+- **PET versus CT:** section 9.
+- **DTPA trick question:** a DTPA scan is unreliable in an obstructed kidney. Do not agree to everything.
+- **DTPA roles in RCC:** borderline PN versus RN; borderline creatinine; residual function after RN/PN.
+- **Summarise the case before answering:** elderly woman, right locally advanced renal mass, left obstructing PUJ calculus, normal creatinine, Hb 7.6, hyponatraemia.
+- **Cystoscopy:** decide on symptoms and uroflowmetry, not on bladder wall thickness (it could be underfilled).
+- **Principle: salvage the contralateral kidney first.**
+  1. Left RIRS/URS stone clearance + DJ stent.
+  2. Then right (laparoscopic/open – qualify the approach) radical nephrectomy.
+  - The gap can be as short as 48 hours, but reassess creatinine, counts and fitness rather than following a fixed interval. A renal mass is semi-urgent; waiting a week is fine.
+  - Never do the RN first and deal with the stone later (risk of anuria if the left kidney fails).
+- **Variant: left completely obstructed, creatinine 4.5:**
+  1. Decompress with a retrograde DJ.
+  2. If the wire won't pass: URS to make a channel or remove the stone, then stent.
+  3. If that fails: PCN.
+  - **DJ versus PCN:** no evidence that PCN improves function faster (even in pyonephrosis outcomes are similar); choose according to sepsis, coagulopathy and anaesthesia. After PCN, antegrade PCNL later.
+  - DTPA is unreliable when creatinine is >3 or the kidney is obstructed. Recovery takes 2–4 weeks; follow the creatinine trend, and do DTPA if the creatinine plateaus (e.g. at 2.2).
+  - Avoid RN while the creatinine is high (drug metabolism, healing, morbidity).
+- **Lessons:**
+  - Protect the remaining kidney before removing the diseased one.
+  - Don't accept the examiner's suggestion blindly.
+
+---
+
+## 28. Class cases 21–23: angiomyolipoma and the pathology specimens
+
+### Case 21 – A 43-year-old man: 13 cm right AML with spontaneous haemorrhage (embolisation, then partial nephrectomy)
+
+> **Ideal case sheet — Case 21: large right renal angiomyolipoma with secondary haemorrhage (Wunderlich presentation)**
+>
+> **Chief complaint:** 43-year-old man with c/o one episode of right flank pain [duration]; hypotension 2 days before admission.
+>
+> **History of presenting illness:**
+> - Sudden right flank pain.
+> - Giddiness/fainting (haemorrhagic shock).
+> - No haematuria.
+>
+> **Negative history:**
+> - Trauma: none.
+> - TSC features: no seizures, learning difficulty, skin lesions or breathlessness (LAM).
+> - Stone: no colic.
+> - Bleeding: no anticoagulants.
+>
+> **Past / personal / family history:** no DM/HTN; non-smoker; family history of TSC.
+>
+> **General & systemic examination:** pulse, BP, pallor; skin: facial angiofibromas, ash-leaf macules, shagreen patch.
+>
+> **Local examination:** **right flank mass about 15 × 14 cm, bimanually palpable, moves with respiration.**
+>
+> **Provisional diagnosis & differentials (commonest first):** AML with haemorrhage (Wunderlich syndrome); RCC with haemorrhage; haemorrhagic cyst; retroperitoneal liposarcoma.
+
+- **Ultrasound:** grade 1 fatty liver; right kidney heterogeneous hypoechoic mid/lower pole lesion 13.8 × 12.5 cm with vascularity.
+- **CT:**
+  - Right renal lesion at the mid/lower pole with fat-density areas, involving the PCS, cortex and medulla up to the pelvis, 13.7 × 12.5 × 14.2 cm.
+  - No thrombus; two arteries.
+  - **AML with secondary haemorrhage.**
+  - Do not proclaim an IVC thrombus unless sure; ask for more images.
+- **AML imaging and bleeding risk factors:** section 24 (Lenk's triad).
+- **Embolisation:** done here because of the spontaneous bleed, to stabilise the patient and stop the bleeding until surgery. It is not routine before PN for AML.
+- **Surgery 2–4 days later:** **partial nephrectomy** even for a 13 cm mass. AML has a good plane, so it can be enucleated; half the kidney was saved.
+  - Control both arteries first; individual inner renorrhaphy + barbed outer layer.
+  - Assess vascularity and proximity to the hilum on CT.
+- **Neoadjuvant mTOR inhibitor (everolimus) in TSC** shrinks AMLs, but it is slow and has side effects (stomatitis, proteinuria, hyperlipidaemia). Primary surgery was better here.
+  - **(Correct:** the class called it "immunotherapy"; everolimus is an mTOR inhibitor.**)**
+- **HPE:** **epithelioid AML** – aggressive potential (malignant behaviour, metastasis, venous extension).
+  - Stricter follow-up: CT abdomen + chest 3–6 monthly. Classic AML: 6–12 monthly.
+  - IHC: HMB-45, Melan-A, SMA, desmin.
+  - Fat-poor AML mimics RCC and may be operated on as RCC.
+- **Lessons:**
+  - Bleeding AML: resuscitate, embolise, then NSS.
+  - Know the epithelioid variant.
+
+### Case 22 – A 35-year-old woman: right flank pain; multifocal fat-containing right renal masses (AML versus RCC)
+
+> **Ideal case sheet — Case 22: right renal angiomyolipoma (multifocal, partly fat-poor) in a young woman**
+>
+> **Chief complaint:** 35-year-old woman with c/o right flank pain × 4 days.
+>
+> **History of presenting illness:**
+> - Pain: acute, dull.
+> - No haematuria, fever or lump.
+>
+> **Negative history:**
+> - TSC: no seizures, learning disability, adenoma sebaceum/facial angiofibroma, ash-leaf macules or family history.
+> - Stone: no colic.
+> - Infection: no fever.
+>
+> **Past / personal / family history:** no comorbidity; **pregnancy plans** (Wunderlich risk); menstrual/obstetric history.
+>
+> **General & systemic examination:** normal; skin examination for TSC.
+>
+> **Local examination:** abdomen normal.
+>
+> **Provisional diagnosis & differentials (commonest first):** AML (classic or fat-poor); RCC (fat-containing RCC is rare); oncocytoma.
+
+- **Ultrasound:** large homogeneously hyperechoic lesion 5 × 4.5 × 3.1 cm in the right kidney → ?AML.
+- **CECT:**
+  - Large ill-defined arterial-phase hyperenhancing mass at the posterior interpolar/upper pole, exophytic posteriorly, abutting the psoas (fat planes lost).
+  - Washout in the venous phase; renal sinus involvement; mass effect on the upper pole calyx.
+  - Few fat-density foci (microscopic fat); no calcification.
+  - → AML (fat-poor/atypical) versus RCC; RENAL 10; tiny 9 × 10 mm second lesion at the upper pole.
+- **MRI:**
+  - Two well-circumscribed exophytic fat-containing (chemical shift/fat-saturation) solid lesions: 4.3 × 3.9 × 3 cm (RENAL 9p), straddling the upper polar line, bulging into the sinus and distorting the upper infundibulum (moderate upper pole hydrocalycosis); exophytic part abuts the psoas but is contained in the perinephric space; supplied by a hypertrophied posterior segmental artery.
+  - + a 1.2 cm upper pole lesion.
+  - Bulky fat, no calcification → AML more likely than fat-containing RCC.
+- **PET (done outside):** multifocal right renal lesions with microscopic fat in arterially enhancing masses and normal uptake → AML overall.
+- **Biopsy:** not for a classic AML (vascular). Useful for an equivocal fat-poor lesion.
+- **Plan:** partial nephrectomy (consent for radical if hilar).
+- **Is observation possible?** Consider pregnancy plans, active bleeding, size, access to tertiary care and symptoms, all together. ">4 cm" alone does not mandate surgery.
+  - A tumour near the hilum carries a risk of catastrophic bleeding; explain this.
+  - "Progressive" means growth on serial imaging.
+- **Non-surgical options:** selective embolisation, ablation (cryo/RFA), mTOR inhibitors (everolimus/sirolimus) for multiple/large/TSC lesions.
+  - The class said "tyrosine kinase inhibitors".
+  - **(Correct:** mTOR inhibitors.**)**
+  - Surgery is the only curative option.
+- **Lessons:**
+  - Microscopic fat on MRI and absence of calcification favour AML.
+  - Weigh pregnancy plans in a young woman.
+
+### Case 23 – Specimens: radical nephrectomy specimen; nephroureterectomy specimen with stone
+
+> **Ideal specimen description — Case 23: radical nephrectomy specimen (kidney within Gerota's fascia with an upper pole tumour)**
+>
+> **Identify:** "This is a radical nephrectomy specimen: kidney enclosed in perirenal fat and Gerota's fascia, with a segment of ureter; an upper pole mass is seen on the cut section."
+>
+> **Describe:** side (orient by hilar structures: vein anterior, artery middle, pelvis posterior), size, the tumour (pole, colour – golden yellow in ccRCC, haemorrhage, necrosis, cystic change, pseudocapsule), relation to the PCS and sinus fat, renal vein thrombus, adrenal (if included), ureteric margin.
+>
+> **Indications for radical nephrectomy:** renal mass not amenable to PN (large, central/hilar, PCS invasion with complexity, between the polar lines, renal vein involvement) with a normal contralateral kidney.
+>
+> **Differentials of the gross appearance:** RCC (peripheral, expansile, pseudocapsule) versus UTUC (central, papillary, infiltrative, preserves reniform shape).
+
+- **RCC versus UTUC (clinical, radiological, pathological):** see the table in section 6.
+  - Bladder cancer followed by UTUC: 2–4%.
+  - UTUC followed by bladder recurrence: 22–47% (class: 30–70%).
+  - **(Correct:** bladder recurrence after UTUC surgery is 22–47%.**)**
+- **Second specimen (ward class):** left kidney + ureter with a large stone at the lower end. This is a **nephroureterectomy to just distal to the stone, with no bladder cuff**.
+  - A long-standing ureteric stone caused a non-functioning kidney, hence nephroureterectomy with the stone.
+  - The proximal ureter was dilated with an abrupt transition.
+  - **No bladder cuff, so it is not a UTUC operation.** Present it as "left nephroureterectomy with stone"; don't think of rare explanations (e.g. a ureteric diverticulum).
+  - The lower ureter was later reported malignant and the patient was metastatic. Long-standing stones are associated with SCC (also reported in the renal pelvis).
+- **PADUA score** was asked with the specimen: 6 variables; 6–7 low, 8–9 intermediate, ≥10 high.
+
+---
