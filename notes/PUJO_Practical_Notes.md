@@ -793,13 +793,21 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 18. Case 1: 11-year-old boy, right flank pain and fever (infected hydronephrosis)
 
 > **Ideal case sheet — Case 1: Right PUJ obstruction presenting with infected hydronephrosis**
+>
 > **Chief complaints:** 11-year-old boy, brought by his parents, with (1) dull aching right flank pain × 2 weeks and (2) high-grade fever with chills × 7 days.
+>
 > **History of presenting illness:** asymptomatic till 2 weeks ago; insidious-onset dull aching right flank pain, gradually increasing, intermittent, radiating to the right groin, no aggravating/relieving factors, relieved by analgesics. Fever for 7 days, high grade, with chills and rigors, no diurnal variation, temporarily relieved by antibiotics. No similar episodes before.
+>
 > **Negative history:** no dysuria, frequency, urgency, incontinence, retention, pyuria, lithuria or haematuria (stone/LUTS); no poor stream or straining (lower tract obstruction); no vomiting, jaundice or bowel complaints (GI causes); no facial puffiness, pedal oedema or oliguria (renal failure); no trauma. *(Do not list radiation, chemotherapy or instrumentation in a child.)*
+>
 > **Antenatal/birth/past history:** full-term normal vaginal delivery; no known antenatal ultrasound abnormality; no postnatal events; immunised; milestones normal; no failure to thrive or recurrent febrile illness; no previous surgery.
+>
 > **Personal/family history:** regular bowel and bladder habits; nothing significant in the family.
+>
 > **General examination:** temperature 100.2°F, pulse 100/min, weight 30 kg; no pallor or oedema.
+>
 > **Local examination:** per abdomen soft, no lump palpable, no renal-angle tenderness; uncircumcised, no phimosis; DRE (Sims' position, little finger) normal. Spine normal.
+>
 > **Provisional diagnosis & differentials:** right pyelonephritis, probably due to an underlying obstruction: (1) stone disease with infection, (2) congenital obstruction – PUJ/VUJ obstruction (megaureter) with infection, (3) VUR (less likely at 11 years without previous UTI), (4) infected renal cyst (rare).
 
 ### Work-up shown
@@ -830,12 +838,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 19. Case 2: 51-year-old man, left flank pain (duplex upper-moiety PUJO with stone)
 
 > **Ideal case sheet — Case 2: Left duplex kidney with upper-moiety PUJ obstruction and secondary stone**
+>
 > **Chief complaints:** 51-year-old man with left flank pain × 3 weeks with nausea and vomiting.
+>
 > **History of presenting illness:** gradual onset, dull aching, with episodes of severe colicky pain that settle gradually; radiates to the back; relieved by rest, lying down and analgesics; nausea and occasional vomiting with the severe episodes.
+>
 > **Negative history:** no fever, dysuria, haematuria, lithuria, pyuria, recurrent UTI (infection/stone); no LUTS (outflow); no previous instrumentation or catheterisation; no weight loss or haemoptysis (malignancy/TB); no facial puffiness, oliguria (renal failure).
+>
 > **Past/personal/family history:** not significant; no addictions; sexually active.
+>
 > **General examination:** BMI 35 kg/m²; vitals normal.
+>
 > **Local examination:** abdomen soft, no lump, no renal-angle tenderness; circumcised; DRE normal.
+>
 > **Provisional diagnosis & differentials:** left renal/ureteric stone; PUJ obstruction (adult); ureteric stricture; UTUC; renal cyst.
 
 ### Work-up
@@ -862,12 +877,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 20. Case 3: 68-year-old woman, right PUJO with left papillary necrosis and sepsis
 
 > **Ideal case sheet — Case 3: Bilateral obstructive uropathy with sepsis – right long-standing PUJ obstruction (poorly functioning kidney) and left obstruction from a sloughed papilla (papillary necrosis) with pyelonephritis**
+>
 > **Chief complaints:** 68-year-old woman with (1) intermittent dull aching right flank pain × 5 months and (2) left flank pain with fever, nausea and vomiting × 5–6 days.
+>
 > **History of presenting illness:** right pain on and off for 5 months, dull aching, radiating to the back, relieved by medication. Left pain of sudden onset 5–6 days ago, colicky, with high-grade fever, nausea and vomiting.
+>
 > **Negative history:** no lithuria, haematuria, LUTS (stone/bladder); no facial puffiness, breathlessness, pedal oedema (fluid overload); no bleeding disorder or anticoagulants; no weight loss (malignancy); no bowel disturbance (non-urological pain). Ask specifically about **diabetes and analgesic use** (papillary necrosis), TB.
+>
 > **Past/obstetric history:** stated non-hypertensive, non-diabetic (the examiners treated her as an elderly diabetic – check HbA1c); no previous surgery; menopause at 50; P2L2.
+>
 > **General examination:** febrile, tachycardic (assess for sepsis – qSOFA).
+>
 > **Local examination:** right renal fullness; left renal-angle tenderness; no lump palpable.
+>
 > **Provisional diagnosis & differentials (cause-wise, not pathology-wise):** left pyelonephritis with bilateral obstructive uropathy: (1) bilateral stone disease, (2) papillary necrosis (diabetes/analgesics), (3) one side stone and the other infection, (4) bilateral VUJ obstruction, (5) carcinoma cervix or bladder tumour obstructing both ureters, (6) retroperitoneal fibrosis, (7) cystic disease with infection.
 
 ### Investigations
@@ -908,12 +930,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 21. Case 4: 24-year-old man, right flank pain and fever, paper-thin kidney
 
 > **Ideal case sheet — Case 4: Right long-standing PUJ obstruction with infected hydronephrosis and a paper-thin, poorly functioning kidney**
+>
 > **Chief complaints:** 22–24-year-old man with (1) on-and-off dull aching right flank pain × 3 months, progressive, and (2) fever with nausea and vomiting × 3 days with exacerbation of pain.
+>
 > **History of presenting illness:** pain intermittent, dull aching, relieved by medication, increasing for a few days; fever for 3 days relieved by medication.
+>
 > **Negative history:** no lithuria, haematuria, dysuria or strangury (stone disease – 3–4 questions ready); no LUTS; no trauma (renal trauma/benign tumour); no weight loss; no facial puffiness or oedema.
+>
 > **Past/personal/family history:** no comorbidities or surgery; mixed diet; normal bowel/bladder habits; no addictions; family history nil. Ask about any scans in childhood/antenatal (mother may know).
+>
 > **General examination:** febrile; respiratory rate 20 and diastolic 90 (explained by pain and fever).
+>
 > **Local examination:** right loin fullness with a ballotable, bimanually palpable lump, tender; fingers insinuate below the costal margin (renal, not hepatic).
+>
 > **Provisional diagnosis & differentials:** infected obstructed right kidney: (1) stone disease with pyonephrosis, (2) pyelonephritis, (3) congenital PUJ obstruction with infected hydronephrosis (a large kidney cannot be from acute obstruction or simple pyelonephritis), (4) perinephric abscess, (5) infected cyst.
 
 ### Investigations
@@ -942,12 +971,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 22. Case 5: 2-month-old boy with a palpable right kidney
 
 > **Ideal case sheet — Case 5: Right PUJ obstruction presenting as a palpable flank mass in infancy, with poor differential function**
+>
 > **Chief complaints:** 2-month-old boy, brought by his mother, with a swelling in the right flank noticed after birth.
+>
 > **History of presenting illness:** swelling about 7 × 4 cm, not increasing rapidly; no fever, vomiting, failure to thrive or poor urinary stream; feeding well.
+>
 > **Antenatal history:** antenatal scan reported as normal (no report available; parents insist normal); full term; no oligohydramnios (ask: APD, gestation at detection, other kidney, oligohydramnios).
+>
 > **Negative history:** no recurrent fever or antibiotic courses (UTI); no dribbling/poor stream (PUV); no haematuria (Wilms tumour is rare at 2 months); no vomiting/failure to thrive (renal failure).
+>
 > **General examination:** well, afebrile, weight appropriate, no dysmorphism.
+>
 > **Local examination:** right lumbar swelling 7 × 4 cm, well defined, cystic/tense, non-tender, non-reducible, non-compressible, moves with respiration, **bimanually palpable and ballotable**, renal-angle fullness; genitalia normal.
+>
 > **Provisional diagnosis & differentials:** right hydronephrosis due to PUJ obstruction; MCDK; cystic Wilms tumour/mesoblastic nephroma; VUJ obstruction (megaureter); neuroblastoma (usually solid, crosses midline).
 
 ### Investigations
@@ -976,10 +1012,15 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 23. Case 6: 52-year-old man, flank pain + LUTS (parapelvic cyst mimicking PUJO)
 
 > **Ideal case sheet — Case 6: Right parapelvic cyst mimicking PUJ obstruction, with LUTS (probable urethral stricture)**
+>
 > **Chief complaints:** 52-year-old man with (1) dull aching right flank pain on and off × 6 months and (2) lower urinary tract symptoms.
+>
 > **History of presenting illness:** pain dull aching, intermittent; LUTS (voiding – poor stream, straining; storage symptoms) to be scored with IPSS.
+>
 > **Negative history:** no fever (infection), no haematuria (tumour/stone), no lithuria; no trauma or urethral instrumentation (ask – stricture); no weight loss.
+>
 > **General/local examination:** no significant findings; DRE normal-sized prostate.
+>
 > **Provisional diagnosis & differentials:** right flank pain – stone disease, PUJ obstruction (crossing vessel in adults), renal cyst, UTUC; LUTS – BPE, urethral stricture, bladder neck obstruction.
 
 ### Investigations
@@ -999,12 +1040,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 24. Case 7: 48-year-old woman, right PUJO with a crossing vessel and preserved function
 
 > **Ideal case sheet — Case 7: Right PUJ obstruction with a crossing vessel, intermittent pain and preserved differential function**
+>
 > **Chief complaints:** 48-year-old woman with dull aching right flank pain × 1 month (on a background of intermittent pain for about a year).
+>
 > **History of presenting illness:** sudden onset, dull aching, radiating from loin to groin, gradually increasing over 15 days, with nausea and vomiting; no specific aggravating factor; relieved by analgesics. **Ask about pain after a large fluid intake and relief after passing a large volume of urine (Dietl's crisis – typical of a crossing vessel).**
+>
 > **Negative history:** no fever or burning micturition (infection); no lithuria or haematuria (stone); no facial puffiness, breathlessness, jaundice, headache or backache; no bleeding disorders, transfusions or anticoagulants; no previous surgery.
+>
 > **Past/menstrual/obstetric history:** known hypertensive; not diabetic; regular cycles; one child by normal delivery 15 years ago (an ultrasound in pregnancy may have shown the kidneys – ask).
+>
 > **General examination:** normal; afebrile.
+>
 > **Local examination:** mild right renal-angle fullness, visible; no palpable lump; no tenderness.
+>
 > **Provisional diagnosis & differentials:** right renal/ureteric stone; PUJ obstruction (crossing vessel); renal cyst (parapelvic); UTUC; non-urological causes (gallstones, gynaecological).
 
 ### Teaching points on history
@@ -1039,11 +1087,17 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 25. Case 8: 4-year-old girl, right abdominal pain (CT already done)
 
 > **Ideal case sheet — Case 8: Right PUJ obstruction in a 4-year-old girl presenting with abdominal pain**
+>
 > **Chief complaints:** 4-year-old girl, brought by her mother, with on-and-off right-sided abdominal pain × 4 months.
+>
 > **History of presenting illness:** vague right-sided/abdominal pain, dull aching (as told by the mother); a 4-year-old will not give a classical loin-to-groin history – "very often it is just pain in the abdomen". Ask about vomiting with pain, fever, urinary symptoms, lump noticed by the mother.
+>
 > **Negative history:** no fever or dysuria (UTI); no haematuria; no constipation (functional abdominal pain); no lump (Wilms tumour/neuroblastoma); no failure to thrive.
+>
 > **Antenatal/birth/developmental history:** ask about antenatal scans; full term; milestones normal; immunised.
+>
 > **General and local examination:** normal; external genitalia normal; no palpable lump.
+>
 > **Provisional diagnosis & differentials:** right hydronephrosis due to PUJO; VUJ obstruction; stone (uncommon); functional abdominal pain/constipation; Wilms tumour (if lump).
 
 ### Investigations and discussion
@@ -1057,11 +1111,17 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 26. Case 9: 18-year-old man, right PUJO with a lower-polar accessory artery
 
 > **Ideal case sheet — Case 9: Right PUJ obstruction with an accessory lower-polar renal artery**
+>
 > **Chief complaints:** 18-year-old man with on-and-off dull aching right flank pain.
+>
 > **History of presenting illness:** non-radiating, no aggravating or relieving factors; ask about relation to fluid intake (Dietl's crisis).
+>
 > **Negative history:** no fever, LUTS, haematuria, lithuria; no trauma.
+>
 > **Examination:** no significant findings.
+>
 > **Investigations:** blood and urine normal; USG – right kidney 11.4 × 5 cm, mild hydronephrosis with **ballooning of the renal pelvis**.
+>
 > **Provisional diagnosis & differentials:** right PUJ obstruction (crossing vessel likely in a young adult with intermittent pain); stone; extrarenal pelvis without obstruction.
 
 ### Work-up and management
@@ -1074,12 +1134,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 27. Case 10: 63-year-old woman, duplex kidney with lower-moiety PUJO and 6% function
 
 > **Ideal case sheet — Case 10: Right duplex kidney with obstructed (tight PUJ) lower moiety, poorly functioning, with infection**
+>
 > **Chief complaints:** 63-year-old woman (housewife) with (1) on-and-off right flank pain × 4 months and (2) burning micturition with fever × 5 days.
+>
 > **History of presenting illness:** episodes of sudden, colicky, non-radiating right flank pain with fever, chills, nausea and burning micturition, relieved by medication; current episode for 5 days with increasing severity, frequency and dysuria.
+>
 > **Negative history:** no trauma, instrumentation, bleeding disorder; no lithuria or haematuria (stone/tumour); no facial puffiness or breathlessness; no recent sore throat/skin infection (GN); no jaundice.
+>
 > **Past history:** hypertension, hypothyroidism, diabetes (on treatment); modified radical mastectomy with radiotherapy in 2011.
+>
 > **General examination:** grossly normal.
+>
 > **Local examination:** right renal-angle tenderness; no fullness or lump.
+>
 > **Provisional diagnosis & differentials:** acute pyelonephritis (diabetic woman) with possible obstruction – stone disease, infected obstructed system, emphysematous pyelonephritis (if unstable), infected cyst (ADPKD), metastatic/malignant obstruction (breast cancer history).
 
 ### Work-up
@@ -1104,10 +1171,15 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 28. Case 11: 70-year-old with a non-functioning hydronephrotic kidney after infection
 
 > **Ideal case sheet — Case 11: Right obstructed (tight PUJ) non-functioning hydronephrotic kidney with infection, in a 70-year-old with dengue**
+>
 > **Chief complaints:** 70-year-old with fever, right flank pain and raised creatinine (with dengue).
+>
 > **History/negative history:** as for infected obstruction; ask about previous stone disease, TB, diabetes.
+>
 > **Examination:** febrile; right loin tenderness/fullness.
+>
 > **Investigations:** creatinine improved from about 5 to 2.5 after drainage; TLC 15,000 → 9,800; right gross hydronephrosis with a non-functioning kidney; DJ placed.
+>
 > **Provisional diagnosis:** right obstructive uropathy (tight PUJ – secondary or long-standing) with infected non-functioning kidney.
 
 ### Discussion
@@ -1122,10 +1194,15 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### 12a. One-day-old boy: left "moderate to gross hydronephrosis" on the prenatal scan
 
 > **Ideal case sheet — Case 12a: Antenatally detected left hydronephrosis (newborn)**
+>
 > **Chief complaint:** 1-day-old full-term male referred by the obstetrician for left-sided "moderate to gross hydronephrosis" on the prenatal scan.
+>
 > **History:** full-term normal delivery, cried at birth, APGAR normal; first child; no oligohydramnios; no sibling with anomalies.
+>
 > **What to ask the obstetrician:** the right kidney; hydroureter; APD/SFU grade and gestational age; amniotic fluid; bladder.
+>
 > **Examination:** normal baby; no palpable kidney; normal genitalia and stream.
+>
 > **Provisional diagnosis & differentials:** transient hydronephrosis; PUJO; VUJ obstruction/megaureter; VUR; MCDK; duplex anomalies.
 
 - A unilateral problem does not need catheterisation for lower tract obstruction (a student started with an infant feeding tube – unnecessary).
@@ -1136,10 +1213,15 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### 12b. One-month-old boy, APD 27 mm, DRF 47%
 
 > **Ideal case sheet — Case 12b: Left PUJO-like hydronephrosis, asymptomatic infant with preserved function (observed)**
+>
 > **Chief complaint:** 1-month-old boy, asymptomatic, brought because the third-trimester scan showed left hydronephrosis (APD 15 mm).
+>
 > **History:** feeding well, no fever or UTI; thriving.
+>
 > **Examination:** normal; phimosis physiological.
+>
 > **Investigations:** three USGs in one week from three centres – "moderate", "gross", "mild"; APD 31, 34 and 27 mm (variation from hydration, bladder filling, position and technique); urine routine normal; creatinine 0.4.
+>
 > **Provisional diagnosis:** left hydronephrosis, probably PUJO, UTD P2.
 
 - **Instructions for the renogram:** child well hydrated (breastfed just before; ideally IV line), bladder empty (catheter/feeding tube ideal), ask for **MAG3 (EC if unavailable), not DTPA**, and specify the protocol (F0 standard; F-15 for gross hydronephrosis). Furosemide 0.5–1 mg/kg; tracer dose about 0.5–1 mCi per EANM guidance (class).
@@ -1152,8 +1234,11 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### 12c. Three-month-old boy, APD 23 mm with significant calyceal dilatation
 
 > **Ideal case sheet — Case 12c: Left hydronephrosis on MAG3 with delayed drainage, asymptomatic infant**
+>
 > **Chief complaint:** 3-month-old boy with known left hydronephrosis; no UTI.
+>
 > **Investigations:** USG APD 23 mm, significant calyceal dilatation; urine normal; MAG3 renogram: uptake both kidneys, normal size, delayed drainage on the left (T½ not given).
+>
 > **Provisional diagnosis:** left hydronephrosis, probable PUJO, preserved function.
 
 - **No chemoprophylaxis** without UTI history or high-risk features.
@@ -1163,8 +1248,11 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### 12d. Seven-year-old with incidental left hydronephrosis, APD 40 mm, stable for 5 years
 
 > **Ideal case sheet — Case 12d: Incidental left hydronephrosis with stable function (conservative)**
+>
 > **Chief complaint:** 7-year-old boy seen in 2013 with incidentally detected left hydronephrosis; asymptomatic.
+>
 > **Investigations:** APD 40 mm (2013 and 2015); renograms – 2013 DRF 46.2%, obstructed pattern, T½ >26 min; 2015 48.2%; 2016 46.1%; 2018 47.5–48.5%, pattern nearly better.
+>
 > **Provisional diagnosis:** left PUJO-like hydronephrosis with stable function.
 
 - **If DRF is preserved, no deterioration (>10%), no increasing hydronephrosis, no parenchymal thinning, no gross nephromegaly and the child is asymptomatic → follow up with USG and renogram even with APD 40 mm.**
@@ -1173,13 +1261,96 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### 12e. Three-month-old boy with bilateral hydronephrosis
 
 > **Ideal case sheet — Case 12e: Bilateral antenatal hydronephrosis, asymptomatic infant (observed)**
+>
 > **Chief complaint:** 3-month-old boy with bilateral hydronephrosis on prenatal scans, referred by the paediatrician for surgical opinion.
+>
 > **Investigations:** parenchymal thickness right 5 mm, left 4 mm; APD right 27 mm, left 35 mm; renogram DRF left 51%, right 49%, T½ >20 min both sides; creatinine normal; asymptomatic.
+>
 > **Provisional diagnosis:** bilateral hydronephrosis – bilateral PUJO-like dilatation vs bilateral VUR/VUJ obstruction; PUV excluded clinically.
 
 - **MCU?** Hendren advised VCUG in bilateral hydronephrosis with APD >30–35 mm; without infection, hydroureter or scarring and with a reliable sonologist, many avoid it (invasive, may introduce infection). Serial USG; MCU if hydronephrosis worsens or UTI occurs (constipation/voiding issues can also cause bilateral dilatation).
 - In bilateral disease DRF is unreliable; follow absolute function.
 - Followed on ultrasound: function stable, curves improving, hydronephrosis shrinking.
 - **When to operate:** symptomatic, DRF <40%, progressive decrease in function, a drop of >10%. "T½ is a useless parameter for deciding obstruction – in 5–10 years it will disappear; look at DRF and cortical transit time."
+
+---
+
+## 30. All the cases at a glance
+
+| Case | Key findings | Decision and teaching point |
+|---|---|---|
+| 1. 11-year-old boy, right flank pain + fever | SFU 4 HN, TLC 13,600, culture positive; renogram obstructed, DRF 46.8% (probably overestimated); bladder wall 5 mm | Antibiotics, observe 48 h (not septic); PCN only if toxic; cysto-RGP + A-H pyeloplasty over 4–5 Fr DJ; uroflow/PVR for thick bladder |
+| 2. 51-year-old man, left flank pain | Upper pole more dilated on USG; CTU duplex with upper-moiety PUJO + stone; renogram upper-half retention | RGP to define anatomy; pyeloplasty vs pyelopyelostomy; remove stone whole; heminephrectomy if moiety <10% |
+| 3. 68-year-old woman, sepsis, creatinine 5.4 | Right gross HN abrupt PUJ; left bulky kidney, wedge hypodensities (papillary necrosis/APN) | Bilateral DJ; renogram meaningless at creatinine 5 (right "0%" → 20–24% later); treat left first (URS for papillae), then right pyeloplasty; don't remove stents untreated |
+| 4. 24-year-old man, fever, paper-thin kidney | Gross infected HN, compensatory left hypertrophy; CT added nothing; DTPA 83/16 | Drain first (PCN ideal, DJ defensible); renogram after decompression; improved → pyeloplasty |
+| 5. 2-month-old, palpable right kidney | APD 22 mm → gross HN; EC clearance 131 vs 9, DRF <10% but good visual uptake | Preserve; DMSA for reliable DRF; pyeloplasty; DRF unreliable in infants |
+| 6. 52-year-old man, flank pain + LUTS | CTU: central non-enhancing non-communicating space | Parapelvic cyst, not PUJO; uroflow → stricture work-up |
+| 7. 48-year-old woman, crossing vessel | USG "cyst" = ballooned extrarenal pelvis; DTPA DRF 59.3%, obstructed curve | Operate (pyeloplasty, vessel transposition); DJ trial only in genuine adult dilemma; supernormal DRF = technique error |
+| 8. 4-year-old girl, abdominal pain | CT done unnecessarily; renogram "non-obstructed" but retention | No CT in children; clinical-radiological obstruction → pyeloplasty |
+| 9. 18-year-old man, accessory artery | CECT lower-polar accessory artery abutting PCS | Dismembered pyeloplasty anterior to the vessel |
+| 10. 63-year-old woman, duplex lower-moiety PUJO | DTPA upper moiety 26%, lower 6%; PCN 800 mL/day of "water" | Lower-pole heminephrectomy; check output quality; complications (collection, C. difficile) |
+| 11. 70-year-old, NFK after infection | Tight PUJ, infected non-functioning kidney with DJ | Nephrectomy – a symptomatic obstructed infected NFK is not observed |
+| 12a. Newborn, prenatal left HN | Day-5 USG normal | USG at 4 and 12 weeks; no MCU, no routine prophylaxis |
+| 12b. 1-month-old, APD 27 mm | DRF 47% → 44.5%, T½ >30 | Observed; no surgery at 6 years |
+| 12c. 3-month-old, APD 23 mm | MAG3 delayed drainage | No prophylaxis or circumcision; 3-monthly USG; renogram at 1 year |
+| 12d. 7-year-old, APD 40 mm | DRF stable 46–48% over 5 years | Conservative; follow until puberty |
+| 12e. 3-month-old, bilateral HN | DRF 49/51, T½ >20 both | Serial USG; MCU debate; improved |
+
+---
+
+## 31. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Where do you measure the APD? | Transverse section at the renal hilum, maximum intrarenal (within the parenchymal border) diameter of the pelvis |
+| Supine vs prone APD? | Measure both at the same place; >10% fall in prone suggests good drainage, >10% rise suggests poor drainage |
+| UTD classification – who and when? | Nguyen et al., 2014 multidisciplinary consensus; A1, A2–3 antenatal; P1, P2, P3 postnatal |
+| Minimum postnatal APD for UTD P1? | 10–15 mm with central calyceal dilatation; P2 ≥15 mm or peripheral calyces; P3 adds parenchymal abnormality |
+| When is the first postnatal scan done? | After 48 hours (day 3–7); earlier (24–48 h) for suspected PUV, bilateral HN, solitary kidney, oligohydramnios |
+| Which tracer in a 2-month-old? | MAG3 (or EC); DTPA has low extraction in immature kidneys |
+| Earliest age for a useful renogram? | 4–6 weeks (ideally after 6–8 weeks); results more reliable after 3 months |
+| Furosemide dose? | 1 mg/kg (0.5–1 mg/kg in infants), maximum 40 mg |
+| What is the "F0" protocol? | Furosemide given with the tracer; current EANM/SNMMI default, shortens study, avoids need for second dose |
+| Normal DRF? | 45–55% (44–56% acceptable); <40% abnormal |
+| Significant fall in DRF? | >5 percentage points (some say >10% relative) on serial renograms |
+| T½ interpretation? | <10 min non-obstructed, 10–20 equivocal, >20 obstructed – unreliable in infants, dilated systems and poor function |
+| What is NORA? | Normalised residual activity – counts at a fixed time (e.g., 60 min/post-void) ÷ counts at 1–2 min; state time point and protocol |
+| Cortical transit time? | Time for tracer to appear in the PCS; >3 min (delayed) indicates obstruction affecting the parenchyma |
+| Reservoir effect? | A large capacious pelvis retains tracer despite no obstruction – falsely obstructed curve |
+| Indications for pyeloplasty in an infant? | Symptoms, DRF <40%, fall >10% on serial scans, increasing HN or parenchymal thinning, palpable kidney, UTI, solitary kidney/bilateral with deterioration |
+| Indications in adults? | Symptoms (pain, Dietl's crisis), infection, stone, haematuria, hypertension, deteriorating function |
+| When is nephrectomy considered? | DRF <10–15% (adults) after decompression with poor PCN output and symptoms/infection; in infants preserve even if <10% |
+| Contraindications to endopyelotomy? | Crossing vessel, long stricture (>2 cm), gross HN, DRF <25%, active infection |
+| Endopyelotomy incision site? | Lateral (posterolateral) for antegrade/retrograde laser – away from crossing vessels which lie anterior/medial |
+| Acucise? | Cutting balloon with electrocautery wire; incision laterally under fluoroscopy; lower success than pyeloplasty |
+| Types of dismembered pyeloplasty? | Anderson–Hynes (dismembered, reduction, spatulation) – gold standard |
+| Flap pyeloplasties? | Foley Y-V (high insertion), Culp–DeWeerd spiral flap and Scardino–Prince vertical flap (long segment, large pelvis) |
+| Ureterocalicostomy indications? | Small intrarenal pelvis, failed pyeloplasty with fibrosis, horseshoe kidney, lower-pole calyx dilated with thin parenchyma |
+| Stent size in a child? | 3–4.7 Fr; length = age + 10 cm |
+| When is the DJ removed? | 4–6 weeks |
+| Drain removal? | When output <30–50 mL/day (usually 48 h); catheter at 24–48 h, before drain if leak suspected |
+| Success of pyeloplasty? | Open/laparoscopic/robotic >90–95% |
+| How is success defined? | Symptom relief, reduced HN on USG, improved drainage on renogram, stable/improved DRF |
+| Commonest cause of failure? | Ischaemia/fibrosis at the anastomosis, missed crossing vessel, technical (non-dependent, tension, twist) |
+| Management of failed pyeloplasty? | Drain (PCN/DJ); redo pyeloplasty, ureterocalicostomy or endopyelotomy after 3 months |
+| PUJO with VUR – which first? | Treat the PUJO first if obstruction significant; low-grade VUR resolves; high-grade VUR with UTI may be reimplanted first |
+| PUJO in duplex – commonest moiety? | Lower moiety |
+| Whitaker test values? | <15 cmH2O non-obstructed, 15–22 equivocal, >22 obstructed (at 10 mL/min) |
+
+---
+
+## 32. Exam technique
+
+- Start the history with the order of complaints; in a child get the antenatal history, in an adult the Dietl's history.
+- Never put PUJO first in the differential diagnosis of an elderly patient; say "obstructive uropathy" and list causes.
+- Always say "poorly functioning" until a decompressed renogram proves otherwise.
+- Ask for an ultrasound with all parameters (APD at hilum, calyces, parenchymal thickness and echogenicity, ureter, bladder, PVR) – never accept "gross hydronephrosis".
+- No CT in children for PUJO; CT/CTA in adults is justified (crossing vessel, stone, alternative diagnoses).
+- Infection first: antibiotics, decide drainage clinically (PCN preferred for pus); never do a renogram during sepsis or with high creatinine.
+- Request the renogram precisely: tracer (MAG3/EC), protocol (F0/F-15), hydration, catheter, post-void and delayed images, DRF and GFR.
+- Read the renogram in order: images, DRF (1–2/2–3 min), cortical transit, drainage, post-void/delayed, curves last; question supernormal or implausible DRF.
+- In infants, decide on symptoms, DRF and serial change – not on T½.
+- State the operation precisely: "laparoscopic/open dismembered Anderson–Hynes pyeloplasty, transposing the PUJ anterior to the crossing vessel, over a DJ stent, removed at 4–6 weeks; renogram at 3–6 months."
+- Know the follow-up and what you will do if it fails.
 
 ---
