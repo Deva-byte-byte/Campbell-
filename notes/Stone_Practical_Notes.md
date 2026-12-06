@@ -860,17 +860,19 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
    - **Alken metal telescopic dilators in 3 Fr steps** (9, 12, 15… to 27/30 Fr). They keep constant tamponade and lose the tract less. Every dilator must be present: the locks prevent over-riding, and a missing one cores the kidney.
    - Or Amplatz serial dilators in 2 Fr steps; balloon; or single-step dilatation.
    - **Friction test:** after each dilator, check that the wire slides freely inside it; resistance means a kink or a change of angle.
+   - **To get 28 Fr:** Alken up to 27, then a 28 Fr Amplatz dilator, then a 28 Fr Amplatz sheath. Amplatz OD > ID.
+6. **Amplatz sheath** into the calyx. **It need not cross the infundibulum:** dilate up to the calyx, look with the nephroscope, and cross the infundibulum only if it is wide enough. **Decide on the table**, not only on pre-operative imaging.
+7. Nephroscopy, lithotripsy (pneumatic, ultrasonic, combined, or laser), retrieval (graspers, suction).
+8. **Confirm clearance** (see below).
+9. **Exit:** DJ and/or nephrostomy, or tubeless. Some give furosemide at the end to wash out clots. **Tranexamic acid makes clots sticky and can block the DJ.**
+
+**Dilators compared**
 
 | Dilator | Advantages | Disadvantages |
 |---|---|---|
 | **Alken (metal telescopic)** | Reusable; continuous tamponade, tract kept; dilates scarred tissue after previous surgery | Trauma, overshoot, bleeding |
 | **Amplatz (serial plastic)** | Easy; less perforation and over-dilatation | Single use; tamponade lost with each exchange, tract can be lost; the **conical tip needs space in the calyx** (a stone filling the calyx stops full dilatation) |
 | **Balloon** | Single step; the Amplatz sheath is preloaded over the balloon; good tamponade | Cost |
-   - **To get 28 Fr:** Alken up to 27, then a 28 Fr Amplatz dilator, then a 28 Fr Amplatz sheath. Amplatz OD > ID.
-6. **Amplatz sheath** into the calyx. **It need not cross the infundibulum:** dilate up to the calyx, look with the nephroscope, and cross the infundibulum only if it is wide enough. **Decide on the table**, not only on pre-operative imaging.
-7. Nephroscopy, lithotripsy (pneumatic, ultrasonic, combined, or laser), retrieval (graspers, suction).
-8. **Confirm clearance** (see below).
-9. **Exit:** DJ and/or nephrostomy, or tubeless. Some give furosemide at the end to wash out clots. **Tranexamic acid makes clots sticky and can block the DJ.**
 
 - **Irrigation:** normal saline. Keep pelvic pressure low (about 30 cmH₂O, under 80 mmHg); the Amplatz sheath vents pressure.
 - **Operative time limit:** about **90 minutes** (class). If there is bleeding or haemodynamic instability, abandon and stage.
