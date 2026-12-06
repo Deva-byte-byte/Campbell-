@@ -640,6 +640,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### En-bloc resection of bladder tumour (ERBT)
 - **Indications:** papillary, solitary tumours **<3 cm**. Tumours within 2 cm of the orifice, on the anterior wall or dome are difficult. Larger tumours can't pass intact through the sheath: they must be broken (losing the advantage), morcellated or cut into controlled pieces.
+- **Instrument-class version (ideal case):** a tumour **up to 3 cm** (fronded tumour up to this size comes out through the resectoscope sheath), **within about 2 cm of the interureteric ridge, on the floor (trigone/base)**; avoid the **lateral wall and dome** unless expert. For larger tumours: **resect the exophytic top piecemeal and take the base with detrusor en bloc**, or use a **soft-tissue morcellator** (negative suction, so less risk of implantation). **Laser en bloc: no obturator jerk, and it can be done on antiplatelet agents.** Dedicated en-bloc robots (three channels through the sheath: laser, retracting spatula, coagulation) exist but are not for our setting. En bloc gives both the **vertical (depth) and horizontal (lateral) extent** of the tumour; its benefit for recurrence is not yet established.
 - **Rationale:** every other cancer is removed intact; bladder tumour is the only one routinely cut into pieces.
 - **Advantages:**
   - **Detrusor present in >90% of specimens.**
@@ -1269,7 +1270,9 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ### The operation
 - **Name the full operation:** *"radical cystectomy with bilateral pelvic lymph node dissection and (type of) urinary diversion"*, never just "radical cystectomy". Notebook: Radical cystectomy with urinary diversion with bilateral PLND. **[case sheet]**
 - **Male:** bladder, prostate, seminal vesicles, distal ureters (± urethrectomy).
-- **Female:** bladder, urethra, anterior vaginal wall, uterus/adnexa; **organ-sparing** in selected cases (not trigonal, not aggressive).
+- **Female:** bladder, urethra, anterior vaginal wall, uterus/adnexa (**anterior pelvic exenteration**); **organ-sparing** in selected cases (not trigonal, not aggressive).
+- **OSCE specimen — anterior exenteration:** a bladder with a **triangular uterus, cervix in the middle of the specimen and tubes/ovaries** attached → radical cystectomy with hysterectomy and bilateral salpingo-oophorectomy (anterior exenteration) for carcinoma bladder in a woman; name the operation fully, then the diversion and LND.
+- **Organ-preserving cystectomy in a woman (when asked):** young woman whose **family is not complete**, tumour **away from the posterior wall and bladder neck/trigone** (e.g. anterior wall) where a clear margin is achievable; preserve uterus and vagina and **prefer a neobladder**, because the **uterus and vagina form a supporting base for the neobladder**.
 - **Urethrectomy** is needed with prostatic stromal or urethral involvement; with a conduit the retained urethra must be addressed or monitored.
 - **Indications:** cT2–T4a N0 M0; very high-risk/BCG-unresponsive NMIBC; palliative/haemostatic in a fit patient with large bleeding tumours.
 - **Contraindications:** unfit (e.g. EF 30–40%); **cT4b** unresectable (fixed to pelvic/abdominal wall, gross rectosigmoid invasion); established distant metastasis.
@@ -1300,6 +1303,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - **SWOG S1011 RCT** and the **LEA trial**: standard bilateral LND is enough; routine extended LND gives no DFS/OS benefit and more morbidity. Extended LND gives better staging.
   - One class taught equal OS but ≈15% better RFS with extended/super-extended. (Correct: outdated; LEA (2019) and SWOG S1011 (2024/25) showed no significant benefit.)
 - **Node count:** no consensus; at least ≈16 nodes is acceptable; <10 risks understaging.
+- **One-word OSCE answer as taught:** LND levels — **level 1 up to the common iliac bifurcation (standard), level 2 up to the aortic bifurcation (extended), level 3 up to the inferior mesenteric artery (super-extended)**; the class said the template "most commonly recommended" is **extended**. (Correct: per LEA and SWOG S1011, a standard bilateral LND is adequate; extended gives better staging without survival benefit.)
 
 ### ERAS (enhanced recovery after surgery)
 - A fast-track protocol with pre-op, anaesthetic and post-op components; read the EAU/European Urology papers on ERAS in RC.
@@ -1316,7 +1320,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### Options
 - **Incontinent:** **ileal conduit** (standard; ileum is best, fewer metabolic problems); colon conduit; ureterocutaneostomy.
-- **Continent cutaneous:** catheterisable pouch with **Mitrofanoff** (appendix) channel.
+- **Continent cutaneous:** catheterisable pouch with **Mitrofanoff** (appendix) channel. Named pouches (asked as one-word answers): **Kock pouch (ileal), Indiana pouch, Mainz pouch, Miami pouch (colonic / ileocolic)**.
 - **Orthotopic neobladder (ONB).**
 - **Ureterosigmoidostomy** (rectosigmoid).
 - Stomach or colon segments can also be used. Know named neobladders, segment lengths, principles (**detubularisation, spherical reconfiguration**), and the metabolic complications of each segment (jejunum, stomach, ileum, colon) with their monitoring.
@@ -1330,7 +1334,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 | | **Urine pH <5.8** on ammonium chloride loading test (acidification) |
 
 - **Contraindications to continent/orthotopic diversion (combined):**
-  - **Bladder neck / urethral involvement; diffuse CIS (prostatic urethra); positive urethral margin**
+  - **Bladder neck / urethral involvement; diffuse CIS (prostatic urethra); positive urethral margin** (the class added: **prostatic stromal involvement alone is no longer an absolute contraindication; a positive apical/urethral margin is**). The class also quoted serum creatinine **>2.5** (metabolic acidosis from reabsorption → cardiac and other complications) as a patient-factor contraindication (Correct: see the renal threshold below).
   - **Impaired renal function:** creatinine >2 mg/dL / GFR <35–40 as taught. (Correct: EAU uses eGFR <≈50–60 mL/min or creatinine >≈1.7 mg/dL (150 µmol/L).)
   - Severe hepatic dysfunction
   - **Prior pelvic radiotherapy**
@@ -1409,6 +1413,12 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ### Drain fluid creatinine
 - **Drain/serum ratio >3 suggests a leak** (urine mixed with ascites/serous fluid); **>10 definitely urine; equal to urine creatinine = pure urine.** (Correct: a ratio above 1.5–3 suggests urine leak; ">10" is not a standard threshold.)
 - Sudden 500 mL of straw-coloured drain fluid: ascites vs urine; check the creatinine ratio.
+- **"1 litre from the drain on day 4" — answer in three headings (instrument/OSCE class):**
+  - **Clinical:** urine output via the conduit/pouch falls while drain output stays high or rises; drain fluid clear (urine) vs serous/straw (lymph/ascites); stent positions and stent outputs; signs of urinary ascites, sepsis.
+  - **Biochemical:** drain fluid creatinine vs serum creatinine (the class said "15–18% more than serum"; Correct: a drain/serum creatinine ratio well above 1, typically >1.5–3, indicates urine).
+  - **Radiological:** **loopogram (conduit) / pouchogram (neobladder)** first — specific and avoids IV contrast nephropathy; **CT urogram** if these are inconclusive and creatinine allows.
+  - Interpretation: urine coming mostly through the drain with little via the conduit/pouch → pouch/conduit leak or both uretero-enteric anastomoses; partial drainage through the conduit → one uretero-enteric anastomosis. A catheter in the pouch does not exclude a leak unless it is draining freely; check whether it is blocked.
+- **Why a catheter in the conduit/neobladder (and stents) after surgery:** while **ileus persists the bowel segment has no peristalsis**, so urine and **mucus** stagnate, causing back-pressure and **reflux into the upper tracts (infection)** and stress on the uretero-enteric anastomoses; the stoma may be **oedematous**. Keep the catheter until bowel function returns (patient passing flatus, taking orally), then remove it.
 
 ### Complication cases taught
 - **Small bowel obstruction (post-op day 6, robotic RC + intracorporeal ileal conduit):** pain, distension, vomiting → re-exploration (laparoscopy converted to open for adhesions): SBO related to the stapled side-to-side bowel anastomosis and an **unclosed mesenteric defect** (one side closed, the other not) → resection-anastomosis. **Lesson: close mesenteric defects.**
@@ -2269,6 +2279,55 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 - **Small, low-grade-looking tumour at the mouth → careful TURBT**; otherwise **diverticulectomy / partial or radical cystectomy + PLND**; treat the BOO (section 18).
 
+### Case 25: 36-year-old man, giant (8.3 cm) bladder stone, squamous cell carcinoma found at open cystolithotomy (cases class)
+
+> **Ideal case sheet — Case 25: long-standing LUTS and haematuria with a giant vesical calculus; growth found at cystolithotomy**
+>
+> **Chief complaint:** 36-year-old man with **difficulty in urination × 3 years** and **haematuria on and off × 1 year**.
+>
+> **History of presenting illness:** frequency rising from 7–8 to 14–16 times a day over 3 years; intermittency 1.5 years; urgency 6 months; burning on and off; **suprapubic pain during voiding radiating to the tip of the penis (strangury)**, relieved after voiding; haematuria sudden, total, without clots, with pain, relieved by medication; IPSS. Ask: stream thick or thin, retention episodes (a small stone impacting in the urethra), recurrent UTI, lithuria, prior stone treatment, **prolonged catheterisation**, instrumentation.
+>
+> **Negative history:** no fever, nausea/vomiting; no urethral instrumentation or surgery; no bleeding disorder; no prior antibiotics; template negatives. **[case sheet]**
+>
+> **Past / personal / family history:** no comorbidities or surgery; mixed diet; **no tobacco or alcohol**; family history nil.
+>
+> **General & systemic examination:** normal.
+>
+> **Local examination:** bladder palpable?; meatus; **palpate the urethra along the penis and perineum** (induration, stone); DRE.
+>
+> **Provisional diagnosis & differentials:** vesical calculus; in a young Indian man with storage LUTS, strangury and haematuria **think of GU TB first**, then bladder stone, urethral stricture, bladder tumour (age is against it), lower ureteric stone.
+
+- **Work-up:** CBC, creatinine, urine routine, **urine cytology** (was missed), culture, USG KUB with PVR (8.3 × 8.1 cm calculus, **thick wall**, left HUN), uroflow; PSA only if indicated (young man, normal DRE). X-ray KUB not needed when CT is planned.
+- **The lesson:** a **giant, long-standing bladder stone with gross haematuria and a thick wall** needs **contrast CT (CTU) + urine cytology + cystoscopy before any open cystolithotomy**, because a chronic stone carries a risk of **squamous cell carcinoma**; if cytology is positive, cystoscope first and biopsy the wall (difficult with a huge stone, but not impossible; target any CT-thickened area).
+- **What happened:** PCCL failed (hard stone) → **open cystolithotomy → a growth behind the stone**. Correct conduct: **biopsy/frozen section, keep a sample for histology, close the bladder properly** (catheter + drain; an SPC could have been avoided unless bleeding is expected) — **no mutilating cystectomy at that sitting** in a young man counselled only for stone removal and without consent. **Never proceed to a major operation you have not consented for.**
+- **Histology: invasive squamous cell carcinoma** (within 48 h). **Second opinion/re-biopsy** only if the histology does not match the findings (e.g. a solid invasive-looking mass reported as low grade); a variant changes treatment, so the report must be reliable.
+- **Staging:** CT chest + CECT abdomen–pelvis; because the bladder has been opened, **CT can be done immediately if the opened site is away from the tumour and the tumour site is known**; if the cystotomy was through the tumour, wait ≈4 weeks or prefer **MRI at 2–3 weeks**. State **local extent (rectum) and fitness**.
+- **Treatment:** **radical cystectomy + LND + excision of the cystotomy scar and SPC tract**; offer an **orthotopic neobladder** (young, compliant) after explaining conduit vs neobladder. (The class debated tract excision: it is mandatory for urothelial carcinoma, which seeds tracts; excise it here too with a safe margin.)
+- **If he refuses surgery:** maximal TURBT + **chemoradiation** as a suboptimal alternative; explain the high risk of progression and **document the refusal**.
+
+### Case 26: 78-year-old opium addict, bladder tumour over both orifices, TURBT + bilateral PCN outside, displaced right PCN with urinoma (cases class)
+
+> **Ideal case sheet — Case 26: bladder tumour with bilateral hydroureteronephrosis drained by PCN, now right flank pain and fullness**
+>
+> **Chief complaint:** 78-year-old man (opium addict; treated for TB 2 years ago) with **haematuria with amorphous clots × 1 month** and **overflow incontinence**; after an outside TURBT with bilateral PCN he presents 1 week later with **severe right flank and abdominal pain with fullness**.
+>
+> **History of presenting illness:** no other LUTS; outside IVP/USG: **bilateral HUN with a 54 × 26 mm lateral wall mass**; TURBT done with **bilateral PCN** (oliguria, marginally raised creatinine); right PCN drained 200–300 mL for 2 days, then only 20–40 mL of blood-stained fluid; left PCN drains ≈1.5 L/day; nothing per urethra. **Ask for the operative notes:** small-capacity bladder, mass up to the prostate involving both orifices.
+>
+> **Negative history:** no fever; template negatives. **[case sheet]**
+>
+> **Past / personal history:** opium addiction (pain was first attributed to it), past TB; no other comorbidity.
+>
+> **General & systemic examination:** pulse and BP normal, afebrile, walking about; right flank fullness and tenderness.
+>
+> **Local examination:** grade 3 prostatomegaly, rectal mucosa free; PCN sites.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder involving both orifices, post-TURBT with bilateral PCN, **right PCN displaced out of the collecting system with a right perinephric urinoma** (vs blocked PCN, perinephric haematoma).
+
+- **Investigations:** USG (could not confirm the PCN position) → **CT / gentle nephrostogram**: left PCN in place; right PCN lying **outside the kidney just lateral to the PUJ**, heterogeneous perinephric collection extending down to L5 with contrast leaking = **urinoma**; thick-walled bladder with a Foley catheter.
+- **Management (exam answer):** under USG ± fluoroscopy in theatre, **place a fresh right PCN into the collecting system** and **advance/reposition the displaced tube into the collection as a drain** (or ask the radiologist to drain/aspirate it); send fluid for culture. **Perinephric collection by size:** small → observe for absorption; moderate → aspirate; large, compressing or infected → percutaneous drain.
+- **DJ stent?** Not the first answer when tumour covers both orifices and is probably muscle-invasive (difficult, risk of tumour seeding/migration, likely to block); mention it only if the examiner opens that door. In this patient, on cystoscopy both orifices were found and **bilateral DJ stents** were placed; the perinephric drain was manipulated and removed as little fluid remained.
+- Then **await histopathology** and stage (section 19); plan definitive treatment by stage and fitness.
+
 ---
 
 ## 32. Notebook cases: MIBC long case and NMIBC case
@@ -2350,6 +2409,8 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 | 66 M, TURP + TURBT 2023, T1 LG given BCG, then right flank pain (pujo2) | Gross right HUN, failed retrograde stent, capacity 250 mL | Slide review; T1 LG = EAU intermediate unless ≥2 factors; **intramural stricture from TURBT coagulation** → PCN; TB after BCG needs bladder biopsy; **Lich–Gregoir reimplant after 1 tumour-free year**; no augmentation |
 | 6x M, haematuria 3–4 months, right VUJ mass with HUN (renal-mass class) | 55 × 26 mm enhancing mass, second lesion at the neck, creatinine 0.8 | TURBT still needed (variants, MDT) but **no re-TURBT delay**; NAC GC or ddMVAC, CT after 2 cycles; micropapillary → early RC; VI-RADS doesn't replace TURBT |
 | 66 M, RC + conduit, rectal injury repaired primarily without diversion | POD 15 pain, scrotal oedema, faeces per urethra POD 18; CRP 212, pelvic collection | **Laparotomy, washout, proximal ileostomy**; on-table: 2-layer repair, omental interposition, divert if large/irradiated/contaminated |
+| 36 M, LUTS 3 years + haematuria, 8.3 cm bladder stone (cases class) | Thick wall, left HUN; PCCL failed; growth found at open cystolithotomy | Should have had CTU + cytology + cystoscopy first; biopsy/frozen section and close, no cystectomy without consent; **SCC** → RC + LND + excision of scar/SPC tract, neobladder; refusal → TURBT + CRT, document |
+| 78 M opium addict, tumour over both orifices, TURBT + bilateral PCN outside (cases class) | Right flank pain/fullness; right PCN outside the kidney with perinephric urinoma on CT | **Fresh right PCN + reposition the old tube as a drain**/aspirate; DJ stent not first answer; await HPE and stage |
 | Notebook case 1: elderly male, haematuria + LUTS (MIBC) **[case sheet]** | CT-IVU, TUR biopsy, staging | NAC (cisplatin eligibility), RC + PLND + diversion or trimodality therapy; adjuvant; follow-up protocol |
 | Notebook case 2: painless gross haematuria (NMIBC) **[case sheet]** | CT before TURBT; TURBT with deep muscle | SI MMC if small papillary; risk stratification → MMC / BCG 1 yr / BCG 3 yr; re-TURBT types; diverticular tumour |
 
