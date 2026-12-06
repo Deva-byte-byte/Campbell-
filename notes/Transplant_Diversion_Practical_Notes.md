@@ -8,15 +8,19 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 4. Drain and catheter management after transplant
 5. Scans in transplant: Doppler, renogram, MR urography
 6. Case 1 – 52M (48M) post-transplant day 20: penile and scrotal swelling (urine leak)
-7. Transplant after urological cancer and the native kidney
-8. Urinary diversion: types and the case sheet
-9. Early complications of diversion: leak, how to confirm it, why stents and catheters
-10. Late complications of diversion
-11. Case 2 – 72M ileal conduit with no output, peritonitis and parastomal hernia
-12. Case 3 – Day-4 drain output of 1 litre after cystectomy and diversion (viva scenario)
-13. All the cases at a glance
-14. Rapid-fire viva questions
-15. Exam technique
+7. Case 4 – 35F second transplant: constant drain output of 350–400 mL/day on day 9 (lymphatic leak)
+8. Transplant after urological cancer, the native kidney and the bladder before transplant
+9. Urinary diversion: types and the case sheet
+10. Early complications of diversion: leak, how to confirm it, why stents and catheters
+11. Late complications of diversion
+12. Case 2 – 72M ileal conduit with no output, peritonitis and parastomal hernia
+13. Case 3 – Day-4 drain output of 1 litre after cystectomy and diversion (viva scenario)
+14. Case 5 – Ileal conduit urine leak: 1 litre via the conduit and 1 litre via the drain
+15. Case 6 – Urine per rectum 15 days after an ileal conduit
+16. Case 7 – 78M after TURBT with bilateral PCN: right PCN slipped out, perinephric urinoma
+17. All the cases at a glance
+18. Rapid-fire viva questions
+19. Exam technique
 
 ---
 
@@ -61,6 +65,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 
 ### Lymphocele
 - Can reduce urine output by compressing the ureter, and causes leg swelling; on aspiration the **fluid creatinine equals serum** (urine has a much higher creatinine).
+- Comes from **divided lymphatics** around the iliac vessels during bed preparation. Early it shows as a high, **constant** drain output (lymphorrhoea, Case 4); if the drain is removed too early it can collect later as a lymphocele (months to a year later).
 
 ### Haematuria and clot retention, retention after catheter removal
 - Bladder irrigation, catheter; **alpha-blocker with catheter removal in older men** (prostatic obstruction must be checked) — taught in the transplant case.
@@ -72,6 +77,8 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - Practice varies by unit (class: "institution to institution protocol").
 - **Urethral catheter:** most units remove at **day 5–7** (by then the ureterovesical anastomosis has epithelialised); class unit protocol: remove on day 7. Another unit removes when the urine output falls below ≈3 L/day (polyuric phase settled). Early removal (day 4–5) can distend the bladder and cause a leak.
 - **Drain:** remove after the catheter is out, when there is no leak and output is low (class: **<50 mL/day**). If the drain output rises after catheter removal → suspect urine leak → check drain creatinine, recatheterise.
+- **Drain-to-serum creatinine (rule taught in the transplant and cystectomy ward rounds):** **equal = lymph only**; **≥10 times = pure urine**; **between about 1–2 and 10 times = a mixture** (urine mixed with lymph/ascitic fluid); **more than 3 times = definitely a leak** — intervene.
+- **A constant output (e.g. 350–400 mL every day) suggests lymph**; check the fluid creatinine and satisfy yourself before worrying.
 - **Drain fluid creatinine:** equal to serum = lymph/serous; much higher than serum = urine. In the diversion class the rule was quoted as "drain creatinine more than 15–18% above serum = urine leak". **(Correct: urine creatinine is many times the serum value; a drain-to-serum creatinine ratio clearly above 1 (typically >2–3) suggests urine, while a ratio close to 1 suggests serum/lymph. A 15–18% rise is within error and should not be used alone.)**
 
 ---
@@ -91,6 +98,9 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - **Obstruction:** good perfusion and uptake with a rising excretory curve; diuretic study.
 - Class scan review: (1) graft in the pelvis, good drainage — normal; (2) good perfusion and cortical uptake but continuously rising curve — obstructive pattern; (3) good perfusion and function, tracer draining into bladder but plateau curve — **equivocal** pattern, possibly functional obstruction that may settle as the graft adapts.
 - Normal example: GFR ≈55 mL/min with normal perfusion and curve = normally functioning graft.
+- **Normal perfusion on the renogram confirms the vascular anastomoses are intact** (this can be said even on a single scan); **acute rejection is difficult to call on the first scan without a baseline**.
+- **ATN has a characteristic renogram**, but in practice treatment is often started only after histopathology (biopsy).
+- **Suspected leak with a high creatinine (5–6 mg/dL), where contrast cannot be given:** an **EC (MAG3) renogram** shows the leak better than DTPA; it has an edge over CT in this setting.
 
 ### CT/MR urography
 - Defines a leak and its site; MR urography avoids iodinated contrast (used in Case 1).
@@ -125,6 +135,9 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - Lymphocele vs urine: both can reduce output (a lymphocele compresses the ureter); a leak tends to cause bowel irritation if intraperitoneal; check the **fluid creatinine**.
 - Most common site: ureteric anastomosis (pelvis possible if unrecognised injury). Causes: **ischaemia (most important)**, infection, tension, early catheter removal.
 - Medical causes must be excluded in parallel: drug levels (calcineurin toxicity), rejection markers.
+- **Options offered in class:** (1) CT first; (2) Foley catheter; (3) Foley + USG-guided PCN (mild hydronephrosis, rising creatinine); (4) DJ stent. **Answer:** general measures and a catheter first (USG showed only oedema, no collection), then CT/PCN if no improvement.
+- **Subcutaneous scrotal and penile oedema alone can make voiding difficult**, another reason for the catheter; raised counts → antibiotics.
+- **How can urine reach the scrotal wall?** An over-aggressive bed preparation (dissecting the external iliac vein right down to the inguinal ligament) plus extensive bladder dissection opens a plane that runs down to the scrotum; lymphatic obstruction may add to the oedema. (Faculty agreed the mechanism is hard to explain fully; the patient improved with the catheter.)
 
 ### Investigations
 - **Colour Doppler of the graft:** normal perfusion.
@@ -140,21 +153,60 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 
 ### Lessons
 - Always ask for operative details (stent or not, events) in a transplant complication.
+- Ward rounds use unusual cases deliberately; answer from first principles.
+- What your institute does is not necessarily right; give the answer you can defend.
 - Exclude medical causes (rejection, drug toxicity) in parallel with surgical causes.
 - Catheter first; PCN rather than retrograde stenting for a leaking transplant ureter.
 
 ---
 
-## 7. Transplant after urological cancer and the native kidney
+## 7. Case 4 – 35F second transplant: constant drain output of 350–400 mL/day on day 9 (lymphatic leak)
+
+> **Ideal case sheet — Case 4: High drain output after a second renal transplant**
+>
+> **Chief complaint:** 35-year-old woman on post-operative day 9 after her **second renal transplant** (the first was done at 15 years of age), with drain output of **350–400 mL/day for the last 3 days**.
+>
+> **History of presenting illness:** surgery and post-operative course uneventful; **Foley removed on day 5**; drain output 20 mL/day on days 1 and 2, rising from day 3 and now **constant at 350–400 mL/day**; urine output maintained at **2–2.5 L/day**; drain fluid amber/straw coloured.
+>
+> **Negative history:** no fall in urine output, graft pain or tenderness, fever (rejection, infection, urine leak); no wound discharge or swelling (collection); no leg swelling (lymphocele compressing the iliac vein).
+>
+> **Past history:** ESRD with a first transplant at 15 years (graft lost); dialysis before the second graft.
+>
+> **General & systemic examination:** stable; nothing abnormal.
+>
+> **Local examination:** stitch line healthy; no palpable mass or tenderness over the graft.
+>
+> **Investigations:** creatinine 1.3 mg/dL, Hb 10.8 g/dL, TLC 9,900.
+>
+> **Provisional diagnosis & differentials:** **lymphatic leak (lymphorrhoea) from divided lymphatics**; differentials: urine leak (catheter out on day 5), a mixture of lymph and urine, seroma.
+
+### Reasoning taught
+- A clinically well patient, normal creatinine, good urine output and **a constant output from the drain** = lymph until proved otherwise.
+- **Send the drain fluid for creatinine:** equal to serum = lymph; ≥10 times = pure urine; in between = mixture.
+- USG for a collection: if there is no palpable mass and no tenderness, a collection pressing on the graft is unlikely.
+
+### Management
+- **Don't hurry:** if the patient is well, creatinine and USG normal, wait **7–10 days**; most stop within about 2–7 days.
+- **Withdraw the drain about 1 cm a day for 2–3 days** (it should not come out completely).
+- **Low-fat diet** (takes time to act) and **octreotide**.
+- Some instil **povidone-iodine (Betadine)** or **tetracycline** (sclerosants) through the drain; these are practical measures not found in books.
+- **If a collection forms and compresses the graft** (falling urine output, rising creatinine) → **re-exploration and marsupialisation** (peritoneal window) of the lymphocele.
+- **Don't discharge the patient with a stoma bag over the drain:** a lymphocele may form months to a year later. Keep the drain until it is **<50 mL/day (ideally 20–30 mL)**, then remove it.
+
+---
+
+## 8. Transplant after urological cancer, the native kidney and the bladder before transplant
 
 - Discussed with an upper-tract urothelial cancer/nephroureterectomy patient whose creatinine kept rising after removal of a non-functioning kidney: first rule out a surgical cause (obstruction of the remaining kidney, contralateral upper tract tumour), then pyelonephritis, then label progression of CKD (bright kidney with reduced corticomedullary differentiation, diabetic nephropathy).
 - **Waiting time before transplantation after cancer:** depends on the cancer and its risk. Most recurrences occur in the first 2–3 years; a precious donor organ should work for 15 years, so wait at least about 2 years (high-risk/advanced disease 3–5 years) without recurrence.
 - Low-grade, small (T1, grade 1–2) RCC: transplant can be done within a year; high-grade or unfavourable pathology: transplant not recommended until a disease-free interval.
 - High-grade UTUC: wait at least 3 years without recurrence (class view).
+- **Native-kidney RCC after transplant (radiology class):** a patient 2 years after transplant (graft in the right iliac fossa, normal excretion) presented with abdominal pain and microscopic haematuria; USG showed a suspicious mass in the right native kidney; CT showed an enhancing upper-pole mass, RCC on resection. Image the native kidneys in transplant recipients.
+- **Bladder before transplant (valve bladder, paediatric class):** first make the bladder **safe** — CIC plus anticholinergics; augmentation if the capacity falls. Reimplanting the graft ureter into an unsafe bladder carries a high chance of graft failure; counsel accordingly.
 
 ---
 
-## 8. Urinary diversion: types and the case sheet
+## 9. Urinary diversion: types and the case sheet
 
 ### Types (taught as a one-liner)
 - **Incontinent:** ileal conduit (commonest), colon conduit, cutaneous ureterostomy (single-stoma/bilateral), nephrostomy.
@@ -162,6 +214,11 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - **Orthotopic neobladder:** Studer, Hautmann, T-pouch, W-pouch.
 - **Rectal reservoirs:** ureterosigmoidostomy, Mainz II (sigma-rectum pouch).
 - **Contraindications to a neobladder (class):** positive urethral margin, prostatic stromal invasion with positive apex/urethral frozen section (stromal involvement alone is no longer an absolute contraindication), **creatinine >2.5 mg/dL**.
+- **Contraindications to a neobladder / continent diversion (fuller class list):** bladder-neck involvement, diffuse CIS, positive urethral margin, **raised creatinine** (quoted as >2 mg/dL in one class, >2.5 in another; "creatinine <2 and GFR >35" as the requirement), previous pelvic radiation, inflammatory bowel disease (Crohn's), ileal diverticular disease, unwilling or unable to do CIC (manual dexterity), old and frail. Why creatinine matters: absorption from the reservoir → **metabolic acidosis, worsening renal function and cardiac complications**.
+- **Age is not an absolute bar**, but a 74-year-old with creatinine 1.8 (not falling) is better served by a **conduit**; neobladder suits young, motivated patients willing to do CIC.
+- **Quality of life, neobladder vs conduit (class answer):** almost equal; the neobladder scores slightly better (body image) except for **night-time incontinence**. (Correct: guidelines find no consistent QoL advantage for any diversion; say "comparable, individualised".)
+- Know for each bowel segment (ileum, colon, jejunum, stomach) its **metabolic complications**, the **length taken**, the principles of reconstruction, and how to monitor (sodium, potassium, chloride, B12). With a conduit the retained **urethra** must also be followed (or removed when indicated).
+- **Morbidly obese (120 kg) patient with a tumour near the prostate (no neobladder):** a thick mesentery and 5–6 inches of fat may stop the conduit reaching the skin; the remaining option discussed was **ureterosigmoidostomy** (Mitrofanoff rejected — it too must reach the skin).
 - **Organ-preserving cystectomy in women:** young women whose family is not complete, tumour away from the posterior wall and bladder neck with negative margins — uterus and vagina also give a support for the neobladder.
 
 ### Case sheet points for a patient with diversion
@@ -171,7 +228,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 
 ---
 
-## 9. Early complications of diversion: leak, how to confirm it, why stents and catheters
+## 10. Early complications of diversion: leak, how to confirm it, why stents and catheters
 
 ### Day-4 urine leak: how to confirm (class answer structure)
 - **Clinical:** urine output via the stoma/catheter falls while the **drain output rises or stays high**; drain fluid looks clear like urine (serous fluid is yellow/turbid); check the **position of the ureteric stents** (bedside X-ray/inspection — displaced or not draining), whether the pouch catheter is blocked.
@@ -192,13 +249,14 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 
 ---
 
-## 10. Late complications of diversion
+## 11. Late complications of diversion
 
 - **Parastomal hernia** and **spontaneous perforation of the conduit** — see Case 2 (causes of perforation listed there).
 - **Loss to follow-up after a diversion is a red flag** (Case 2).
 
----|---|
-| Ureteroileal stricture | 3–10%; left side commoner (tunnelled under sigmoid mesentery); hydronephrosis, rising creatinine; endoscopic dilatation/stent or open revision (better results) |
+| Complication | Points |
+|---|---|
+| Ureteroileal stricture | 3–10%; left side commoner (tunnelled under sigmoid mesentery); hydronephrosis, rising creatinine; endoscopic dilatation/stent or open revision (better results). **Causes (class):** twisted ureter, anastomosis not wide enough, excessive dissection of the ureter (going sub-adventitial, devascularising it), leak, infection (e.g. wound discharge after re-exploration), **recurrence** (positive ureteric margin) |
 | Stomal stenosis, retraction, prolapse | Revision |
 | **Parastomal hernia** | Commonest late stomal problem; can cause conduit obstruction/kinking; mesh repair |
 | Conduit/pouch stones | Infection, mucus, metabolic changes, staples |
@@ -213,9 +271,15 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 | **Spontaneous perforation/rupture** | Commoner in neobladders/augmented bladders than conduits — see Case 2 |
 | Urethral recurrence | Follow-up of retained urethra (wash cytology, urethroscopy) |
 
+### Work-up of a ureteroileal stricture (class case: right HUN after robotic RC, two explorations, positive ureteric margin)
+- **USG first** is justified (pain may not be renal); then **CT abdomen and pelvis** (with urography if creatinine allows) — in a cancer patient a CT also stages; missing liver metastases now is a medicolegal risk later.
+- **PCN + antegrade nephrostogram** (abrupt cut-off at the anastomosis).
+- **Cytology** if the margin was positive: ureteric catheter over a wire to the cut-off, aspirate/brush.
+- To find the lumen: **methylene blue from above** (via PCN) with a **flexible scope through the conduit** to look for the blue efflux; antegrade flexible ureteroscopy. Repeated explorations make open revision difficult.
+
 ---
 
-## 11. Case 2 – 72M ileal conduit with no output, peritonitis and parastomal hernia
+## 12. Case 2 – 72M ileal conduit with no output, peritonitis and parastomal hernia
 
 > **Ideal case sheet — Case 2: Perforation of an ileal conduit**
 >
@@ -238,7 +302,8 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 ### Clinical reasoning taught
 - Guarding, rigidity, distension and pain = **perforation** rather than obstruction.
 - Conduit problems present with: decreased/absent conduit output, signs of urinary ascites/peritonitis, raised creatinine, sepsis.
-- **Why creatinine 6.58 with urea 45?** Absorption of intraperitoneal urine (creatinine reabsorbed from the peritoneum) plus sepsis-related AKI plus chronic obstruction/reflux; disproportionately low urea against high creatinine points to urine absorption rather than intrinsic renal failure.
+- **Ask whether he was on regular follow-up**, and the timeline after discharge (passing flatus, when symptoms began).
+- **Why creatinine 6.58 with urea 45?** With intrinsic renal failure at this creatinine the urea would be ≈80–100. Prolonged distal obstruction with reflux through a refluxing uretero-ileal anastomosis (obstructive uropathy) would also raise the urea. Absorption of intraperitoneal urine (creatinine reabsorbed from the peritoneum) plus sepsis-related AKI plus chronic obstruction/reflux; disproportionately low urea against high creatinine points to urine absorption rather than intrinsic renal failure.
 - **Order of investigation:** resuscitate first (tachycardia, sepsis, hyperkalaemia), antibiotics dosed for renal function, then **loopogram first** in a patient with a conduit and acute abdomen (bowel contrast can overlap and hide a conduit leak), then CT with oral contrast; if CT is done, it must include **delayed phases**, otherwise extravasation is missed.
 - **Ultrasound:** right kidney 11 × 6.2 cm with moderate hydronephrosis and dilated proximal ureter; collection with thin septa and low-level echoes.
 - **CT:** dilated ileal conduit (3.6 cm) in the right iliac fossa with **focal narrowing at the anterior abdominal wall**; **leak of excreted contrast from the dilated conduit into the peritoneum**; 13 × 4 × 9.8 cm collection in the right hypogastric region; right hydroureteronephrosis with delayed excretion.
@@ -253,12 +318,13 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - Peritonitis with contrast leak → **no option but exploration** (conservative management with drainage and antibiotics reported only in carefully selected cases with minimal extravasation).
 - **Problems to address:** sepsis and hyperkalaemia (dialysis if needed — one session was done), the perforated conduit, the parastomal hernia, the solitary kidney's drainage.
 - Options at laparotomy: drain urine, washout; if the conduit is gangrenous/unsalvageable in peritonitis → **cutaneous ureterostomy** (quick, avoids new anastomoses in sepsis) or PCN; repair/re-anastomosis only if tissues allow (clinical call); keep operative time short.
+- If the conduit is repaired or re-anastomosed, **cover with a PCN first**; fashion the ureterostomy carefully so it does not stenose.
 - **Class answer:** explore, wash out, **ureterostomy** (or PCN beforehand/at the same time to divert the solitary kidney). Many preferred PCN first to stabilise.
 - **What happened:** dialysis once; laparotomy found frank pus and a gangrenous ileal conduit with parastomal hernia → **ureterocutaneostomy (cutaneous ureterostomy)**; did well.
 
 ---
 
-## 12. Case 3 – Day-4 drain output of 1 litre after cystectomy and diversion (viva scenario)
+## 13. Case 3 – Day-4 drain output of 1 litre after cystectomy and diversion (viva scenario)
 
 > **Ideal case sheet — Case 3: Suspected urine leak after radical cystectomy and urinary diversion**
 >
@@ -275,7 +341,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 ### Answer (as structured in class)
 - **Clinical:** compare urine output (stoma/stents/catheter) with drain output; urine-like clear fluid vs serous; check stent and catheter positions and patency.
 - **Biochemical:** drain fluid creatinine vs serum creatinine (urine leak → drain creatinine much higher than serum; **(Correct:** see Section 4 — use a clearly raised ratio, not a 15–18% rise**)**).
-- **Radiological:** loopogram/pouchogram/cystogram first; CT IVU if inconclusive and renal function allows.
+- **Radiological:** loopogram/pouchogram/cystogram first; CT IVU if inconclusive and only when there is **no sepsis, a normal creatinine and no urinary peritonitis**.
 - **Management:** flush/replace blocked stents or catheter, keep the drain, PCN for persistent leaks, treat sepsis; most heal conservatively.
 - Written answer tip: in 2 minutes write "clinical (outputs, colour, stents), biochemical (drain creatinine vs serum), radiological (loopogram/pouchogram, CT IVU)" — that earns full marks.
 
@@ -284,18 +350,96 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 
 ---
 
-## 13. All the cases at a glance
+## 14. Case 5 – Ileal conduit urine leak: 1 litre via the conduit and 1 litre via the drain
+
+> **Ideal case sheet — Case 5: Uretero-ileal anastomotic leak after radical cystectomy and ileal conduit**
+>
+> **Chief complaint:** patient early after radical cystectomy and ileal conduit with **1 litre/day from the conduit and 1 litre/day from the drain**.
+>
+> **History:** DJ (ureteric) stents still in place; drain fluid straw coloured; ask fever, abdominal pain and distension, bowel function.
+>
+> **Negative history:** no fever or peritonism (contained leak); no vomiting or distension (bowel leak, ileus).
+>
+> **Examination:** vitals; abdomen soft or tender; stoma healthy; stents draining.
+>
+> **Investigations:** drain fluid creatinine = urine; CT showed a leak but not its site (both uretero-ileal anastomoses lie close together); contrast study then showed the leak from the **right uretero-ileal anastomosis**.
+>
+> **Provisional diagnosis:** right uretero-ileal anastomotic leak.
+
+### Teaching points
+- **500 mL of straw-coloured drain fluid:** urine or ascitic fluid; send drain-to-serum creatinine (>3 times = leak; ≥10 times = definitely urine).
+- **To localise:** gentle contrast into the conduit (loopogram), or conduitoscopy; IVP/CT may not separate the two anastomoses.
+- **Bilateral PCN, not just the leaking side:** the leak is at the anastomosis, i.e. a hole in the conduit; urine from the opposite kidney would keep leaking through it.
+- **What happened:** bilateral PCN → leak stopped in 48–72 h. After **>7 days without leak**, the **left PCN was clamped**; 24 h with no pain, distension or leak → right PCN clamped; drain (dry) removed after a further 48–72 h; nephrostogram normal → PCNs removed.
+- Stents were changed to **long-term DJ stents for 6–8 months** so that an early anastomotic stricture would not need repeated intervention (a stent does not prevent stricture, but keeps the kidney draining while things settle).
+
+---
+
+## 15. Case 6 – Urine per rectum 15 days after an ileal conduit
+
+> **Ideal case sheet — Case 6: Internal urinary fistula after ileal conduit**
+>
+> **Chief complaint:** woman readmitted **15 days after radical cystectomy and ileal conduit** (discharged well) with **no output from the conduit** and **watery fluid per rectum every 30–60 minutes**.
+>
+> **History:** eating normally; no pain, fever or vomiting.
+>
+> **Negative history:** no antibiotic-associated diarrhoea (rule out first); no abdominal distension or pain (peritonitis); no stomal prolapse or parastomal hernia.
+>
+> **Examination:** well hydrated; pulse 100–104/min; abdomen soft, not distended, non-tender.
+>
+> **Investigations:** creatinine normal; Hb 9.5 (stable); **rectal fluid creatinine = urine**.
+>
+> **Provisional diagnosis:** **internal fistula between the conduit (suture line / uretero-ileal anastomosis) and the bowel** (the ileo-ileal anastomosis or colon), behaving like a uretero-sigmoid anastomosis.
+
+### Options and outcome
+- (1) **Explore** — the general-surgical rule is that an anastomotic breakdown is explored and redone (peritonitis is dangerous); (2) **divert with bilateral PCN** and let it heal; (3) **wait and watch** if the patient is well (low-output, internal, no sepsis).
+- The patient was well, so they waited without PCN; **the leak stopped within 15 days to 3 weeks** and urine returned through the conduit. All three answers are defensible; the faculty had never seen this before.
+
+---
+
+## 16. Case 7 – 78M after TURBT with bilateral PCN: right PCN slipped out, perinephric urinoma
+
+> **Ideal case sheet — Case 7: Displaced nephrostomy with a perinephric urinoma**
+>
+> **Chief complaint:** 78-year-old man (opium addict, treated for tuberculosis 2 years ago, no other comorbidity) with **severe right flank and abdominal pain and right-sided fullness**, one week after TURBT with bilateral PCN done elsewhere.
+>
+> **History of presenting illness:** haematuria with amorphous clots for 1 month, overflow incontinence; IVP: bilateral hydroureteronephrosis and a 54 × 26 mm lateral-wall bladder mass; creatinine marginally raised, oliguria → TURBT (biopsy) + bilateral PCN. Intra-operatively a small-capacity bladder with tumour up to the prostate involving both ureteric orifices. Left PCN drains ≈1.5 L/day; right PCN drained 200–300 mL for 2 days and now only 20–40 mL of pure blood; nothing per urethra. Pain not relieved by opium.
+>
+> **Negative history:** no fever (infected urinoma); stable pulse and BP; walking about.
+>
+> **Ask (examiner):** intra-operative findings, why the PCN was done, the course after the PCN, output of each tube from day 1.
+>
+> **Local examination:** right flank fullness and tenderness.
+>
+> **Provisional diagnosis:** **known bladder tumour, status post TURBT with bilateral PCN; right PCN displaced outside the pelvicalyceal system with a right perinephric urinoma**; differentials: blocked right PCN, haematoma, perinephric abscess.
+
+### Work-up
+- **USG** (position of the PCN, nature of the fullness) was inconclusive → **CT or a gentle nephrostogram**: right PCN lying outside the kidney, just lateral to the PUJ, with a heterogeneous perinephric collection down to L5 and contrast leaking; left PCN in place; thick-walled bladder with catheter.
+
+### Management
+- **Answer:** place a **fresh USG/fluoroscopy-guided right PCN** into the kidney and **pull back the displaced tube into the collection** (it is already outside the kidney, in line with the urinoma) or place a separate drain; change the left PCN at the same sitting if old. Watch with serial USG. Wait for the histopathology before definitive treatment.
+- **Avoid DJ stenting here** if offered by the examiner: tumour involves both orifices (likely muscle-invasive, >5 cm), stenting is difficult, and there is a risk of upward tumour seeding. If you raise DJ, give these reasons.
+- **Perinephric collection:** small → observe for spontaneous absorption; moderate → aspirate (send for culture); large/compressing or infected → drain.
+- **What was done:** at cystoscopy both orifices were seen and **bilateral DJ stents** went in; on USG there was hardly any fluid, so the perinephric drain was simply manipulated and removed; the patient did well. In the exam, give the PCN + drain answer.
+
+---
+
+## 17. All the cases at a glance
 
 | No. | Patient | Key findings | Diagnosis | Management |
 |---|---|---|---|---|
 | 1 | 52M (48M), transplant day 20, no stent | Penile/scrotal/suprapubic oedema, ↓ output, creatinine 0.9→2.2, TLC 12,900; Doppler normal; mild HN; MRU leak into pelvis and scrotum | Urine leak from ureteric anastomosis | Catheter, scrotal support, antibiotics, alpha-blocker; PCN if worse; ureteroureterostomy to native ureter if repair needed; settled with catheter |
 | 2 | 72M, ileal conduit 2 years, solitary right kidney, lost to follow-up | No conduit output, peritonitis, parastomal hernia, creatinine 6.58 with urea 45, K 6.1; CT conduit leak | Ileal conduit perforation with urinary peritonitis | Resuscitate, dialysis, laparotomy; gangrenous conduit → cutaneous ureterostomy |
 | 3 | Day 4 after cystectomy + diversion | Drain 1 L/day | Suspected urine leak | Clinical, biochemical, radiological confirmation; stents/catheter patency; PCN |
+| 4 | 35F, second transplant, day 9 | Constant drain 350–400 mL/day; urine 2–2.5 L; creatinine 1.3 | Lymphatic leak | Fluid creatinine; withdraw drain 1 cm/day, low-fat diet, octreotide, ± povidone-iodine/tetracycline; wait 7–10 days; marsupialise if compressing |
+| 5 | Ileal conduit, early post-op | Conduit 1 L + drain 1 L; leak from right uretero-ileal anastomosis | Anastomotic leak | Bilateral PCN; staged clamping after >7 days dry; long-term DJ 6–8 months |
+| 6 | Woman, 15 days after ileal conduit | No conduit output; urine per rectum; creatinine normal | Conduit–bowel internal fistula | Waited (options: explore / PCN / wait); stopped in 2–3 weeks |
+| 7 | 78M, TURBT + bilateral PCN elsewhere | Right flank pain; right PCN outside kidney; perinephric urinoma | Displaced PCN with urinoma | New right PCN + pull displaced tube into collection; avoid DJ (tumour at both orifices) |
 | – | NM class transplant scans | Normal graft; obstructive curve; equivocal curve | – | Anterior acquisition; baseline scan; rejection vs ATN vs leak patterns |
 
 ---
 
-## 14. Rapid-fire viva questions
+## 18. Rapid-fire viva questions
 
 | Question | Answer |
 |---|---|
@@ -319,10 +463,22 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 | Causes of conduit perforation | Distal obstruction (stenosis, hernia, band), trauma (loopogram), ischaemia, infection, spontaneous |
 | High creatinine with low urea after diversion leak | Peritoneal absorption of urine |
 | Extent of LND recommended | Extended (to aortic bifurcation) |
+| Drain-to-serum creatinine: equal / >3 / ≥10 times | Lymph / leak (mixture possible) / pure urine |
+| Constant drain output after transplant | Lymphatic leak until proved otherwise |
+| Measures for a lymphatic leak | Withdraw drain 1 cm/day, low-fat diet, octreotide, povidone-iodine/tetracycline; marsupialise if compressing |
+| When to remove a transplant drain | <50 mL/day (ideally 20–30 mL); not home with a bag over the drain |
+| Leak on renogram with creatinine 5–6 | EC (MAG3) renogram |
+| Leak at one uretero-ileal anastomosis: one PCN or two? | Bilateral (the hole is in the conduit) |
+| Urine per rectum after a conduit | Conduit–bowel fistula; explore / PCN / wait if well |
+| Displaced PCN with urinoma | Fresh PCN + reposition old tube into the collection |
+| Perinephric collection: small / moderate / large or infected | Observe / aspirate / drain |
+| Neobladder vs conduit QoL | Nearly equal; neobladder slightly better body image, night-time incontinence |
+| Causes of uretero-ileal stricture | Twist, narrow anastomosis, devascularisation, leak, infection, recurrence |
+| Before transplant into a valve bladder | Make it safe: CIC + anticholinergics ± augmentation |
 
 ---
 
-## 15. Exam technique
+## 19. Exam technique
 
 - In any transplant complication, **ask the operative details** (stent or not, peritoneum opened, events, times) and the **catheter/drain removal days** — the examiner expects it.
 - Give a **time-wise list** of complications (early vs late) when asked "what complications can occur after transplant".
@@ -331,5 +487,8 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - **Catheter first, PCN second, stent if easy, repair if persistent**; for repair mention the native ureter.
 - For diversions, **resuscitate before imaging**, dose antibiotics by renal function, and ask for a **loopogram first** in an acute abdomen with a conduit; CT must include delayed phases.
 - Structure "how will you confirm a urine leak" as **clinical – biochemical – radiological**.
+- **Listen to the question, think for 5–10 seconds, then answer.** A constant drain output points to its source.
+- If the examiner offers an option (e.g. DJ stenting), take it only if you can defend it, and give the reasons for and against.
+- Ward-round cases are deliberately unusual; reason from first principles rather than from what your unit happens to do.
 
 ---

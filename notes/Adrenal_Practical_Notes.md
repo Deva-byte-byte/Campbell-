@@ -695,6 +695,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **Transperitoneal lateral** (the commonest).
   - **Posterior retroperitoneoscopic:** good for small tumours, bilateral disease and previous abdominal surgery.
   - **Robotic.**
+  - Keep the CO₂ insufflation pressure at about 10–12 mmHg or less.
 - **Open surgery:**
   - Suspected or known ACC.
   - Large tumours (more than 6–8 cm; books say more than 6 cm, but experts remove larger tumours laparoscopically).
@@ -702,6 +703,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Exam tip:** say what your centre does, with a scientific defence. For example: "laparoscopic right adrenalectomy". If you are comfortable with open surgery, say so and defend it.
 
 ### Contraindications to minimally invasive adrenalectomy
+- **Answer in two parts, absolute and relative,** whenever you are asked for indications or contraindications.
 - **Absolute:** known or suspected ACC with local invasion or IVC thrombus.
 - **Relative:**
   - Size more than 6–8 cm.

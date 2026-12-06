@@ -929,6 +929,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Parts:** **silica core** → **cladding** → **jacket** (blue/coloured).
 - Class teaching: the **cladding protects**; the coloured jacket is **only for identification**, not protection **(Correct: the cladding, of lower refractive index, keeps the light inside the core by total internal reflection; the outer buffer/jacket gives mechanical protection and flexibility, so it does protect the fibre, but it will not protect the endoscope if the fibre fires inside it)**. Newer scopes have an endoscope protection sensor that cuts the laser if the fibre tip is too close.
 - **Ball-tip fibres** slide through a deflected scope.
+- **Fibre size and scope deflection (laser class):** a 270 µm core costs ≈30–60° of flexible-scope deflection, a 200 µm core only ≈20–30°; for maximum deflection (lower pole) use the 200 µm fibre. Core sizes range from 150 to 1000 µm (550–1000 µm for rigid instruments).
 - **Preparation:** previously stripped with a stripper (this made the fibre hard to identify and damaged the cladding); now **cut flush with scissors**, jacket included. Turn the aiming beam down (it disturbs vision).
 - **Integrity check:** aiming beam (if it fades during the case the fibre is broken: remove and inspect); after the case look through a **fibroscope** (attach the connector and look against light: black dots mean broken fibres).
 - **Sterilisation:** plasma or ETO (heat-sensitive); in practice many units clean it and reuse it after Steris (peracetic acid).
@@ -939,7 +940,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Since TFL arrived, ureteric strictures have increased when it is used carelessly; any energy is safe if its limits are respected.
 
 ### Clinical practice points from the laser class
-- **Time limit:** finish an endourological procedure in **≤ 60 min**; reassess at 50 min (a Nadiad study showed infective complications rise beyond 60 min); stage rather than prolong. Complex PCNL may take up to 2 h.
+- **Time limit:** finish an endourological procedure in **≤ 60 min** (one expert's outer limit for RIRS: 80 min; large stones sometimes extended up to 2 h, not advised); reassess at 50 min (a Nadiad study showed infective complications rise beyond 60 min); stage rather than prolong. Complex PCNL may take up to 2 h.
 - **Dust first, then fragment and retrieve** a few pieces for **stone analysis**; there is no "clinically insignificant residual fragment" (1–2 mm fragments still bring patients back to emergency); bulky debris is undesirable (CROES data).
 - Pick up fragments through an access sheath if the stone doesn't dust; do a check-RIRS at stent removal (3 weeks) rather than a CT if not stone-free on day 1.
 - A 5 Fr stent after popcorning helps fragments pass (allow 2–3 weeks).

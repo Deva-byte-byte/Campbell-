@@ -110,6 +110,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - Watch adjacent organs: pancreas (enzymes), spleen (ultrasound), bowel (ileus) — a renal haematoma touching the spleen and pancreas needs these checked.
 - Persistent tachycardia with all parameters normal → usually pain.
 - **Haematuria tardive:** gross haematuria 2–3 days after injury from clot dislodgement; also delayed bleeding at 7–14 days in up to 25% of grade III–V injuries managed conservatively (AVF/pseudoaneurysm) — angioembolisation if it does not stop.
+- **Primary bleeding** usually occurs in the first 48 hours; **secondary bleeding** after about 7 days is usually due to infection.
 
 ### Urinary extravasation (grade IV collecting-system injury)
 - Most leaks (about 80%) resolve spontaneously; **observe if distal drainage is unobstructed** (no ureteric/bladder/urethral injury, no stone).
@@ -181,6 +182,11 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - Absence of haematuria does not exclude a severe (pedicle) injury.
 - Always grade on CT with all phases and comment on every solid organ.
 - Counsel about late complications of a retained non-functioning kidney and follow up closely (BP, infection).
+- **Second version of this case (another class):** same 22-year-old after a two-wheeler slip, BP 118/58, pulse 100, FAST right hepatorenal and perinephric collection, no haematuria. CT: **right lower pole not enhancing because an accessory lower-polar artery was occluded** → **grade IV**, no significant collection.
+  - Do not say "I will stent"; say **"angiography, and see whether stenting is possible"**.
+  - Conserved. At 1 month he returned with right upper abdominal pain, vomiting and fever; the collection on CT (perihepatic and paracolic) was a **perforated appendicitis** — always consider non-urological causes. Had it been an infected lower pole: antibiotics, drain if pus, DJ stent if needed, and partial nephrectomy if the segment stays devascularised.
+  - The class view: the pendulum has swung toward **conservative treatment for all grades, including grade V**.
+  - **Viva lines from this case:** indications for exploration; incision (loin vs abdominal) and how to enter (transabdominal approach — chance of nephrectomy); how to suspect a pelvic (PCS) injury; role of a repeat scan; investigations at discharge and at follow-up.
 
 ---
 
@@ -282,6 +288,8 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - **Extraperitoneal:** urethral catheter drainage for ≈2 weeks (large-bore catheter, ensure free drainage), antibiotics, then cystogram before catheter removal; **do not disturb the perivesical haematoma**.
 - **Intraperitoneal:** laparotomy, two-layer closure, inspect bowel, drain; catheter ± SPC. Conservative management of intraperitoneal rupture is reported only in very selected cases (small iatrogenic perforation, no peritonitis).
 - **Complications:** sepsis, clot retention, fistula (vesicovaginal, vesicocutaneous), urinoma, incontinence (bladder-neck injury).
+- **Spontaneous rupture of a bladder, neobladder or ileal conduit:** causes — over-distension, intramural infection, chronic ischaemia, an adhesive band obstructing a conduit, iatrogenic injury during a loopogram; a neobladder is more prone. Peritonitis plus extravasation → exploration; minimal extravasation → drainage and antibiotics in selected cases.
+- **Urinary ascites** raises the serum creatinine (peritoneal reabsorption) while urea rises only mildly. For a conduit, do a **loopogram before CT** and include a **delayed CT phase**.
 
 ---
 
@@ -315,6 +323,8 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - **Class view:** an SPC should have been placed at exploration and kept for a long time, with anticholinergics, because the bladder was clearly abnormal (reflux appearing between two MCUs, different bladder contour).
 - For the fistula: keep the bladder empty (catheter), antibiotics, renal function, wait 6–8 weeks, cystogram before trial. Proximal diversion (bilateral PCN) may not heal a fistula if the bladder itself is pathological; if it persists, explore once the abdomen settles, excise and freshen the edges, close in layers, SPC + urethral catheter, antibiotics.
 - After healing, reflux management (DMSA: 20% left function — reimplantation considered).
+- **Further points from the class:** Pseudomonas at a first UTI is unusual, and persistent infection makes the wound aggressive. Before removing a PCN, clamp it for 1 week; test the repair with a gentle fill of 100–150 mL to look for a leak. **No reimplantation at the time of closure** — wait at least 1 year on chemoprophylaxis and bladder relaxants, then urodynamics; a DJ stent is not needed. After about 6 weeks of PCN drainage the bladder becomes defunctionalised.
+- Teacher's example: a child whose wound opened after reimplantation behaved like a vesicostomy; after waiting about 2 months, a small closure healed it.
 
 ### Lessons
 - Do not fill a child's bladder under GA and do not press on it.
@@ -328,6 +338,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - Full details, cases and the progressive perineal urethroplasty are in the *Stricture and PFUDD* notes.
 - **Posterior urethral injury:** with pelvic fracture; blood at the meatus, retention, palpable bladder, high-riding prostate, butterfly perineal haematoma. **RGU first**; contrast into the bladder → one gentle catheter attempt; complete disruption → **high midline trocar SPC**; primary realignment not routine; definitive repair at ≥3 months.
 - **Anterior urethral injury:** straddle injury (bulbar urethra crushed against the pubis) or penile fracture with urethral injury; penetrating injuries; iatrogenic (catheter, instrumentation).
+- **Catheter balloon inflated in the urethra (iatrogenic):** only 5–10 mL of urine drains and then brisk bleeding per urethra (decompression haematuria after chronic retention drains a large volume first). Ask who placed the catheter and whether resistance was felt. Stable patient → place the catheter under cystoscopic vision; in ICU → flexible cystoscopy and catheter over a guide wire, three-way catheter and perineal compression. Do not deflate a balloon palpable in the perineum at the bedside (the spongiosum is ruptured and bleeding increases); blind re-catheterisation usually coils in the wide rent just distal to a narrowing. Practical options when nothing else is available: catheter over a guide wire (passed through an 18-gauge needle or introducer), or decompress the bladder by needle aspiration/trocar SPC (bladder scan first to exclude a bladder mass) and apply a perineal pressure dressing; then fix the urethra electively. Beware anticoagulants/antiplatelets.
 - **Extravasation in anterior urethral injury** is limited by Buck's fascia (penile sleeve) or, if Buck's is breached, by Colles' fascia (butterfly perineum, scrotum, abdominal wall up to the clavicles, not the thighs).
 
 ---

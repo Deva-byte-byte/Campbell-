@@ -173,6 +173,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   3. Pregnancy.
   - MRU is less sensitive than CTU, but it is the alternative.
   - FDG PET-CT has no routine role.
+- **CTU in a patient with a bladder tumour** looks at the upper tracts and the nodes as well as the bladder.
+  - The class quoted concomitant upper tract lesions in about 15% of bladder tumours. **(Correct:** UTUC occurs in about 2–4% of patients with bladder cancer.**)**
+  - A solitary bladder tumour under 3 cm with negative cytology can go straight to TURBT, but the safe exam answer is CTU.
 
 ### Cystoscopy
 - **Mandatory in every case of haematuria and every UTUC,** to exclude a concurrent bladder tumour.
@@ -194,6 +197,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Send the complete voided sample, not a midstream sample. **[case sheet]**
 - The notebook gives the reason for avoiding the early-morning sample as "we are looking for malignant cells, not RBCs (which will be haemolysed)". **(Correct:** the main reason is that exfoliated cells degenerate during the prolonged overnight dwell in bladder urine.**)** **[case sheet]**
 - In the class case, 40–50 ml of urine was collected on days 1, 2 and 3.
+- **Ask whether the patient is still bleeding before sending cytology.** A sample taken during active bleeding is of little use; send it once the haematuria has settled.
 
 ### Voided versus barbotage
 - **Barbotage (bladder wash) or selective upper tract washing/barbotage yields more cells** and gives better results than voided urine.
@@ -224,6 +228,13 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Squamous cells in the sample indicate contamination.
   - "No high-grade features" cannot rule out malignancy.
 - **Many centres treat "atypical cells" as suspicious cytology** and investigate further with cystoscopy and barbotage.
+
+### Discordant cytology and biopsy
+- **Positive (high-grade) cytology with a low-grade or negative bladder biopsy** means one of:
+  - a pathology error;
+  - an incomplete diagnosis; or
+  - a missed tumour elsewhere: the prostatic urethra or the upper tract.
+- This is why cytology is still advised in a haematuria work-up, even when imaging already shows a tumour.
 ---
 
 ## 7. UTUC: epidemiology, risk factors and the bladder connection
@@ -305,7 +316,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **UTUC versus RCC on imaging:** UTUC is central and infiltrative, preserves the reniform shape (a "bean" lesion), is a filling defect in the PCS, enhances less, and rarely involves the renal vein. See the RCC file for the full table.
 - **Clot versus tumour on CT:**
   - **A clot** has contrast all around it (not attached to the wall), does not enhance, and changes over time.
-  - **A tumour** is attached to the wall, enhances, and persists.
+  - **A tumour** is attached to the wall, enhances, and persists. Speckled calcification suggests a tumour.
 
 ### Diagnostic ureteroscopy and biopsy
 - **URS and biopsy only if they will change management.**

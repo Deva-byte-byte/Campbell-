@@ -34,6 +34,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ## 1. Basics: tracers, cameras and radiation
 
 - **Technetium-99m** is the workhorse: pure gamma emitter, 140 keV, **physical half-life 6 hours**, eluted daily from a molybdenum-99 generator, binds to many ligands (DTPA, MAG3, EC, DMSA, MDP, pertechnetate).
+- **Why nuclear medicine (lecture):** it is **functional imaging** — function is affected before the structure changes, so disease is detected earlier. **No fasting, no bowel preparation and no contrast** (so no contrast-allergy problem); only **hydration** matters. CT needs fasting/bowel preparation and contrast allergy is a contraindication. Plain X-ray KUB for stones: sensitivity ≈62%, specificity ≈75%.
+- **Radiopharmaceutical = radioisotope (Tc-99m, milked daily from the generator) + pharmaceutical** labelled in the radiopharmacy; the pharmaceutical decides the organ/function studied (DTPA – GFR, DMSA – cortex, MDP – bone).
 - **Gamma camera:** planar dynamic images (renogram), static images (DMSA, bone scan); **SPECT** gives tomographic images, **SPECT-CT** fuses them with low-dose CT for localisation (e.g., a transplant leak or a focal defect).
 - **PET** uses positron emitters (F-18 half-life about 110 min, Ga-68 about 68 min); PET-CT/PET-MRI.
 - **Positioning:** native kidneys are imaged **posterior** (camera behind the patient, supine or sitting); transplant and pelvic kidneys **anterior**; horseshoe kidney – anterior and posterior (geometric mean).
@@ -63,9 +65,13 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Tc-99m MDP | Adsorbs to hydroxyapatite (osteoblastic activity) | – | Skeletal survey | Bone metastases |
 | Tc-99m pertechnetate / sulphur colloid | – | – | – | Direct radionuclide cystography |
 
+- **Choose the tracer by the clinical question:** hydronephrosis/obstruction → DTPA or EC, **not DMSA**; DMSA gives only a static picture of the kidneys (no curves, no bladder).
+- **DTPA is the only agent that gives an absolute GFR** — use it for prospective donors, CKD and patients before chemotherapy; MAG3/EC give a clearance ("EC clearance"), even though many machines still print "GFR" on an EC study.
+- **Raised creatinine and the question is obstruction:** an EC renogram gives better images (higher protein binding, low background), rules out obstruction and still gives DRF and a rough clearance; there is no contraindication even at very high creatinine. Class cut-off: creatinine >3 → EC/MAG3; with a creatinine of 5–6 an EC renogram still fares well (e.g., for a suspected leak); DMSA has no creatinine cut-off and is better than CT for abscess/pyelonephritis when contrast cannot be given.
 - **Rule of thumb from class:** hydronephrosis → **EC/MAG3** (high extraction, low background, sharper images, better DRF in poor function and in immature kidneys); GFR question → **DTPA**; exact DRF/scar → **DMSA**.
 - **When to avoid DTPA:** infants (<1 year – immature glomerular filtration) and poor function (creatinine >2–3 mg/dL); use MAG3/EC. **(Correct: the class statement "never DTPA below 2 years" is too absolute – EANM guidance prefers MAG3 at any age, and DTPA is mainly avoided in the first year and in poor function.)**
 - **DMSA has no strict creatinine cut-off** (class).
+- **EC vs MAG3:** interchangeable — qualitative and quantitative parameters are very similar; EC is made locally in India and is cheaper. Age: 6 months is the theoretical cut-off, but in practice MAG3/EC below 1 year, DTPA above 1 year with normal function.
 - **Normal values:** total DTPA GFR 80–120 mL/min (individual kidney about 40–60); MAG3/EC clearance about 250–350 mL/min (class: individual EC clearance 131 in the normal kidney of a 2-month-old was "good").
 - **DMSA mechanism:** **(Correct: the textbook line "DMSA is filtered and secreted" is wrong – DMSA is bound to the proximal convoluted tubule cells after uptake from peritubular blood, with only a small fraction (about 10–20%) excreted in urine; that is why it gives a static cortical image 2–3 hours after injection.)**
 - **"MAG3 T½ 6 hours":** **(Correct: 6 hours is the physical half-life of Tc-99m, not a clinical renogram parameter; renal T½ refers to the drainage half-time after diuretic, normally <10 min.)**
@@ -79,6 +85,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Uptake (parenchymal/cortical) phase:** 1–3 minutes – tracer accumulates in the cortex; **DRF is calculated here** (MAG3/EC 1–2 min, DTPA 2–3 min) before any tracer leaves the kidney.
 - **Excretion/drainage phase:** from about 3–5 min – tracer appears in the calyces and pelvis (cortical transit) and drains into the ureter and bladder.
 - Post-void (gravity-assisted) and delayed (e.g., 60-min) images.
+- **Ask the patient to void before the study** — a full bladder exerts back-pressure on drainage.
+- **Example normal DTPA renogram (lecture):** DRF 52.5% / 47.5%; GFR 44.3 / 40.1 mL/min (an individual kidney ≥40 mL/min is taken as normal); T½ 6 and 6.8 min; type 1 curves. A donor scan in class: GFR 40/40, split 50/50, slight retention on one side but clearance on post-void images → normal; a slightly dilated calyx with clearance is non-obstructed (the patient qualifies as a donor unless there is a gross structural abnormality).
+- **A type 2 curve with preserved function** (class reading exercise, F+10 DTPA): one side delayed perfusion and rising curve, but DRF 44% and GFR 45 mL/min → obstructed with preserved function.
+- **Report in three steps:** qualitative (perfusion, cortical uptake and excretion images), quantitative (DRF, GFR/clearance, T½) and the renographic curve; then any extra views. Uptake and excretion happen nearly together. Excretion from cortex to medulla starts at 2–3 min, hence the peak at 2–3 min.
+- **History:** curves came from counting probes placed over the kidneys before gamma cameras existed, which is why T½ was once the only obstruction criterion; T½ is also prolonged by poor cortical function and in a solitary kidney with compensatory hypertrophy (T½ up to 75 min has been reported as normal) — little weight is given to T½ alone today.
 
 ### Parameters
 - **Differential (split) renal function (DRF):** normal 45–55% (44–56%). **<40% abnormal.** A fall of >5 percentage points (some use >10%) on serial scans is significant.
@@ -96,8 +107,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | 2 | Continuous rise, no response to diuretic | Obstructed |
 | 3a | Rise, then rapid fall after diuretic | Dilated, non-obstructed |
 | 3b | Rise, then slow/partial fall after diuretic | Equivocal |
+| Delayed decompensation (rare) | Initial fall after diuretic, then a **secondary rise** (tracer leaves the ROI and "yo-yos" back into the pelvis) | Gross hydronephrosis or VUJ obstruction; repeat with **F-15** → typical obstructive pattern |
 
-- Curves are the last thing to read; images first.
+- Curves are the last thing to read; images first. With a non-obstructed system some retention always remains; **retention <30% after furosemide = non-obstructed**, and T½ <10 min.
+- **Cortical ROI:** a thin (≈2-pixel) ROI over the cortex only, excluding the dilated PCS and deeper cortex. A whole-kidney ROI may give an indeterminate/obstructed curve while the cortical ROI gives a non-obstructed curve (normal cortical transit) → sluggish but non-obstructed. Rough visual CTT: the cortex should transit into the pelvis by the 3rd–4th one-minute image (CTT <4 min).
 
 ---
 
@@ -106,7 +119,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### The protocols
 - **F+20:** furosemide 20 min after the tracer (classical); the study must continue at least 20 min after furosemide. F+10 is a variant (class presenter's preference).
 - **F-15:** furosemide 15 min before the tracer, so that the tracer arrives during maximal diuresis; useful in **gross hydronephrosis, equivocal F+20 results and suspected intermittent (Dietl's) obstruction**; avoids false equivocal results.
-- **F0:** furosemide with the tracer; **the default in the 2019 EANM/SNMMI consensus** and the most practical in children (one injection, shorter study, no second venepuncture).
+- **Acquisition length:** the peak diuretic effect comes at about half an hour after furosemide; an F+10 study must run at least 30 min (presenter acquires to 40 min) or it is inadequate; F-15 finishes in 20–30 min.
+- **F0:** furosemide with the tracer (a meta-analysis found it gives the best results); **the default in the 2019 EANM/SNMMI consensus** and the most practical in children (one injection, shorter study, no second venepuncture).
 - **(Correct: the class presenter used F+10 routinely; it is acceptable, but F0 is the current recommended standard, with F-15 for gross dilatation/equivocal studies.)**
 
 ### Requisites of a well-tempered renogram (as taught)
@@ -133,7 +147,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Stents and nephrostomies:** DRF can still be measured (uptake phase is unaffected); drainage cannot be assessed with a DJ; clamp a nephrostomy during the study (or keep it open to measure true function after decompression).
 - **Single (solitary) kidney:** compensatory hypertrophy makes the pelvis capacious and T½ longer (class); judge on GFR trend.
 - **Sepsis/high creatinine:** a renogram during sepsis or acute obstruction with high creatinine underestimates function grossly (PUJO Case 3: "0%" kidney recovered to 20–24% after 2 months).
-- **Duplex and horseshoe kidneys:** ask for separate moiety ROIs; horseshoe/pelvic kidneys need anterior imaging.
+- **Duplex and horseshoe kidneys:** ask for separate moiety ROIs; horseshoe/pelvic kidneys need anterior imaging. A pelvic kidney overlaps the bladder on a DTPA study, so its curves/DRF are unreliable → DMSA for DRF.
+- **Bilateral hydronephrosis:** both kidneys lose function, so DRF stays falsely "normal" — DRF <40% is a criterion only in unilateral disease; follow absolute GFR/clearance.
+- **Solitary functioning kidney with mild hydronephrosis (asymptomatic child):** one baseline renogram; if function is good and drainage non-obstructed, follow with ultrasound and repeat the renogram only if USG shows progression.
 
 ---
 
@@ -188,14 +204,20 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **Renal scarring:** cortical defects with volume loss/contour flattening on a scan done **≥6 months after the infection**.
   - MCDK (no function), absent vs non-functioning kidney, ectopic kidney location.
   - Trauma: prognosis after grade IV/V injury, post-trauma hypertension (Page kidney).
-- **Defect vs scar:** a defect seen during or soon after infection may be reversible (APN); persistence at 6 months = scar (Case 1).
+- **Defect vs scar:** a defect seen during or soon after infection may be reversible (APN); persistence at 6 months = scar (Case 1). A single scan cannot separate APN from scar, so the **first scan is reported as a "cortical defect"**, never as a scar; only a defect persisting on the follow-up scan is called scarring.
+- **Reading a DMSA:** posterior view (left kidney on your left); comment on relative function, cortical defects and **background activity — raised background means compromised total function**; normal = bean-shaped kidneys, good contour, negligible background, no bladder. A scarred kidney: distorted contour, volume loss, shrunken, reduced DRF.
+- **Kidney not seen anywhere** (including the anterior/pelvic image for an ectopic kidney): report "absent or non-functioning" — DMSA is cortex-specific and only viable nephrons take it up; correlate with ultrasound/history (absent, MCDK, ectopic). In MCDK DMSA shows whether any functioning cortex remains. Increase the image intensity to see the body outline, the bladder and activity in a diaper (class: an ectopic kidney with multiple cortical defects identified this way).
+- **DMSA is more sensitive and specific than ultrasound for scars.** Horseshoe kidneys often have reflux.
+- **Indication refined (class):** not in a known pyelonephritis — DMSA is used in a febrile UTI to separate upper-tract (pyelonephritis, needs chemoprophylaxis) from lower-tract infection (one antibiotic course).
+- **Dose/practicalities:** 2–3 mCi IV; class quoted 0.08 mSv (see the correction in section 1); 2-hour wait, 10–12-minute acquisition; routine repeat DMSA is not needed in children without documented recurrent/breakthrough UTI.
 
 ---
 
 ## 9. Radionuclide cystography
 
 - **Direct radionuclide cystography (DRC):** catheter, bladder filled with Tc-99m pertechnetate/sulphur colloid in saline, continuous imaging during filling and voiding. Much lower radiation than MCU (about 1/10 or less), very sensitive for reflux (continuous monitoring); but poor anatomical detail (no urethra, no grading detail) → **not for the first study in boys (PUV must be excluded with MCU)**; ideal for follow-up of VUR and sibling screening.
-- **Indirect cystography:** after IV MAG3/EC, when the bladder is full and the child voids; reflux seen as rising activity in the kidney/ureter during voiding. No catheter, but needs a continent, cooperative child, misses reflux during filling, less sensitive (class showed an indirect study demonstrating reflux).
+- **DRC also tells you the bladder volume at which reflux starts** in filling and in voiding (e.g., reflux at 50 mL vs at 200 mL in a 300 mL bladder) and picks up intermittent reflux (continuous 30-min acquisition without repeated films) — an MCU cannot give this. MCU remains the first study (bladder outline, diverticula, urethra).
+- **Indirect cystography:** done at the end of a DTPA/EC renogram by voiding under the camera (only the voiding phase); after IV MAG3/EC, when the bladder is full and the child voids; reflux seen as rising activity in the kidney/ureter during voiding. No catheter, but needs a continent, cooperative child, misses reflux during filling, less sensitive (class showed an indirect study demonstrating reflux).
 
 ---
 
@@ -230,8 +252,12 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ## 11. Transplant renal scintigraphy
 
-- **Anterior imaging over the iliac fossa**; MAG3 (or DTPA); perfusion, uptake and excretion as for native kidneys; look also at the bladder and for extra-renal activity (leak) and photopenic areas (lymphocele/haematoma).
-- **Hilson perfusion index:** ratio of iliac artery to kidney perfusion curves; normal <150, >200 suggests rejection (class).
+- **Anterior imaging over the iliac fossa** (posterior acquisition gives false figures; the graft is supplied from the iliac artery, not the aorta); MAG3 (or DTPA); perfusion, uptake and excretion as for native kidneys; look also at the bladder and for extra-renal activity (leak) and photopenic areas (lymphocele/haematoma).
+- **Hilson perfusion index:** ratio of iliac artery to kidney perfusion curves; normal <150, >200 suggests rejection, 150–200 borderline (class); needs a good bolus.
+- **Visual perfusion:** 2-second frames — the graft should appear within **2–4 s of the iliac artery** and shine brightly by the 4th–6th second.
+- **ATN vs obstruction on a rising curve:** in ATN the tracer is retained in the **cortex/parenchyma** (tubular agent retained = tubular necrosis), not in the pelvis; in obstruction the tracer collects in the **pelvis** while the cortex clears.
+- **ATN** is very characteristic on the renogram and is treated conservatively (repeat scan after therapy shows the obstructive curve returning to normal); **acute rejection** is difficult to diagnose on a single scan without a baseline — a **baseline post-transplant scan** makes later comparison easy. A normal perfusion rules out an anastomotic vascular problem. Most nephrologists treat rejection only after biopsy.
+- **Leak:** the normal pathway is kidney → ureter → bladder; any activity outside it that increases with time is a leak; a hazy, irregular "bladder" with no true bladder activity on tomography was a leak into the pelvis (class).
 
 ### Patterns
 
@@ -267,14 +293,18 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 - **Tc-99m MDP**, imaging **2.5–3 hours** after injection (whole body anterior and posterior ± SPECT); uptake reflects osteoblastic activity and blood flow.
 - **Super scan:** diffuse intense skeletal uptake with **absent or faint kidneys and soft tissue** – diffuse metastases (prostate) or metabolic bone disease.
+- **MDP** is a bisphosphonate (hydroxyapatite) analogue incorporated into the hydroxyapatite crystals/collagen matrix of the bony cortex; it takes 2.5–3 hours to fix and clear the background. Any osteoblastic activity (fracture healing, trauma) is picked up — very sensitive, relatively low specificity. Prostate metastases are predominantly osteoblastic, so the bone scan works well; RCC metastases are lytic, and without an osteoblastic rim the bone scan may be falsely negative — know the predominant metastasis type before ordering.
+- Normal bone scan shows the kidneys (MDP is excreted renally); only bones, no soft tissue = bone scan.
 - **False negatives:** purely lytic metastases (RCC, myeloma); early marrow-only disease (PSMA detects these earlier). False positives: degenerative disease, fractures, Paget's.
 - Practical point: the patient becomes a radiation source – do any CT before the injection on the same day.
+- **Bone scan vs PSMA for bones:** bone scan is sensitive, PSMA is specific and also shows soft-tissue/nodal disease; the number of bone lesions is similar, but PSMA is positive at the **marrow stage** before the cortex is involved. F-18 PSMA (or Ga-68 PSMA) can replace an F-18 fluoride bone scan; where cost matters a bone scan is a good first marker in prostate cancer (bones are the first site of metastasis), with imaging of suspicious sites only.
 
 ---
 
 ## 14. PET: FDG, PSMA and theranostics
 
 ### FDG PET
+- **RCC:** before nephrectomy a DTPA renogram for the contralateral kidney; FDG PET has a limited role (FDG is excreted by the kidney, the mass lies close to the calyces). **Prostate:** urinary FDG passes through the prostatic urethra and limited PET resolution cannot separate it from a lesion — replaced by PSMA PET.
 - Glucose analogue; high uptake in brain, heart, and **excreted in urine** – poor for primary RCC, prostate and bladder (urinary activity masks lesions); useful in seminoma residual mass (>3 cm, ≥6 weeks after chemotherapy), some advanced RCC/UTUC, penile cancer nodes.
 
 ### PSMA PET (Ga-68 or F-18 PSMA)
@@ -282,9 +312,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Physiological uptake:** lacrimal and salivary glands, liver, spleen, small bowel, kidneys and bladder (excretion); **no brain uptake** (unlike FDG).
 - **Uses:** staging high-risk disease (more accurate than CT + bone scan – proPSMA trial), **biochemical recurrence** (detects disease at low PSA, e.g., 0.2–0.5 ng/mL), selection for PSMA radioligand therapy, (targeted biopsy/MRI-negative cases in some centres).
 - Picks up **marrow-stage metastases** before the bone scan becomes positive.
+- **Mechanism:** Ga-68 PSMA binds the extracellular domain of the transmembrane PSMA antigen, is internalised and trapped in the cancer cell. Expressed at **all tumour stages**; expression rises with progression and correlates with **Gleason score and serum PSA**; regulated by androgen receptors.
+- **Not size-based:** a 3 mm (or 2 mm) external iliac node is "normal" by the 1 cm CT criterion but PSMA-avid → **N0 on CT becomes N1**; PSMA has high sensitivity with comparable specificity, CT/MRI low nodal sensitivity. Also shows seminal vesicle, skeletal, lung and liver disease — a "one-stop shop".
+- **Targeted biopsy** from a PSMA-avid focus in the prostate gives the maximum yield (a random core may be negative); urinary activity in the bladder does not hide the prostate lesion.
+- **Imaging roles:** TRUS – volume and biopsy guidance, low specificity; CT – no role in primary T staging, inferior for nodes and bone; **MRI – modality of choice for local staging** (zone, rectal/bladder wall infiltration) and recurrence; **PSMA PET – modality of choice for nodal and distant metastases**.
+- **Recognise the scan:** hot salivary and lacrimal glands and hot kidneys, no brain = PSMA; hot brain = FDG; only bones = bone scan; kidneys only with no bladder or curves = DMSA; curves, bladder and drainage = renogram.
 - Pitfalls: about 5–10% of prostate cancers are PSMA-negative (neuroendocrine), ganglia, healing fractures and other tumours (RCC neovasculature) also take up PSMA.
 
 ### Theranostics
+- **Theranostics = the same agent for diagnosis, therapy and monitoring** (Ga-68 PSMA to diagnose and map, Lu-177 PSMA to treat, PSMA PET to follow; retreat if disease persists). Targeted: spares normal tissue in a radiotherapy field. Extensive skeletal disease rarely responds in one or two cycles — counsel for **at least four cycles**.
 - **Lu-177 PSMA-617** (beta emitter): mCRPC after ARPI and taxane (VISION trial; overall survival benefit), now also earlier lines; PSMA PET positivity required; 6 cycles every 6 weeks; side effects – dry mouth, fatigue, cytopenias, renal.
 - **Ac-225 PSMA** (alpha emitter): higher energy, shorter range; class: one cycle roughly equivalent to four Lu-177 cycles in effect; xerostomia more severe; PSA fell from 1301 to 6.1 in a class example.
 

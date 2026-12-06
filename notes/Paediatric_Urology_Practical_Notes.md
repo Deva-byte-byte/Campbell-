@@ -251,7 +251,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 1. Explain to the parents; consent; **antibiotic cover** (know the drug and dose your institute uses — ask the weight first).
 2. **Pilot (scout) film** — say "pilot image", not "X-ray KUB".
 3. Catheterise with a **5–8 Fr infant feeding tube** (6 Fr in a 1-year-old). A Foley is avoided (the balloon can block the orifice and causes spasm; the smallest Foley is 6 Fr). Collect the first urine for **culture** as a reference. Meatal stenosis declares itself when the tube does not pass.
-4. **Diluted contrast** (1:1 to 1:3; non-ionic contrast gives poorer density than urografin — say what your department does and defend it).
+4. **Diluted contrast** (1:1 to 1:3; 1:1–1:2 preferred and never more dilute than 1:4, or the density is too poor; non-ionic contrast gives poorer density than urografin — say what your department does and defend it).
 5. **Fill under gravity, not by pressure**, to about **75–80% of the expected bladder capacity**.
 6. **Films:** early filling, (mid filling), late/full bladder (passive reflux), **voiding films** (active reflux, posterior urethra, bladder neck) — oblique/lateral in the voiding phase where possible — and a **post-void film** (residue). Dynamic fluoroscopy is best.
 7. Remove the tube and let the child void.
@@ -472,7 +472,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 
 ### After fulguration
 - **Catheter:** infant feeding tube or a paediatric Foley — both acceptable. Foley sizes 6, 8, 10 Fr have a **stylet** because they are too floppy to pass otherwise (from 12 Fr onwards no stylet); balloon maximum 3–5 mL. Fix a feeding tube to the glans/penis with tape.
-- **Remove after 24–48 hours** (be specific: "in my institute 48 hours"); antibiotics; watch vitals; after removal watch the stream and crying (or the mother's video).
+- **Remove after 24–48 hours** (be specific: "in my institute 48 hours"); antibiotics; watch vitals; discharge practice varies — one institute discharges on an analgesic SOS only, with no antibiotic if there is no reflux and the urine is sterile; others give antibiotics for 5–7 days and repeat USG at 1 month; after removal watch the stream and crying (or the mother's video).
 - If the child does not void / cries after removal: clot, oedema, sphincter spasm, incomplete fulguration.
 
 ### Follow-up after fulguration
@@ -1098,7 +1098,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 - **Pre-Deflux MCU report:** smooth bladder outline, **bilateral reflux with dilated tortuous ureters on voiding**, moderate residue — and no trabeculation mentioned despite the label "neurogenic bladder".
 - **Post-Deflux MCU:** over-distended irregular bladder, **left grade V reflux**, no reflux on the right; post-void film not available.
 - **Filling vs voiding reflux:** early-filling reflux = higher grade, less resolution; voiding-only reflux = better chance. **Pseudo-PVR:** refluxed urine returns to the bladder after voiding.
-- **Right side:** hydroureter without reflux after Deflux — obstruction is uncommon (Deflux gel partly absorbs, 17–18% by 3 months); compare with the pre-Deflux ureteric size and with serial USG by the same sonologist (increasing dilatation and parenchymal thinning = worry); cystoscopy — if a ureteric catheter passes easily, obstruction is unlikely; **diuretic renogram (MAG3, else EC/DTPA) with the bladder catheterised and ROI including the VUJ**.
+- **Right side:** hydroureter without reflux after Deflux — obstruction is uncommon (Deflux gel partly absorbs, 17–18% by 3 months); compare with the pre-Deflux ureteric size and with serial USG by the same sonologist (increasing dilatation and parenchymal thinning = worry); **catheterise for 2–3 days — if the hydroureter decreases, it is transient dilatation (bladder back-pressure), not obstruction**; cystoscopy — a **patulous VUJ** or a ureteric catheter that passes easily means obstruction is unlikely; **diuretic renogram (MAG3, else EC/DTPA) with the bladder catheterised and ROI including the VUJ**.
 - **Sequence recommended:** **video-urodynamics → renal scan → cystoscopy at the time of intervention**. If no video-UDS, a well-executed MCU then UDS, noting in which phase the reflux occurred.
 - **UDS (4-year-old, difficult study):** filling — a few incomplete involuntary contractions (overactivity), infused 195 mL, compliance "looked OK", **pdet max 61 cm H₂O** in filling (unusual — normal storage pressure should stay below 10–15, >20 hostile, >40 unsafe); report: S2–4 intact, BCR present, **residual 200 mL**, voided 80 mL then PVR 110 mL, normal capacity, **underactive detrusor** (5–10 cm H₂O, voiding by straining 47–49 cm H₂O), mild stress leak while crying. Compliance cannot be judged with high-grade reflux (pop-off).
 - **Why an underactive detrusor in high-grade reflux (Great Ormond Street work):** after every void the refluxed urine re-enters the bladder, so the bladder never completes its cycle or rests; the school-age child suppresses the desire to void; chronic stretch remodels detrusor collagen → underactivity / voiding dysfunction in some untreated high-grade refluxers years later.

@@ -81,6 +81,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Catheter material and stricture risk:** silicone < latex < rubber. Catheter causes stricture by blocking Littre's glands (infection), trauma/false passage and pressure necrosis.
 - **Presentations:** voiding LUTS, retention, prostatitis, epididymo-orchitis (urine refluxes into vas), recurrent UTI, stones, **watering-can perineum** (multiple perineal fistulae, extravasation confined by Colles' fascia), renal failure.
 - **Sequelae of chronic BOO:** (1) trabeculations, (2) sacculations, (3) diverticula, (4) upper-tract dilatation, (5) fistula, (6) watering-can perineum, (7) malignancy. **[case sheet]**
+- **Untreated long-standing stricture (class):** bilateral gross hydroureteronephrosis and chronic renal failure; one side can take the brunt (pop-off), so unilateral hydronephrosis with a normal opposite kidney also occurs; fistula, repeated UTI, watering-can perineum, carcinoma.
 - **Classifications to read in detail:** (1) strictures, (2) BXO (lichen sclerosus staging), (3) pelvic fractures, (4) PFUI; also the **normal anatomical narrowings seen on RGU**. **[case sheet]**
 
 ---
@@ -230,9 +231,18 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Normal Qmax: >15 mL/s (men), >20 mL/s is normal; in women Qmax ≈20–25 mL/s is normal.
 - A normal Qmax with an intermittent curve can be produced by abdominal straining; one spike lifts the Qmax.
 - **Uroflowmetry is a test for follow-up, not for diagnosis**: one curve has many possible causes (hypotonic bladder, spasms, straining, unusual voiding conditions, over-hydration before the scan).
+- **Qave = voided volume ÷ flow time.** Voiding time and flow time are equal in a continuous curve but differ in an interrupted pattern (voiding time includes the gaps).
+- **Time to Qmax** is normally within the first third of the voiding time; a **delayed time to Qmax** suggests an underactive detrusor or bladder-neck obstruction.
+- A **box (plateau) curve in an older man** can also come from BPH with a median-lobe ball valve or a small fibrotic prostate — the curve alone cannot differentiate.
+- **Interrupted flow** can also come from unsustained involuntary (overactive) detrusor contractions or detrusor–sphincter dyssynergia, not only straining.
+- **Flow that improves after a catheter or feeding tube has been passed** (dilatation effect) suggests a soft stricture; prostatic obstruction does not improve, and bladder-neck obstruction improves only for about 24 hours.
+- A woman with a poor flow after repeated bladder-neck incisions → think **bladder-neck stenosis**, not a urethral stricture.
 
 ### PVR and chronic retention
 - In class a PVR of 279 mL at a voided volume of 200 mL was labelled chronic retention, defined as PVR >300 mL on separate occasions over 6 months and painless.
+- **Significant PVR:** a single PVR value means little on its own — correlate it with the pre-void bladder volume; significant if **>30% of the pre-void volume** (some radiology texts >1/3). Example: 250 mL after a pre-void volume of 1500 mL is not significant.
+- **Normal bladder wall thickness 3–5 mm** (average of three points). On ultrasound look at wall thickness, morphology (trabeculation, diverticulum), PVR and the upper tracts.
+- Chronic retention can present with storage symptoms if detrusor contractility is still adequate.
 
 ---
 
@@ -245,12 +255,17 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Technique of RGU
 - Scout film first (supine AP) — **never comment on a contrast study without a scout/pilot film.** **[case sheet]**
+- **Prerequisites:** sterile urine culture; explain the procedure and take consent; full asepsis.
 - **Position:** supine, pelvis rotated **45° oblique** (notebook: right lateral decubitus, oblique); dependent (lower) thigh flexed 90° at hip and knee, upper (overlying) leg straight. Painting and draping. **[case sheet]** In pelvic fracture, ask the orthopaedic team first and **move the table/C-arm, not the patient**.
 - **Penis under moderate traction**, parallel to the femur: straightens the penoscrotal angle and flattens mucosal folds **[case sheet]**. Too much stretch makes the penile urethra look narrow (pseudo-stricture); too little leaves an angle.
 - **Contrast:** water-soluble iodinated contrast (e.g. 60–76% diatrizoate/Urografin) diluted 1:1, about 20–30 mL, injected slowly (20 mL over 10–15 s) under fluoroscopy, non-pressurised. Notebook: adaptor with a syringe containing **25 mL of diluted 50% Urografin (half saline, half dye)**, injected slowly over 10–15 s, visualised under fluoroscopy. **[case sheet]**
+- **"Instil", not "inject":** low pressure, ≈1–2 mL/s, 10–15 mL at a time; stop on resistance or when contrast leaks beside the adaptor; avoid air bubbles (they mimic filling defects). Contrast: 76% sodium diatrizoate (ionic) or a non-ionic agent.
+- **Xylocaine jelly only at the meatus** — jelly pushed inside occupies the lumen and gives false results.
+- The **femur should not overlap the urethra**; look for narrowing at the **penoscrotal junction on both films**.
 - **Instilling devices:** syringe with soft IV-cannula hub or conical adaptor snugly in the meatus; 8–12 Fr Foley with 1–3 mL balloon inflated in the fossa navicularis (no jelly or the balloon slips); Brodney or Knutson clamp. **A feeding tube pushed inside can bypass a stricture and the RGU looks normal.**
 - **Correct position check:** only **one obturator foramen** seen; urethra parallel to the femur. **[case sheet]**
 - **Pseudo-strictures:** mucosal folds, inadequate stretch, sphincter spasm at the membranous urethra (contrast stops at the bulbomembranous junction without a true stricture).
+- **Bulbar muscle indentation:** contraction of the bulbar muscles (compressor bulbi proprius, compressor hemisphaerium bulbi, compressor nudae groups) can indent the bulb and mimic a stricture on RGU — no clinical significance. (Bulbar muscle anatomy was given as homework.)
 - **When contrast stops at the external sphincter:** ask the patient to try to void (relaxes the sphincter), let him inject himself (**autourethrography** — he relaxes, uses less force, less radiation to the operator), dynamic RGU under continuous fluoroscopy. **Alpha-blockers help only in MCU (bladder neck), not in RGU (external sphincter).**
 - **Autourethrography (notebook):** 8 Fr Foley with 1–2 mL saline in the balloon at the fossa navicularis; contrast injected by the patient himself. Advantages: allows the patient to relax, he injects slowly, less radiation to the operator. **[case sheet]**
 - **How to see the posterior urethra (notebook):** on MCU and suprapubic scopy; during RGU ask the patient to pass urine (the posterior urethra opens); alpha-blockers can be given (for the MCU). **[case sheet]**
@@ -289,6 +304,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Assesses spongiofibrosis (density and depth). **[case sheet]**
 - Limitations: needs technical expertise, may underestimate fibrosis, can visualise only a distensible (stretchable, not rigid) urethra — the urethra must be filled with jelly, availability, cost. **[case sheet]**
 - Not routinely done; if it is done at your institute, mention it.
+- Class figures: **7–12 MHz probe**; the depth of spongiofibrosis it shows guides the choice of **graft vs flap**.
 
 ### MRI (PFUDD)
 - **Not routine; indicated in complex PFUDD.** Some centres now do it in all PFUDD.
@@ -323,7 +339,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **In the exam, say SPC** for retention with suspected stricture plus infection. A gentle attempt with a small catheter (12–14 Fr) can be defended in a non-infected case, but "I will not touch the urethra, I will place an SPC" is the safest exam answer. Both may be accepted if you justify. Notebook: if the uroflow suggests a stricture pattern with a significant PVR, with or without upper-tract changes → **SPC insertion is preferred over a single gentle attempt at a 12/14 Fr PUC**. **[case sheet]**
 - **Advantages / purpose of SPC:** better drainage, controls (removes) infection, rests the urethra (allows healing of the injury with minimal urine exposure → reduces inflammation and fibrosis), allows planning of definitive surgery, allows MCU and gives an access site for suprapubic (antegrade) cystoscopy. **[case sheet]** Watch for **post-obstructive diuresis for 48–72 hours** and monitor creatinine and electrolytes.
 - **Urethral rest:** EAU recommends **≥6 weeks of urethral rest (SPC, no dilatation/self-calibration/catheter)** before urethroplasty in patients dependent on dilatation; the class also said **no instrumentation for 3 months** before a BMG urethroplasty. Repeated dilatation or self-calibration before reconstruction is not indicated.
-- **Indications for urethral rest (notebook):** (1) PFUI, (2) unstable disease, (3) high-pressure voiding, (4) recent urethral manipulation, (5) infection. **Duration of urethral rest: 6 weeks.** **[case sheet]**
+- **Indications for urethral rest (notebook):** (1) PFUI, (2) unstable disease, (3) high-pressure voiding, (4) recent urethral manipulation, (5) infection. **Duration of urethral rest: 6 weeks** (6–8 weeks quoted in the Hindi class). **[case sheet]**
 - **Why 6 weeks — phases of healing (notebook):** haemostasis → (1) inflammatory (3 days) → (2) proliferative (4 days to 2 weeks) → (3) remodelling (4 weeks) → total ≈6 weeks. So **RGU after 6 weeks, surgery after 3 months** (PFUI). **[case sheet]**
 - **Ensure the SPC is changed within 1 month.** **[case sheet]**
 - Doing the RGU within 3 days of antibiotics in an inflamed urethra creates problems for yourself; wait.
@@ -343,6 +359,8 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Dilatation
 - Best avoided as definitive treatment; temporary option in old, frail patients or as a bridge. Not curative.
+- Dilatation is **palliative / a stop-gap only** — a grade C recommendation in some guidelines, expert opinion in others.
+- **Diagnostic urethral calibration is crude** — do not offer it in the exam as the diagnostic test.
 
 ### VIU (DVIU)
 - **Definition:** any procedure that incises the stricture transurethrally under vision (cold-knife or laser).
@@ -356,6 +374,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **How to cut:** stabilise the penis, advance the blade into the stricture, cut at 12 o'clock with a wrist movement while withdrawing the blade into the sheath, full thickness until healthy tissue (bulbospongiosus fat) is seen. **End-point:** sheath passes easily, pin-point bleeding, adequate calibre.
 - **Broken knife:** leave it, remove with forceps through a nephroscope, or open.
 - **Half-moon sheath:** anticipated difficult catheter placement (dense/recurrent stricture), core-through urethrotomy.
+- **Ureteric catheter as a guide:** a **≤5 Fr ureteric catheter** (or guide wire) passed through the urethrotome beyond the stricture marks the lumen before cutting.
 - **Catheter after VIU:** 3–5 days (epithelialisation in 2–3 days; catheter also controls bleeding). Large catheter for long = failure.
 - **Causes of failure:** too shallow or too deep cut, dense spongiofibrosis, large catheter for a long time, no calibration.
 - **Bleeding after VIU:** Foley traction/compression dressing, Bugbee catheter, open control.
@@ -404,6 +423,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Excision and primary anastomosis (EPA)
 - **Indication:** short (1–2 cm, up to ≈2.5 cm) bulbar stricture, especially traumatic (straddle) with dense spongiofibrosis; proximal bulbar strictures close to the membranous urethra.
+- **How long a gap can EPA bridge?** The class debated 2.5–3 cm vs 4–5 cm; the answer given was **up to ≈3 cm**. Reasoning: the bulb is ≈7–7.5 cm long; a 4 cm stricture plus 1 cm spatulation at each end needs 5–6 cm of mobilisation, so anastomotic repair suits strictures **<3 cm**. Indian men have a slightly shorter urethra. (The penile urethra was quoted as 15 ± 1.6 cm in this class; the notebook gives 12 ± 1.6 cm.)
 - **Why EPA works in the bulbar urethra:** the bulbar urethra does not take part in erection (no shortening problem), is very vascular, can be mobilised from the penoscrotal junction to the bulbomembranous junction, and its natural curve can be straightened to gain length. Elasticity is greatest proximally.
 - **Steps:** midline perineal incision; divide bulbospongiosus in the midline; circumferential mobilisation of the bulbar urethra; locate the stricture with a catheter/bougie from below; excise all fibrous tissue back to healthy pink mucosa; **spatulate 1 cm** both ends (dorsal on one end, ventral on the other) to make an oblique, wide anastomosis and prevent circular contracture; tension-free interrupted anastomosis over a 14–16 Fr catheter.
 - If in doubt about the length on the table: open the urethra over the stricture until healthy mucosa; if EPA is not possible convert to BMG/augmented anastomosis.
@@ -418,6 +438,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Why BMG is ideal:** easy availability and harvest, easy handling, resistant to infection, used to a wet environment, **thick epithelium with a thin, highly vascular (panlaminar plexus) lamina propria → early inosculation**; viscoelastic (helical collagen).
 - **Contraindications:** recent oral infection (candidiasis, herpes), leukaemia, oral lichen planus, periodontal disease, **chronic tobacco chewing / submucous fibrosis**.
 - **Harvest:** inner cheek, avoid Stensen's (parotid) duct opposite the second upper molar; check haemostasis; adrenaline-soaked roller gauze pack; **donor site need not be sutured** (suturing causes pain, tightness, disfigurement, duct injury); remove pack on day 1; cold liquids.
+- **Harvest steps taught in class:** nasotracheal intubation; oral care and dental check beforehand (remove dentures); **mark Stensen's duct**; keep the graft margin **≈1 cm from the vermilion border**; bipolar cautery used minimally; graft ≈2 cm wide × 8–9 cm long from one cheek; keep it in saline/gentamicin until use. BMG shows little secondary contraction.
 - **Graft size:** maximum ≈6–8 cm × 2–2.5 cm. **[case sheet]**
 - **Defatting** the graft; **meshing/fenestration** is not to gain length but to let sub-graft collections escape and help the graft conform to the bed.
 - **Donor-site complications:** pain, numbness, bleeding, infection, perioral tightness, reduced mouth opening, salivary duct injury.
@@ -573,6 +594,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Pre-operative checklist
 - Sexual function: morning erections; **penile Doppler** (papaverine/PGE1) to document ED objectively for medicolegal purposes and counselling, and when vascular insufficiency is suspected (complex/redo cases, bilateral bulbar artery sacrifice risk).
+- Erections may be absent for 3–6 months after the injury; still document the baseline (Doppler) before repair.
 - **Why penile Doppler (notebook):** if the patient complains of ED; for documentation, so that the patient cannot later say the ED is due to surgery. Values: **peak systolic velocity <25 cm/s = arterial insufficiency; 25–35 = equivocal; >35 = normal; resistive index <0.75 = venous insufficiency**; acceleration time. **[case sheet]**
 - Anal tone and perianal sensation; distal pulses.
 - **Ability to squat** (if he can squat in OPD he can tolerate exaggerated lithotomy); hip/knee mobility; orthopaedic clearance — **if lithotomy is difficult, take an orthopaedic opinion**. **[case sheet]**
@@ -636,7 +658,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Causes of failure of urethroplasty
 - **Anastomosis under tension** (main cause), incomplete excision of scar/callus/fibrosis.
-- Anastomosis to a false passage (inadequate visualisation — prevent with scopy).
+- Anastomosis to a false passage (inadequate visualisation — prevent with scopy). Do the confirmatory scopy **once** before suturing, not repeatedly; anastomosis to a false passage has been reported.
 - **Ischaemia: injury to both bulbar arteries** (one can be sacrificed; both → bulbar necrosis). The urethra has a dual blood supply: bulbar arteries proximally and the dorsal penile arteries retrogradely via the glans, so if dorsal arteries are good both bulbar arteries can occasionally be sacrificed. In associated hypospadias, dorsal artery injury or vascular insufficiency this backup is lost — hence pre-operative Doppler in complex cases.
 - Haematoma, infection, leak (urinoma), excessive bleeding.
 - Poor patient factors: anaemia, malnutrition, liver dysfunction, diabetes, smoking.
@@ -786,6 +808,8 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **List of imaging techniques** (asked in class): RGU, MCU, up-and-down gram, bougie-gram, self (auto) RGU, choke RGU, up-and-down scopy, urethroscopy, MRI, sono-elastography/sonourethrography.
 - **Autourethrography** benefits: patient relaxed, injects without force, external sphincter relaxes so the posterior urethra fills better, less radiation to the operator.
 - MRI only in complex PFUDD (contraindication-free): alignment, relation to rectum and symphysis, need for pubectomy, periurethral soft tissue.
+- **Delayed RGU–MCU in this case (Hindi class):** scout showed a **right femoral neck fracture with implant** → MRI contraindicated, CT 3D urethrography used instead. RGU: contrast reached the proximal bulb and ended blindly; MCU: bladder neck open; posterior urethra narrowed/dilated; the proximal and distal ends were **not in one line (malalignment)** and the prostatic urethra was abnormally shaped — both pointers to cross-sectional imaging; defect ≈2 cm.
+- **What MRI adds:** relation of the proximal end to the under-surface of the symphysis; if the distal end points toward the rectum, the distance from the rectal serosa (risk of rectal injury).
 
 ### Counselling and surgery
 - Explain what happened and what the operation does; progressive perineal approach, possible abdominoperineal approach, blood loss, shortening, complications and success rate (Section 15).
@@ -821,6 +845,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Ultrasound: mild bilateral pelvicalyceal fullness, prostate 12 g, PVR 225 mL.
 - **Three problems to tackle in parallel:** uncontrolled infection, significant PVR with near retention, upper-tract fullness — culture-specific antibiotic + drainage + diabetic control.
 - Uroflowmetry (after infection settles): voided 245 mL, Qmax 12.9, Qave 6.5 mL/s, hesitancy of 9–10 s, prolonged voiding, Qmax a single spike (true average <10).
+- Uroflow after antibiotics with the feeding tube in place: Qmax 3.4, Qave 2.5 mL/s, voided volume 178 mL, voiding time 38 s.
 
 ### What was done versus what to say
 - **Done:** catheter (14 and 12 Fr) attempted and failed, cystoscopy and urethrotomy (VIU) done by the local team; catheter removed day 5; advised regular dilatation; non-compliant.
@@ -984,6 +1009,9 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Uroflow:** voided 330 mL, Qmax 20.9 mL/s (normal for a woman) but poor average flow; **hesitancy, intermittency and prolonged voiding** — intermittent curve from abdominal straining or detrusor problem; one spike makes Qmax look normal.
 - **Uroflow alone cannot diagnose**; it is mainly a follow-up test.
 - **UDS or not?** One view: interrupted pattern, normal bladder at earlier cystoscopy, unusual age → urodynamics. Other view (accepted): she improved after each dilatation — **if the problem were in the bladder, dilatation would not help; the problem is in the urethra** → female urethral stricture; proceed with calibration/urethroscopy and urethroplasty (Section 13).
+- **History points to add:** vaginal deliveries (prolonged second stage → urethral ischaemia; prolapse); notes of the previous cystoscopies (scope size, whether it reached the bladder) and the interval between dilatations; for the earlier laparoscopic surgery, catheter size and duration (discharge card).
+- Urine with microscopic haematuria and epithelial cells → contaminated sample → send a culture.
+- An isolated cystoscopy has no role in diagnosing female BOO; dilatation is palliative only.
 
 ---
 

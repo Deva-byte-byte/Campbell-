@@ -29,7 +29,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 25. Class cases 1–8: small and localized renal masses (partial nephrectomy)
 26. Class cases 9–14: complex decisions, renal vein/IVC thrombus and bilateral tumours
 27. Class cases 15–20: metastatic and recurrent RCC
-28. Class cases 21–23: angiomyolipoma and the pathology specimens
+28. Class cases 21–25: angiomyolipoma, the pathology specimens and two further renal masses
 29. All the cases at a glance
 30. Rapid-fire viva questions
 31. Exam technique
@@ -306,7 +306,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Syndrome | Mechanism / notes |
 |---|---|
 | Hypertension | Renin secretion, compression of the renal artery, AV shunting; ≈80% resolve after nephrectomy if due to the mass |
-| Anaemia | Haematuria, cachexia, marrow depression, chronic disease; poor prognosis |
+| Anaemia | Haematuria, cachexia, marrow depression, chronic disease; poor prognosis; may be resistant or refractory to treatment |
 | Polycythaemia | Erythropoietin |
 | Hypercalcaemia | PTH-related peptide, calcitriol, bone metastasis |
 | Fever, weight loss, cachexia | IL-6, cytokines, catabolic state |
@@ -490,12 +490,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Enhancement | Bright, hypervascular, early washout | Less enhancing |
 | PCS | Distorts/displaces, does not fill it | Papillary filling defect in the PCS |
 | Venous thrombus | Common | Rare |
+| Calcification (class) | Central | Peripheral |
 | Clinical | Lump, flank pain; haematuria less often | Haematuria early and frequent, cytology positive |
 
 - **Notebook version of RCC versus TCC on CT:** **[case sheet]**
   - RCC: generally does not distort the renal shape; capsulated; calcification present; clear cell RCC strongly enhancing; starts in the cortex.
   - TCC: invades and distorts the renal shape and the PCS; no capsule; usually no calcification; moderately enhancing; starts in the PCS.
 - **(Correct:** the class (and the notebook) said that RCC does not distort the renal shape and TCC does. It is the other way round: UTUC infiltrates while preserving the reniform shape (bean), and RCC deforms the contour (ball).**)**
+- **(Correct:** calcification is uncommon in UTUC. When it is present it is fine and stippled, encrusted on the tumour surface. Calcification in RCC is commoner and is usually amorphous or central.**)**
 - **When the features overlap (T3, central masses):** use cytology, cystoscopy, ureteroscopy with biopsy, or percutaneous biopsy. If the cytology or biopsy shows urothelial carcinoma, cystoscopy is needed (bladder). Cystoscopy has no role in RCC.
 
 ### Solid renal masses: the differential (radiology lecture)
@@ -506,6 +508,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - RCC is about 3% of adult cancers and about 85–90% of renal tumours.
   - Indian patients tend to be younger.
   - About 15–20% of solid cortical tumours are benign.
+- **Unusual presentations shown in the radiology lecture:**
+  - RCC in the native kidney of a renal transplant recipient (2 years after transplant, with pain and microscopic haematuria).
+  - Exertional dyspnoea with a right atrial mass on echo that was taken for a myxoma. It was a level IV RCC thrombus, with no urological symptoms.
 
 ---
 
@@ -633,12 +638,13 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - T2 axial/coronal.
   - T1 in-phase and out-of-phase: microscopic fat causes signal drop in ccRCC and in fat-poor AML.
   - 3D pre- and post-contrast.
-  - DWI: restricted diffusion and low ADC suggest malignancy.
+  - DWI: restricted diffusion and low ADC suggest malignancy. The lower the ADC, the more aggressive the subtype.
   - Arterial spin labelling.
 - **Subtype hints on MRI:** ccRCC is hyperenhancing and T2 bright; papillary is hypoenhancing and T2 dark; chromophobe is intermediate.
 - **CT and MRI are equal for detecting a thrombus.** MRI is better for IVC wall invasion and for the upper limit when CT is unclear. MRI is poorer for nodes and lungs.
 - **Best investigation for a thrombus:** MRI > CT > Doppler ultrasound. Doppler shows only the level.
 - **If the IVC is normal and the thrombus is only in the renal vein on a good multiphase CT, MRI is not needed.**
+- **Dual-energy (spectral) CT with iodine maps** is emerging as a way to confirm subtle enhancement.
 
 ### FDG PET-CT
 - **No role in primary diagnosis or staging of a renal mass.** FDG is excreted in the urine, so the tumour cannot be told apart from normal renal parenchyma **[case sheet]**; uptake is low in low-grade ccRCC, chromophobe and papillary tumours, and inflammation gives false positives. Avoid blanket statements.
@@ -695,6 +701,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Brain imaging if symptomatic.
   - Do not say "bare metastatic work-up"; document everything.
 - **Bone metastases in urology:** prostate, RCC, bladder, adrenal malignancy.
+- **RCC bone metastases are osteolytic.** Without an osteoblastic rim the bone scan can be falsely negative, so know the usual type of bone metastasis before relying on a bone scan.
+- **Sites of RCC metastasis (radiology lecture):**
+  - Lung (commonest), then liver, nodes and bone.
+  - Less common: pancreas, adrenal, contralateral kidney, brain.
+  - Unusual: abdominal wall; calvarium (a 78-year-old woman, after surgery, with a 2 × 2 cm erosive calvarial deposit presenting as a scalp swelling).
 
 ---
 
@@ -1203,6 +1214,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   8. Close the IVC with 4-0/5-0 Prolene running.
   9. Before the last sutures, release a clamp to flush air and debris and refill the IVC (de-airing).
   10. Release the clamps in sequence.
+- **Contralateral renal vein clamping depends on the side:**
+  - **Left-sided tumour:** clamp the right renal artery along with the right renal vein. The right kidney has no venous collaterals and will congest.
+  - **Right-sided tumour:** the left renal vein drains through lumbar, gonadal and adrenal collaterals, so no arterial clamp is needed.
+  - Clamp the ipsilateral renal vein last, after the kidney is fully mobilised.
 - **Unclamping order:**
   - The class gave two versions: suprarenal first, then contralateral renal vein, then infrarenal; and infrarenal first.
   - **(Correct:** textbooks differ. A common sequence is infrarenal IVC first, to back-bleed and de-air, then the contralateral renal vein, then the suprarenal IVC (and porta) last. The key points are de-airing before the final knot and restoring flow promptly.**)**
@@ -1655,6 +1670,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 >
 > **Provisional diagnosis & differentials (commonest first):** urolithiasis; renal mass; renal cystic disease (simple cyst; ADPKD unlikely at this age); hydronephrosis of any cause (stone, stricture, PUJO, BOO with unilateral hydronephrosis); parapelvic cyst; non-urological (colon, retroperitoneal sarcoma, adrenal mass; gallbladder already removed).
 
+- **Points on the differentials:**
+  - ADPKD usually presents in the 4th–5th decade, so it is unlikely at 78.
+  - A large simple cyst presents mainly with dull pain.
+  - BOO can cause hydronephrosis on one side only (the "pop-up" mechanism: one kidney takes the brunt).
+  - A mesenteric cyst is another ballotable abdominal mass.
 - **Ultrasound:**
   - Grade 1 fatty liver; post-cholecystectomy.
   - Right kidney 8 × 4.8 cm with a 3 × 2.5 cm hypoechoic, mostly endophytic lower pole lesion with low-impedance perilesional vascularity; no renal vein thrombus. Left kidney 9.9 × 4 cm.
@@ -2140,9 +2160,12 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
     1. Kocher manoeuvre + Cattell–Braasch.
     2. Ligate the renal artery first (interaortocaval).
     3. Clamp the infrarenal IVC, the left renal vein, then the suprarenal IVC.
+       - Clamp the ipsilateral renal artery and vein before the IVC clamps.
     4. Cavotomy; remove the thrombus intact ("split and roll"; Satinsky, Dormia, Fogarty/Foley balloon).
     5. Close with 4-0/5-0 Prolene.
     6. De-air before the last suture.
+  - **Order of dissection:** there are two schools of thought, kidney (hilar dissection) first or tumour first. The institution does the hilum first.
+  - **At cavotomy, deal with the thrombus first and the kidney last.** Open through the renal vein ostium and extend the incision into the IVC.
   - **Unclamping order:** the class gave confused versions.
     - **(Correct:** commonly infrarenal first, then contralateral renal vein, then suprarenal; textbooks differ, and de-airing is the key.**)**
   - **Wall invasion:** resect; primary closure if ≥50% of the lumen remains; otherwise a patch (bovine pericardium) or PTFE graft; ligation if chronically occluded with collaterals.
@@ -2574,7 +2597,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ---
 
-## 28. Class cases 21–23: angiomyolipoma and the pathology specimens
+## 28. Class cases 21–25: angiomyolipoma, the pathology specimens and two further renal masses
 
 ### Case 21 – A 43-year-old man: 13 cm right AML with spontaneous haemorrhage (embolisation, then partial nephrectomy)
 
@@ -2692,6 +2715,118 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - The lower ureter was later reported malignant and the patient was metastatic. Long-standing stones are associated with SCC (also reported in the renal pelvis).
 - **PADUA score** was asked with the specimen: 6 variables; 6–7 low, 8–9 intermediate, ≥10 high.
 
+### Case 24 – A 29-year-old man: left flank pain; 7.5 cm left upper pole mass with a subcapsular haematoma ("query AML" on ultrasound)
+
+> **Ideal case sheet — Case 24: left upper pole renal mass with subcapsular and perinephric haematoma in a young man**
+>
+> **Chief complaint:** 29-year-old man with c/o left flank pain × 15 days.
+>
+> **Negative history:** no fever, haematuria, weight loss, cough or breathlessness; no comorbidities.
+>
+> **General & systemic examination:** BP 120/60, pulse 70; stable.
+>
+> **Local examination:** abdomen soft, non-tender; no palpable renal lump.
+>
+> **Provisional diagnosis & differentials (commonest first):** urolithiasis; hydronephrosis (PUJO); renal cystic disease; renal tumours (benign or malignant).
+
+- **Frame the differential of flank pain as obstructive versus non-obstructive:**
+  - Obstructive: stone, stricture, PUJO, compression from inside or outside.
+  - Non-obstructive: cystic disease, benign tumours, malignant tumours.
+  - This shows broad, organised thinking. Say "urolithiasis", not "renal stone".
+- **Age:** RCC is commonest in the 4th–6th decades, so it is not the first diagnosis at 29.
+- **Bloods:** Hb 12.4, TLC 8500, creatinine 1.02.
+- **Ultrasound:**
+  - Left upper pole hyperechoic area, 2.7 × 2.4 cm, with a poorly seen contour; reported as "query AML". No stone or hydronephrosis.
+  - Ultrasound has inter-observer variability (it depends on the machine and the operator). If the images are suboptimal, say so.
+  - Even with no stone or hydronephrosis on ultrasound, CT finds a ureteric stone in about 15–20% of patients with flank pain (class figure).
+- **A 2.7 cm AML rarely causes pain.** Pain from an AML needs bleeding, large size or compression of the PCS or surrounding structures. Don't blame a small AML for the pain.
+- **Which CT:**
+  - Ask for a contrast-enhanced (triphasic) CT, not a plain CT. The non-contrast phase covers stones and fresh blood (bright white); the contrast phases show enhancement and active bleeding.
+  - For any renal mass with normal renal function, ask for CECT triphasic. Lipid-poor AML and lipid-rich RCC overlap.
+  - Plain (non-contrast) CT is acceptable only when you suspect a stone alone. For a first-time stone former with a small stone it is enough; for a recurrent stone former, previous stone surgery or thin parenchyma, ask for contrast.
+  - Don't ask specifically for a Doppler. It is usually done because the sonologist is interested, and asking for it suggests you know the case.
+- **Reading the CT:** give the HU values (negative HU = fat), the enhancement compared with the non-contrast scan, and washout. Saying "hypodense, hypoenhancing" alone is not enough.
+- **CT report:**
+  - 6.8 × 3.5 × 7.5 cm exophytic left upper pole lesion, heterogeneous enhancement with washout, focal haemorrhage within it.
+  - **Subcapsular haematoma:** a collection that follows the curve of the kidney is subcapsular. Marked perinephric fat stranding.
+  - Involves the upper pole calyces; does not reach the pelvis or hilum; renal vessels and pelvis not involved.
+  - Two left renal arteries (an accessory superior artery arising 3 mm from the main artery); a single, normal renal vein.
+  - Gerota's fascia involved superiorly; abuts the left crus and diaphragm; no organ infiltration; a few subcentimetric nodes.
+  - Impression: highly suspicious for a neoplasm.
+- **There were no classic AML features** (no fat). Present it as a renal tumour (RCC with a bleed and a subcapsular haematoma). An RCC can bleed as well as an AML.
+- The class called it a "Bosniak IV" mass.
+  - **(Correct:** the Bosniak classification applies only to cystic masses. This is a solid, heterogeneously enhancing mass.**)**
+- **Biopsy will not change the management.**
+  - A positive biopsy rules malignancy in; a negative biopsy does not rule it out.
+  - The four indications: an indeterminate mass (before AS or ablation), metastatic disease before systemic therapy, suspected lymphoma, and suspected metastasis from a known primary.
+- **Stage before treating.** For a 7.5 cm mass, do the metastatic work-up (CT chest; HRCT chest also shows mediastinal nodes). If the examiner debates CT versus chest X-ray, say it is your institutional protocol.
+  - Students forget the metastatic work-up once they reach the diagnosis. Always say "I will stage the disease".
+- **Management: radical nephrectomy.**
+  - The mass is 7.5 cm and has already bled, so the capsule is breached. PN with a bleed is difficult and oncologically less safe.
+  - PN is possible in experienced hands (exophytic), but in the exam answer radical.
+  - Even if this were an AML that had bled once, it can grow and bleed again, so a radical is acceptable when the contralateral kidney is normal. Embolisation is an option only once you know it is an AML.
+  - If PN is done, keep the perinephric fat on the capsule.
+- **Tumour rupture and spill:**
+  - A ruptured cystic RCC in laparoscopy can seed the peritoneum (case reports of peritoneal recurrence).
+  - In open surgery, wash with sterile water, then saline.
+  - The class quoted a recurrence rate of about 8–10% after intraoperative rupture.
+- **Pre-operative preparation:** say "I will optimise the patient" and explain the need for surgery, the type of surgery and its complications.
+  - Don't say "keep blood ready" without saying how many units and why. Transfusion is rarely needed.
+- **Outcome:** the patient underwent nephrectomy.
+- **Lessons:**
+  - Don't present the case as AML just because the ultrasound said so. Justify every step.
+  - Fat-poor AMLs of 8–9 cm have also been treated by radical nephrectomy; that is acceptable.
+
+### Case 25 – A 36-year-old man: haematuria with clots; 3.8 cm left lower pole "Bosniak II" cyst that was a clear cell RCC
+
+> **Ideal case sheet — Case 25: recurrent haematuria with a complex left lower pole cystic mass in a young hypertensive man**
+>
+> **Chief complaint:** 36-year-old man with c/o blood in urine × 1 month.
+>
+> **History of presenting illness:**
+> - Sudden onset, progressive, complete (total) haematuria with amorphous clots and flank pain.
+> - Painless episodes of complete haematuria in between.
+> - A similar episode 1 year earlier, relieved by medication.
+>
+> **Negative history:** no LUTS or burning micturition.
+>
+> **Past / personal / family history:** **hypertensive on medication**; no diabetes; no previous surgery; vegetarian; no tobacco or alcohol; family history not contributory.
+>
+> **General & systemic examination:** normal.
+>
+> **Local examination:** abdomen normal; no renal angle fullness, tenderness or lump.
+>
+> **Provisional diagnosis & differentials (commonest first):** urolithiasis; urinary infection; ADPKD (hypertension at 36 with haematuria); renal tumour.
+
+- **History of haematuria:** continuous or intermittent, painful or painless, clots and their shape, LUTS, retention, stone passage.
+- **Don't make a precise diagnosis such as "benign renal tumour".** No clinician diagnoses that in the OPD, and it tells the examiner you know the case.
+  - The classic triad is now seen in only 10–20%; most RCCs are found incidentally.
+  - A small stone that bleeds intermittently, or a clot in the ureter, explains both the pain and the haematuria.
+- **ADPKD:** clinical presentation is usually after the 4th decade, and a family history supports it.
+- **Urine:** RBC 110–130/hpf, WBC 10–15/hpf, protein and sugar absent; culture sterile; cytology negative for atypical cells. Hb 13, creatinine 1.03, INR 1.01.
+  - Comment on RBC morphology and proteinuria: dysmorphic RBCs and proteinuria point to medical (glomerular) haematuria.
+- **With haematuria and a normal creatinine, the investigation is CECT (CT urography),** with vascular reconstruction if needed. Ultrasound is only an extension of the examination. Don't do both "to confirm the stone"; it wastes time and money.
+- **Ultrasound:** 3.3 × 3.2 cm left lower pole lesion; prostate 24 g; PVR 40 ml.
+- **CT:**
+  - 3.8 × 3.2 × 3.5 cm well-circumscribed cystic lesion in the left lower pole, close to the hilum.
+  - Minimal enhancement of the whole wall; a small focus of calcification in the wall; a tiny calcific concretion in the lower pole.
+  - Reported as **Bosniak II**.
+  - Compare the enhancement with the non-contrast scan before calling it enhancing.
+- **Don't accept the report blindly.** Wall enhancement and calcification, a site near the hilum, and recurrent haematuria mean this is not a simple or Bosniak II cyst; treat it as a complex cyst.
+  - A Bosniak II cyst does not explain haematuria or pyuria (unless it blocks the PCS).
+  - A haemorrhagic (hyperdense) cyst looks white on the non-contrast CT; this one did not.
+- The class was unsure of the malignancy risks of each Bosniak class (figures of 5%, 15–20% and 20–25% were given). See section 10 for the figures.
+- **Management:** surgery, because the cyst is complex and causes recurrent haematuria.
+  - **Partial nephrectomy rather than cyst enucleation or deroofing.** The steps are the same as a PN, very little extra parenchyma is removed, and it is oncologically adequate.
+  - A margin of a few cell layers (2 mm is more than enough) is adequate for RCC, but steer the examiner towards PN, which you can defend, rather than enucleation.
+- **Cystoscopy before surgery to lateralise the haematuria.** Three CT scans over 3 years had not shown a definite lesion. Cystoscopy showed bleeding from the left ureteric orifice, which justified the left PN.
+  - For any haematuria, contrast CT and cystoscopy are both needed to complete the work-up.
+- **HPE:** clear cell RCC, reported as pT1b NX MX; margins uninvolved; no tumour necrosis, sarcomatoid or rhabdoid change, or lymphovascular invasion.
+  - **(Correct:** a 3.8 cm tumour confined to the kidney is pT1a; pT1b is more than 4 cm and up to 7 cm.**)**
+- **Lessons:**
+  - A "Bosniak II" cyst with haematuria, wall enhancement and calcification needs re-reading and surgery.
+  - Lateralise unexplained haematuria with cystoscopy.
+
 ---
 
 ## 29. All the cases at a glance
@@ -2721,6 +2856,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | 21 | 43M, flank pain, hypotension | 13 cm R AML with haemorrhage | — | Embolisation → PN; epithelioid AML | Wunderlich; AML has a plane |
 | 22 | 35F, flank pain | Multifocal fat-containing R masses | RENAL 9–10 | PN planned | Pregnancy plans; mTOR inhibitors |
 | 23 | Specimens | RN specimen; nephroureterectomy with stone | — | — | No bladder cuff = not a UTUC operation |
+| 24 | 29M, L flank pain | 7.5 cm L upper pole mass with haemorrhage, subcapsular haematoma (USG "query AML") | — | Metastatic work-up; radical nephrectomy | Contrast CT for a renal mass; biopsy won't change management; stage first |
+| 25 | 36M, haematuria with clots, HTN | 3.8 cm L lower pole cystic mass reported Bosniak II (wall enhancement, calcification) | pT1a (reported pT1b) ccRCC | Cystoscopy lateralised to L; PN | Re-read the CT; PN over enucleation |
 
 ---
 

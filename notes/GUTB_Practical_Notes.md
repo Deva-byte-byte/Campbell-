@@ -257,12 +257,14 @@ Also consider GI and musculoskeletal causes. Notebook list for "only flank pain"
 ### Nuclear scan (DTPA / MAG3)
 - Gives **split function**; decides salvage versus nephrectomy.
 - **Poorly functioning kidney / raised creatinine → DTPA/MAG3.** **[case sheet]**
+- The creatinine **does not have to be normal** before a nuclear scan (a candidate who said so was challenged); decompress, let the creatinine settle to its nadir, then scan.
 - **Do it after decompression** (true function is assessed best in a decompressed system). If a kidney that looked good on CT shows poor function on the EC/DTPA scan, **repeat the scan after some time**. **[case sheet]** It also serves as the **baseline** (medicolegal, and for comparison at follow-up).
 - The scan uses an **isotope (radionuclide), not "contrast"**.
 - Reading: perfusion phase uptake, parenchymal phase, excretion (delayed or absent); no uptake = **non-functioning kidney**.
 
 ### The reflux rule (important)
 > **Never diagnose VUR on a static study (CT or a static renogram).** Reflux is a **dynamic** diagnosis: an **MCU**, or a renogram showing a **full bladder** followed by a rise in upper-tract counts after voiding. A dilated lower ureter may simply be due to a small, high-pressure bladder.
+> Saying "reflux on CT" in an exam can fail you (an examiner's warning recalled from a mock exam).
 > **Comment only on what a test is meant for** (for example, an MCU for the urethra and reflux).
 
 ### RGU + MCU
@@ -450,10 +452,12 @@ Also consider GI and musculoskeletal causes. Notebook list for "only flank pain"
 > **Provisional diagnosis & differentials (commonest first):** **GU TB with a small-capacity bladder and urethral strictures** (previous TB, default, storage LUTS, retention); differentials: complicated catheter-associated UTI / chronic cystitis, post-inflammatory urethral stricture with secondary bladder changes, neurogenic (poorly compliant) bladder, CIS bladder.
 
 **Work-up and findings**
+- **Symptom progression:** urgency occasional at first, now before every void; day frequency 3–4-hourly → half-hourly; nocturia 1–2 → 5–6; flow progressively poorer with straining (no assisted emptying); dysuria throughout the stream with every void. Each retention began with sudden lower abdominal pain; the first catheterisation (over a guide wire) was difficult with some bleeding, later ones were easy. Catheter last changed 5 days before presentation. Asthma and psoriasis (not on treatment) were mentioned.
 - **History:** urgency, frequency (half-hourly), nocturia 5–6, poor flow with straining for 6 months; dysuria for 3 months; acute retention twice in 2 months, **failed TWOC twice**; **first catheterisation over a guide wire**. **Adrenal TB 10–12 years ago, defaulted on AKT within a month → adrenal crisis**; on **prednisolone 5 mg + fludrocortisone 100 µg** (poor compliance); hypertensive on amlodipine; cystoscopy 2–3 months ago showed a **low-capacity bladder**; sulfa allergy.
 - **Examination:** thin build; otherwise normal; prostate normal.
-- **Investigations:** CRP 40.6, ESR 22; urine: **innumerable pus cells**, RBC 20–25/hpf; culture **Morganella morganii** (catheter-associated complicated UTI); GeneXpert and TB culture negative. Uroflow and **RGU-MCU: proximal penile + bulbar strictures, trabeculated bladder**. **USG:** left kidney replaced by septated cystic lesions, coarse medullary calcification, loss of CM differentiation; bladder wall thickened.
-- **CT urography:** left kidney **small (8.9 cm), irregular, cortical thinning, caliectasis, non-excreting**, perinephric stranding, urothelial thickening; dilated left ureter with **abrupt distal cut-off**; **thimble bladder**; **bilateral atrophic calcified adrenals**. Signs: hydrocalycosis, **infundibular stenosis**, **Kerr's kink**, **lead-pipe ureter**, **thimble bladder**, calcification or stone. *(The kidney alone looked like classical XGP; the bladder and ureter favoured TB.)*
+- **Investigations:** CRP 40.6, ESR 22, TLC 8,670 (10% lymphocytes); urine: **innumerable pus cells**, RBC 20–25/hpf, blood positive on chemical examination; culture **Morganella morganii** (catheter-associated complicated UTI); GeneXpert and TB culture negative. Uroflow and **RGU-MCU: proximal penile + bulbar strictures, trabeculated bladder**. **USG:** left kidney replaced by septated cystic lesions, coarse medullary calcification, loss of CM differentiation; bladder wall thickened. (Details: done ≈15 days before catheterisation; RGU-MCU done 2–3 months earlier, no significant PVR; right kidney normal with a lower-polar simple cyst; bladder 178 mL with diffuse 5 mm wall thickening, mild mucosal irregularity, mobile internal echoes and dependent debris; both VUJs slightly dilated; prostate not enlarged.)
+- **CT urography:** right kidney 10.6 cm, no hydronephrosis, but the **right distal ureter tortuous and dilated**; left kidney **small (8.9 cm), irregular, cortical thinning, caliectasis, non-excreting**, perinephric stranding, urothelial thickening; dilated left ureter with **abrupt distal cut-off**; **thimble bladder**; **bilateral atrophic calcified adrenals**. Signs: hydrocalycosis, **infundibular stenosis**, **Kerr's kink**, **lead-pipe ureter**, **thimble bladder**, calcification or stone. *(The kidney alone looked like classical XGP; the bladder and ureter favoured TB.)*
+- Left cortex only ≈3–4 mm thick (≈2 mm at the lower pole): an RGP in such a partly obstructed thin kidney risks sepsis, hence DTPA first.
 - **DTPA:** left kidney non-functioning (about 9% split function); the right had delayed drainage and a dilated ureter. **"Reflux" was wrongly called on CT and DTPA**: there was no reflux on the MCU.
 - **Cystoscopy:** right orifice not found; left RGP showed a **contracted pelvis, long narrow infundibula, moth-eaten calyces, cavities**, and a dilated irregular ureter.
 - **IVP right side:** narrow infundibulum, lower hydrocalyx (abscess?), kinks and tortuosity of the ureter.
@@ -483,7 +487,7 @@ Also consider GI and musculoskeletal causes. Notebook list for "only flank pain"
 >
 > **Past / personal / family history:** no past TB, no comorbidity; personal history unremarkable.
 >
-> **General & systemic examination:** BMI 19; no pallor or oedema; BP to be recorded (cystic kidneys, renal impairment); normal systemic examination.
+> **General & systemic examination:** conscious, oriented, lean-built; pulse 80/min, BP 110/80 mmHg, RR 20/min, afebrile, SpO2 98% on room air; BMI 19; no pallor or oedema; BP to be recorded (cystic kidneys, renal impairment); normal systemic examination.
 >
 > **Local examination:** **examination normal**: no palpable kidney or bladder; genitalia and DRE normal.
 >
@@ -494,7 +498,7 @@ Also consider GI and musculoskeletal causes. Notebook list for "only flank pain"
 - **Non-contrast CT:** bilateral enlarged cystic kidneys (right mostly replaced by cysts); left parenchymal thinning, calcification, **hydroureteronephrosis to L5**; **calcified lymph nodes** along the right ureter; **splenomegaly**; right ureter **straight, thin, calcified (pipe-stem)**; contracted pelvis; small bladder. A classical GU Koch's picture.
 - **Urine TB PCR positive; bladder biopsy (histopathology) positive; chest X-ray: left lower-lobe opacity.**
 - **Full diagnosis:** *GU TB involving both kidneys, with bilateral renal cystic change, distortion of both pelvicalyceal systems, a left ureteric stricture with left hydroureteronephrosis, deranged renal function, and a small-capacity bladder.*
-- **Cystoscopy:** pale mucosa, capacity 350 mL; orifices normal-looking but the **guide wire would not pass beyond one-third of either ureter**; the right orifice was hard to find; **petechial haemorrhages**. Biopsy from the posterior wall; **bilateral antegrade PCN**.
+- **Cystoscopy:** urethra pale and smooth, prostate normal; pale mucosa, capacity 350 mL; orifices normal-looking but the **guide wire would not pass beyond one-third of either ureter**; the right orifice was hard to find; **petechial haemorrhages**. Biopsy from the posterior wall; **bilateral antegrade PCN**.
 - **Outcome:** right PCN drained **50 mL/day**, left **about 2 L/day**. Nephrostogram: right distorted; left: grossly dilated calyces, **kink of the upper ureter at L3**, whole ureter dilated, some infundibular narrowing. DTPA: **right non-functioning**, left delayed excretion.
 
 **The correct reasoning**
@@ -733,7 +737,8 @@ Came up in the notebook during the GU TB flank-pain case (cystic kidneys are a d
 > - **Answer exactly what is asked** ("DJ first or later?" needs a one-word answer, then the reason).
 > - **Collect all the information before you intervene.**
 > - **Tailor the answer to this patient** (adrenal cover, MDR risk), not just the textbook list. If earlier candidates missed it, the examiner will notice.
-> - **Know what normal looks like**, and say every positive finding on a film (pelvis, calyces, ureter, bladder, the "normal" side).
+> - **Answer for this patient's films:** "CT detects lesions as small as 3–5 mm" is irrelevant when the whole kidney is cystic and dilated.
+> - **Know what normal looks like** ("unless you do 100 PRs you will not realise what is abnormal"), and say every positive finding on a film (pelvis, calyces, ureter, bladder, the "normal" side).
 > - **Listen and analyse:** "difficulty passing urine" is a voiding problem, so think stricture or bladder neck. Don't drift to unrelated tests.
 > - **Choose your words carefully:** say "any one of these criteria", not "all of these". The practical exam is also a test of language.
 > - **Offer the simpler option first** (conduit, ureterostomy) and let the examiner lead you to complex reconstruction.
