@@ -1,6 +1,6 @@
 # Nuclear Medicine in Urology – Practical Exam Notes
 
-These notes gather what was taught on nuclear medicine across the practical classes: the dedicated nuclear medicine lecture and scan-reading class, the PUJO lectures where the nuclear physician joined the discussion, the prenatal hydronephrosis classes and the stone and transplant ward rounds. In the practical exam a renogram, a DMSA scan, a transplant scan or a PSMA/bone scan is commonly put in front of you in the middle of a long case, and the examiners want to see (1) whether you asked for the right test with the right protocol, (2) whether you can read it systematically and (3) whether you know when not to believe it. Class teaching that is outdated or wrong is corrected inline as **(Correct: ...)**; textbook additions are marked **(standard answer)**.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. These notes gather what was taught on nuclear medicine across the practical classes: the dedicated nuclear medicine lecture and scan-reading class, the PUJO lectures where the nuclear physician joined the discussion, the prenatal hydronephrosis classes and the stone and transplant ward rounds. In the practical exam a renogram, a DMSA scan, a transplant scan or a PSMA/bone scan is commonly put in front of you in the middle of a long case, and the examiners want to see (1) whether you asked for the right test with the right protocol, (2) whether you can read it systematically and (3) whether you know when not to believe it. Class teaching that is outdated or wrong is corrected inline as **(Correct: ...)**. The renogram points from the PUJO notebook pages are kept in the *PUJ Obstruction* notes (case-sheet sections on the renogram).
 
 1. Basics: tracers, cameras and radiation
 2. Choosing the radiotracer
@@ -39,16 +39,14 @@ These notes gather what was taught on nuclear medicine across the practical clas
 - **Positioning:** native kidneys are imaged **posterior** (camera behind the patient, supine or sitting); transplant and pelvic kidneys **anterior**; horseshoe kidney – anterior and posterior (geometric mean).
 - **Radiation (effective dose, approximate):**
 
-| Study | Class figure | Standard figure |
-|---|---|---|
-| Plain KUB | "1 mSv" | about 0.7 mSv |
-| IVU | 3 mSv | 2.5–3 mSv |
-| CT KUB / CT urography | "20 mSv" | **(Correct: about 3–5 mSv for non-contrast CT KUB, 10–20+ mSv for triple-phase CT urography)** |
-| MAG3/DTPA renogram | 2 mSv | 1–2 mSv in adults (lower in children) |
-| DMSA | "0.08 mSv" | **(Correct: about 0.7–1 mSv)** |
-| MCU | 1.2–1.5 mSv | 0.3–1.5 mSv (pulsed fluoroscopy lower) |
-| Direct radionuclide cystogram | – | about 1/10 to 1/100 of MCU (0.01–0.05 mSv) **(standard answer)** |
-| Bone scan (MDP) | – | 3–6 mSv **(standard answer)** |
+| Study | Class figure |
+|---|---|
+| Plain KUB | "1 mSv" |
+| IVU | 3 mSv |
+| CT KUB / CT urography | "20 mSv" **(Correct: about 3–5 mSv for non-contrast CT KUB, 10–20+ mSv for triple-phase CT urography)** |
+| MAG3/DTPA renogram | 2 mSv |
+| DMSA | "0.08 mSv" **(Correct: about 0.7–1 mSv)** |
+| MCU | 1.2–1.5 mSv |
 
 - After injection the patient is a radiation source for a few hours: plan a CT before a bone scan injection on the same day (not after); advise distance from small children/pregnant women for the rest of the day after high-dose studies; breastfeeding interruption depends on the agent (usually a few hours for Tc-99m agents).
 
@@ -67,7 +65,7 @@ These notes gather what was taught on nuclear medicine across the practical clas
 
 - **Rule of thumb from class:** hydronephrosis → **EC/MAG3** (high extraction, low background, sharper images, better DRF in poor function and in immature kidneys); GFR question → **DTPA**; exact DRF/scar → **DMSA**.
 - **When to avoid DTPA:** infants (<1 year – immature glomerular filtration) and poor function (creatinine >2–3 mg/dL); use MAG3/EC. **(Correct: the class statement "never DTPA below 2 years" is too absolute – EANM guidance prefers MAG3 at any age, and DTPA is mainly avoided in the first year and in poor function.)**
-- **Creatinine cut-offs (Pratik Shah):** DTPA up to creatinine about 3; MAG3/EC and DMSA usable up to about 7; **DMSA has no strict creatinine cut-off** (class).
+- **DMSA has no strict creatinine cut-off** (class).
 - **Normal values:** total DTPA GFR 80–120 mL/min (individual kidney about 40–60); MAG3/EC clearance about 250–350 mL/min (class: individual EC clearance 131 in the normal kidney of a 2-month-old was "good").
 - **DMSA mechanism:** **(Correct: the textbook line "DMSA is filtered and secreted" is wrong – DMSA is bound to the proximal convoluted tubule cells after uptake from peritubular blood, with only a small fraction (about 10–20%) excreted in urine; that is why it gives a static cortical image 2–3 hours after injection.)**
 - **"MAG3 T½ 6 hours":** **(Correct: 6 hours is the physical half-life of Tc-99m, not a clinical renogram parameter; renal T½ refers to the drainage half-time after diuretic, normally <10 min.)**
@@ -89,7 +87,6 @@ These notes gather what was taught on nuclear medicine across the practical clas
 - **Diuretic T½ (washout half-time):** time for activity in the kidney/pelvis to fall to half after diuretic; **<10 min normal, 10–20 equivocal, >20 obstructed** (classical F+20 values; unreliable in infants, dilated pelves and poor function).
 - **20-min/max ratio and 30-min cortical retention** (class: normally <30% of peak retained at 30 min).
 - **Normalised residual activity (NORA):** counts at a fixed time (e.g., post-void or 60 min) ÷ counts at 1–2 min; less dependent on renal function than T½. **Thresholds depend on the time point and protocol** – class values quoted were <0.5 good, 0.5–1.8 equivocal and >1.8 poor drainage (and elsewhere <0.5/0.5–0.7/>0.7); always state the time point.
-- **Output efficiency (OE)** and **pelvic excretion efficiency (PEE)** – corrected for function **(standard answer)**.
 
 ### O'Reilly curve types
 
@@ -99,7 +96,6 @@ These notes gather what was taught on nuclear medicine across the practical clas
 | 2 | Continuous rise, no response to diuretic | Obstructed |
 | 3a | Rise, then rapid fall after diuretic | Dilated, non-obstructed |
 | 3b | Rise, then slow/partial fall after diuretic | Equivocal |
-| 4 | Initial normal fall, then rise (at high flow) | Intermittent obstruction (Dietl's/crossing vessel) **(standard answer)** |
 
 - Curves are the last thing to read; images first.
 
@@ -113,14 +109,11 @@ These notes gather what was taught on nuclear medicine across the practical clas
 - **F0:** furosemide with the tracer; **the default in the 2019 EANM/SNMMI consensus** and the most practical in children (one injection, shorter study, no second venepuncture).
 - **(Correct: the class presenter used F+10 routinely; it is acceptable, but F0 is the current recommended standard, with F-15 for gross dilatation/equivocal studies.)**
 
-### Requisites of a well-tempered renogram (Society for Fetal Urology/SNM, standard answer)
-- **Hydration:** oral fluids; in infants IV 10–15 mL/kg over 30 min (or breastfeed just before).
-- **Bladder catheter** in infants/children who cannot void on demand, VUR, PUV, gross HN, or when the bladder fills too much (back-pressure delays upper-tract drainage).
-- **Furosemide** 1 mg/kg (0.5–1 mg/kg in infants), maximum 40 mg (higher in renal impairment).
-- **Tracer** MAG3/EC; dose adjusted for body weight (class: about 0.5–1 mCi in an infant).
-- **Supine/posterior imaging**; post-void upright (gravity) image and delayed image if drainage is poor.
-- **ROIs** drawn carefully around the whole kidney with background subtraction; separate cortical ROI when the pelvis is large.
-- Report DRF, Tmax, CTT, T½/NORA at stated time points, images and curves.
+### Requisites of a well-tempered renogram (as taught)
+- **Hydration** is the most important preparation (oral fluids; ideally IV in infants).
+- **Bladder catheter** (infant feeding tube): advised in the well-tempered renogram though rarely used; essential with reflux or a quickly filling bladder.
+- **Furosemide** 1 mg/kg (0.5–1 mg/kg in infants), maximum 40 mg.
+- **Tracer** MAG3/EC (about 0.5–1 mCi in an infant).
 
 ### Why gravity and post-void images matter
 - A curve that keeps rising in supine may empty completely after the child stands and voids – pelvic emptying was positional, not obstruction.
@@ -196,8 +189,6 @@ These notes gather what was taught on nuclear medicine across the practical clas
   - MCDK (no function), absent vs non-functioning kidney, ectopic kidney location.
   - Trauma: prognosis after grade IV/V injury, post-trauma hypertension (Page kidney).
 - **Defect vs scar:** a defect seen during or soon after infection may be reversible (APN); persistence at 6 months = scar (Case 1).
-- **IAP UTI imaging protocol (Pratik Shah):** <1 year – USG, MCU, DMSA; 1–5 years – USG and DMSA, MCU if DMSA abnormal; >5 years – USG (further only if abnormal). DMSA for scarring 2–3 months (ideally 6 months) after the UTI.
-- **"Top-down" approach:** a normal acute DMSA in febrile UTI makes clinically significant VUR unlikely, so MCU can be avoided **(standard answer)**.
 
 ---
 
@@ -232,11 +223,7 @@ These notes gather what was taught on nuclear medicine across the practical clas
 - Limitations: bilateral RAS (no reference kidney), poor renal function (creatinine >2), coexisting obstruction, patients on ACE inhibitors.
 - Best use now: predicting the benefit of revascularisation/functional significance of a known stenosis.
 
-### Clinical clues and other tests (Pratik Shah)
-- Screen: onset <30 or >55 years, resistant/accelerated hypertension, flash pulmonary oedema, rise in creatinine >30% after ACEi, unexplained small kidney (asymmetry >1.5 cm), abdominal bruit.
-- **Doppler:** peak systolic velocity >180 cm/s, renal–aortic ratio ≥3.5, tardus–parvus waveform; resistive index >0.8 predicts poor response to revascularisation.
-- Haemodynamically critical stenosis is about 70% (pressure gradient).
-- Goldblatt models: one-kidney one-clip (volume-dependent) vs two-kidney one-clip (renin-dependent).
+### Class example
 - The class showed a captopril study with **segmental** renal artery stenosis (regional cortical retention).
 
 ---
@@ -279,9 +266,7 @@ These notes gather what was taught on nuclear medicine across the practical clas
 ## 13. Bone scan
 
 - **Tc-99m MDP**, imaging **2.5–3 hours** after injection (whole body anterior and posterior ± SPECT); uptake reflects osteoblastic activity and blood flow.
-- **Prostate cancer:** indicated in high-risk disease (and PSA >20, Gleason ≥8, T3–4, or symptoms), unfavourable intermediate risk per guidelines; rarely positive with PSA <10 in asymptomatic men **(standard answer)**.
 - **Super scan:** diffuse intense skeletal uptake with **absent or faint kidneys and soft tissue** – diffuse metastases (prostate) or metabolic bone disease.
-- **Flare phenomenon:** apparent increase in lesions 6–12 weeks after starting hormonal therapy due to healing – not progression **(standard answer)**.
 - **False negatives:** purely lytic metastases (RCC, myeloma); early marrow-only disease (PSMA detects these earlier). False positives: degenerative disease, fractures, Paget's.
 - Practical point: the patient becomes a radiation source – do any CT before the injection on the same day.
 
@@ -302,7 +287,6 @@ These notes gather what was taught on nuclear medicine across the practical clas
 ### Theranostics
 - **Lu-177 PSMA-617** (beta emitter): mCRPC after ARPI and taxane (VISION trial; overall survival benefit), now also earlier lines; PSMA PET positivity required; 6 cycles every 6 weeks; side effects – dry mouth, fatigue, cytopenias, renal.
 - **Ac-225 PSMA** (alpha emitter): higher energy, shorter range; class: one cycle roughly equivalent to four Lu-177 cycles in effect; xerostomia more severe; PSA fell from 1301 to 6.1 in a class example.
-- **Radium-223:** alpha emitter for symptomatic bone-only mCRPC without visceral metastases **(standard answer)**.
 
 ---
 
@@ -573,19 +557,16 @@ Say it in this order:
 | Captopril dose? | 25–50 mg orally 1 h before (enalaprilat 0.04 mg/kg IV alternative) |
 | Positive captopril criteria? | Worse curve grade, Tmax delay, cortical retention, delayed PCS visualisation, DRF fall ≥10% |
 | Limitation of captopril renography? | Bilateral RAS, renal impairment, obstruction |
-| Doppler criteria for RAS? | PSV >180 cm/s, RAR ≥3.5, tardus–parvus |
 | ATN vs rejection on scan? | ATN – perfusion preserved; rejection – perfusion reduced |
 | Hilson perfusion index? | <150 normal, >200 rejection |
 | Transplant leak on scan? | Extra-urinary tracer increasing with time; SPECT-CT localises |
 | How are transplant kidneys imaged? | Anterior view |
 | Bone scan agent and timing? | Tc-99m MDP, 2.5–3 hours |
 | Super scan? | Diffuse skeletal uptake with absent kidneys/soft tissue |
-| Flare phenomenon? | Apparent new lesions 6–12 weeks after starting ADT due to healing |
 | Bone scan false negative? | Lytic metastases (RCC, myeloma), marrow-only disease |
 | Physiological PSMA uptake? | Lacrimal, salivary glands, liver, spleen, bowel, kidneys, bladder; not brain |
 | Why is FDG poor in prostate/RCC? | Low glucose avidity and urinary excretion |
 | Lu-177 PSMA trial? | VISION (mCRPC after ARPI + taxane) |
-| Radium-223? | Alpha emitter for symptomatic bone-only mCRPC without visceral disease |
 
 ---
 

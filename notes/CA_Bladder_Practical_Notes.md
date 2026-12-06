@@ -1754,9 +1754,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Past / surgical / drug history:** **IHD — PTCA 2 years ago; on aspirin + clopidogrel + atorvastatin, last dose the night before presentation**; catheterised at PTCA, uneventful.
 >
-> **Personal / family history:** **social drinker; tobacco chewer** (non-smoker); occupation to be stated in the opening line if relevant; family history non-contributory **(standard answer)**.
+> **Personal / family history:** **social drinker; tobacco chewer** (non-smoker); occupation (important) and exposure to chemicals; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** BP 142/76, vitals stable, general examination normal; ECOG 0–1 **(standard answer)**.
+> **General & systemic examination:** BP 142/76, vitals stable, general examination normal; ECOG/KPS as in the template. **[case sheet]**
 >
 > **Local examination:** abdomen normal; circumcised; **DRE: grade I prostate, firm, smooth, non-tender, median sulcus felt, mucosa mobile, no blood on the finger**.
 >
@@ -1775,13 +1775,13 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** **cystectomy histology: high-grade solid UC into perivesical fat = pT3a, PNI+, margins free; nodes right 1/8, left 0/6 (14 total)**; **adjuvant gemcitabine–cisplatin × 6 (Oct 2015–Mar 2016)**; Dec 2016 USG: right iliac node 1.5 cm; **PET-CT: active abdominal, retroperitoneal and both common iliac nodes; tiny inactive lung nodules**; node cytology: metastatic high-grade carcinoma; then **3 months of alternative therapy**; now leg oedema and flank pain.
 >
-> **Negative history:** no bone pain, seizures, jaundice, breathlessness **(standard answer)**; no fever (infected obstruction) **(standard answer)**.
+> **Negative history:** no bone pain, loss of appetite, chest pain, breathlessness, jaundice; no decreased output, facial puffiness, nausea/vomiting (template negatives). **[case sheet]**
 >
 > **Past / personal / family history:** **PS 2, weight loss, low creatinine clearance** at relapse; affordability (drug holiday later because of cost).
 >
-> **General & systemic examination:** ECOG 2, **right leg oedema**, nodes **(standard answer for the rest)**.
+> **General & systemic examination:** ECOG 2, **right leg oedema**; pallor, lymphadenopathy, signs of CKD as in the template. **[case sheet]**
 >
-> **Local examination:** stoma functioning; right flank tenderness; abdominal/pelvic nodal mass **(standard answer)**.
+> **Local examination:** stoma; abdomen (inspection, palpation for a mass, percussion, auscultation), inguinal region; DRE for pelvic/obturator nodes (only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **nodal recurrence (common iliac = N3; retroperitoneal = M1a) with an iliac nodal mass compressing the right ureter → right hydroureteronephrosis and a small subcapsular urinoma**; cisplatin-ineligible.
 
@@ -1799,7 +1799,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Negative history:** no burning, dysuria, fever (UTI); no abdominal pain, lithuria (stone); no LUTS; no vomiting, facial puffiness, breathlessness, oedema (renal failure); no back/bone pain; no instrumentation, trauma, retention; **no blood thinners — the drug history must be asked in every haematuria case (it was missed and criticised)**.
 >
-> **Past / personal / family history:** no comorbidities, no previous surgery; non-smoker **(standard answer)**; family history non-contributory.
+> **Past / personal / family history:** no comorbidities, no previous surgery; smoking in pack-years and occupation as in the template; family history non-contributory. **[case sheet]**
 >
 > **General & systemic examination:** pulse 80, BP 110/80, **KPS 100**, no pallor, cyanosis, clubbing, lymphadenopathy.
 >
@@ -1826,9 +1826,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Personal / family history:** **smoker, 40 pack-years over 25 years, quit 6 years ago** (record pack-years and years since quitting); no alcohol or tobacco chewing; family history non-contributory.
 >
-> **General & systemic examination:** ECOG, pallor, oedema, signs of CKD **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** abdomen normal, DRE benign **(standard answer)**.
+> **Local examination:** abdomen (inspection; palpation for a palpable bladder or suprapubic mass; percussion; auscultation), hernial orifices, external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (mention only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** carcinoma bladder (smoker, clots, storage LUTS — consider CIS) → UTI → stone → BPE with bleeding → upper-tract tumour.
 
@@ -1843,13 +1843,13 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** **creatinine 1.8 mg/dL that did not fall** (hence conduit, not neobladder); **no NAC**; no tumour spillage at surgery; **final pathology pT2b N1** (not "ypT0" — "y" only after neoadjuvant therapy); no adjuvant therapy.
 >
-> **Negative history:** bone pain, weight loss, flank pain, rectal bleeding/tenesmus to be asked **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, renal function **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, pallor, nodes **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** stoma; **perineal/pelvic mass on DRE** **(standard answer)**.
+> **Local examination:** stoma; abdomen as in the template; DRE: rectal involvement, pelvic/obturator nodes. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **early pelvic/perineal recurrence** (PET SUVmax 10.1, now involving the rectum) after pT2b N1 disease.
 
@@ -1868,7 +1868,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Past / surgical / drug history:** **hypertension and diabetes × 13 years (telmisartan 40 mg OD; plain insulin 8 units)**; **no TB** (relevant for BCG).
 >
-> **Personal / family history:** non-smoker, non-alcoholic; family history **(standard answer)**.
+> **Personal / family history:** non-smoker, non-alcoholic; occupation, married/children and family history as in the template. **[case sheet]**
 >
 > **General & systemic examination:** normal.
 >
@@ -1886,15 +1886,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 70-year-old male with **painless haematuria** × [duration not stated]; nothing else positive in the history.
 >
-> **History of presenting illness:** haematuria details (timing, clots); LUTS; left flank pain **(standard answer for the details)**.
+> **History of presenting illness:** haematuria: timing (initial/total/terminal), gross, clots and their type, pain, blood transfusion, continuous or intermittent, number of episodes, previous episodes, clear or bleeding at present; elaborate the other complaints. **[case sheet]**
 >
-> **Negative history:** no fever, colic, oliguria, puffiness (obstructed/infected left kidney); no bone pain, weight loss **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, smoking, occupation **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, pallor **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** left renal angle; DRE **(standard answer)**.
+> **Local examination:** abdomen (inspection; palpation for a palpable bladder or suprapubic mass; percussion; auscultation), hernial orifices, external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (mention only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** carcinoma bladder involving the left VUJ with obstruction vs distal ureteric tumour protruding into the bladder.
 
@@ -1956,9 +1956,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** adult male with **painless haematuria** × [age and duration not stated].
 >
-> **History of presenting illness / negative history / past and personal history:** standard haematuria history and negatives (template above) **(standard answer)**.
+> **History of presenting illness / negative history / past and personal history:** as in the template (haematuria timing, clots, pain, transfusion, episodes; template negatives; smoking, occupation, TB, anticoagulants). **[case sheet]**
 >
-> **General & systemic examination:** normal **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
 > **Local examination:** DRE benign; **USG prostate 21 g, PVR 16 mL**.
 >
@@ -1976,11 +1976,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** outside TURBT: **single tumour >4.5 cm just above the bladder neck, deep, resection felt incomplete**; HPE **urothelial carcinoma with focal spindle-cell/sarcomatoid transformation; muscle not involved in the tissue submitted**.
 >
-> **Negative history / past / personal history:** standard (template) **(standard answer)**.
+> **Negative history / past / personal history:** as in the template (section 2). **[case sheet]**
 >
 > **General & systemic examination:** normal; creatinine normal.
 >
-> **Local examination:** DRE, bimanual at re-resection **(standard answer)**.
+> **Local examination:** abdomen as in the template; DRE (prostate, rectal involvement); bimanual examination under anaesthesia at re-resection. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **very high-risk NMIBC (variant histology), possibly understaged**; post-TURBT change vs residual tumour on imaging.
 
@@ -1995,11 +1995,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** initially multiple bladder lesions plus one in the **prostatic urethra**; resected **3–4 times, always low grade**; **BCG not tolerated / could not be given; relapse within 6 months**.
 >
-> **Negative history:** flank pain, fever, haematuria to be asked **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / personal / family history:** **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
 > **Local examination:** DRE; cystoscopic capacity **200 mL**.
 >
@@ -2016,17 +2016,17 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 66-year-old male **security guard** with **painless, intermittent, total haematuria with clots × 10 days**.
 >
-> **History of presenting illness:** similar episode **8 months ago**; no clots before this episode; no LUTS now **(standard answer)**.
+> **History of presenting illness:** similar episode **8 months ago**; haematuria details as in the template. **[case sheet]**
 >
 > **Negative history:** no fever, flank pain, lithuria (stone/UTI); no burning or retention; no anticoagulants; no weight loss, bone pain, jaundice, oedema.
 >
 > **Past / surgical history:** **TURP + cystolithotripsy 8 months ago** (bladder stone, voiding difficulty, haematuria; cystoscopy showed only the stone; **TURP HPE benign — always ask for the HPE of prior chips**); **cystoscopy + VIU 5 months ago** for a stricture (thin stream); **long-term antibiotics** for the stricture; **hypertensive × 5 years**.
 >
-> **Personal / family history:** **non-smoker**; occupation recorded (security guard — no dye/rubber exposure); family history non-contributory **(standard answer)**.
+> **Personal / family history:** **non-smoker**; occupation recorded (security guard — no dye/rubber exposure); family history as in the template. **[case sheet]**
 >
-> **General & systemic examination:** pallor (Hb 10.3), vitals stable **(standard answer)**.
+> **General & systemic examination:** pallor (Hb 10.3); rest as in the template. **[case sheet]**
 >
-> **Local examination:** abdomen normal, **bladder not palpable**; meatus, urethra; DRE: post-TURP fossa, small gland **(standard answer)**.
+> **Local examination:** abdomen normal, **bladder not palpable**; external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **individualise the differential** — after TURP, stone and VIU, think first of **infection/cystitis, recurrent stone, regrowth (unlikely within 10–15 years), stricture-related infection**; keep **carcinoma bladder** (missed CIS under stone-irritated mucosa, stone-induced malignancy) and check by cytology/imaging.
 
@@ -2044,15 +2044,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** **IPSS 14/35, bother score 2**; on BPH medication.
 >
-> **Negative history:** no fever, flank pain, lithuria, bone pain, weight loss, anticoagulants **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
 > **Past / surgical / drug history:** **TURP 2 years ago** (ask for the HPE); **Alzheimer's disease** (history partly from relatives — record the informant and reliability).
 >
-> **Personal / family history:** smoking, occupation **(standard answer)**.
+> **Personal / family history:** diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; family history. **[case sheet]**
 >
-> **General & systemic examination:** higher mental functions, capacity to consent, ECOG **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** abdomen normal; DRE post-TURP **(standard answer)**.
+> **Local examination:** abdomen (inspection; palpation for a palpable bladder or suprapubic mass; percussion; auscultation), hernial orifices, external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (mention only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** multifocal carcinoma bladder → recurrent prostatic bleeding/regrowth → upper-tract tumour.
 
@@ -2067,15 +2067,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 84-year-old male with **haematuria with clots** and features of renal failure × [duration not stated].
 >
-> **History of presenting illness:** clot retention needing cystoscopic clot evacuation; oliguria, vomiting, breathlessness, puffiness to be asked **(standard answer)**.
+> **History of presenting illness:** clot retention needing cystoscopic clot evacuation; decreased output, facial puffiness, pedal oedema, nausea/vomiting asked as in the template. **[case sheet]**
 >
-> **Negative history:** fever (infected obstruction), bone pain, weight loss **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / personal / family history:** comorbidities, smoking **(standard answer)**; **very well built, good functional status**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history; **very well built, good functional status**. **[case sheet]**
 >
-> **General & systemic examination:** **pallor (Hb 7)**, hydration, acidotic breathing, oedema, ECOG **(standard answer)**.
+> **General & systemic examination:** **pallor (Hb 7)**; pedal oedema, facial puffiness, signs of CKD, ECOG/KPS as in the template. **[case sheet]**
 >
-> **Local examination:** bilateral renal angles, bladder; DRE **prostate ≈78 g** **(standard answer for the DRE findings)**.
+> **Local examination:** abdomen as in the template (bladder palpable or not); DRE: prostate (≈78 g), rectal involvement. **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **carcinoma bladder involving both ureteric orifices → bilateral HUN → obstructive renal failure (AKI on ? CKD)**; DD BOO from the prostate with bilateral back-pressure.
 
@@ -2094,9 +2094,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Negative history:** no flank pain, lithuria, fever; no instrumentation; no anticoagulants or bleeding disorder; no radiation or chemotherapy; no weight loss, bone pain.
 >
-> **Past / drug history:** not diabetic (HbA1c 5.4) **(standard answer for the rest)**.
+> **Past / drug history:** not diabetic (HbA1c 5.4); HTN, COPD, TB, anticoagulants, drug allergy as in the template. **[case sheet]**
 >
-> **Personal / family history:** **tobacco chewer × 40 years**; vegetarian; family history **(standard answer)**.
+> **Personal / family history:** **tobacco chewer × 40 years**; vegetarian; occupation and family history as in the template. **[case sheet]**
 >
 > **General & systemic examination:** **ECOG 1**; vitals stable.
 >
@@ -2114,11 +2114,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** post-RC + ileal conduit patient with **high drain output (1 L/day) alongside 1 L/day conduit output** in the early post-operative period.
 >
-> **History of presenting illness:** DJ stents in situ; abdominal pain, distension, fever, ileus to be asked **(standard answer)**.
+> **History of presenting illness:** DJ stents in situ.
 >
-> **Negative history / past / personal history:** **(standard answer)**.
+> **Negative history / past / personal history:** as in the template (section 2). **[case sheet]**
 >
-> **General & systemic examination:** hydration, sepsis, abdomen **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
 > **Local examination:** stoma colour, conduit output, drain character.
 >
@@ -2138,7 +2138,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Negative history:** no fever, distension, pain (peritonitis); antibiotic-associated diarrhoea considered first.
 >
-> **Past / personal / family history:** **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
 > **General & systemic examination:** well hydrated, **pulse 100–104**, afebrile; Hb 9.5 stable; creatinine normal.
 >
@@ -2159,9 +2159,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Negative history:** no fever, flank pain, lithuria (UTI/stone); no retention, straining (BOO); no anticoagulants or bleeding disorder; no weight loss, bone pain, jaundice, oedema; no radiation.
 >
-> **Past / drug history:** **diabetes on metformin**; no TB **(standard answer — ask before BCG)**.
+> **Past / drug history:** **diabetes on metformin**; TB history (important before BCG instillation). **[case sheet]**
 >
-> **Personal / family history:** **social drinker**; smoking status (record pack-years) and occupational exposure **(standard answer)**; family history non-contributory.
+> **Personal / family history:** **social drinker**; detailed smoking history in pack-years and occupation (important); family history non-contributory. **[case sheet]**
 >
 > **General & systemic examination:** pallor (Hb 10.3), vitals stable, ECOG 0.
 >
@@ -2188,15 +2188,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** TURBT HPE **LG papillary UC with minimal lamina propria invasion**; **BCG induction given**; now right colic, no haematuria; storage LUTS with **bladder capacity ≈250 mL**.
 >
-> **Negative history:** fever (infected obstruction), lithuria, haematuria (recurrence), weight loss, bone pain **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / drug history:** BCG course — ask for BCG cystitis, fever, TB history **(standard answer)**.
+> **Past / drug history:** BCG course (any treatment after the biopsy, e.g. BCG, is important); TB history. **[case sheet]**
 >
-> **Personal / family history:** smoking **(standard answer)**.
+> **Personal / family history:** smoking in pack-years, occupation and family history as in the template. **[case sheet]**
 >
-> **General & systemic examination:** vitals, sepsis signs **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** right renal angle tenderness; DRE post-TURP **(standard answer)**.
+> **Local examination:** abdomen (inspection; palpation for a palpable bladder or suprapubic mass; percussion; auscultation), hernial orifices, external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (mention only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **right intramural ureteric stricture from coagulation at TURBT** → tumour recurrence at the orifice/upper tract → **GU TB after BCG** → stone.
 
@@ -2213,15 +2213,15 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 6x-year-old male with **intermittent painless haematuria × 3–4 months**.
 >
-> **History of presenting illness:** total, intermittent; clots; LUTS; right flank discomfort **(standard answer for the details)**.
+> **History of presenting illness:** haematuria: timing (initial/total/terminal), gross, clots and their type, pain, blood transfusion, continuous or intermittent, number of episodes, previous episodes, clear or bleeding at present; elaborate the other complaints. **[case sheet]**
 >
-> **Negative history:** no fever, colic, lithuria; no anticoagulants; no weight loss, bone pain, jaundice, oedema **(standard answer)**.
+> **Negative history:** no LUTS, dysuria, recurrent UTI, fever; no flank pain, retention, backache, pelvic heaviness, flank or abdominal lump; no weight loss, loss of appetite, bone pain; no chest pain, breathlessness, jaundice; no decreased output, facial puffiness, pedal oedema, nausea/vomiting; no stone disease, urethral intervention; no bleeding disorder, bleeding from other sites, TB contact; no chemical exposure. **[case sheet]**
 >
-> **Past / personal / family history:** smoking, occupation, comorbidities **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** ECOG, pallor **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
-> **Local examination:** right renal angle; DRE **(standard answer)**.
+> **Local examination:** abdomen (inspection; palpation for a palpable bladder or suprapubic mass; percussion; auscultation), hernial orifices, external genitalia; DRE: prostate, rectal involvement, pelvic/obturator nodes (mention only if asked). **[case sheet]**
 >
 > **Provisional diagnosis & differentials:** **MIBC involving the right VUJ with obstruction**; DD distal ureteric tumour prolapsing into the bladder; second lesion = multifocal tumour vs median lobe.
 
@@ -2239,11 +2239,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **History of presenting illness:** **small rectal injury at surgery, repaired primarily in three layers**, rectal tube left, **no colostomy**; then progressive pain, distension.
 >
-> **Negative history:** vomiting, fever, conduit output change, wound discharge **(standard answer)**.
+> **Negative history:** as in the template (section 2). **[case sheet]**
 >
-> **Past / personal / family history:** **no prior pelvic radiation** (radiation would change the repair) **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB (important for BCG); surgical history; anticoagulants, drug allergy, analgesic abuse, drugs colouring the urine; diet, smoking in pack-years, alcohol, addiction, bowel and bladder habits, occupation; married, children; family history. **[case sheet]**
 >
-> **General & systemic examination:** sepsis — pulse, temperature, BP **(standard answer)**.
+> **General & systemic examination:** conscious, oriented, cooperative; built and nourishment, weight, ECOG/KPS; temperature, pulse, BP, RR; pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD; CVS, CNS, RS NAD; back and spine. **[case sheet]**
 >
 > **Local examination:** distended tender lower abdomen; **scrotal and penile oedema**; faeculent discharge from the urethral remnant.
 >
@@ -2251,7 +2251,6 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 - **Investigations:** Hb 9.7, **TLC 19,900, PCT 1.2, CRP 212**, creatinine 1.3; **CT: large right pelvic collection, distended small bowel**.
 - **Management: laparotomy, washout and faecal diversion** — the faculty preferred a **proximal (loop) ileostomy over colostomy**.
-- **On-table rectal injury (standard answer):** recognise it (air test/inspection), **two-layer repair**, **omental interposition** between the rectum and the urethral stump/neobladder, anal dilatation/rectal tube; **diverting colostomy/ileostomy if large, irradiated, contaminated, or delayed**; broad-spectrum antibiotics. Avoid an orthotopic neobladder after a rectal injury.
 
 ### Case 23: frail 84–85-year-old with a 2 cm bleeding tumour who wants one-time treatment
 
@@ -2259,9 +2258,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Chief complaint:** 84–85-year-old with **recurrent haematuria with clots** from a ≈2 cm tumour [details scenario-based].
 >
-> **History / negatives / past history:** transfusions needed, clot retention, comorbidities, frailty **(standard answer)**.
+> **History / negatives / past history:** as in the template (section 2). **[case sheet]**
 >
-> **Examination:** pallor, ECOG/frailty (G8), cognition **(standard answer)**.
+> **Examination:** general, systemic and local examination as in the template. **[case sheet]**
 >
 > **Provisional diagnosis:** carcinoma bladder (stage unknown) causing significant bleeding in a frail patient.
 
@@ -2271,11 +2270,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 > **Ideal case sheet — Case 24 (scenario): tumour in a bladder diverticulum**
 >
-> **Chief complaint:** 85-year-old male with **painless haematuria** and LUTS (BOO causing the diverticulum) **(standard answer)**.
+> **Chief complaint:** 85-year-old male with a bladder tumour inside a diverticulum (scenario) [details not stated].
 >
-> **History / negatives / past history:** LUTS, retention, previous BPE treatment **(standard answer)**.
+> **History / negatives / past history:** as in the template; LUTS elaborated (BOO → trabeculation → sacculation → diverticulum). **[case sheet]**
 >
-> **Examination:** DRE gland size; ECOG **(standard answer)**.
+> **Examination:** as in the template; DRE (prostate). **[case sheet]**
 >
 > **Provisional diagnosis:** carcinoma in a bladder diverticulum (no muscle layer → any invasion is ≥pT3).
 
