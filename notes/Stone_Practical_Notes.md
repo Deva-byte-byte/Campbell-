@@ -1768,3 +1768,364 @@ Usual duration: 1–3 weeks (4–6 after perforation).
 - **Nephrostomy indications, leak management, FANS, laser settings and temperature:** see sections 12–14.
 
 ---
+
+## 24. Infection cases: EPN, papillary necrosis, pyonephrosis (Cases 15–16)
+
+### Case 15 – A 58-year-old diabetic woman: left EPN (class 2) with papillary necrosis and a matrix stone
+
+> **Ideal case sheet — Case 15: left emphysematous pyelonephritis (Huang–Tseng class 2) with papillary necrosis and an obstructing renal pelvic "calculus" (matrix stone or sloughed papillae)**
+>
+> **Chief complaint:** 58-year-old woman with c/o dull aching left flank pain radiating to the back × 15 days and one episode of fever 1 week ago.
+>
+> **History of presenting illness:**
+> - Dull aching left flank pain radiating to the back, 15 days.
+> - Fever (one episode), 1 week ago.
+> - **A similar episode 2 months ago.**
+> - Ask about passing tissue bits, haematuria, NSAID use.
+>
+> **Negative history:** no haematuria or weight loss (malignancy); no renal-failure symptoms; no TB symptoms (standard answer). Don't digress to cervical malignancy unless asked.
+>
+> **Past / personal / family history:** **diabetic for 10 years on insulin**; postmenopausal.
+>
+> **General & systemic examination:** pulse, BP (EPN is unlikely if haemodynamically stable, but CT decides), temperature, sugar.
+>
+> **Local examination:** left renal angle. **In women, don't say "I would not do PR"**: PV/PR when indicated.
+>
+> **Provisional diagnosis & differentials (commonest first):** **left infected obstructive uropathy in a diabetic: papillary necrosis or a stone**; differentials: acute pyelonephritis, renal abscess, EPN. **PUJO is not a diagnosis at 58.**
+
+**Work-up**
+- **Urine 60–65 pus cells, 10–12 RBC, bacteria. Culture: 10⁵ resistant organism** (colistin intermediate, **fosfomycin sensitive**). **HbA1c 8.9, creatinine 1.36.**
+- **Ultrasound:** **16 mm left renal pelvic "calculus" with mild HDN** (a pelvic stone with HDN is obstructing) and small lower-calyx calculi.
+- **Contrast CT?** There are few guideline indications in stones, because a good NCCT gives the anatomy, contrast doesn't give function, and acute obstruction makes function uninterpretable. If you choose contrast, justify it: parenchymal lesions (abscess, pyelonephritis), papillary necrosis, lower obstruction. Senior examiners may want contrast.
+- **CT:**
+  - Left kidney contracted, with cortical thinning and scarring.
+  - **Air locules in the interpolar parenchyma, the PCS and the ureter.**
+  - **8 mm hyperdense focus with central hypodensity** (sloughed papilla).
+  - Mild perinephric stranding.
+  - This is **Huang–Tseng class 2**.
+
+**Management**
+- **Colistin is nephrotoxic**: use **fosfomycin** in a diabetic with raised creatinine. Involve an ID specialist.
+- **EPN principles:** resuscitation, antibiotics, glycaemic control, **drainage (DJ here; PCN if needed)**. Never treat EPN without drainage. Low platelets favour a stent.
+- **Plan:** admit, antibiotics, glycaemic control, **DJ**, serial ultrasound and bloods. After 2–4 weeks with sterile culture: **RIRS at stent removal** (RGP first) to remove obstructing or partly necrosed papillae (this prevents recurrence). Restent depending on findings; mini-PCNL if needed.
+- **Gas may persist for 4–6 weeks to months.** Don't wait for it to clear. Remove the stent at 3–4 weeks once improved.
+- **Renogram:** acceptable to document function, but treatment is nephron-sparing anyway.
+- **Class 3–4:** never primary emergency nephrectomy. Use PCN + perinephric drain + DJ, and consider elective nephrectomy after 48–72 h of stabilisation if the kidney is non-functioning.
+
+**What was found:** a **matrix-like 1.8–2 cm stone** at RIRS. It was broken and basketed completely (sand-like); complete clearance.
+
+### Case 16 – A 70-year-old woman with dengue: right infected obstructed (pyonephrotic) kidney and left AKI, platelets falling
+
+> **Ideal case sheet — Case 16: right pyonephrosis in a long-standing obstructed, non-functioning kidney (PUJ obstruction) with left acute pyelonephritis and AKI, in dengue fever**
+>
+> **Chief complaint:** 70-year-old woman with c/o fever and pain in both loins (left more than right), a known case of dengue.
+>
+> **History of presenting illness:** fever; bilateral loin pain, left more than right; urine output (ask); bleeding manifestations of dengue.
+>
+> **Negative history:** no haematuria, no previous stone episodes (ask), no renal-failure symptoms before this illness (standard answer).
+>
+> **Past / personal / family history:** comorbidities (standard answer).
+>
+> **General & systemic examination:** pulse, BP, petechiae, hydration.
+>
+> **Local examination:** bilateral renal-angle tenderness; right kidney ballotable? (standard answer).
+>
+> **Provisional diagnosis & differentials (commonest first):** **right infected obstructive uropathy (pyonephrosis) with AKI**; differentials: bilateral acute pyelonephritis, dengue-related AKI, sepsis-induced AKI.
+
+**Work-up**
+- **TLC 24,580 rising to 29,000; Hb 9.8; platelets 256,000 falling to 134,000; creatinine 4.5 rising to 4.9.** Always ask for electrolytes when creatinine is high.
+- **Ultrasound:** left normal; right moderate-gross HDN, thin cortex, **internal echoes**, ureter not dilated, so infected obstruction (pyonephrosis).
+- **Why is creatinine high if the left kidney is normal?** AKI from sepsis or dengue (on CT the left was bulky with a striated nephrogram: acute pyelonephritis).
+- **CT:** right severe HDN with a ballooned pelvis (AP 7 cm), cortex 10–12 mm, ureter not dilated (PUJO).
+- **DTPA:** right non-functioning; left non-obstructed; GFR 19.4.
+
+**Management**
+- **First aim: control sepsis.** Admit, antibiotics, drain.
+- **PCN is preferred** (output, specific gravity and function can be measured). But **dengue with falling platelets** carries a bleeding risk, so prefer a **DJ**, or a PCN early while platelets are above 1 lakh.
+- **Ideal answer: left DJ, right PCN.** Avoid RGP in an infected system: just place the stent.
+
+**What was done**
+- Bilateral DJ was attempted:
+  - Left: RGP showed extravasation, but a DJ was placed.
+  - Right: the wire curled in the pelvis and a 6 Fr catheter wouldn't pass (extravasation at the PUJ). A 5 Fr catheter, a Zebra wire and a 5 Fr DJ were used.
+- **After 72 hours:** creatinine 2.5, TLC 9800.
+- **Later: nephrectomy** of the obstructed, symptomatic, infected non-functioning right kidney. A DJ won't drain a tight PUJ, and pyonephrosis recurs.
+
+---
+
+## 25. Forgotten-stent cases (Cases 17–18)
+
+### Case 17 – A 46-year-old labourer: forgotten right DJ (3 years) with encrustation and stones, left obstructing ureteric stone, creatinine 2.1, sepsis
+
+> **Ideal case sheet — Case 17: retained encrusted right DJ stent with renal pelvic and ureteric calculi, a left obstructing proximal ureteric calculus, AKI on CKD and sepsis**
+>
+> **Chief complaint:** 46-year-old man (labourer) with c/o right flank dull ache on and off × 1 year, fever with chills × 7 days and burning micturition.
+>
+> **History of presenting illness:**
+> - Right dull flank ache, on and off, 1 year.
+> - Fever with chills, 7 days; dysuria.
+> - **Right endoscopic stone procedure 3 years ago; no documents.** Ask specifically whether a stent was placed and removed.
+>
+> **Negative history:** no oliguria or oedema (ask, given creatinine 2.1); no haematuria; no TB symptoms (standard answer).
+>
+> **Past / personal / family history:** hypertensive; occupation (dehydration).
+>
+> **General & systemic examination:** pulse, BP, temperature, pallor, oedema.
+>
+> **Local examination:** right renal-angle tenderness (standard answer).
+>
+> **Provisional diagnosis & differentials (commonest first):** **retained (forgotten) encrusted right DJ stent with stones and infection, plus a left obstructing ureteric calculus**; differentials: right pyonephrosis, bilateral obstructive uropathy with AKI.
+
+**Work-up**
+- Urine 10–20 pus cells; **TLC 17,900 (N 82%); creatinine 2.1.**
+- **Ultrasound:**
+  - Right 25 mm pelvic stone with mild HDN, 4.8 mm upper-pole stone, ureteric calculi (largest 10 mm) next to the DJ.
+  - Left mild HDN, 5 mm lower-pole and 5 mm proximal ureteric stones.
+- **NCCT** (road map, not function):
+  - Stent encrustation; right pelvic stone 27 × 14 mm, 1244 HU.
+  - Right ureteric stones 11 mm, 948 HU at L3–L4 beside the upper end of the stent (the proximal coil was in the proximal ureter: migrated or short stent).
+  - Left calyceal stones and a 5 mm proximal ureteric stone, 860 HU, with mild HDN.
+- **DTPA after stabilisation.**
+- **Why did creatinine rise?** Long-standing right obstruction, with an acute left obstruction on top, so bilateral obstruction.
+
+**Management**
+- AKI work-up, electrolytes, nephrology opinion, antibiotics.
+- **Drain: left DJ** (acute obstruction; creatinine falls) **+ right PCN** (infection control and future antegrade access for a high burden). **No definitive procedure with creatinine 2.1 and a high TLC**: bring them down first.
+- **Definitive options:**
+  - Right: PCNL + antegrade URS (an antegrade rigid scope or nephroscope reaches L4); **ECIRS is the ideal first option**.
+  - Left: URS, or **ESWL** for a <10 mm, <900–1000 HU ureteric stone (don't forget ESWL).
+  - Open pyelolithotomy (milking the ureteric stones up) is possible but not needed today.
+  - **RIRS alone is unsuitable:** a large burden with high HU makes PCNL faster with a higher stone-free rate.
+
+**What was done**
+- Right DJ exchange + left DJ.
+- 2 weeks later: right antegrade URS + PCNL, left URS, bilateral DJ.
+- **Trick:** in lithotomy before turning prone, place **two ureteric catheters** (one below the ureteric stones, one across them) so the ureteric stones are not pushed down. Flexible scopes need a holmium laser.
+
+### Case 18 – A 28-year-old man: forgotten left DJ (2 years) with encrustation and renal stone, sepsis
+
+> **Ideal case sheet — Case 18: retained encrusted left DJ stent (2 years) with calculus on the renal coil and shaft, migration of the lower coil, and urosepsis**
+>
+> **Chief complaint:** 28-year-old man with c/o left flank pain and haematuria × 7 days.
+>
+> **History of presenting illness:**
+> - Left flank pain, 7 days; haematuria; fever (ask).
+> - **Left URS + DJ 2 years ago; no records; the stent was never removed.**
+>
+> **Negative history:** no renal-failure symptoms; no TB symptoms (standard answer).
+>
+> **Past / personal / family history:** previous stone; fluid intake (standard answer).
+>
+> **General & systemic examination:** pulse, BP, temperature.
+>
+> **Local examination:** **left renal-angle tenderness**.
+>
+> **Provisional diagnosis & differentials (commonest first):** **forgotten encrusted left DJ stent with stone formation and infection**; differentials: stent-related pyelonephritis, obstruction from a stent-associated stone.
+
+**Work-up**
+- Hb 13.2, **TLC 15,400, creatinine 1.5**.
+- **X-ray:** left DJ with encrustation and calculus on the renal coil and the mid-stent; the **lower coil lies high** (above the symphysis, at the level of the SI joint or ischial spine), so it has migrated.
+- Urine culture, then antibiotics. **CT** (NCCT, or CTU if creatinine permits, with 3D reconstruction). **Nuclear scan if the cortex is thin (<5–6 mm)**: a medicolegal baseline, especially when someone else treated the patient.
+
+**Communication**
+- Don't apologise in a way that accepts blame, and don't be rough: "the stent was explained, written in the consent, operation notes and discharge card".
+- Check your own discharge card. Medicolegally it is still your responsibility: show adequate attempts to remind.
+- **Steps to ensure removal** (section 19).
+
+**Management**
+- **A single cystoscopic pull only if encrustation is minimal.** Never force (avulsion).
+- **ESWL is poor for large infected encrustations** (sepsis risk).
+- **Graded plan in one anaesthesia:**
+  1. Cystolithotripsy of the bladder coil.
+  2. URS alongside the stent.
+  3. **PCNL for the renal coil and stone, removing the stent from above.**
+
+  Keep all equipment ready; consent for multiple stages and restenting.
+- **PCN first** only in full-blown sepsis or pyonephrosis with a breach or collection.
+- **Nephrectomy criteria:** DRF <10–15% (GFR <10) with a paper-thin bag of water. **If borderline, try to salvage**, especially with CKD: function may improve after stent removal and infection control.
+- **Done:** PCNL + URS + DJ; **repeat DTPA at 3 months**.
+
+---
+
+## 26. Bladder and urethral stone cases (Cases 19–23)
+
+### Case 19 – A 77-year-old man: LUTS with a 3 cm vesical calculus and BPE
+
+> **Ideal case sheet — Case 19: BPE with BOO and a secondary vesical calculus (3 cm)**
+>
+> **Chief complaint:** 77-year-old man with c/o difficulty in passing urine × 3 months.
+>
+> **History of presenting illness:**
+> - Poor flow, hesitancy, straining, incomplete emptying (voiding LUTS).
+> - Frequency 3-hourly, urgency, nocturia ×3 (storage LUTS).
+> - **IPSS 13**.
+> - Ask about interrupted stream, pain at the tip of the penis, haematuria, retention.
+>
+> **Negative history:** no instrumentation, catheterisation, urethritis or trauma (stricture); no neurological symptoms or back injury (neurogenic bladder); no haematuria or smoking (bladder tumour) (standard answer).
+>
+> **Past / personal / family history:** **diabetes 12 years, hypertension 10 years**.
+>
+> **General & systemic examination:** BP; neurological examination of the lower limbs and perineum (standard answer).
+>
+> **Local examination:** bladder not palpable; **DRE (examine standing as well): grade 2, firm, smooth, median sulcus felt**.
+>
+> **Provisional diagnosis & differentials (commonest first):** **BOO due to BPE, with a secondary vesical calculus**; differentials: diabetic cystopathy (not the same as neurogenic bladder), urethral stricture (less likely without a history), prostate cancer.
+
+**Work-up**
+- **PSA is an indicated test in LUTS** (not opportunistic screening; screening is of an asymptomatic population, and opportunistic testing is when the patient comes for something else). PSA about 2.8; creatinine and HbA1c normal.
+- **Ultrasound:** **solitary mobile vesical calculus about 3 cm** with an acoustic shadow; prostate 42 g with mild IPP and peripheral calcification; pre-void 197 mL, **PVR 110 mL**.
+- **Uroflow:** voided 210 mL, **Qmax 13.7**, voiding time 62 s, Qavg 5.4, **flat (obstructed) curve**. Voiding time vs flow time (section 5).
+
+**Management**
+- **Option 1:** cystolithotripsy, then medical treatment for the prostate and reassessment.
+- **Option 2: cystolithotripsy + TURP in the same anaesthesia.** Justified here: enlarged prostate with IPP, trabeculation, flat curve, PVR 110.
+- **Haematuria doesn't decide TURP.** Either answer is fine if justified; some examiners prefer staging (the stone itself causes symptoms and PVR).
+- **Technique:** spinal anaesthesia, antibiotics, 20–26 Fr sheath, partially filled bladder, **laser + pneumatic** (the laser drills holes in a round stone, the pneumatic breaks it faster; laser alone takes 60–90 min for 3 cm), Ellik evacuation, catheter.
+- **PCCL** for large or multiple stones, a small urethra, children, strictures or augmented bladders. **Open cystolithotomy** for very large stones (>4–5 cm), or with open prostatectomy or a diverticulum.
+- **A bladder stone in an elderly man is BOO until proven otherwise.**
+
+### Case 20 – A 36-year-old man: 8.3 cm vesical calculus; squamous cell carcinoma found at open cystolithotomy
+
+> **Ideal case sheet — Case 20: giant vesical calculus (8.3 cm) with a thickened bladder wall and haematuria (exclude malignancy), left HDN**
+>
+> **Chief complaint:** 36-year-old man with c/o difficulty in urination × 3 years and haematuria on and off × 1 year.
+>
+> **History of presenting illness:**
+> - Frequency increased from 7–8 to 14–16 times a day; straining; **strangury; pain radiating to the tip of the penis**.
+> - Haematuria on and off, 1 year.
+> - IPSS. Ask: stream (thick or thin), past stone treatment, **prolonged catheterisation**, retention (a small stone impacting in the urethra causes retention).
+>
+> **Negative history:** no instrumentation or urethritis (stricture); no TB symptoms; no weight loss (standard answer).
+>
+> **Past / personal / family history:** childhood stones, diet, socioeconomic background (endemic stones), smoking (standard answer).
+>
+> **General & systemic examination:** pallor, nodes, BP.
+>
+> **Local examination:** **bladder palpable?**; meatus; **palpate the urethra along the penis and perineum** (stone, stricture); DRE (bimanual if a mass is suspected).
+>
+> **Provisional diagnosis & differentials (commonest first):** **vesical calculus**; differentials: urethral stricture (voiding symptoms with instrumentation), bladder tumour (haematuria), lower ureteric stone, GU TB.
+
+**Work-up**
+- Urine microscopy, culture, CBC, creatinine; ultrasound KUB with PVR; CT tailored to the case. X-ray KUB is not needed if a CT is done.
+- **Ultrasound:** 8.3 × 8.1 cm bladder calculus; **bladder wall 7 mm** (measured at 250–300 mL fill, average of 3 sites; >3–5 mm abnormal); left HDN with a dilated lower ureter.
+- **A bladder stone alone:** NCCT (other upper-tract stones).
+- **Gross haematuria + long-standing stone + thick wall:** **contrast CT + urine cytology + cystoscopy** to exclude a tumour. A big chronic stone carries a risk of **SCC**.
+- **Uroflow and UDS are fallacious with a large stone.**
+
+**Management**
+- **Cystoscopy first** (outlet, mucosa, orifices, capacity; the dependent mucosa under the stone is a blind spot). Abnormal mucosa: biopsy and stop.
+- **Selection** by size, HU, access and volume:
+  - 3.5 cm stone with normal mucosa: PCCL with ultrasonic + pneumatic + suction (ShockPulse, Trilogy), or laser.
+  - **8.3 cm: open cystolithotomy** (PCCL was tried and failed: hard stone). Robotic cystolithotomy has been reported.
+
+**What was found**
+- **A growth in the bladder:** biopsy or frozen section. The bladder was closed; an SPC could have been avoided (catheter + drain).
+- **Histology: invasive SCC.** Stage it (CECT chest, abdomen and pelvis; MRI if the wall has been opened). **Radical cystectomy + LND + excision of the scar and SPC tract**; neobladder vs conduit.
+- If he refuses: TURBT + chemoradiation, and document the refusal.
+
+**Bladder stone classification and metabolic work-up:** section 16 and section 20. For a first-time former, the basic set (serum calcium, uric acid, phosphate, stone analysis). Extended work-up if high risk or the patient is keen.
+
+### Case 21 – An elderly man: chronic retention with bilateral renal and lower ureteric stones, creatinine 6.48, hyperkalaemia
+
+> **Ideal case sheet — Case 21: chronic urinary retention (BOO) with bilateral renal and distal ureteric calculi, bilateral HDN, obstructive uropathy with renal failure and hyperkalaemia**
+>
+> **Chief complaint:** elderly man with c/o LUTS × 1 year, bilateral flank pain × 3 months and decreased urine output × 7 days.
+>
+> **History of presenting illness:**
+> - Voiding and storage LUTS, 1 year.
+> - Bilateral flank pain, 3 months.
+> - Decreased output, 7 days: **differentiate true oliguria from retention with overflow** (dribbling, a palpable bladder).
+> - Supravesical bilateral obstruction vs infravesical obstruction.
+>
+> **Negative history:** neurological symptoms (neurogenic bladder), haematuria, weight loss, instrumentation (standard answer).
+>
+> **Past / personal / family history:** diabetes, drugs (anticholinergics), previous stones (standard answer).
+>
+> **General & systemic examination:** uraemia, oedema, acidotic breathing, BP; ECG for hyperkalaemia.
+>
+> **Local examination:** **palpable bladder**; renal angles; DRE.
+>
+> **Provisional diagnosis & differentials (commonest first):** **chronic retention due to BOO (BPE) with bilateral obstructive uropathy and stones, and renal failure**; differentials: high-pressure neurogenic bladder, bilateral ureteric obstruction from stones alone, bladder tumour at the trigone.
+
+**Work-up and management**
+- **Creatinine 6.48, high K:**
+  - **Correct hyperkalaemia** (calcium gluconate, insulin-dextrose, salbutamol nebulisation, bicarbonate, ECG).
+  - **Catheterise** (pre-void 873 mL, PVR 811 mL; prostate 57 g).
+  - **Monitor for post-obstructive diuresis**, with electrolytes 12-hourly.
+- **Ultrasound:**
+  - Bilateral HDN. Right lower-pole stones 14 and 15 mm, right mid 13 mm, right distal ureteric 15 mm; left distal ureteric 12 mm.
+  - **Ureters dilated below the stones as well, so the bladder or outlet is at fault** (BOO or a high-pressure bladder). This is an important clue.
+- **NCCT only** (creatinine 6.5): HU, parenchymal thickness, size, PCS architecture, bladder.
+- **Creatinine fell from 6.48 to 4.28 with the catheter.**
+- Then bilateral URS + DJ were done. **A better answer: bilateral PCN** (high creatinine and potassium, anaesthesia risk, a large burden that will need PCNL tracts later).
+- **Cystoscopy:** high median lobe, trabeculated mucosa; biopsy any suspicious area.
+- **UDS timing after chronic retention:** wait for signs of detrusor recovery (sensation of voiding, bladder spasms, pericatheter leak), not day 4–6. **Stents cause spasms and make UDS fallacious.**
+- **Scenarios:**
+  - BOO with benign histology: TURP, then the stones (same or separate sitting).
+  - Hypocontractile bladder: TURP may still help, plus CIC.
+  - NMIBC found: TURBT + TURP, stones first, BCG afterwards.
+
+### Case 22 – X-ray pelvis: urethral stone (membranous or prostatic) in a man with retention
+
+> **Ideal case sheet — Case 22: impacted urethral calculus (migrant) causing acute urinary retention**
+>
+> **Chief complaint:** adult man with c/o inability to pass urine × [hours], preceded by poor, interrupted stream and pain in the perineum and penis (standard answer).
+>
+> **History of presenting illness:** sudden retention; strangury; dysuria; haematuria; previous colic or stone passage (migrant stone); poor stream for years, recurrent UTI, post-void dribble (stricture, diverticulum) (standard answer).
+>
+> **Negative history:** no trauma, instrumentation or urethritis; no neurological symptoms (standard answer).
+>
+> **Past / personal / family history:** previous stones, catheterisation (standard answer).
+>
+> **General & systemic examination:** pulse, BP, uraemia (chronic back pressure) (standard answer).
+>
+> **Local examination:** **distended bladder**; **hard lump palpable along the urethra or in the perineum**; meatus; renal angles (standard answer).
+>
+> **Provisional diagnosis & differentials (commonest first):** **AUR due to an impacted urethral calculus (migrant)**; differentials: native stone behind a stricture or in a diverticulum, stricture with retention, BPE with retention.
+
+**Film reading**
+- **A density at the inferior border of the pubic rami suggests the membranous or bulbar urethra.** Prostatic stones superimpose on the symphysis (a shadow between the two pubic bones).
+- **One film is not enough:** ask for a KUB (upper-tract source, e.g. a staghorn with a migrated stone).
+
+**Investigations:** examine first; urine, culture, CBC, creatinine; ultrasound + X-ray KUB, or **NCCT KUB** (ideal). Defend either.
+
+**Management**
+- **Retention:** one gentle, lubricated catheter attempt to push the stone back; if it fails, **SPC**.
+- Then **urethroscopy + laser** (Ho:YAG or TFL), or push it back into the bladder and do cystolithotripsy. Pneumatic needs a straight rigid scope. Small 4–6 mm stones: wash out or grasp.
+- Treat the cause: a diverticulum (RGU/MCU to confirm) or stricture; the upper-tract or bladder source. Foley-balloon injury to the urethra is a known pitfall.
+
+### Case 23 – X-ray KUB: left staghorn in a low-lying kidney, with a right density at L2
+
+> **Ideal case sheet — Case 23: left staghorn calculus (incidental or with dull ache), right renal pelvic density to be characterised**
+>
+> **Chief complaint:** adult with c/o dull aching left flank pain × [months], or detected incidentally (standard answer).
+>
+> **History of presenting illness:** dull ache; episodes of fever or UTI; haematuria; stone passage; LUTS (standard answer).
+>
+> **Negative history:** renal-failure symptoms; TB symptoms; symptoms of hyperparathyroidism (standard answer).
+>
+> **Past / personal / family history:** previous stones, recurrent UTI, family history (standard answer).
+>
+> **General & systemic examination:** BP, pallor; **spine (scoliosis)** (standard answer).
+>
+> **Local examination:** renal angles; palpable kidney (standard answer).
+>
+> **Provisional diagnosis & differentials (commonest first):** **left staghorn calculus**; right density: renal pelvic stone vs pancreatic calcification, gallstone, faecolith, calcified node.
+
+**Film reading**
+- Well exposed? Centred? **Scoliosis.**
+- Left staghorn occupying the PCS with secondary lower-calyx stones. The kidney is lower than normal, but the upper pole is still at the 12th rib, so don't call it ectopic (scoliosis and breathing change the position). Consider horseshoe kidney (lower poles medial).
+- **Right density at L2:** lateral film or CT.
+
+**Points**
+- **A staghorn and a PUJO don't go together.**
+- **Why a staghorn is painless:** section 4.
+- **Investigations:** CBC, creatinine, RBS, urine microscopy and culture; **contrast CT if creatinine is normal** (anatomy, HDN, drainage, crude function); **DTPA if the cortex is paper-thin**.
+- **Management:**
+  - Counsel about the natural history.
+  - **Non-functioning: nephrectomy.**
+  - **Functioning: PCNL** (staged if needed).
+  - **Infected or obstructed: drain first** (a PCN into a dilated calyx; one PCN may not drain a staghorn, so 2 PCNs (upper and middle) may be needed; a DJ may help the pelvic part); antibiotics for 5–7 days before PCNL.
+  - **Consent:** residual stone, multiple tracts, bleeding, transfusion, open conversion.
+
+---

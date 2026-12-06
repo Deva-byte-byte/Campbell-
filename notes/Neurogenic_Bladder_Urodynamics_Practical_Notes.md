@@ -270,6 +270,7 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 | | **Sensation** (first sensation, first desire, strong desire; increased/reduced/absent) | FS ~150–250, normal desire ~250–400 mL |
 | **Voiding** | **Contractility** (pdet at Qmax, sustained? BCI) | Men pdetQmax 40–60 cm H₂O |
 | | **Flow** (Qmax, pattern, PVR; sphincter EMG) | Qmax >15 mL/s |
+
 - **Conclusion:** one line for storage, one for voiding (e.g. "a small, poorly compliant, overactive bladder with DESD and a weak detrusor" or "normal storage; underactive detrusor voiding by straining").
 
 ### Indices (standard answer)
@@ -341,6 +342,7 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 | **Darifenacin** | M3-selective (elderly, CVS) | 7.5–15 mg od | — |
 | **Fesoterodine** | | 4–8 mg od | Weight-based (≥6 years) |
 | **Trospium** | Quaternary — does not cross BBB (elderly, cognition) | 20 mg bd | — |
+
 - **Mechanism:** competitive blockade of M2/M3 receptors on the detrusor (during voiding the massive acetylcholine release overcomes the block, so voiding is not abolished); they also reduce afferent (Aδ, C fibre) activity during storage → less urgency, more capacity.
 - **Side effects:** dry mouth, constipation (worsens BBD — give laxatives), blurred vision, tachycardia, QT prolongation, **cognitive impairment** (avoid oxybutynin in the elderly), heat intolerance/flushing in children, retention.
 - **Contraindications:** narrow-angle glaucoma, myasthenia, severe constipation/ileus, retention.
@@ -395,5 +397,353 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 - **DESD:** involuntary contraction (or failure to relax) of the sphincter during detrusor contraction; only with lesions **between the pons and the sacral cord**; smooth-sphincter dyssynergia with lesions above T6. **Blaivas types:** I — crescendo sphincter activity relaxing at peak detrusor pressure; II — sporadic sphincter contractions throughout; III — sustained contraction (types II–III with complete lesions). UDS: saw-tooth pdet, EMG activity during voiding, contrast holding at the sphincter on video-UDS. Complications: reflux, renal failure, stones, urosepsis. Management: CIC + antimuscarinic; sphincter botulinum; stent; sphincterotomy; diversion.
 - **Autonomic dysreflexia:** lesions above **T6**; a stimulus below the lesion (bladder/bowel distension, catheter change, cystoscopy) → massive sympathetic discharge → **severe hypertension, headache, flushing/sweating above the lesion, bradycardia, arrhythmia**. Prevention: avoid distension, lignocaine gel, antimuscarinics, spinal/GA for procedures. Treatment: sit the patient up, **empty the bladder**, remove the stimulus, **sublingual nifedipine** / nitrates, alpha-blockers.
 - **UTI in SCI:** commonest cause of fever; often asymptomatic; danger signs — cloudy/foul urine, malaise, unexplained fever, more spasticity or incontinence, flank pain; always culture; treat per culture (febrile: IV ≥5 days); **no prophylaxis, don't treat asymptomatic bacteriuria**; recurrent UTI → look for stones, a change in bladder behaviour, high PVR.
+
+---
+
+## 18. Case 1 – 10-year-old boy: recurrent febrile UTI, thick bladder, poorly compliant "spinning-top" bladder
+
+> **Ideal case sheet — Case 1: Recurrent febrile UTI with a thick-walled, poorly compliant bladder and bilateral hydroureteronephrosis**
+>
+> **Chief complaints:** Mother of a 10-year-old boy brings him with c/o recurrent fever × 6 months, burning micturition × 6 months, increased frequency and occasional lower abdominal pain.
+>
+> **History of presenting illness:**
+>
+> - Asymptomatic until 6 months ago; then intermittent fever, moderate to high grade with chills, **3–4 episodes each lasting 3–5 days**, responding to oral antibiotics.
+> - Burning micturition — gradual, persistent, worse during febrile episodes; frequency with small volumes at short intervals.
+> - Occasional suprapubic pain — dull aching, non-radiating, mild to moderate, coinciding with the urinary symptoms, no relation to posture or meals.
+> - Ask (standard answer): toilet training and age at dryness, day/night wetting, urgency and holding manoeuvres, straining, interrupted stream, time taken to void, **bowel habit (Bristol chart, soiling)**, back pain, leg weakness, gait.
+>
+> **Negative history:** No haematuria, lithuria (stone); no urgency, incontinence, poor stream reported; no previous instrumentation or catheterisation (stricture); no nausea, vomiting, oliguria, facial puffiness, breathlessness (renal failure); no backache, bony pain, poor growth, developmental delay or failure to thrive (CKD, neurological).
+>
+> **Birth / antenatal history:** Full-term normal vaginal delivery, no antenatal USG abnormality, no postnatal events, normal milestones. Ask the mother about **diabetes, obesity, antiepileptic drugs, folic acid** in pregnancy (neural tube defect).
+>
+> **General examination:** **Febrile 101 °F, pulse 120/min, BP 100/64 mm Hg**; pallor (Hb 6.4); weight, height (growth), oedema.
+>
+> **Local examination:** Abdomen — no lump, bladder not palpable after voiding; **uncircumcised**; per rectum normal (tone). Spine — no swelling, dimple, tuft of hair, sinus; gluteal folds present; lower-limb neurology, saddle sensation, BCR, anal wink (standard answer) — all normal.
+>
+> **Provisional diagnosis & differentials (commonest first):** Recurrent febrile UTI / pyelonephritis secondary to **lower urinary tract dysfunction** — non-neurogenic (dysfunctional voiding / **Hinman syndrome** / BBD) > **occult neurogenic bladder** (spina bifida occulta, sacral agenesis, tethered cord) > PUV (late presentation) > primary VUR > primary bladder neck obstruction / primary bladder hypertrophy.
+
+**Work-up**
+- **Bloods:** Hb 6.4, WBC 13,410, platelets 5.94 lakh, **creatinine 1.15 (borderline for age)**, urea 42, CRP 28. **Urine:** 10–12 pus cells/hpf; **culture: Klebsiella**.
+- **USG:** bilateral mild to moderate hydronephrosis with dilated ureters (hydroureter grade 1–2), **raised cortical echogenicity** bilaterally (medical renal disease), normal parenchymal thickness and CMD; mesenteric adenitis; **bladder distended, mucosal irregularity, wall 8 mm**, internal echoes/debris; **prevoid 140 mL, PVR 120 mL**.
+- **Plan at this stage:** admit, **IV culture-specific antibiotics**; a catheter if the PVR stays high with fever. **Don't decide on a single PVR** — repeat after the infection settles. Here symptoms resolved but the bladder findings persisted → the bladder is at fault.
+- **Look for neurological causes:** neurology opinion, MRI spine (standard answer), the causes listed in section 5.
+- **Repeat urine culture after 7–10 days** of antibiotics; once sterile → **video-urodynamics** (both evaluations at once); if not available, **UDS then MCU** (or at the same sitting).
+- **MCU:** scout — normal spine, gas shadows; filling — **irregular, large, trabeculated "pine-tree" bladder with outpouchings/diverticulum**, **no reflux**; **bladder neck widely open, hypertrophied and elevated**; **spinning-top urethra** (dilated posterior urethra above a non-relaxing sphincter — dysfunctional voiding); anterior and posterior urethra otherwise normal (no valve).
+- **UDS:** well-calibrated study; **capacity 203 mL** (reported as "normal"); **poorly compliant** during filling; **no involuntary contractions**, normal sensation; **pdet at Qmax 52 cm H₂O**; **high residual volume**.
+  - **(Correct: by Koff, expected capacity for a 10-year-old is (10 + 2) × 30 = 360 mL, so 203 mL is about 56% of expected — a reduced capacity, not normal.)**
+- **Reading:** storage — reduced capacity, poor compliance, stable, normal sensation; voiding — adequate (relatively high) pressure with a high residue and spinning-top urethra → **dysfunctional voiding / non-neurogenic neurogenic bladder (Hinman)** unless neurology finds a lesion.
+
+**Natural history (asked with this case)** — see section 4: compensation → rising pressure and **falling compliance** → decompensation, overflow → back pressure → renal insufficiency. The class answer said "increase in compliance". **(Correct: compliance decreases as the obstructed/dyssynergic bladder remodels.)** ESRD figure — **(Correct: 30–50% is the pre-CIC figure; see section 4.)**
+
+**Management**
+- Treat the infection; **CIC** (PVR persistently high) and monitor the volume per catheterisation and any sensation/voiding between CICs.
+- **Antimuscarinic** for the poor compliance — one view was to start an **alpha-blocker and CIC first** and add the antimuscarinic only once emptying is assured (antimuscarinic alone with a large PVR worsens retention); with CIC in place the antimuscarinic is safe and needed to lower storage pressure.
+- **Treat constipation**, timed voiding, urotherapy/biofeedback if non-neurogenic.
+- **Simultaneous neurology evaluation.**
+- **Upper-tract monitoring:** serial USG (hydronephrosis should regress on CIC + antimuscarinic), creatinine, repeat UDS (pressures falling into the safe range); DMSA for scars (standard answer).
+- If capacity falls / pressure stays high despite maximal treatment → **augmentation**.
+
+**If this boy needs a transplant**
+- Make the **bladder safe first**: evaluate (UDS), teach CIC, antimuscarinic; counsel that **reimplanting a ureter into an unsafe bladder carries a high risk of graft failure**; augment if capacity or compliance cannot be rescued (section 16).
+
+**Lessons**
+- A thick bladder (8 mm) with a high residue in a child with febrile UTI = **bladder dysfunction until proved otherwise** — evaluate the bladder (UDS) before chasing the kidneys.
+- Read the MCU for the bladder (shape, trabeculation, diverticula), the **bladder neck** and the **urethra (spinning top)**, not only for reflux.
+
+---
+
+## 19. Case 2 – 4-year-old girl: VUR after Deflux with an underactive detrusor (the urodynamic study)
+
+> **Ideal case sheet — Case 2: Recurrent febrile UTI, persistent left grade V VUR after Deflux, "neurogenic bladder" on CIC**
+>
+> **Chief complaints:** Mother of a 4-year-old girl brings her with c/o crying with burning and pain while passing urine on and off × 2 months; recurrent UTI with fever × 3 years.
+>
+> **History of presenting illness:** Suprapubic intermittent pain worse while voiding, partial voids; previously labelled **neurogenic bladder with bilateral reflux**, advised CIC, **bilateral Deflux** done. Ask toilet training, day wetting, urgency, holding manoeuvres, stream, **constipation/encopresis**, CIC details (frequency, volumes, leaks — section 2).
+>
+> **Negative history:** No haematuria, lithuria; no swelling over the back, no change of gait or difficulty getting up (neurogenic); no trauma.
+>
+> **Past history:** Bilateral Deflux; on CIC; immunised.
+>
+> **General examination:** Weight, pallor (Hb 7.2), BP, temperature.
+>
+> **Local examination:** Abdomen — bladder?; back — dimple, tuft, lipoma; gluteal folds; perineum — labial adhesions, hygiene; lower-limb neurology, BCR, anal wink — normal.
+>
+> **Provisional diagnosis & differentials:** Recurrent febrile UTI with persistent VUR after Deflux due to **bladder (and bowel) dysfunction** > true neurogenic bladder > post-Deflux obstruction.
+
+*(The full work-up — counts, antibiotic choice, USG, pre- and post-Deflux MCU, DMSA, management — is in Case 7 of the Paediatric Urology notes; the bladder part is here.)*
+
+**The urodynamic study**
+- Difficult study at 4 years, done soon after a severe infection — read with caution (infection raises pressures and irritability).
+- **Filling:** a few incomplete involuntary contractions (**detrusor overactivity**); infused 195 mL; compliance "looked OK"; **pdet max 61 cm H₂O during filling** — definitely abnormal (storage pressure should stay <10–15 to first desire; >20 hostile; >40 unsafe).
+- **Report:** S2–4 intact, BCR present; residual 200 mL at the start; voided 80 mL; PVR 110 mL; normal capacity; **underactive detrusor (5–10 cm H₂O) voiding by abdominal straining (47–49 cm H₂O)**; mild stress leak while crying.
+- **Compliance cannot be judged with grade V reflux** (pop-off); what can be said: there is overactivity, storage is not safe, and the detrusor does not generate a voiding contraction.
+- **Why underactive:** the high-grade reflux cycle (section 13).
+- **Conclusion (one line each):** storage — overactive, high-pressure, capacity adequate; voiding — underactive detrusor, straining, significant residue.
+
+**Management decided**
+- **No reimplant now** (the contraindications are present: dysfunctional/neurogenic bladder, overactivity, trabeculation, constipation).
+- **Antimuscarinic + stringent timed CIC + bowel programme + prophylaxis**, then reassess; drug choice — oxybutynin or tolterodine (section 15).
+- If surgery is forced later: Cohen cross-trigonal reimplant.
+
+**Lessons**
+- Comment on UDS in the six words: **capacity, compliance, stability, sensation; contractility, flow**.
+
+---
+
+## 20. Case 3 – 19-year-old man: bilateral hydroureteronephrosis with a low residue — the missed urodynamics
+
+> **Ideal case sheet — Case 3: Bilateral hydroureteronephrosis with fever after "valve fulguration" and bladder neck incision**
+>
+> **Chief complaints:** 19-year-old man with c/o bilateral flank pain (right > left) × 15 days and fever on and off × 10 days.
+>
+> **History of presenting illness:** Dull, gradually progressive, non-radiating pain; high-grade fever with chills. Ask voiding LUTS (straining, stream, time to void, interrupted flow), childhood wetting and toilet training, bowel habit.
+>
+> **Negative history:** No stone passage, haematuria; no diabetes; no low back pain radiating to the legs, leg weakness (neurogenic); no vomiting.
+>
+> **Past history:** "Query PUV fulguration" at 7 years (no records, catheter 1–2 days); **bladder neck incision 4 months ago without LUTS**.
+>
+> **General examination:** Pulse 80, BP 110/70, afebrile, SpO₂ 99%; no pallor, oedema; **spine normal**.
+>
+> **Local examination:** No lump, no renal angle tenderness; circumcised, normal meatus; DRE normal; neurology normal.
+>
+> **Provisional diagnosis & differentials:** Bilateral pyelonephritis secondary to a **bad bladder** (dysfunctional voiding / valve bladder / neurogenic) > post-fulguration stricture > reflux > bilateral obstructive megaureter > bilateral stones/PUJO.
+
+**The bladder findings (full case in the Paediatric Urology notes, Case 8)**
+- **Uroflow:** voided 256 mL, **Qmax 14 mL/s**, voiding time 25 s, time to Qmax 10 s — not a box pattern, but not normal for 19 years.
+- **USG:** bilateral HUN with right parenchymal thinning, diffuse bladder wall thickening, prevoid 113 mL, **PVR 10 mL**.
+- **Bilateral HUN with a small residue = high-pressure storage — the bladder is not at all good.**
+- **MCU:** smooth bladder, normal posterior urethra, wide bladder neck (post-BNI), **no reflux**.
+- **UDS was never done.** Predicted findings: slightly reduced capacity, **reduced compliance**, low-grade overactivity, normal sensation, good contractility (pdet 50–70) with poor flow.
+- Instead, bilateral reimplantation with tapering was done for presumed obstructive megaureter → anastomotic obstruction, sepsis, bilateral PCN.
+
+**What should have been done**
+- **Video-UDS first**; antimuscarinic ± timed CIC (4–6-hourly; CIC helps less with a small residue but lowers storage time and pressure), catheter drainage during infection; **no ureteric surgery without urodynamics.**
+- Now: settle the infection and oedema (2–3 weeks catheter, bladder relaxant), **UDS**, then decide on redo VUJ surgery based on the nephrostogram and UDS.
+
+**Lessons**
+- "I cannot think of any intervention in this case without urodynamics."
+- A bladder neck incision in a 19-year-old without LUTS and without UDS is unjustified (primary bladder neck obstruction must be shown on video-UDS — section 6).
+
+---
+
+## 21. Case 4 – 31-year-old man: poor flow after circumcision — interrupted uroflow
+
+> **Ideal case sheet — Case 4: Obstructive LUTS in a young man; interrupted uroflow**
+>
+> **Chief complaints:** 31-year-old man with c/o poor stream, hesitancy and intermittency (standard presentation; duration as per history).
+>
+> **History of presenting illness:** Onset, progression; straining — **does the stream improve on straining?**; spraying/forked stream (meatal stenosis); post-void dribble; incomplete emptying; storage symptoms; childhood voiding, wetting; UTIs.
+>
+> **Negative history:** No urethral discharge/STI, trauma, catheterisation or instrumentation (stricture); no haematuria, lithuria; no back pain, leg weakness, numbness, bowel/erectile dysfunction (neurogenic); no diabetes.
+>
+> **Past history:** **Circumcision at birth (religious)** — the commonest complication is **meatal stenosis**; ask about the healing and any histopathology (BXO/lichen sclerosus).
+>
+> **General examination:** Normal; spine normal.
+>
+> **Local examination:** Circumcised penis, normal meatus calibre, no palpable urethral induration; bladder not palpable; DRE normal; neurology normal (S2–4).
+>
+> **Provisional diagnosis & differentials:** Voiding dysfunction — **dysfunctional voiding / underactive detrusor** > urethral stricture (bulbar) / meatal stenosis > primary bladder neck obstruction > neurogenic bladder.
+
+**Uroflow**
+- **Qmax 12.3 mL/s** (not sustained), hesitancy, **intermittency**, **voiding time 46 s** (prolonged), **interrupted pattern touching the baseline**; **no box/plateau pattern**.
+- Interpretation: straining with an underactive detrusor or dysfunctional voiding is more likely than a stricture — but a tight stricture with heavy straining can produce an irregular graph.
+
+**Next investigation — the debate**
+- **UDS first (the final answer):** a young man whose uroflow suggests voiding dysfunction needs a urodynamic study; if the catheter does not pass, the study stops and an RUG follows — almost nothing is wasted. Investigations are chosen by indication, not by cost.
+- **RUG first** (acceptable, "diplomatic"): rules out a stricture before passing a UDS catheter; one investigation guiding to two diagnoses.
+- **Not done:** sonourethrography or MRI to look for spongiofibrosis in a short, uncomplicated stricture with no trauma or instrumentation.
+
+**What was found**
+- RUG (done elsewhere): **bulbar urethral stricture at two short segments**; contrast reaching the bladder.
+- Teaching that followed (stricture notes): the distal stricture is usually denser; options — DVIU once (guideline-acceptable, but long-term success is low), or **urethroplasty (BMG; ventral onlay for proximal bulbar)**; examine the mouth before planning BMG (oral infection/fibrosis).
+
+**Lessons**
+- Read the uroflow shape: **box = stricture; interrupted touching the baseline = straining/underactive detrusor; staccato = dysfunctional voiding**.
+
+---
+
+## 22. Case 5 – 37-year-old woman: voiding LUTS after repeated dilatations — normal Qmax, interrupted flow
+
+> **Ideal case sheet — Case 5: Female voiding dysfunction after repeated urethral dilatation**
+>
+> **Chief complaints:** 37-year-old woman with c/o voiding LUTS (poor stream, hesitancy, straining, incomplete emptying) × 2 years.
+>
+> **History of presenting illness:** **Cystoscopy and urethral dilatation 2–3 times** in the recent past (records unavailable; bladder reported normal); improvement after each dilatation and recurrence; storage symptoms; UTIs; does straining help?
+>
+> **Negative history:** No haematuria (smoking history asked for microscopic haematuria); no fever, flank pain; no back pain, leg weakness, bowel symptoms (neurogenic); no prolapse symptoms, previous pelvic/anti-incontinence surgery or radiotherapy; no diabetes.
+>
+> **Obstetric / gynaecological history:** Parity, mode of delivery, menstrual status (standard answer).
+>
+> **General examination:** Normal.
+>
+> **Local examination:** Abdomen normal; **pelvic examination — meatus, urethral mass/diverticulum, prolapse, atrophy, urethral calibre** — normal; neurology normal.
+>
+> **Provisional diagnosis & differentials:** **Female urethral stricture/stenosis** (improves with dilatation, recurs) > dysfunctional voiding / underactive detrusor > primary bladder neck obstruction > urethral diverticulum.
+
+**Investigations**
+- **Urine:** 15–18 RBC/hpf, WBC, epithelial cells (contaminated sample?), granular casts, bacteria — no symptoms of infection → **urine culture**; repeat microscopy after treating any infection (about 1 month); evaluate persistent microscopic haematuria.
+- **Diagnostic urethral calibration** is crude — don't offer it as the diagnostic test in the exam.
+- **USG:** normal kidneys, 5 mm renal stone (incidental — not causing the symptoms), well-distended smooth bladder, **PVR 250 mL** — interpret against the prevoid volume (section 8); **what to look for: significant PVR, wall thickness (3–5 mm, averaged at three points), bladder morphology (diverticulum), upper tracts.** The class answer "more than 30% of prevoid" was revised to **>10% (some radiology books) or more than one-third** — be ready with both.
+- **Uroflow:** voided **330 mL**, **Qmax 20.9 mL/s**, **poor Qave**, **interrupted pattern**; three early pickups — **hesitancy, intermittency, long duration**.
+- **Normal Qmax with an abnormal graph:** abdominal straining produces intermittent flow and a spike that makes the Qmax look normal; over-hydration for the scan (2 L) distorts the void. **Uroflowmetry is for follow-up, not diagnosis.**
+
+**UDS or not?**
+- **For UDS:** interrupted pattern, unexplained voiding dysfunction in a young woman, bladder never studied.
+- **Against UDS now (the answer accepted):** she improved after each dilatation — if the problem were the bladder, dilatation would not help; repeated dilatation by the same surgeon implies symptomatic benefit → **the problem is in the urethra**. Proceed to urethral evaluation (MCU/VCUG, urethroscopy) and definitive treatment of the stricture.
+
+**Lessons**
+- Never read Qmax alone; read the curve, Qave, voiding time and the PVR with the prevoid volume.
+- A response to dilatation localises the problem to the urethra.
+
+---
+
+## 23. Case 6 – Postmenopausal woman: fever, large residue, thick bladder
+
+> **Ideal case sheet — Case 6: Voiding LUTS with recurrent fever and a large residue in a postmenopausal woman**
+>
+> **Chief complaints:** Postmenopausal woman with c/o voiding LUTS and fever on and off × 6 months.
+>
+> **History of presenting illness:** Poor stream, straining, incomplete emptying, frequency; fever episodes; **menopause 2 years ago**; treatment so far (alpha-blocker, antibiotics); does straining help?
+>
+> **Negative history:** No previous surgery or urethral instrumentation; no comorbidities (diabetes — cystopathy; neurological disease); no haematuria; no prolapse symptoms; no back pain, leg weakness, bowel change.
+>
+> **Obstetric history:** **P3L3**.
+>
+> **General examination:** Pallor, BP, temperature.
+>
+> **Local examination:** Abdomen non-tender, bladder not palpable; **pelvic examination normal** (atrophy, meatus, prolapse, urethral mass); neurology normal.
+>
+> **Provisional diagnosis & differentials:** Female BOO — **urethral stricture/stenosis** > primary bladder neck obstruction > Fowler's syndrome / dysfunctional voiding > underactive detrusor (diabetes, neurogenic).
+
+**Investigations**
+- **USG:** **prevoid 480 mL, PVR 230 mL**, **thickened trabeculated bladder wall**; upper tracts? — also **creatinine, CBC** (upper-tract status with intermittent fever).
+- Uroflow: poor flow.
+
+**Management**
+- **The usual practice** — alpha-blocker, vaginal oestrogen, antibiotic, cystoscopy and dilatation — **treats without a diagnosis**; not acceptable in the exam.
+- **Initial:** urine culture → culture-specific antibiotic, **catheter**, alpha-blocker, vaginal oestrogen cream, trial without catheter. If symptoms persist → find the pathology.
+- **UDS parameters to see: pdet at Qmax and Qmax.** Class rule: Qmax <15 with pdetQmax >50 → high-pressure obstruction; <50 → low-pressure obstruction. **(Standard answer: Defreitas — Qmax ≤12 mL/s with pdetQmax ≥25 cm H₂O; Blaivas–Groutz nomogram.)**
+- **Video-urodynamics is the gold standard for female BOO**, once meatal stenosis has been excluded by passing the catheter (the "calibration" step); cystoscopy alone does not diagnose BOO. A **sustained detrusor contraction with a non-opening bladder neck = primary bladder neck obstruction → bladder neck incision**; obstruction at the urethra → stricture treatment.
+- **Ideally three investigations:** cystoscopy, MCU and UDS (video-UDS combines two).
+
+**What happened**
+- Dilated twice elsewhere, recurred after 4 months each time; only uroflow was repeated (no UDS); with little PVR afterwards but recurrence, a **severe urethral stenosis** was found → **urethroplasty** offered.
+
+**Lessons**
+- Establish *where* the obstruction is (video-UDS or voiding cystourethrogram) before definitive surgery.
+
+---
+
+## 24. Case 7 – The "angry bladder": rupture during MCU (bladder relaxants and drainage)
+
+> **Ideal case sheet — Case 7: Febrile UTI, left HUN, bladder rupture during MCU under GA, vesicocutaneous fistula**
+>
+> **Chief complaints:** Mother of a 5-year-old boy brings him with c/o frequency, urgency and dysuria × 10 days, fever on and off × 7 days.
+>
+> **History of presenting illness:** All storage symptoms — the bladder is involved; high-grade fever. Ask **bowel habit** (forgotten in class), wetting, holding.
+>
+> **Negative history:** No haematuria, lithuria, flank pain; no previous UTI or catheterisation; no swelling over the back.
+>
+> **Birth / developmental history:** Term normal delivery; milestones normal; immunised.
+>
+> **General examination:** Pulse 90, BP normal; afebrile at examination.
+>
+> **Local examination:** Abdomen non-tender; ritual circumcision; spine normal; DRE — faecal loading, anal tone.
+>
+> **Provisional diagnosis & differentials:** Febrile UTI with left HUN — primary VUR > bladder dysfunction with secondary VUR > primary megaureter.
+
+*(Full work-up in Case 9 of the Paediatric Urology notes.)*
+
+**Bladder points**
+- USG: thick bladder wall, prevoid 70 mL / PVR 30 mL (EBC 210 mL) — **don't call it small-capacity on USG during cystitis**.
+- MCU under GA: grade IV passive reflux, **perforation at the dome** — overfilling without sensation, suprapubic pressure, inflamed weak bladder. **Never do an MCU under GA; never press the bladder.**
+- At exploration: **trabeculated, infected bladder with a diverticulum** — a pathological bladder; an SPC should have been added.
+- **Vesicocutaneous fistula** persisted: infection + a bladder that does not empty properly.
+- **Plan:** infection control, catheter/SPC drainage, **bladder relaxants (antimuscarinic)**, patience; no reimplant for at least a year — **"an angry organ — let it settle"**; reassess capacity; **UDS later** if symptomatic or before any reflux surgery.
+
+**Lessons**
+- A thick, trabeculated bladder with reflux needs bladder management before (and instead of) reflux surgery.
+
+---
+
+## 25. All the cases at a glance
+
+| Case | Key findings | Bladder diagnosis | Key teaching |
+|---|---|---|---|
+| 10M recurrent febrile UTI | Hb 6.4, Klebsiella, bilateral HUN, wall 8 mm, PVR 120/140; MCU pine-tree bladder, wide neck, spinning top, no VUR; UDS capacity 203, poor compliance, no DO, pdetQmax 52 | Dysfunctional voiding / Hinman vs occult neurogenic | Treat infection → video-UDS; CIC + antimuscarinic (± alpha-blocker); neurology; safe bladder before transplant |
+| 4F VUR after Deflux | Grade V left VUR, on CIC; UDS DO, pdet 61 in filling, underactive detrusor, straining, PVR 110 | High-pressure overactive storage, underactive voiding | No reimplant; antimuscarinic + CIC + bowel care; compliance not judged with VUR |
+| 19M after fulguration/BNI | Qmax 14, bilateral HUN, PVR 10 mL, no VUR | Presumed poorly compliant bladder (UDS not done) | Bilateral HUN with low PVR = bad bladder; no ureteric surgery without UDS |
+| 31M after circumcision | Qmax 12.3, voiding time 46 s, interrupted trace, no box; RUG two-segment bulbar stricture | Stricture (voiding dysfunction suspected) | UDS first (RUG if catheter fails); read the curve shape |
+| 37F after dilatations | Qmax 20.9, poor Qave, interrupted; PVR 250 | Urethral stenosis | Normal Qmax can mislead; response to dilatation = urethral problem |
+| Postmenopausal F | PVR 230/480, trabeculated thick wall, fever | Female BOO — severe urethral stenosis | Catheter, culture, alpha-blocker, oestrogen; video-UDS gold standard; pdetQmax/Qmax |
+| 5M MCU rupture | Grade IV VUR, dome perforation under GA, trabeculated bladder, fistula | Pathological "angry" bladder | Relaxants, drainage, patience; MCU never under GA |
+| (Paediatric file) 10 cases | VUR, PUV, ectopic ureter, megaureter, prenatal HN, prune belly | — | See Paediatric Urology notes |
+
+---
+
+## 26. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Six parameters on UDS? | Storage: capacity, compliance, stability, sensation; voiding: contractility, flow |
+| Pdet? | Pves − Pabd |
+| Compliance formula and poor value? | ΔV/ΔP; <10–20 mL/cm H₂O (adults) |
+| Fallacies in compliance? | Fast filling, VUR (pop-off), diverticulum |
+| DLPP and its significance? | Lowest pdet causing leak without contraction/straining; >40 cm H₂O → ~90% upper-tract damage (McGuire) |
+| Safe storage pressure? | <40 always; aim <30 at expected capacity; <10–15 until first desire; >20 hostile |
+| Augmentation criterion? | Cannot hold <75% EBC at <30 cm H₂O despite CIC + antimuscarinic |
+| Koff formula? | (Age in years + 2) × 30 mL, for ≥2 years |
+| Minimum voided volume for uroflow? | 150 mL |
+| Normal Qmax in men? | >15 mL/s (class said >20); <10 suggests BOO or weak detrusor |
+| Box/plateau flow? | Urethral stricture |
+| Interrupted flow touching baseline? | Abdominal straining — underactive detrusor (or dysfunctional voiding) |
+| Staccato flow? | Dysfunctional voiding (sphincter activity) |
+| Voiding time > flow time means? | Interrupted flow |
+| Uroflow — diagnosis or follow-up? | Follow-up test, not diagnostic |
+| Significant PVR? | >10% or >1/3 of prevoid (books vary); single PVR insignificant; children >20 mL/>10% EBC; adults >50–100 mL |
+| Normal bladder wall thickness? | 3–5 mm (distended), averaged at three points |
+| BOOI and BCI? | BOOI = pdetQmax − 2Qmax (>40 obstructed); BCI = pdetQmax + 5Qmax (<100 weak) |
+| Female BOO criteria? | Qmax ≤12 with pdetQmax ≥25 (Defreitas); video-UDS gold standard |
+| Gold standard for primary bladder neck obstruction? | Video-UDS — high pressure, low flow, non-opening bladder neck |
+| Triad of diabetic cystopathy? | Reduced sensation, increased capacity, poor contractility |
+| Who described CIC? | Lapides |
+| Antibiotics with CIC? | No routine prophylaxis; treat symptomatic UTI only |
+| Oxybutynin paediatric dose? | 0.1–0.2 mg/kg/dose 2–3 times a day |
+| Antimuscarinic preferred in children (class)? | Oxybutynin or tolterodine; solifenacin/mirabegron now licensed but second line |
+| Botulinum dose in NDO? | 200 U (adults); ~10 U/kg in children |
+| Role of bethanechol in underactive bladder? | None |
+| Why underactive detrusor in high-grade VUR? | Refluxed urine returns → bladder never completes its cycle; chronic stretch remodelling |
+| Can compliance be assessed with high-grade VUR? | No |
+| Spinning-top urethra? | Dysfunctional voiding / BBD |
+| Hinman syndrome? | Non-neurogenic neurogenic bladder — learned sphincter discoordination with upper-tract damage |
+| Skin markers of occult dysraphism? | Dimple, tuft, lipoma, sinus, haemangioma; ~90% have one |
+| Absent gluteal folds, flat buttocks? | Sacral agenesis (maternal diabetes) |
+| Bulbocavernosus reflex segments? | S2–4; first to return after spinal shock |
+| DESD occurs with lesions where? | Between the pons and the sacral cord |
+| Autonomic dysreflexia level and treatment? | Above T6; sit up, empty bladder, nifedipine |
+| Folic acid dose after a previous NTD? | 4 mg/day |
+| First UDS after MMC closure? | About 6 weeks (baseline) |
+| Worst UDS pattern in MMC? | DESD |
+| ESRD in neurogenic bladder? | Class: 30–50% (historical); now uncommon with early CIC |
+| MCU under GA? | Never — risk of rupture |
+
+---
+
+## 27. Exam technique
+
+- **Describe the bladder in the six words.** Whatever trace, scan or MCU is shown, end with one sentence on storage and one on voiding. "Don't get overawed by urodynamics."
+- **Bilateral hydronephrosis: think top to bottom.** Above the bladder? Draining into the bladder? Then the bladder or the outlet. A small residue with bilateral HUN means a bad bladder.
+- **Never say "UFR is normal" from Qmax alone** — read the volume (≥150 mL), shape, Qave, voiding vs flow time and the PVR against the prevoid volume. Say uroflow is a follow-up test.
+- **Don't decide on a single PVR** — repeat it, after treating infection, and correlate with the prevoid volume.
+- **Don't do UDS or MCU during infection**; repeat culture first.
+- **Justify every investigation.** If you ask for an RUG in a young man, say why you suspect a stricture; if you skip UDS, say why (e.g. response to dilatation localises to the urethra).
+- **Be ready for both answers** where books disagree (significant PVR >10% vs >1/3; RUG vs UDS first) — state your preference and the reason.
+- **Avoid crude tests** (diagnostic urethral calibration) as diagnostic answers in an institutional exam.
+- **Don't operate on reflux or megaureter in a bad bladder.** List the contraindications and then stick to them — treat the bladder first (antimuscarinic, CIC, bowel care).
+- **In paediatric cases "UDS and CIC" is rarely wrong**; always examine the back and gluteal folds and ask the bowel history.
+- **Treat with a diagnosis.** "Alpha-blocker, oestrogen and dilatation" is practice, not an exam answer — establish the site of obstruction (video-UDS).
+- **Before transplant, make the bladder safe** and say so unprompted in any PUV/neurogenic case.
+- **Phrases that work:** "storage phase … voiding phase …", "safe storage pressure", "upper-tract protection is the first aim", "I would correlate with the prevoid volume", "video-urodynamics would answer both questions in one study".
 
 ---
