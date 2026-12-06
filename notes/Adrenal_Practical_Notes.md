@@ -71,18 +71,20 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - **Phaeochromocytoma:** headache, palpitations, tachycardia, episodic perspiration, anxiousness, panic attacks.
 > - **Cushing's:** proximal muscle weakness, easy bruisability, diabetes, increased weight, abdominal striae, history of fracture, stone disease.
 > - **Conn's:** muscle cramps (hypokalaemia), nausea, vomiting, hypertension.
-> - **Addison's:**
->   - Fatigue, lack of energy, decreased strength, anorexia, weight loss, myalgia, hyperpigmentation (glucocorticoid deficiency).
->   - Salt craving (mineralocorticoid deficiency).
->   - Dry itchy skin, loss of libido (androgen deficiency).
-> - **Malignancy history (ACC):**
->   - Functional: all the above features of increased function (phaeochromocytoma, Conn's, Cushing's).
->   - Feminising: gynaecomastia, decreased sexual desire.
->   - Masculinising / virilising: male-pattern baldness, hirsutism, oligomenorrhoea.
->   - Local effect: abdominal fullness, backache, nausea, vomiting, lower-limb oedema.
->   - Metastases: jaundice, chest pain, breathlessness, haemoptysis, cough, bone pain.
->   - **Metastasis to the adrenal from a primary (important):** melanoma – skin lesion; RCC – haematuria, flank pain, mass; breast mass; neck swelling – thyroid.
 > - **Syndromic history:** MEN, VHL etc.
+>
+> **History of Addison's:**
+> - Fatigue, lack of energy, decreased strength, anorexia, weight loss, myalgia, hyperpigmentation (glucocorticoid deficiency).
+> - Salt craving (mineralocorticoid deficiency).
+> - Dry itchy skin, loss of libido (androgen deficiency).
+>
+> **Malignancy history (ACC):**
+> - Functional: all the above features of increased function (phaeochromocytoma, Conn's, Cushing's).
+> - Feminising: gynaecomastia, decreased sexual desire.
+> - Masculinising / virilising: male-pattern baldness, hirsutism, oligomenorrhoea.
+> - Local effect: abdominal fullness, backache, nausea, vomiting, lower-limb oedema.
+> - Metastases: jaundice, chest pain, breathlessness, haemoptysis, cough, bone pain.
+> - **Metastasis to the adrenal from a primary (important):** melanoma – skin lesion; RCC – haematuria, flank pain, mass; breast mass; neck swelling – thyroid.
 >
 > **Past history:** diabetes, hypertension (metabolic syndrome); TB (for Addison's); COPD; any previous surgery – in phaeochromocytoma ask about problems during surgery (hypertensive crisis, readmission).
 >

@@ -847,36 +847,54 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 > **ADT alone is no longer enough.** Every fit patient gets **ADT + something**. Sadly many still get ADT alone.
 
 ### Abiraterone acetate
-- **Inhibits CYP17 (17α-hydroxylase and 17,20-lyase)** → blocks testosterone synthesis in the **adrenals and the tumour** (the remaining 5% plus intratumoral production).
-- Blocking 17α-hydroxylase also cuts **cortisol**, so ACTH rises and **mineralocorticoids (aldosterone precursors) accumulate** → **hypertension, fluid retention/oedema, hypokalaemia**. Hence **prednisolone 5 mg daily** is given (replaces cortisol and suppresses ACTH). (Correct: one answer said prednisolone "suppresses the pituitary FSH/LH axis".)
-- **Dose: 1000 mg (4 × 250 mg) once daily on an empty stomach** (1 hour before or 2 hours after food) + prednisolone 5 mg. **Food increases absorption** several-fold, so a **low dose (250 mg) with a low-fat meal** has been tried when cost is a problem (phase 2 data). (Correct: a student said food decreases absorption.)
-- **Trials: LATITUDE (high-risk mHSPC), STAMPEDE**; benefit in both low and high volume.
-- **Side effects:** hypertension, oedema, hypokalaemia, **hyperglycaemia (from prednisolone)**, **LFT derangement** (hepatic metabolism), lipids, **cardiac events** (one class case developed LV dysfunction after a year and was switched to enzalutamide). (Correct: the lecturer said "hypoglycaemia"; it is hyperglycaemia.)
+- **Inhibits CYP17 (17α-hydroxylase and 17,20-lyase)** → blocks testosterone synthesis in the **adrenals and the tumour** (the remaining 5% plus intratumoral production), stopping extragonadal testosterone. **[case sheet]**
+- Blocking 17α-hydroxylase also cuts **cortisol**, so ACTH rises and **mineralocorticoids (aldosterone precursors) accumulate** → **hypertension, fluid retention/oedema, hypokalaemia**. Hence **prednisolone 5 mg daily** is given (replaces cortisol and suppresses ACTH). Notebook: **abiraterone alone → prednisolone 5 mg OD; abiraterone + docetaxel → prednisolone 5 mg BD**. **[case sheet]** (Correct: one answer said prednisolone "suppresses the pituitary FSH/LH axis".)
+- **Dose: 1000 mg (4 × 250 mg) once daily on an empty stomach** (1 hour before or 2 hours after food; notebook: in the morning **[case sheet]**) + prednisolone 5 mg. **Food increases absorption** several-fold, so a **low dose (250 mg) with a low-fat meal** has been tried when cost is a problem (phase 2 data). (Correct: a student said food decreases absorption.)
+- **Trials: LATITUDE (high-risk mHSPC), STAMPEDE** **[case sheet]**; benefit in both low and high volume.
+- **Side effects:** hypertension, oedema (water retention), hypokalaemia (mineralocorticoid excess), **hyperglycaemia (from prednisolone)**, **LFT derangement** (hepatic metabolism, so LFT monitoring is necessary), lipid disturbances (cortisol metabolism) **[case sheet]**, **cardiac events** (one class case developed LV dysfunction after a year and was switched to enzalutamide). (Correct: the lecturer said "hypoglycaemia"; it is hyperglycaemia.)
 - **Before starting:** BP, sugar, K, LFT, lipids, ECG/echo; **monitor LFT and electrolytes monthly**, home BP. Most people don't do this; you should.
-- Cost about ₹10,000/month (generics cheaper).
+- Cost about ₹10,000/month (generics cheaper; notebook ₹8,000/month **[case sheet]**).
+- Notebook side note: "docetaxel → nephrotoxic; abiraterone → hepatotoxic". **[case sheet]** (Correct: docetaxel is not significantly nephrotoxic; its main toxicities are myelosuppression/neutropenia, neuropathy and fluid retention; it is hepatically cleared and avoided in hepatic insufficiency.)
 
 ### Androgen receptor inhibitors
 | Drug | Dose | Trials (mHSPC) | Key points |
 |---|---|---|---|
-| **Enzalutamide** | 160 mg (4 × 40 mg) daily, no food restriction; can start 80 → 120 → 160 | **ARCHES, ENZAMET** | **Crosses the blood–brain barrier:** fatigue, falls, cognitive impairment, **seizures**; avoid with epilepsy/cognitive problems/very elderly; **no steroid, no K/BP issue** → choose when abiraterone is unsuitable (diabetes, CHF, hypertension, cardiac disease); ₹15,000+/month |
-| **Apalutamide** | 240 mg daily | **TITAN** | **Skin rash**, hypothyroidism; less CNS penetration; about ₹25,000/month |
+| **Enzalutamide** | 160 mg (4 × 40 mg) daily, no food restriction; can start 80 → 120 → 160 | **ARCHES, ENZAMET** **[case sheet]** | **Crosses the blood–brain barrier:** fatigue, falls (propensity to fall), cognitive impairment, **seizures** **[case sheet]**; avoid with epilepsy/cognitive problems/very elderly; **no steroid, no K/BP issue** → choose when abiraterone is unsuitable (diabetes, CHF, hypertension, cardiac disease); ₹15,000+/month **[case sheet]** |
+| **Apalutamide** | 240 mg daily | **TITAN** | **Skin rash**, hypothyroidism; less CNS penetration; about ₹25,000/month (notebook: not available in India at the time of writing) **[case sheet]** |
 | **Darolutamide** | **600 mg twice daily** with food | **ARANOTE** (doublet: improved rPFS; OS not significant), **ARASENS** (triplet) | **Does not cross the BBB; best tolerated**; most expensive (>₹1 lakh/month) |
 
 - **Enzalutamide mechanism:** blocks androgen binding to the AR, AR nuclear translocation and DNA binding. (Correct: a student called enzalutamide a CYP17 inhibitor.) Bicalutamide only blocks the receptor binding, with weak partial agonism.
 - **No head-to-head trials**; meta-analyses show **similar OS hazard ratios** across agents. Abiraterone did better on PSA end points, and PROMs favoured abiraterone over docetaxel.
 - **Sequencing:** use **abiraterone first** where possible; abiraterone works poorly after an AR inhibitor, so keep enzalutamide in reserve for CRPC. (Enzalutamide after abiraterone also works poorly: cross-resistance.)
+- **Notebook reasoning:** if cancer progresses on abiraterone, it has found an alternate pathway of AR activation, so enzalutamide can be used; if it progresses on enzalutamide, it has found a pathway not involving the AR, so abiraterone will be of no use. Therefore give **ADT + abiraterone first** and avoid enzalutamide at the beginning. **[case sheet]** (Correct: the headings were swapped in the notebook; abiraterone ↔ enzalutamide sequencing shows cross-resistance both ways and is discouraged in current guidelines.)
+- **Monitoring (notebook):** docetaxel → RFT and CBC; abiraterone → LFT and electrolytes. **[case sheet]**
 - **Choosing:** comorbidities (seizures/cognition → avoid enzalutamide; diabetes, hypertension, CHF, LFTs → avoid abiraterone), polypharmacy, fatigue, finances.
 
 ### Docetaxel
-- **Microtubule inhibitor (taxane)**: stabilises microtubules and stops mitosis. **75 mg/m² every 3 weeks for 6 cycles** (GETUG-15 used 9). Metabolised by the liver; **renal impairment is not a contraindication**. Monitor **CBC (neutropenia)**; no routine steroid with docetaxel in mHSPC (premedication only). About ₹15,000/cycle.
-- **Trials: CHAARTED, STAMPEDE, GETUG-AFU 15.** In CHAARTED benefit only in **high volume**; meta-analyses confirm benefit mainly in high volume. **About 23% reduction in risk of death** (HR about 0.77), threefold more side effects, no QoL loss.
+- **Microtubule inhibitor (taxane)**: stabilises microtubules and stops mitosis (G2/M phase **[case sheet]**). **75 mg/m² every 3 weeks for 6 cycles** (GETUG-15 used 9). (Correct: the notebook said 6–9 cycles; standard is 6.) **BSA = √(weight kg × height cm / 3600).** **[case sheet]** Metabolised by the liver; **renal impairment is not a contraindication**. Monitor **CBC (neutropenia)**; no routine steroid with docetaxel in mHSPC (premedication only). About ₹15,000/cycle **[case sheet]**.
+- **Trials: CHAARTED, STAMPEDE, GETUG-AFU 15** (proved ADT + docetaxel better than ADT alone, improving survival **[case sheet]**). Significant side effects, so not used in low volume **[case sheet]**. In CHAARTED benefit only in **high volume**; meta-analyses confirm benefit mainly in high volume. **About 23% reduction in risk of death** (HR about 0.77), threefold more side effects, no QoL loss.
 - **Docetaxel is no longer used as the only add-on**, and **not at all for low volume**. Abiraterone beats docetaxel on tolerability, and docetaxel as a sole add-on has been replaced.
 
+### Abiraterone vs docetaxel (notebook table) [case sheet]
+| Parameter | Abiraterone | Docetaxel |
+|---|---|---|
+| Poor ECOG | Preferred | |
+| Duration in HSPC | Till progression | 6–9 cycles |
+| Cost | | Cheaper |
+| Uncontrolled diabetes | | Preferred |
+| Renal failure | Preferred | |
+| Hepatic insufficiency | | Preferred [as written] |
+| Uncontrolled hypertension | Avoid (fluid retention) | Preferred |
+
+- (Correct: docetaxel also needs caution or is contraindicated in hepatic insufficiency; both need care.)
+- **STAMPEDE comparison:** PSA-based end points (failure-free and progression-free survival) better with abiraterone; OS and cancer-specific survival the same; patient-reported QoL better with abiraterone. So, to date: **ADT + abiraterone (low burden) ± docetaxel (high burden)**.
+- **Neuroendocrine component positive → etoposide-based chemotherapy.**
+
 ### Triplet therapy (high volume, fit patients)
-- **ADT + docetaxel + abiraterone (PEACE-1)**: improved OS and rPFS over ADT + docetaxel (HR about 0.75 for OS in high volume). **PEACE-1 compared with ADT + docetaxel, not with ADT + abiraterone**, so it doesn't prove triplet beats an ARPI doublet. Rule: **if docetaxel is used in mHSPC, combine it with an ARPI**.
-- **ADT + docetaxel + darolutamide (ARASENS)**: OS benefit over ADT + docetaxel. (Correct: the lecturer named the darolutamide triplet trial "ARAMIS"; ARAMIS is the nmCRPC trial; the triplet is ARASENS. Also darolutamide is 600 mg **twice** daily in ARASENS, not once daily.)
+- **ADT + docetaxel + abiraterone (PEACE-1)** **[case sheet]**: improved OS and rPFS over ADT + docetaxel (HR about 0.75 for OS in high volume). **PEACE-1 compared with ADT + docetaxel, not with ADT + abiraterone**, so it doesn't prove triplet beats an ARPI doublet. Rule: **if docetaxel is used in mHSPC, combine it with an ARPI**.
+- **ADT + docetaxel + darolutamide (ARASENS)**: OS benefit over ADT + docetaxel; most well tolerated; costly, about ₹1.2 lakh/month **[case sheet]**. (Correct: the lecturer named the darolutamide triplet trial "ARAMIS"; ARAMIS is the nmCRPC trial; the triplet is ARASENS. Also darolutamide is 600 mg **twice** daily in ARASENS, not once daily.)
 - **Enzalutamide** triplet data come from subgroups of ENZAMET/ARCHES who had docetaxel. No apalutamide triplet data.
-- Triplet adds **toxicity (60–70% grade ≥3 in some reports) and cost**. Assess fitness (ECOG 0–1, organ function, CGA).
+- Triplet adds **toxicity (60–70% grade ≥3 in some reports) and cost** **[case sheet]**. Assess fitness (ECOG 0–1, organ function, CGA).
 
 ### Algorithm (CGA-based, medical oncology view)
 - **CGA negative (fit):** high or low volume → **ADT + docetaxel + ARPI** (or ADT + ARPI for low volume).
@@ -891,47 +909,50 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### Radiotherapy to the prostate (low volume only)
 - Rationale: the primary seeds metastases; cytoreduction helps in other cancers; local symptom control.
-- **STAMPEDE arm H:** OS benefit **only in low volume** (3-year OS about 73% → 81%). **HORRAD:** no OS benefit (trend in low volume). **PEACE-1 (RT arm):** rPFS benefit in low volume, no OS benefit. Recent meta-analyses: **PFS improved, OS uncertain**; still given because it improves PFS and local symptoms.
-- **When:** after **3–6 months** of systemic therapy, once the PSA response shows the systemic disease is controlled (no point treating the primary if systemic disease has not responded). **Prostate only, not the nodes.**
-- **Dose:** STAMPEDE used **55 Gy in 20 daily fractions or 36 Gy in 6 weekly fractions**. (Correct: the lecturer quoted 72 Gy in 36 fractions.)
+- **STAMPEDE arm H** (RT to the prostate added; better survival in low volume, not high volume **[case sheet]**): OS benefit **only in low volume** (3-year OS about 73% → 81%). **HORRAD:** no OS benefit (trend in low volume). **PEACE-1 (RT arm):** rPFS benefit in low volume, no OS benefit. Recent meta-analyses: **PFS improved, OS uncertain**; still given because it improves PFS and local symptoms.
+- **When:** after **3–6 months** of systemic therapy (notebook: after 6 months of ADT + abiraterone, after knowing the response **[case sheet]**), once the PSA response shows the systemic disease is controlled (no point treating the primary if systemic disease has not responded). **Prostate only, not the nodes.**
+- **Dose:** STAMPEDE used **55 Gy in 20 daily fractions or 36 Gy in 6 weekly fractions**. (Correct: the lecturer quoted 72 Gy in 36 fractions, and the notebook 72 Gy.)
 - **No RT to the prostate in high volume.**
 - Check the **rectum is free** before RT; a gland fused to the rectum risks a rectal fistula.
-- If LUTS: **channel TURP** first, then RT.
+- If LUTS: **channel TURP** first, then RT (notebook: channel TURP for persistent LUTS **[case sheet]**).
+- **RT to metastatic sites** only in CRPC or recurrence; not indicated in hormone-sensitive cancer (notebook). **[case sheet]**
 
 ### Cytoreductive radical prostatectomy
-- **No level-1 evidence**; many case series with outcomes similar to RT. Consider for a **large gland, catheter dependence or severe voiding LUTS** in low-volume disease (surgery treats the primary and the LUTS). Every surgeon will tell you it equals RT; it isn't proven.
+- **No level-1 evidence** (notebook: role not yet established **[case sheet]**); many case series with outcomes similar to RT. Consider for a **large gland, catheter dependence or severe voiding LUTS** in low-volume disease (surgery treats the primary and the LUTS). Every surgeon will tell you it equals RT; it isn't proven.
 
 ### Metastasis-directed therapy (MDT)
 - Evidence mainly in **oligorecurrent** disease after previous RP/RT (and CRPC): **STOMP, ORIOLE** (phase 2; better ADT-free/progression-free survival). In **synchronous (de novo) oligometastatic mHSPC**, **EXTEND and similar phase 2 trials** and a **2026 systematic review (named "Wolverine" in class)** show better PFS/rPFS/castration-resistance-free survival but **no OS benefit**: **not standard**; phase 3 trials ongoing. (The class first said STOMP/ORIOLE were in CRPC; they were oligorecurrent HSPC.)
 - No MDT in high volume.
 
 ### Bone health
-- **"ABC" of bone loss:** **A**ge, **B**one metastases, **C**ancer treatment–induced bone loss (ADT, plus steroids with abiraterone). Some list five: age, osteoporosis, disease, steroids, ADT.
-- **Calcium (about 1 g/day) and vitamin D (≥1000 IU/day; in practice 60,000 IU sachet weekly) for everyone on long-term ADT.** Weight-bearing exercise (3–4 times a week, 30–40 min), stop smoking, reduce alcohol.
-- **Baseline DEXA for everyone starting long-term ADT** (cheap, guideline-recommended); repeat at about 18 months (ADT bone loss becomes significant then). **Sclerotic metastases give falsely high BMD**. **FRAX** score for fracture risk.
-- **Treat osteoporosis (T-score ≤ −2.5, or high FRAX):** **zoledronic acid 5 mg IV once a year** (osteoporosis dose) **or denosumab 60 mg SC every 6 months**. (Correct: Vijay quoted "Z-score below −2.5"; it is the T-score. The class also quoted zoledronic acid "4 mg 6-monthly" and "5 mg every 3–6 months"; the osteoporosis regimen is 5 mg yearly, while 4 mg monthly is the metastatic CRPC dose.)
+- **"ABC" of bone loss:** **A**ge (age-related osteoporosis), **B**one metastases, **C**ancer treatment–induced bone loss (ADT, plus steroids with abiraterone) **[case sheet]**. Some list five: age, osteoporosis, disease, steroids, ADT.
+- **Calcium (about 1 g/day) and vitamin D (≥1000 IU/day; in practice 60,000 IU sachet weekly) for everyone on long-term ADT.** Weight-bearing exercise (3–4 times a week, 30–40 min), stop smoking, reduce alcohol **[case sheet]**. (Correct: the notebook wrote vitamin D 400 IU/day; guidelines usually advise 800–1000 IU/day.)
+- **Baseline DEXA for everyone starting long-term ADT** (cheap, guideline-recommended; ₹2,500–5,000 **[case sheet]**). **T-score at the hip: −1 or higher normal; −1 to −2.5 osteopenia; below −2.5 osteoporosis** **[case sheet]**; repeat at about 18 months (ADT bone loss becomes significant then). **Sclerotic metastases give falsely high BMD**. **FRAX** score for fracture risk.
+- **Treat osteoporosis (T-score ≤ −2.5, or high FRAX):** **zoledronic acid 5 mg IV once a year** (osteoporosis dose) **or denosumab 60 mg SC every 6 months**. Notebook: zoledronic acid (bisphosphonate; inhibits osteoclast function) **HSPC 5 mg/100 mL infusion once a year; CRPC 4 mg/100 mL infusion monthly; duration 1–2 years**; denosumab 60 mg SC 6-monthly (monoclonal antibody against RANK ligand; especially with renal insufficiency; costly). **[case sheet]** (Correct: Vijay quoted "Z-score below −2.5"; it is the T-score. The class also quoted zoledronic acid "4 mg 6-monthly" and "5 mg every 3–6 months"; the osteoporosis regimen is 5 mg yearly, while 4 mg monthly is the metastatic CRPC dose.)
 - **No bone-modifying agent just because there are bone mets in mHSPC** (no benefit in CALGB 90202 / STAMPEDE zoledronate arms). In **CRPC with bone mets**: **zoledronic acid 4 mg every 3–4 weeks** (12-weekly is non-inferior) or **denosumab 120 mg SC every 4 weeks** to reduce **skeletal-related events**; duration unclear (about 2 years).
-- **SREs:** pathological fracture, spinal cord compression, need for surgery to bone, need for RT to bone.
-- **Before zoledronic acid:** **dental check-up** (osteonecrosis of the jaw; finish extractions/root canals and wait 2–4 weeks), **renal function** (full dose only if creatinine clearance >60 mL/min; avoid <30), **calcium** (hypocalcaemia). Give as a slow infusion (4 mg in 100 mL over ≥15 min).
+- **SREs:** pathological fracture, spinal cord compression, need for surgery to bone (orthopaedic intervention), need for RT to bone; bone health care aims to reduce them **[case sheet]**.
+- **Before zoledronic acid:** **dental check-up** (mandatory; orthopantogram; osteonecrosis of the jaw; finish extractions/root canals and wait 2–4 weeks), **renal function** (full dose only if creatinine clearance >60 mL/min; contraindicated if eGFR <30), **calcium** (avoid in hypocalcaemia) **[case sheet]**. Give as a slow infusion (4 mg in 100 mL over ≥15 min).
 - **Commonest side effect of zoledronic acid: acute-phase reaction (fever, myalgia) after the first dose**: advise paracetamol. (Correct: a student said hypocalcaemia is commonest.) Denosumab is equally effective, SC, costlier, and causes hypocalcaemia (give calcium).
 - An Indian survey about 13 years ago showed most urologists did not follow bone-health guidelines.
+- **Notebook package for low-volume HSPC:** (1) ADT, (2) abiraterone, (3) calcium and vitamin D, (4) DEXA, dental check-up and RFT → zoledronic acid or denosumab, (5) weight-bearing exercise, stop smoking, reduce alcohol. **[case sheet]**
 
 ### Genetic testing
-- **Guidelines: all metastatic prostate cancer**, plus high-risk localised with family history, intraductal/ductal histology. In practice: discuss with patients who can afford PARP inhibitors later, and **insist with a strong family history or young age**.
+- **Guidelines: all metastatic prostate cancer** (notebook: treatment is affected when the patient develops CRPC: PARP inhibitors **[case sheet]**), plus high-risk localised with family history, intraductal/ductal histology. In practice: discuss with patients who can afford PARP inhibitors later, and **insist with a strong family history or young age**.
+- **What is a positive family history (notebook):** (1) strong family history: brother or father affected, or multiple family members, at <60 years or died of prostate cancer; (2) **≥3 cancers on the same side of the family at ≤50 years**: breast, biliary, colorectal, endometrial, ovarian, gastric, pancreatic, prostate → BRCA mutation. **[case sheet]** (Note: colorectal/endometrial/gastric/biliary clusters suggest Lynch syndrome/MMR genes rather than BRCA.)
 - **Germline mutations in about 12% (1 in 8) of metastatic patients**; germline + somatic DNA-repair mutations about 20–27%. **BRCA2** is the commonest.
 - Genes to test (actionable): **BRCA1, BRCA2, ATM** (± PALB2, CHEK2, CDK12) and mismatch-repair genes (**MSI-H/dMMR**, TMB). PTEN loss is prognostic. A small **HRR panel costs about ₹15–30,000**; full Foundation-type NGS about ₹3 lakh is unnecessary.
 - **Somatic vs germline:** test the **tumour tissue first** (finds both). If positive, do **germline testing on blood/buccal swab** to see whether family members are at risk. Variant allele frequency about 50% suggests germline; low VAF suggests somatic. **Baseline tissue is best** (biology changes by CRPC); otherwise biopsy a metastasis.
 - **Why test:** **PARP inhibitors** (olaparib, rucaparib, niraparib, talazoparib) in CRPC, best in **BRCA2**; **AMPLITUDE** (presented at ASCO 2025): **niraparib + abiraterone + ADT** improved outcomes in **HRR-mutated mHSPC**, the first reason to test at baseline. **Pembrolizumab** for MSI-H/dMMR. Cascade testing of relatives.
 
 ### Prognosis
-- Depends on **volume** and **PSA response**. **SWOG 9346 (ADT alone): PSA at 7 months ≤0.2 → median OS about 75 months; 0.2–4 → 44 months; >4 → 13 months** (standard answer).
+- Depends on **volume** and **PSA response**. Notebook: poor prognosis with high-burden disease and high PSA; survival about **4–5 years with ADT + abiraterone**. **[case sheet]**
 - Median OS has risen: about 2 years with ADT alone (2005) → about 45 months (2016, better CRPC drugs) → about 5 years with docetaxel → **about 79 months with abiraterone**, and rising with ARPIs, Lu-PSMA, radium and PARP inhibitors.
 - **A 3-month PSA of 94 → 4 is good, not excellent.**
 
 ### Follow-up in mHSPC
-- **Every 3 months:** PSA, clinical/urinary review, drug toxicity (abiraterone: LFT, K, sugar, BP; docetaxel: CBC, RFT).
+- **Every 3 months:** PSA, clinical/urinary review, drug toxicity (abiraterone: LFT, K, sugar, BP; docetaxel: CBC, RFT). Notebook: 3-monthly serum PSA, DRE, CBC, RFT, LFT (electrolytes), lipid profile; PSMA PET if PSA is rising. **[case sheet]**
 - **Imaging (PSMA PET) on PSA rise or symptoms**, and **about once a year even if PSA is low** (radiological progression with controlled PSA occurs, especially in 5+5, NE or non-secretors). Routine repeated imaging otherwise adds radiation without proven benefit.
-- **Time to CRPC** depends on depth of PSA response; roughly **1.5–3 years**.
+- **Time to CRPC** depends on depth of PSA response; roughly **1.5–3 years** (notebook: usually 2–3 years **[case sheet]**).
 
 ### Elderly
 - **90-year-old asymptomatic:** watchful waiting; symptomatic: ADT alone (2–4-year survival is common in low volume).
@@ -942,6 +963,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### Metastatic spinal cord compression (oncological emergency)
 - Patient on a stretcher with leg weakness: is it **true loss of power** (can't move toes) or **pain limiting movement**? **Duration** matters: power lost for hours to a day can recover; after 48–72 hours, or a week, it usually doesn't.
+- Notebook: **paraparesis/paraplegia of long duration → recovery unlikely**; acute (recent-onset) paraparesis → inj dexamethasone 10 mg, MRI spine, neuro/ortho referral, ADT by antagonist or orchidectomy (if HPE available); guarded prognosis for limb recovery. **[case sheet]**
 - **Immediately:** **dexamethasone** (e.g. 10 mg IV stat then 4 mg 6-hourly; 8–16 mg/day) to reduce cord oedema; **urgent MRI whole spine**; **spine surgeon (neuro/ortho) referral** for decompression and stabilisation; **immediate castration**.
 - **Castration choice:** **orchiectomy** (castrate within hours; do it only with **histological proof**; a **prostate biopsy with frozen section** can be taken under the same anaesthesia as the spinal surgery) or **degarelix** (48–72 hours) if no biopsy yet. **Never an LHRH agonist alone** (flare). Bicalutamide 150 mg if nothing else is affordable.
 - **MRI decides surgery vs RT:** **spinal instability** (structural integrity lost) → **decompression and stabilisation**; **epidural soft-tissue mass with a stable spine → RT** (± surgery). If power plateaus after orchiectomy, decompression/stabilisation is still needed.
@@ -952,12 +974,12 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 ### Retention / severe LUTS in metastatic disease
 - **Alpha-blocker** (may work less well in malignant glands but try it) + **immediate castration**.
 - **No role for 5-ARIs (dutasteride/finasteride)**: they block testosterone → DHT, and after castration there is no testosterone to convert.
-- **Trial without catheter about 3–4 weeks after starting ADT**; about 50% void after ADT alone.
+- **Trial without catheter about 3–4 weeks after starting ADT**; about 50% void after ADT alone. Notebook: alpha-blockers + ADT → **TWOC after 4 weeks** → if successful continue alpha-blockers; if it fails → channel TURP. **[case sheet]**
 - **Channel TURP** if TWOC fails (in high volume, after chemotherapy cycles). **Don't do TURP routinely at the same sitting as orchiectomy**: give ADT a month to shrink the gland. **Exceptions:** **haematuria from the tumour**, a **complication** of obstruction (e.g. failed catheterisation, infection), or a patient unlikely to return (practical, not for the exam).
 - No fixed timeline for channel TURP; same indications as for BPH.
 
 ### Haematuria from the prostate
-- ADT helps but slowly; the ladder: **clot evacuation + channel TURP with fulguration → haemostatic RT (works in 24–48 h) → prostatic artery embolisation**. Always evacuate clots if present.
+- ADT helps but slowly; the ladder: **clot evacuation + channel TURP with fulguration → haemostatic RT (works in 24–48 h) → prostatic artery embolisation** (notebook sequence: ADT → channel TURP → haemostatic RT → angioembolisation **[case sheet]**). Always evacuate clots if present.
 
 ### Hydronephrosis / raised creatinine
 - Cause: tumour growing under the trigone or periureterically, or **nodal masses encasing the ureter**.
@@ -966,8 +988,11 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **CKD:** involve a nephrologist.
 - PCN tubes can be troublesome during chemotherapy.
 
+### Counselling in an acute presentation
+- Prognosis can be told better after seeing the response to treatment. **[case sheet]**
+
 ### Pain at metastatic sites
-- ADT and analgesics first. **Palliative RT** if analgesics fail: **8 Gy single fraction** (8–10 Gy; or 20 Gy/5, 15 Gy/5 for spine); benefit takes a few days. **Intent is pain relief, not survival** (unlike MDT). The "pelvic marrow" argument: avoid unnecessary wide-field RT that limits later chemotherapy.
+- ADT and analgesics first. **Palliative RT** if analgesics fail: **8 Gy single fraction** to each lesion **[case sheet]** (8–10 Gy; or 20 Gy/5, 15 Gy/5 for spine); benefit takes a few days. **Intent is pain relief, not survival** (unlike MDT). The "pelvic marrow" argument: avoid unnecessary wide-field RT that limits later chemotherapy.
 - **Radionuclides:** strontium-89 and samarium-153 were palliative and are largely abandoned. **Radium-223** (ALSYMPCA) improves OS in symptomatic bone-only CRPC. **Lu-177-PSMA / Ac-225-PSMA** are therapies, not just palliation (section 24).
 
 ---
@@ -984,7 +1009,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 | Side effect | Prevention / management |
 |---|---|
-| **Hot flushes** | Cool environment, loose clothing, fans, cold drinks; **megestrol acetate / cyproterone** (most effective), **venlafaxine/SSRIs, gabapentin/pregabalin**; transdermal oestradiol; intermittent ADT if disease allows. 15–20% complain in clinic; more if asked (89% in trials) |
+| **Hot flushes** | Cool environment, loose clothing, fans, cold drinks; **megestrol acetate / cyproterone** (most effective; notebook: megestrol acetate 40 mg **[case sheet]**), **venlafaxine/SSRIs, gabapentin/pregabalin** (notebook: "SSRIs e.g. venlafaxine, duloxetine" — Correct: these are SNRIs; pregabalin **[case sheet]**); transdermal oestradiol; intermittent ADT if disease allows. 15–20% complain in clinic; more if asked (89% in trials) |
 | **Flare** (agonists) | Antiandrogen cover 2–4 weeks (above) |
 | **Sexual dysfunction** | Counsel the patient **and partner**; PDE5i, vacuum device, intracavernosal injections; intermittent ADT; bicalutamide monotherapy preserves some function (not for M1); transdermal oestradiol; psychosexual therapy |
 | **Bone loss** | Calcium, vitamin D, exercise, DEXA/FRAX, bisphosphonate or denosumab if osteoporotic (section 21) |
@@ -1004,8 +1029,8 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 ### Definition (EAU)
 - **Castrate testosterone (<50 ng/dL / 1.7 nmol/L)** plus either:
-  - **Biochemical progression:** **three consecutive PSA rises at least 1 week apart, two of them ≥50% above the nadir, with PSA >2 ng/mL**; or
-  - **Radiological progression:** **≥2 new bone lesions** on bone scan, or soft-tissue progression by **RECIST** (≥20% increase in the sum of diameters, e.g. 10 → 12 mm).
+  - **Biochemical progression:** **three consecutive PSA rises at least 1 week apart, two of them ≥50% above the nadir, with PSA >2 ng/mL** **[case sheet]**; or
+  - **Radiological progression:** **≥2 new bone lesions** on bone scan, or soft-tissue progression by **RECIST** (≥20% increase in the sum of diameters, e.g. 10 → 12 mm) **[case sheet]**. Notebook RECIST progressive disease: (1) >20% increase in size, (2) >5 mm increase in size, (3) a new lesion. **[case sheet]**
 - **PCWG3** (trials): PSA rise **≥25% and ≥2 ng/mL above the nadir**, confirmed ≥3 weeks later; progression is dated from when the rise **started**. Chart PSA at every visit so you know the nadir.
 - (Correct: Vijay said "EAU: two consecutive rises of 0.2 ng/mL a month apart"; that is the BCR-after-RP definition, not CRPC. The class also said "three consecutive rises" as the "ASTRO" definition; ASTRO is a post-RT BCR definition.)
 - Clinical progression (symptoms) also counts. Usual time to CRPC about 1.5–3 years.
@@ -1014,6 +1039,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **PSA response** to most CRPC drugs is about **40–50%**, but **radiological shrinkage only about 10%**: CRPC is a sad story; set realistic goals.
 
 ### Non-metastatic CRPC (nmCRPC)
+- Notebook lines: **first line enzalutamide/apalutamide [/darolutamide]; second line ketoconazole**. **[case sheet]**
 - Rising PSA on ADT, no metastases on **conventional imaging**. If **PSA-DT ≤10 months**, add an AR inhibitor: **apalutamide (SPARTAN), enzalutamide (PROSPER), darolutamide (ARAMIS)**: all improve **metastasis-free survival and OS** (absolute OS gain about 7–8% at 4 years, median gain about 10 months as quoted). **PSA-DT >10 months:** observation is acceptable (spares side effects).
 - PSMA PET often finds metastases these trials could not see; most people treat visible metastases as metastatic disease (grey zone).
 - This category shrinks as more men receive an ARPI in the HSPC phase.
@@ -1026,6 +1052,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | **Prior docetaxel, no ARPI** | **Abiraterone or enzalutamide** (COU-AA-301, AFFIRM), **cabazitaxel**, PARP inhibitor if mutated |
 | **Prior docetaxel and ARPI** | **Lu-177-PSMA-617 (VISION, TheraP)** if PSMA-avid on PSMA PET; **cabazitaxel (CARD**: rPFS 8.0 vs 3.7 months vs switching ARPI); **PARP inhibitor (PROfound: olaparib)**; **radium-223**; **pembrolizumab** if MSI-H/dMMR or TMB-high; docetaxel rechallenge; platinum for NE; palliative care |
 
+- **Notebook lines for mCRPC:** first line (1) docetaxel, (2) abiraterone, (3) enzalutamide, (4) sipuleucel-T (bone-only disease); second line (1) cabazitaxel, (2) abiraterone, (3) enzalutamide, (4) lutetium-177, radium-223 (bone metastases only). F/U of metastatic disease: 3-monthly PSA and DRE → if progression, repeat PSMA PET and serial PSA → mCRPC → docetaxel / enzalutamide / sipuleucel-T. **[case sheet]** (Correct: radium-223 is for symptomatic bone-only metastases without visceral disease; Lu-177-PSMA is for PSMA-positive mCRPC after ARPI + taxane and is not restricted to bone metastases; PARP inhibitors for HRR mutations.)
 - **Docetaxel rechallenge:** medical oncologists put another drug between two chemotherapies so cells regain sensitivity; no firm guideline.
 - **Average OS gain in CRPC is small (about 2–4 months with each agent: abiraterone, docetaxel, enzalutamide)**, far smaller than adding the same drugs in HSPC (where ADT alone ~30 months → triplet ~60 months). So: **use intensive therapy early (HSPC) in fit patients; in CRPC, give these drugs only if the patient is fit enough to tolerate them.** Fitness falls as disease progresses.
 - **Radium-223** is an alpha emitter for bone metastases; it can suppress marrow and limit later chemotherapy; not with visceral metastases.
@@ -1068,18 +1095,17 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - Prostate cancer metastases are **predominantly osteoblastic**, so the bone scan works well and is **more sensitive than CT** for bone metastases. Anterior and posterior whole-body images are taken.
 - **Low specificity:** any osteoblastic activity lights up — **healing fractures, trauma, degenerative disease, Paget's**. Ask about trauma.
 - **False negatives:** **purely lytic metastases without an osteoblastic rim (e.g. RCC, myeloma)** and **early marrow-only deposits**. So in RCC the bone scan may be falsely negative; always ask which type of metastasis the primary produces.
-- **Super scan:** diffuse intense skeletal uptake with faint/absent kidneys (extensive osteoblastic metastases) **(standard answer)**. Example from the lecture: 75-year-old with known cancer, 2 months of worsening chest and back pain, bone tenderness, **PSA >100** → extensive osteoblastic metastases on the bone scan.
+- **Example from the lecture:** 75-year-old with known cancer, 2 months of worsening chest and back pain, bone tenderness, **PSA >100** → extensive osteoblastic metastases on the bone scan.
 
 ### Why FDG PET fails in prostate cancer (two reasons)
 1. **Low glucose metabolism** of most (slow-growing) prostate cancers (taught in the clinical classes, section 10).
-2. **FDG is excreted in urine**; the prostate sits under the bladder and the **prostatic urethra carries FDG-laden urine**, and with the limited spatial resolution of PET it is hard to tell urethral urine from a prostatic lesion. Before PSMA, FDG was used and sometimes showed the focus; now nobody uses it routinely. (FDG has a limited role in RCC for the same reason — renal excretion — **(standard answer)** plus variable uptake.)
+2. **FDG is excreted in urine**; the prostate sits under the bladder and the **prostatic urethra carries FDG-laden urine**, and with the limited spatial resolution of PET it is hard to tell urethral urine from a prostatic lesion. Before PSMA, FDG was used and sometimes showed the focus; now nobody uses it routinely.
 
 ### PSMA: the biology (asked)
-- **Prostate-specific membrane antigen** is a **type II transmembrane glycoprotein** with **extracellular, transmembrane and intracellular** portions, **over-expressed by prostate cancer cells** (100–1000×) **(standard answer for the fold figure)**.
+- **Prostate-specific membrane antigen** is a **type II transmembrane glycoprotein** with **extracellular, transmembrane and intracellular** portions, **over-expressed by prostate cancer cells**.
 - The tracer (Ga-68 PSMA-11) **binds the extracellular domain, is internalised** and is trapped in the cell (not metabolised further), so the lesion is imaged.
-- **Advantages:** highly specific; **expressed at all stages** (well to poorly differentiated); **expression rises with progression, correlates with Gleason score and with PSA**; regulated by the androgen receptor (ADT can up-regulate it — **(standard answer)**: interpret scans soon after starting ADT with care).
-- **Not absolutely prostate-specific:** expressed in the neovasculature of other cancers (RCC, HCC, glioma, thyroid, breast) and in some benign lesions (fractures, Paget's, ganglia, sarcoidosis) **(standard answer for the list)**.
-- **Normal (physiological) distribution:** **lacrimal and salivary glands, liver, spleen, small bowel, kidneys and bladder** (urinary excretion). Despite urinary excretion, a prostatic lesion is easily distinguished from bladder activity by its intensity and position. **F-18 PSMA-1007 has mainly hepatobiliary excretion, so less bladder activity (standard answer).**
+- **Advantages:** highly specific; **expressed at all stages** (well to poorly differentiated); **expression rises with progression, correlates with Gleason score and with PSA**.
+- **Normal (physiological) distribution:** **lacrimal and salivary glands, liver, spleen, small bowel, kidneys and bladder** (urinary excretion). Despite urinary excretion, a prostatic lesion is easily distinguished from bladder activity by its intensity and position.
 
 ### What PSMA PET adds (with the examples shown)
 - **Primary:** a focal PSMA-avid lesion in a man with raised PSA is highly suspicious → **direct the targeted biopsy to it** (a biopsy elsewhere may be negative). (In the clinical classes: in the exam, biopsy is still done first and PSMA used for staging; section 7.)
@@ -1092,7 +1118,6 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Indication:** mainly **metastatic castration-resistant prostate cancer** with PSMA-avid disease (VISION, TheraP; PSMAfore before taxane — section 24).
 - **Response:** shown cases had **marked fall in skeletal, nodal (supraclavicular, mediastinal) and pelvic disease after 1, 2 and 3 cycles**; extensive skeletal disease responds slowly, so **counsel for at least 4 cycles** before judging response.
 - **Actinium-225 PSMA** (alpha emitter) is now available in India: **one cycle of Ac-225 PSMA gives roughly the effect of four cycles of Lu-177**; in one patient PSA fell from **1301 to 6.1 after a single cycle**. PSA reflects disease burden.
-- **(standard answer)** Lu-177-PSMA-617: **7.4 GBq every 6 weeks for up to 6 cycles** (VISION); eligibility requires PSMA-positive disease without PSMA-negative (FDG-positive) lesions in TheraP-type selection; main toxicities **xerostomia (salivary uptake), fatigue, nausea, marrow suppression (thrombocytopenia, anaemia), renal**. Ac-225 causes more severe xerostomia.
 
 ### Renal function without contrast (side question in the same lecture)
 - When creatinine is raised and contrast CT is not possible: a **Tc-99m EC (ethylenedicysteine) or MAG3 renogram** (tubular agents; better than DTPA at creatinine levels of 5–6) for **obstruction and urine leak**, and **DMSA** for **pyelonephritis, abscess and scars**. (Contrast CT shows vascularity/enhancement, not function; split function needs a renogram.)
@@ -1116,7 +1141,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **PSA after RT:** **BCR = Phoenix, nadir + 2 ng/mL.** A rise from 0.78 to 2.3 does not yet meet it (nadir 0.78 → threshold 2.78), and a **long-term catheter with E. coli bacteriuria can raise the PSA** falsely. In a man still on ADT a rising PSA is **castration-resistance/progression**, not "recurrence".
 - **Imaging:** **PSMA PET-CT** (local recurrence vs metastases); CT if PSMA unavailable.
 - **Drainage:** **suprapubic catheter** is preferred over a long-term urethral catheter (less infection, urethral damage).
-- **TURP after RT is hazardous:** **rigid irradiated urethra** (large resectoscope may not pass), **lost landmarks**, **high risk of sphincter injury and incontinence**, poor healing, **necrosis/fistula** **(standard answer for the last two)**; and if the obstruction is local recurrence it will come back. So: SPC, investigate, treat the cause (salvage options only in selected patients).
+- **TURP after RT is hazardous:** **rigid irradiated urethra** (large resectoscope may not pass), **lost landmarks**, **high risk of sphincter injury and incontinence**; and if the obstruction is local recurrence it will come back. So: SPC, investigate, treat the cause (salvage options only in selected patients).
 - **The rule:** if the gland must be resected, **do the channel TURP before RT, not after** (section 14).
 
 ### Localised cancer with retention, RT planned
@@ -1129,7 +1154,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Primaries that metastasise to bone:** **prostate, kidney** (urology), **breast, bronchus (lung), thyroid** (± myeloma). (Correct: **prostate metastases are typically osteoblastic (sclerotic)**; a purely lytic lesion favours **RCC, myeloma, thyroid, lung**, although lytic or mixed prostate deposits occur.)
 - **Work-up:** age; **DRE** (hard nodular prostate); abdominal examination (renal mass); **neurological examination of the lower limbs/spine**; **PSA, ALP**, CBC, creatinine, calcium; USG abdomen; then bone scan/CT for other sites.
 - **PSA high + hard prostate → prostate biopsy (limited cores)**, then **PSMA PET-CT**; if PET is not available, **CT chest-abdomen-pelvis + bone scan**.
-- **PSA and prostate normal, no primary found → FDG PET-CT** to look for another primary → **biopsy the most accessible lesion (the bone metastasis)** with **IHC** (PSA, PSAP, NKX3.1 for prostate; PAX8/CAIX for RCC; TTF-1, GATA3, etc.) **(standard answer for the markers)**.
+- **PSA and prostate normal, no primary found → FDG PET-CT** to look for another primary → **biopsy the most accessible lesion (the bone metastasis)** with **IHC**.
 - **Single bone metastasis from prostate cancer:** M1b, **low volume** → ADT + ARPI (± RT to the prostate) — see castration choice below and section 21.
 
 ### Choosing castration in this patient (class debate)
@@ -1150,18 +1175,18 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 - **Describe it fully without waiting for the next question:** a roughly **triangular/conical specimen with the apex downwards** (apex on one side in the lateral view), **paired tubular structures at the base (seminal vesicles ± vasa)**, and separately labelled **fibrofatty tissue with nodes** → **radical prostatectomy with bilateral extended pelvic lymph node dissection**.
 - **Indication:** clinically **localised (and selected locally advanced) prostate cancer in a man with life expectancy >10 years** — intermediate and high risk (any NCCN subgroup); low risk usually AS. ePLND is not needed in low risk.
 - **ePLND boundaries:** **superior** — bifurcation of the common iliac artery / ureteric crossing; **lateral** — **genitofemoral nerve**; **inferior** — **deep circumflex iliac vein / node of Cloquet** (Correct: the class said "deep circumflex femoral vein"); **medial** — bladder wall; **floor/posterior** — **obturator fossa down to the obturator nerve and internal iliac vessels** (internal iliac nodes included).
-- **Templates:** limited (obturator only, obsolete) → standard (obturator + external iliac) → **extended (+ internal iliac; the standard whenever PLND is done)** → **super-extended (+ common iliac and presacral) (standard answer)**. "Standard PLND for low/intermediate risk" was corrected: **if a PLND is done, it should be extended**.
+- **Templates:** limited (obturator only, obsolete) → standard (obturator + external iliac) → **extended (+ internal iliac; the standard whenever PLND is done)**. "Standard PLND for low/intermediate risk" was corrected: **if a PLND is done, it should be extended**.
 - **Frozen section of nodes during RP? No.** The PLND is **diagnostic and prognostic (staging)**, not a reason to abandon the RP. (In the past a positive frozen node meant abandoning RP and giving ADT; today you complete the RP and ePLND, and node-positive patients get adjuvant therapy as indicated.)
 - **pT3a pN1 on the final report:** class answer was "adjuvant EBRT ± brachytherapy boost + long-term ADT (2–3 years)". (Correct: **EAU pN1 options are observation (≤2 microscopic nodes and PSA <0.1), adjuvant ADT, or adjuvant RT to bed/pelvis + ADT**; there is no brachytherapy boost after RP. Long-term ADT ≈ 18–36 months, short-term = 6 months.) **pN0** with adverse features → observation with early salvage RT on PSA rise (section 16).
 - **Timing of post-op RT:** after **continence returns** (bladder must hold urine for planning): **adjuvant at ~3–6 months**; **RADICALS-RT and RAVES/GETUG-AFU 17 (and ARTISTIC)**: early salvage ≈ adjuvant, so most men are observed and treated at PSA ≥0.1–0.2.
 - **Practice-changing trial for localised disease: ProtecT** (active monitoring vs RP vs RT; equal prostate-cancer mortality).
-- **Testosterone therapy after cured prostate cancer** (asked in a testis class): no proven link between TRT and developing prostate cancer; Morgentaler's **saturation model** (androgen receptor saturated at low testosterone levels) supports cautious TRT in selected men after successful treatment with close PSA monitoring **(standard answer)**.
+- **Testosterone therapy after cured prostate cancer** (asked in a testis class): no proven link between TRT and developing prostate cancer.
 
 ---
 
 ## 27. The class cases: ideal case sheets and write-ups
 
-> Each case opens with the ideal case-sheet block. Details presented in class are used as given; where the class did not record a point, the standard history/examination item is filled in and marked **(standard answer)**. Durations not stated in class are shown as [duration not stated]. Management points already explained in earlier sections are cross-referenced rather than repeated.
+> Each case opens with the ideal case-sheet block. Details presented in class are used as given; where the class did not record a point, the item is filled from the notebook case-sheet template (section 2) and marked **[case sheet]**. Durations not stated in class are shown as [duration not stated]. Management points already explained in earlier sections are cross-referenced rather than repeated.
 
 ### Case 1: 71-year-old, PSA 254, low-volume (nodal) metastatic disease
 
@@ -1693,13 +1718,86 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 >
 > **Chief complaint:** not applicable — spot station with photographs of a **radical prostatectomy specimen with seminal vesicles and separately submitted pelvic nodes**; the report later given is **pT3a N1**.
 >
-> **History of presenting illness / negative history / past history:** the station tests the operation, not the history; in a matching long case, take the standard prostate history (section 2 template).
+> **History of presenting illness / negative history / past history:** the station tests the operation, not the history; in a matching long case, take the prostate history from the section 2 template.
 >
 > **General & local examination:** not applicable; describe the specimen fully (shape, apex, base, SVs, nodes).
 >
 > **Provisional diagnosis & differentials:** RP + bilateral ePLND for clinically localised prostate cancer.
 
 - **Answers expected:** indications, ePLND boundaries and templates, frozen section (no), ProtecT, AS protocol, adjuvant therapy for pN1 and timing of post-op RT — all in section 26.
+
+---
+
+## 28. Notebook cases: Ca prostate long case, second case and metastatic case
+
+> These three cases come from the Practicals Cases notebook. Their teaching points have also been merged into the topic sections above; here they are kept as case write-ups so the flow of each case can be revised in one place. **[case sheet]**
+
+### Notebook case 1: Ca prostate long case (elderly male, LUTS, hard prostate, localised disease)
+
+> **Ideal case sheet — Notebook case 1: localised carcinoma prostate presenting with LUTS [case sheet]**
+>
+> **Chief complaint:** age, sex, residence, occupation (don't mention religion, but know it); **LUTS** × [duration not stated].
+>
+> **History of presenting illness:** LUTS elaborated with the **IPSS and QoL score**.
+>
+> **Negative history:** related to LUTS: no burning micturition, flank pain, suprapubic pain, fever with chills, urinary retention, haematuria. Club the negatives (for BEP, stone, malignancy, stricture) or use the routine OPD negative history (section 2).
+>
+> **Past / personal / family history:** past, personal and family history; **familial Ca prostate** (know the details); family history (life span of first-degree relatives) for life expectancy.
+>
+> **General & systemic examination:** general (*"moderately built, well nourished"* instead of height and weight), systemic.
+>
+> **Local examination:** abdomen, external genitalia, **DRE: hard prostate**.
+>
+> **Provisional diagnosis & differentials:** *"My patient probably has BOO secondary to prostatic enlargement, either benign or malignant, with other possible differentials…"* D/D for LUTS in an aged male: BPE, carcinoma prostate, stricture urethra, neurogenic bladder, vesical calculus. D/D for a hard prostate: carcinoma prostate, granulomatous prostatitis, chronic prostatitis, TB prostate.
+
+- **Investigations:** urine, blood, serum PSA, uroflowmetry with PVR, USG KUB → **mpMRI** (localisation of the malignant lesion, staging, nodal status; look for the lesion with location, size and PI-RADS, EPE, planes, nodes) → **TRUS-guided extended-core biopsy with targeted cores** (basal, middle and apical with lateral and far-lateral regions, 2 cores from each lesion; TP vs TRUS as in section 7) → biopsy report (Gleason) → **PSMA PET** for metastatic work-up (not needed in low risk). **[case sheet]**
+- **Final diagnosis and life expectancy:** co-morbidities, any other disease, family history (life span of first-degree relatives). **[case sheet]**
+- **Counselling:** *"I will explain the options to the patient and relatives"* after evaluating fitness: **ADT + radiation** (assess LUTS improvement at 3 months) or **RP followed by ADT** [as written]; role of UDS (open question); higher incontinence risk after RP in older men; RT vs RP advantages and disadvantages (table in section 12). **[case sheet]**
+- Side questions in the same case: ASAP and HGPIN rules, PSAD/fPSA/PSA velocity, PI-RADS 3 → PSAD >0.15 → biopsy, PHI and 4K components and their prognostic value (sections 4 and 7). **[case sheet]**
+
+### Notebook case 2: Ca prostate second case (LUTS with flank pain, PSA in the grey zone)
+
+> **Ideal case sheet — Notebook case 2: LUTS with flank pain and a PSA of 4–10 [case sheet]**
+>
+> **Chief complaint:** elderly male with LUTS and **flank pain** × [duration not stated].
+>
+> **History of presenting illness:** LUTS with IPSS and QoL; flank pain; any infection, recent intervention, stone disease or AUR before the PSA.
+>
+> **Negative history:** as in the section 2 template.
+>
+> **Past / personal / family history:** as in the template.
+>
+> **General & systemic examination:** as in the template.
+>
+> **Local examination:** abdomen, external genitalia, DRE.
+>
+> **Provisional diagnosis & differentials:** BOO secondary to prostatic enlargement, benign or malignant. **Causes of flank pain in BOO:** VUR, pyelonephritis, co-existent stone disease, co-existing UTUC, GUTB.
+
+- **PSA 4–10 with infected urine, a recent intervention, lithiasis or AUR** → treat the infection → **repeat PSA** (the single investigation that might alter treatment). Then fPSA, or rather **mpMRI** (recent guidelines) → TRUS-guided biopsy → PSMA PET → for localised disease **risk stratification → management**. **[case sheet]**
+- **Active surveillance:** 6-monthly PSA and DRE; yearly TRUS biopsy, preferably with a pre-procedure mpMRI (not in guidelines yet). Refine selection with 4Kscore, Decipher, Oncotype DX, Prolaris. **>3 cores with >50% involvement → offer IMRT or RP.** **[case sheet]**
+
+### Notebook case 3: metastatic Ca prostate (case presentation and summary)
+
+> **Ideal case sheet — Notebook case 3: metastatic hormone-sensitive carcinoma prostate [case sheet]**
+>
+> **Chief complaint:** elderly male with **LUTS** × [duration not stated]; the rest of the history mostly normal.
+>
+> **History of presenting illness:** LUTS with IPSS; history of **progression**; backache (level, intensity, type, continuous or intermittent), lower-limb weakness, gait disturbance, urinary and faecal incontinence; retention history if catheterised.
+>
+> **Negative history:** as in the section 2 template.
+>
+> **Past / personal / family history:** as in the template; family history for genetic testing.
+>
+> **General & systemic examination:** as in the template; back examination and full neurological examination; oral examination before zoledronic acid.
+>
+> **Local examination:** **DRE is the significant finding** (hard prostate); anal tone and perianal sensation.
+>
+> **Provisional diagnosis & differentials:** carcinoma prostate, probably metastatic once the PSA is known.
+
+- **Investigations:** routine urine and blood → **serum PSA**; uroflowmetry and USG KUB (prostate size, PVR, bladder, upper tracts). If UTI → treat; if significant PVR → alpha-blockers; if that fails → catheterise. **[case sheet]**
+- **TRUS biopsy** (guidelines suggest transperineal, but it is not available) with **limited cores**, for (1) diagnosis and (2) a neuroendocrine component. **No mpMRI**, as a significantly raised PSA suggests metastatic disease. **PSMA PET** → low burden or high burden. **[case sheet]**
+- **Summary of mHSPC management (notebook):** biopsy → PSMA PET → **low volume: ADT + abiraterone; high volume: ADT + abiraterone + docetaxel**; RT to the prostate for low volume; calcium + vitamin D; DEXA → zoledronic acid; manage the catheter; manage pain and haematuria; paraparesis → emergency management; genetic testing if there is a strong family history. **[case sheet]**
+- **Follow-up:** 3-monthly PSA and DRE; if progression → repeat PSMA PET and serial PSA → mCRPC → docetaxel / enzalutamide / sipuleucel-T (section 24). **[case sheet]**
 
 ---
 
@@ -1735,6 +1833,9 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | 82 M fit PT teacher, NMIBC + Gleason 3+3 on prostatic urethral biopsy (case 24) | PSA 2.1 → 15 → 20; PI-RADS 2 | WW vs AS defined; life expectancy, not age; customised counselling of double malignancy |
 | OSCE: RP specimen, pT3a N1 (case 25) | — | Describe specimen; ePLND boundaries/templates; no frozen section; pN1 options; post-op RT timing; ProtecT |
 | 75 M (nuclear medicine lecture), PSA >100, chest and back pain | Extensive osteoblastic metastases on bone scan | MDP mechanism and pitfalls; why FDG fails; PSMA "one-stop shop"; theranostics (Lu-177, Ac-225) |
+| Notebook case 1: elderly male, LUTS, hard prostate **[case sheet]** | Localised disease | Investigations → mpMRI → TRUS extended + targeted biopsy → PSMA; life expectancy; ADT + RT vs RP (+ ADT); RT vs RP table |
+| Notebook case 2: LUTS with flank pain, PSA 4–10 **[case sheet]** | Possible infection/stone/AUR | Treat infection, repeat PSA → mpMRI → biopsy → PSMA → risk stratification; AS protocol; >3 cores with >50% → IMRT/RP |
+| Notebook case 3: metastatic Ca prostate **[case sheet]** | PSA significantly raised | Limited-core TRUS biopsy, no MRI; PSMA PET; low volume ADT + abiraterone (+ prostate RT), high volume + docetaxel; bone health; 3-monthly follow-up |
 
 ---
 
@@ -1742,7 +1843,7 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 
 | Question | Answer |
 |---|---|
-| PSA half-life | **2–3 days** |
+| PSA half-life | **2–3 days** (notebook 5–7 days: Correct 2–3); wait 4 weeks after UTI treatment, biopsy or RP **[case sheet]** |
 | When to check PSA after RP | **6 weeks** (undetectable) |
 | PSA persistence | ≥0.1 ng/mL at 4–8 weeks after RP |
 | BCR after RP | **≥0.2 ng/mL**, confirmed rising (EAU and AUA) |
@@ -1783,6 +1884,10 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | Trifecta | Continence + potency + no BCR |
 | Pentafecta | Trifecta + negative margins + no complications |
 | Main continence factors in RP | Maximal urethral length, bladder neck sparing |
+| Bone scan vs PSMA PET (notebook) | Sensitivity 73% vs 96%; specificity 84% vs 98% **[case sheet]** |
+| T-score at the hip | ≥ −1 normal; −1 to −2.5 osteopenia; < −2.5 osteoporosis **[case sheet]** |
+| BSA formula (docetaxel dosing) | √(weight kg × height cm / 3600) **[case sheet]** |
+| Prednisolone with abiraterone | 5 mg OD alone; 5 mg BD with docetaxel **[case sheet]** |
 | Extended PLND count | ≥10–14 nodes; ±common iliac to ureteric crossing |
 | Hypofractionated RT | 60 Gy/20 or 70 Gy/28 (CHHiP, PROFIT) |
 | LDR seed isotopes | I-125, Pd-103 (HDR = Ir-192) |
@@ -1814,7 +1919,6 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | Denosumab: osteoporosis vs CRPC | 60 mg 6-monthly vs 120 mg 4-weekly |
 | Commonest zoledronate side effect | Acute-phase reaction (fever, myalgia) |
 | Strong family history | Father/brother with PCa <60 or dying of PCa |
-| SWOG 9346 7-month PSA | ≤0.2 → OS ~75 mo; 0.2–4 → 44; >4 → 13 |
 | Cord compression drugs | Dexamethasone; orchiectomy or degarelix, never agonist alone |
 | Palliative RT dose for bone pain | 8 Gy single fraction |
 | PSA density threshold in PI-RADS 3 | **>0.15** (not 0.8) |
@@ -1831,7 +1935,6 @@ The classes: lectures on metastatic hormone-sensitive disease (two versions), CR
 | PSMA | Type II transmembrane glycoprotein; tracer binds the extracellular domain and is internalised |
 | Physiological PSMA uptake | Lacrimal and salivary glands, liver, spleen, small bowel, kidneys, bladder |
 | Theranostics | Same target for diagnosis (Ga-68 PSMA) and therapy (Lu-177 or Ac-225 PSMA) |
-| Lu-177-PSMA-617 regimen (VISION) | 7.4 GBq 6-weekly, up to 6 cycles |
 | Ac-225 vs Lu-177 PSMA | One Ac cycle ≈ four Lu cycles (as taught); more xerostomia |
 | Lytic vs blastic metastases | Prostate blastic; RCC, myeloma, thyroid, lung lytic |
 | Orchiectomy: advantages | Irreversible, cheap (one-time), castrate in hours, no flare, no anti-androgen cover |

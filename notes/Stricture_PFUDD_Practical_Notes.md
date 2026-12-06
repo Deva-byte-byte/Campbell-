@@ -1,6 +1,6 @@
 # Stricture Urethra and PFUDD – Practical Exam Notes
 
-Compiled from the class transcripts (stricture urethra and pelvic fracture urethral injury classes: one English class with a PFUDD long case and a post-instrumentation stricture, one Hindi/English class on the acute urethral injury and progressive perineal urethroplasty, one class with four short cases, one class with a young man with voiding symptoms and a 37-year-old woman with voiding difficulty) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. All teaching points are included, arranged by topic, with repeats merged. Where the class or notebook taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
+Compiled from the class transcripts (stricture urethra and pelvic fracture urethral injury classes: one English class with a PFUDD long case and a post-instrumentation stricture, one Hindi/English class on the acute urethral injury and progressive perineal urethroplasty, one class with four short cases, one class with a young man with voiding symptoms and a 37-year-old woman with voiding difficulty) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**. All teaching points are included, arranged by topic, with repeats merged. Where the class or notebook taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
 
 1. The case flow and definitions
 2. The standard case sheet: history
@@ -56,7 +56,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **By location (distal to proximal):** meatal stenosis → fossa navicularis → penile (pendulous) → bulbar; posterior urethral stenosis and bladder-neck contracture are separate. The notebook lists by location: (1) meatal stenosis (post-circumcision, instrumentation), (2) fossa navicularis (instrumentation, stone), (3) penile, (4) bulbar, (5) membranous, (6) peno-bulbar, (7) bulbomembranous. **[case sheet]**
 - **Causes of meatal stenosis:** instrumentation, BXO, post-circumcision, after an impacted stone.
 - **Ultrasound (spongiofibrosis) grading (based on obliteration of the lumen):** mild <1/3 of lumen obliterated, moderate 1/3–1/2, severe >1/2. **[case sheet]**
-- **EAU calibre classification (taught; the notebook calls it the AUA guideline classification, with grade 1 "clinically insignificant", grade 3 "flow significant", grade 4 "near-complete obliteration", grade 5 "completely obliterated") [case sheet]:**
+- **EAU calibre classification (taught; the notebook calls it the AUA guideline classification, with grade 1 "clinically insignificant", grade 3 "flow significant", grade 4 "near-complete obliteration", grade 5 "completely obliterated") **[case sheet]**:**
 
 | Grade | Lumen | Meaning |
 |---|---|---|
@@ -67,7 +67,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 | 4 | 1–3 Fr | Nearly obliterative |
 | 5 | No lumen | Obliterative |
 
-- **Devine (Campbell) classification** [case sheet] (notebook wording: A mucosal flap; B iris constriction, no spongiofibrosis; C circumferential stricture with minimal spongiofibrosis; D complete spongiofibrosis; E fibrosis extends to extra-spongiosal tissue; F fistulous communication):
+- **Devine (Campbell) classification** **[case sheet]** (notebook wording: A mucosal flap; B iris constriction, no spongiofibrosis; C circumferential stricture with minimal spongiofibrosis; D complete spongiofibrosis; E fibrosis extends to extra-spongiosal tissue; F fistulous communication):
 
 | Type | Description |
 |---|---|
@@ -111,7 +111,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **If the patient comes with an SPC:** first find out **why** the SPC was placed. Ask whether it was acute painful retention or a long history of LUTS ending in retention, then trauma. If you ask about trauma first when the history has not mentioned it, the examiner thinks you already know the diagnosis. Let the history unfold.
 - **SPC history:** date placed, by whom, by open or trocar, whether a urethral catheter was attempted first, how often changed, catheter blockage, per-urethral leak, encrustation, haematuria, stones.
 
-### Aetiology history (one question for each cause) [case sheet]
+### Aetiology history (one question for each cause) **[case sheet]**
 - **Trauma:** fall astride (straddle), road traffic accident, pelvic fracture, blood at the meatus at the time, immediate retention.
 - **Instrumentation:** catheterisation for any surgery (duration, traumatic?), cystoscopy, TURP, URS, stone surgery, previous stricture surgery, prostatectomy, radiotherapy, hypospadias repair.
 - **Infection:** urethritis, per-urethral discharge, STD, sexual promiscuity/contacts, STI treatment.
@@ -138,7 +138,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Bowel habits, faecal incontinence** (sphincter, rectal injury in pelvic trauma).
 - Family history.
 
-### PFUDD history (notebook template) [case sheet]
+### PFUDD history (notebook template) **[case sheet]**
 - **Aetiology — RTA/trauma, describe in detail:** nature of trauma; impact of injury — hit / run over / roll over; type of impact, velocity; vehicle type.
 - **Associated complications at the time:** fracture; any other abdominal injury (pain, peritonitis → bladder rupture); head injury (loss of consciousness, vomiting, nasal bleed, ear bleed); chest injury.
 - Whether able to walk and to pass urine after the injury; **blood at the meatus**; retention (whether he passed urine any time after the trauma) — acute/chronic; perineal injury (blood, urine leak).
@@ -305,7 +305,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - List all imaging options when asked: RGU, MCU, combined bipolar study, autourethrogram, choke urethrogram, up-and-down gram and scopy, urethroscopy, sonourethrography/sono-elastography, MRI, CT 3D.
 - **Notebook list of imaging for stricture assessment:** (1) RGU, (2) VCUG (do not say "MCU"), (3) up-and-down-o-gram, (4) dynamic RGU, (5) "chain-urethrogram" (as written; probably the choke urethrogram), (6) autourethrogram, (7) scopy, (8) sonourethrography, (9) MRI. **[case sheet]**
 
-### Suprapubic (SP) scopy and per-urethral (PU) scopy [case sheet]
+### Suprapubic (SP) scopy and per-urethral (PU) scopy **[case sheet]**
 - **What to note on SP scopy:** (1) bladder-neck assessment (open / closed / distorted), (2) bladder mucosa, (3) posterior urethra, (4) presence of a stone, (5) confirm the VCUG findings.
 - **Why PU scopy:** confirm the RGU findings; location; elasticity of the lumen; diverticulum; false passage; secondary stricture.
 - **Combined SP–PU scopy** assesses the length of the stricture.
@@ -377,7 +377,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Urethroplasty is the gold standard** for anterior urethral stricture; VIU is only for selected short bulbar strictures.
 - **Lumen <4–6 Fr (near-obliterative):** short obliterated segment → augmented anastomosis (excise the obliterated part, anastomose one wall, graft the other); long → staged repair or double-face BMG.
 
-### Preferred answer in a short case [case sheet]
+### Preferred answer in a short case **[case sheet]**
 - **Bulbar stricture <1.5 cm → VIU.**
 - **Any penile stricture, or bulbar stricture >1.5 cm → BMG urethroplasty.**
 - **Stricture with bladder sequelae (underactive bladder):** treat the stricture first, then evaluate the bladder.
@@ -447,7 +447,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Methylene blue:** injected per urethra it stains the involved mucosa; injected into the corpora it stains vascular healthy tissue blue and leaves scarred mucosa unstained. Notebook: methylene blue test identifies the strictured area — **strictured mucosa takes up less dye than normal mucosa**. **[case sheet]**
 - **Ideal graft bed:** no dead tissue, proper haemostasis, bacterial balance.
 
-### Complications of BMG urethroplasty (know all) [case sheet]
+### Complications of BMG urethroplasty (know all) **[case sheet]**
 - **Intra-operative:** bleeding; rectal injury.
 - **Post-operative:** position-related — (1) common peroneal nerve injury, (2) stretching of the sacral nerve; catheter-related complications; haematoma; recurrent UTI; epididymo-orchitis; DVT; failure of graft uptake → recurrence.
 
@@ -544,7 +544,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 8. **SPC:** trocar, high midline, under ultrasound guidance; if the orthopaedic team will do an ORIF, the urologist can place a formal SPC at that laparotomy.
 - **Direct SPC (no catheter attempt) advisable:** high-riding prostate, complex pelvic fracture, butterfly haematoma.
 
-### PFUI examination and initial management (notebook) [case sheet]
+### PFUI examination and initial management (notebook) **[case sheet]**
 - **General examination:** ABC. **Per abdomen:** acute abdomen; palpable bladder.
 - **Local inspection:** limb movement, leg position, shortening (do not miss; mention gait in the general examination); blood at the meatus; contusion/swelling over the penis; penile laceration; scrotal haematoma; perineal haematoma.
 - **DRE:** perianal sensation; blood; bony spicules; prostate/bulge; Vermooten sign (high-riding prostate).
@@ -665,7 +665,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Notebook follow-up:** non-invasive — symptom assessment, UFR with PVR; invasive — RGU, calibration, scopy. **Duration:** anastomotic urethroplasty → 3-monthly for 2 years, then annually till 5 years; substitution urethroplasty → 3, 6 and 12 months, then annually till 15 years. **[case sheet]**
 - **Urodynamics, if needed, after urethroplasty** (not before) — the obstruction itself alters detrusor pressures.
 
-### Failure after PFUI repair and bulbar urethral necrosis [case sheet]
+### Failure after PFUI repair and bulbar urethral necrosis **[case sheet]**
 - **Early failure → redo urethroplasty. Late failure → urethroscopy → assess → VIU or redo urethroplasty.**
 - **Bulbar urethral necrosis** — due to compromised bulbar arterial supply, caused by the PFUI itself or during progressive perineal urethroplasty. Treatment needs vascularised flaps: **prepuce present → pedicled preputial flap, tubularised; prepuce absent → end-to-end if possible → penile skin island flap → entero-urethroplasty.**
 - **Mechanism of continence:** 85% of patients have intact sphincter function — at the bladder neck or at the external urethral sphincter; incontinence ≈0–10%.
@@ -1013,7 +1013,6 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 | Best test for spongiofibrosis | Sonourethrography |
 | Correct RGU position check | Only one obturator foramen seen; urethra parallel to femur; 45° oblique |
 | Why penile stretch in RGU | Straightens penoscrotal angle, flattens mucosal folds; too much mimics penile stricture |
-| Bulbomembranous junction on RGU | Lower margin of the obturator foramen |
 | Alpha-blocker before MCU – why | Opens the bladder neck so the posterior urethra fills; does not help RGU |
 | Uroflow pattern in stricture | Plateau/box-shaped, low Qmax ≈ Qave, prolonged |
 | Ideal case for VIU | First, short (<1 cm) bulbar stricture with minimal spongiofibrosis, non-infected |
@@ -1033,7 +1032,6 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 | Duct to avoid in BMG | Stensen's (parotid); in lingual graft Wharton's |
 | Indications for staged repair | Failed repair, pan-anterior, obliterative, fistula/infection, radiotherapy, LS |
 | Perineal urethrostomy types | Blandy (inverted-U scrotal flap), Johanson |
-| % pelvic fractures with urethral injury | ~10% (bladder rupture ~5%) |
 | Signs of urethral injury | Blood at meatus, retention, palpable bladder, perineal butterfly haematoma, high-riding prostate |
 | First investigation with blood at meatus | RGU |
 | Why trocar SPC in trauma | Bedside, LA, does not disturb pelvic haematoma |
@@ -1041,7 +1039,6 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 | Primary realignment status | Not routine; 70–80% need later surgery; risk of infecting haematoma |
 | Timing of PFUDD repair | ≥3 months |
 | Steps of progressive perineal urethroplasty | Bulbar mobilisation → crural separation → inferior pubectomy → supracrural rerouting |
-| Indications for abdominoperineal repair | Bladder-neck injury, fistula, failed repair, long gap/index >0.35, paediatric |
 | Gapometry–urethrometry index | Gap ÷ anterior urethral length; >0.35 favours abdominoperineal approach |
 | Catheter after urethroplasty | 14 Fr; 4 weeks (max 6); BMG ~3 weeks |
 | Pericatheter study | Selective, not routine |

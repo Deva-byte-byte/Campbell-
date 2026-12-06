@@ -774,8 +774,6 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 
 ## 20. Undescended testis
 
-*(Not taught as a case in the classes — only mentioned in the prune belly and torsion discussions. This section is from the two notebooks.)* [case sheet]
-
 > **Ideal case sheet — Undescended testis** [case sheet]
 >
 > **Opening line:** Master [name], a [age]-year-old male child (or young adult), studying in [school / college], religion, brought by mother / father / relative, from [place]; **history given by whom (important)**; with chief complaints of absence of the testis (unilateral / bilateral) since …
@@ -807,6 +805,8 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 > **Local examination:** Always describe the **normal side first, in one line** (e.g. *"right testis is intrascrotal, firm in consistency, of size …, non-tender; vas and epididymis palpable"*). Then the scrotum, testis and penis on the affected side (below).
 >
 > **Diagnosis:** Make a clear **clinical diagnosis (important)**.
+
+*(Not taught as a case in the classes — only mentioned in the prune belly and torsion discussions. This section is from the two notebooks.)* [case sheet]
 
 ### Examination of the genitalia and inguinal region [case sheet]
 - **Inspection:** (1) rugosities of the scrotum; (2) **scrotal development compared with the opposite side** — a developed scrotum suggests the testis had descended and later retracted (acquired causes such as trauma or surgery); (3) visible swelling over the external ring / inguinal canal; (4) visible cough impulse; (5) penis — circumcised or not, penile development, external urethral meatus normal or hypospadias, hooding of the prepuce, chordee; (6) hernial orifices; pubic hair development.

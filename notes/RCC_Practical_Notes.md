@@ -18,7 +18,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 14. Ischaemia during partial nephrectomy: warm, cold, selective and zero ischaemia
 15. Tumour excision, renorrhaphy, haemostatic agents and the collecting system
 16. Complications of partial nephrectomy, positive margins and frozen section
-17. Radical nephrectomy, lymph node dissection and adrenalectomy
+17. Radical nephrectomy and lymph node dissection
 18. Renal vein and IVC tumour thrombus
 19. Hereditary RCC syndromes and bilateral RCC
 20. Metastatic RCC: risk groups, cytoreductive nephrectomy, metastasectomy
@@ -235,22 +235,23 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **Guarding:** contraction of the abdominal wall muscles on palpation; voluntary guarding disappears when the patient is distracted (talk to the patient).
   - **Rigidity:** sustained contraction even when not palpating; board-like rigidity.
   - **Rebound tenderness:** over a mildly tender area, press the hand down slowly with respiration, then withdraw it suddenly. Acute pain on withdrawal = rebound tenderness (inflamed parietal peritoneum over an inflamed organ).
-- **Deep palpation:** palpate the lump in detail first, then the rest of the abdomen.
-  - **Intra-abdominal or extra-abdominal:** feel the swelling with the hand at its lower border.
-    - If it moves with respiration, it is definitely intra-abdominal.
-    - If it does not move, it is either parietal or intra-abdominal.
-    - Ask the patient to raise the head to tense the abdominal muscles. If the swelling becomes less prominent and harder to feel, it is intra-abdominal; if it becomes more prominent and easier to feel, it is extra-abdominal (parietal). Raising the legs does the same, especially for lateral swellings.
-  - **Size, shape, consistency, location:**
-    - Identify the borders; measure the size with a scale.
-    - Note the location by quadrant and in relation to the costal margin, umbilicus, ASIS and symphysis pubis.
-    - Shape, surface and margins: a well-defined margin suggests a neoplasm; an ill-defined margin suggests an inflammatory swelling.
-    - Consistency: soft, cystic, firm or hard; the same throughout or variable.
-    - If cystic, test for fluctuation and fluid thrill.
-    - For a flank swelling, palpate bimanually: non-dominant hand on the back, dominant hand in front.
-    - For a subcostal swelling, check whether it extends under the costal margin and whether the fingers can be insinuated between the swelling and the costal margin.
-  - **Mobility:** hold the swelling between the fingers of both hands and move it vertically and horizontally; if mobile, look for restriction in any direction.
-  - **Ballottement (flank swelling):** right hand on the anterior abdominal wall in the lumbar region, left hand in the loin with the fingertips at the renal angle; palpate with both hands to check anteroposterior mobility. If the swelling is mobile but does not touch the anterior abdominal wall, keep the anterior hand gently on the flank and give a sudden forward push with the posterior hand. If the mass touches the anterior hand and falls back, it is ballotable. Most renal lumps are ballotable.
-  - **Pulsatility:** lastly, test whether the lump is pulsatile (transmitted pulsation).
+**Deep palpation** – palpate the lump in detail first, then the rest of the abdomen.
+
+- **Intra-abdominal or extra-abdominal:** feel the swelling with the hand at its lower border.
+  - If it moves with respiration, it is definitely intra-abdominal.
+  - If it does not move, it is either parietal or intra-abdominal.
+  - Ask the patient to raise the head to tense the abdominal muscles. If the swelling becomes less prominent and harder to feel, it is intra-abdominal; if it becomes more prominent and easier to feel, it is extra-abdominal (parietal). Raising the legs does the same, especially for lateral swellings.
+- **Size, shape, consistency, location:**
+  - Identify the borders; measure the size with a scale.
+  - Note the location by quadrant and in relation to the costal margin, umbilicus, ASIS and symphysis pubis.
+  - Shape, surface and margins: a well-defined margin suggests a neoplasm; an ill-defined margin suggests an inflammatory swelling.
+  - Consistency: soft, cystic, firm or hard; the same throughout or variable.
+  - If cystic, test for fluctuation and fluid thrill.
+  - For a flank swelling, palpate bimanually: non-dominant hand on the back, dominant hand in front.
+  - For a subcostal swelling, check whether it extends under the costal margin and whether the fingers can be insinuated between the swelling and the costal margin.
+- **Mobility:** hold the swelling between the fingers of both hands and move it vertically and horizontally; if mobile, look for restriction in any direction.
+- **Ballottement (flank swelling):** right hand on the anterior abdominal wall in the lumbar region, left hand in the loin with the fingertips at the renal angle; palpate with both hands to check anteroposterior mobility. If the swelling is mobile but does not touch the anterior abdominal wall, keep the anterior hand gently on the flank and give a sudden forward push with the posterior hand. If the mass touches the anterior hand and falls back, it is ballotable. Most renal lumps are ballotable.
+- **Pulsatility:** lastly, test whether the lump is pulsatile (transmitted pulsation).
 - **Rest of the abdomen:** palpate the liver, spleen, kidneys (note their relation to the lump) and bladder.
   - Liver: start in the right iliac fossa along the mid-clavicular line with the fingers parallel to the liver border; press moderately during expiration and wait to feel the lower border during inspiration.
   - Spleen: palpate from the right iliac fossa towards the left costal margin.
@@ -719,6 +720,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ## 11. Renal mass biopsy
 
 ### Indications
+- The notebook flags the indications for renal biopsy as a must-know list. **[case sheet]**
 - Indeterminate or doubtful imaging.
 - Suspected inflammatory or infective mass (abscess).
 - Suspected lymphoma (surgery is not indicated if it is lymphoma).
@@ -738,18 +740,11 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Benign histology in small renal masses:
   - Western data (2005 era): up to 25% of masses under 4 cm are benign, and around 40% of those under 2.5 cm.
   - Indian data (2013–14, better CT): about 10–12% benign. One Indian institutional series (pathologist's data) showed 11–12% benign.
-  - **(standard answer)** About 20% of masses under 4 cm are benign overall. Avoid loose figures.
+  - Avoid loose figures.
 - A simulation study of a "biopsy-all" strategy suggested biopsy before treating masses under 4 cm. This is not yet a guideline.
 - **Safety (radiology lecture):** in a series of 5228 biopsies, complications were under 1%, and no tract seeding was found on histology of the perinephric fat. The fear of seeding is unfounded with a coaxial technique.
 
-### Technique and limitations (standard answer)
-- CT- or ultrasound-guided, coaxial, at least 2 cores, avoiding necrotic areas.
-- Sensitivity and specificity are about 90%.
-- **Limitations:**
-  - Grade may be under-called.
-  - A negative biopsy does not rule out RCC.
-  - Oncocytoma cannot reliably be separated from chromophobe ("oncocytic neoplasm").
-- **Complications:** subcapsular haematoma, mild haematuria, organ injury; tumour seeding is very rare.
+### Reporting
 - **"Suggestive of oncocytoma" is not an acceptable report.** Ask for IHC (CK7, CD117, Hale's colloidal iron) for a definite diagnosis.
 
 ---
@@ -757,7 +752,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ## 12. The small renal mass: natural history, active surveillance, ablation, SBRT
 
 ### Natural history
-- **Growth rate:** about 0.2–0.3 cm per year (Pratik Shah: 0.28 cm/year; Gompertzian growth). A 2 cm mass reaches 3 cm in about 3 years.
+- **Growth rate:** about 0.2–0.3 cm per year. A 2 cm mass reaches 3 cm in about 3 years.
   - **(Correct:** the class said 0.2 mm per year. It is about 0.2–0.3 **cm** per year.**)**
 - **Risk of metastasis:**
   - <2 cm: <1%.
@@ -774,7 +769,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Imaging | Strict serial imaging | Minimal/none |
 
 - **AS aims** to avoid treatment complications without compromising cancer outcomes.
-- **Ideal AS candidate:** mass ≤3–4 cm (cT1a), solid, homogeneous, well defined, in an elderly or comorbid patient. Biopsy is recommended first to exclude aggressive histology. A young fit patient is a contraindication. **(standard answer)**
 - **Guidelines:**
   - EAU: AS for cT1a in comorbid or elderly patients.
   - AUA: AS is an option for all patients with masses under 2 cm, and for masses under 4 cm in comorbid patients.
@@ -836,6 +830,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ### Exam answer
 - "After due counselling and consent, I would do a nephron-sparing surgery – partial nephrectomy – by the open approach, with consent for radical nephrectomy if the partial is not feasible."
+- Notebook wording: once staging is done, "I would like to proceed with open/laparoscopic radical/partial nephrectomy"; the other option is robotic surgery (refer, or take help from seniors). **[case sheet]**
 - Then defend the approach. Say what you or your seniors actually do.
 - If the patient wants robotic surgery and you do not do it, refer to or involve a senior/higher centre.
 - Do not recite a menu of "open, lap or robotic". Don't say "laparoscopic mobilisation, then dock" unless adhesiolysis is needed.
@@ -858,24 +853,20 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Lateral (flank) position.** Use the 11th or 12th rib: an extraperiosteal rib-cutting or supracostal flank incision entering the retroperitoneum.
   - Phrase: "11th rib bed, extraperiosteal rib-cutting flank approach, entering the retroperitoneal space".
 - **Choosing the rib:**
+  - Select the rib with the hilum in front of it; the most preferred is the 11th rib bed (flank) incision. **[case sheet]**
   - On coronal CT, see which rib crosses the hilum. The hilum should lie at the junction of the upper third and lower two-thirds of the incision.
   - On axial images, scroll up from below the 12th rib, then the 11th, then the 10th.
   - Upper pole or large tumour: higher rib (10th/11th) or a thoracoabdominal incision.
   - Lower pole tumour: 12th rib.
-- **Muscles cut in a flank incision:** latissimus dorsi, serratus posterior inferior, external oblique, internal oblique, transversus abdominis. **(standard answer)**
+- **Muscles cut in a flank incision:** external oblique, internal oblique, transversus abdominis, serratus posterior inferior and latissimus dorsi. **[case sheet]**
 - **Never use a subcostal incision for a renal malignancy:** you need hilar control.
 - **Large tumours:** midline, Chevron, Makuuchi (J-shaped) or thoracoabdominal incision. Oncological surgeons often use midline or Chevron.
-- **Disadvantages of the flank position (standard answer):**
-  - Reduced cardiac output and pulmonary reserve.
-  - Intercostal nerve injury (flank bulge).
-  - Familiar to urologists, and keeps outside the peritoneum.
-
 ### Open PN: steps
 1. Lateral position. Choose the rib.
 2. Divide the muscles in layers.
 3. Enter the retroperitoneum between Gerota's fascia and the psoas fascia (an avascular plane). If you lift the psoas fascia you are in the wrong plane.
 4. Mobilise the colon medially.
-5. Identify and loop the ureter and gonadal vein and follow them to the hilum. **Never cut the ureter in a partial nephrectomy;** it is a blunder (a "travesty").
+5. Identify and loop the ureter and gonadal vein and follow them to the hilum (hilum-first approach: dissect from posterior or anterior, or – preferred – identify the ureter at the lower pole and trace it up to the hilum, dissect the artery and vein, then mobilise the kidney all around with adequate exposure of the tumour). **[case sheet]** **Never cut the ureter in a partial nephrectomy;** it is a blunder (a "travesty").
 6. Mobilise the kidney within Gerota's fascia. Keep the fat over the tumour.
 7. Isolate and loop the renal artery (or arteries) and vein; keep bulldog/vascular clamps ready.
 8. Use intraoperative ultrasound to demarcate an endophytic tumour.
@@ -885,6 +876,8 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 12. Inner-layer repair (vessels and collecting system), then outer renorrhaphy.
 13. Unclamp; secure haemostasis.
 14. Place a drain and close in layers.
+
+- The notebook lists the steps of partial nephrectomy, its complications and the methods of achieving haemostasis as must-know topics. **[case sheet]**
 
 ### Robot-assisted PN: steps
 1. Lateral position and port placement.
@@ -904,7 +897,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ### Pre-operative ureteric catheter
 - **Not routine; institutional practice.**
-- **It helps when opening of the PCS is anticipated** (tumour near the PCS, high nephrometry score). Methylene blue injected through the catheter identifies an opened collecting system and tests a watertight closure.
+- **It helps when opening of the PCS is anticipated** (tumour near the PCS, high nephrometry score). It also helps to identify the ureter. Methylene blue injected through the catheter identifies an opened collecting system (PCS breach) and tests a watertight closure. **[case sheet]**
 - **Drawbacks:** methylene blue always shows some seepage, which leads to over-suturing. Many units have stopped using it.
 - **Alternatives:** identify the PCS opening intraoperatively and close it separately; flexible URS to inspect the PCS if in doubt.
 - **DJ stent:**
@@ -931,7 +924,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Early unclamping: unclamp after the inner layer and finish the renorrhaphy with the kidney perfused.
 
 ### Warm ischaemia time (WIT)
-- **Aim for WIT under 25 minutes;** each minute counts. Keep it as short as possible in diabetes, hypertension, a solitary kidney or CKD; it also depends on tumour complexity.
+- **Aim for WIT under 25 minutes** (notebook: warm ischaemia under 25 minutes, cold ischaemia under 35 minutes, or a non-clamping technique) **[case sheet]**; each minute counts. Keep it as short as possible in diabetes, hypertension, a solitary kidney or CKD; it also depends on tumour complexity.
 - **Class figures:**
   - "20 minutes acceptable; warm up to 30".
   - "Can be extended to 35".
@@ -948,7 +941,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### Cold ischaemia
 - **Rationale:** cooling reduces metabolic demand and reduces reactive oxygen species formed during reperfusion.
 - **Safe time:** up to about 35–45 minutes, and a normal kidney tolerates up to about 60 minutes. A complex tumour may need 50–60 minutes.
-- **Methods:**
+- **Methods** (notebook: surface cooling with ice slush to induce local hypothermia – the commonest – or renal artery infusion of cold saline **[case sheet]**):
 
 | Method | Details | Drawbacks |
 |---|---|---|
@@ -977,18 +970,18 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Heminephrectomy (transverse resection).**
 
 ### Margins
-- **R0 is all that is needed.** Even a 1 mm margin or a margin one cell thick is adequate, and enucleation is acceptable.
-- **A wider margin is needed for aggressive-looking tumours:** irregular or ill-defined margin, no pseudocapsule, necrosis, calcification, haemorrhage, nodes, large size, infiltrative appearance.
+- **R0 is all that is needed.** Even a 1 mm margin or a margin one cell thick (single-nephron margin) is adequate, and enucleation is acceptable. **[case sheet]**
+- **A wider margin is needed for aggressive-looking tumours:** irregular or ill-defined margin, no pseudocapsule, necrosis, calcification, haemorrhage, nodes, large size, infiltrative appearance. The notebook lists the pre- and intra-operative pointers to a risk of positive margin as irregular margins, haemorrhage, necrosis, nodal involvement and vascularity. **[case sheet]**
 - **Cut with cold scissors.** There is no thermal artefact, so the pathologist can assess the margin. Scissors are less traumatic, and the curve follows the tumour.
 
 ### Renorrhaphy (two layers)
 - **Inner (deep) layer:**
-  - Close the opened calyx or collecting system separately: 4-0/5-0 PDS or Monocryl, running; double layer if a major calyx is opened.
+  - Close the opened calyx or collecting system separately with absorbable sutures **[case sheet]**: 4-0/5-0 PDS or Monocryl, running; double layer if a major calyx is opened.
   - Oversew the open vessels individually: figure-of-8, 3-0 Vicryl/PDS.
   - Robotic surgeons often use a running bulk inner layer (3-0 barbed V-Loc/Stratafix).
   - **Mass closure risks AV fistula, arteriocalyceal fistula and pseudoaneurysm** (which present as haematuria). Underrun vessels individually where possible.
 - **Outer layer (capsular/parenchymal renorrhaphy):**
-  - 2-0 sutures over a bolster (Surgicel, Gelfoam, or a sliver of perirenal fat/Gerota).
+  - 2-0 sutures over a haemostatic bolster (Surgicel, Gelfoam, or a sliver of perirenal fat/Gerota); V-Loc sutures. **[case sheet]**
   - Running Vicryl (polyglactin 910, braided, absorbable), Monocryl, or barbed suture (V-Loc/Stratafix) with a CT-1 needle.
   - In robotic surgery, a sliding-clip renorrhaphy (Hem-o-lok clips).
   - Do not use interlocking sutures, which cut through.
@@ -1029,22 +1022,23 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Incidence:** 1–5%. The class quoted 1–1.5%.
 - **More likely** when the tumour is close to the PCS. Example: a 3.7 cm posterior upper pole tumour, RENAL 7p, abutting a calyx, developed a urinoma at 10 days, with the leak shown on excretory CT.
 - **Diagnosis:**
-  - Persistent drain output (the class suggested more than 200 ml/day beyond about 7 days).
+  - Persistent drain output (more than 200 ml/day beyond about 7 days). **[case sheet]**
   - Drain fluid creatinine much higher than serum creatinine.
   - Excretory CT shows the leak.
-  - **(Correct:** the class quoted "drain creatinine more than 10 times serum". Drain fluid creatinine higher than serum creatinine (typically more than 3 times) confirms urine. No fixed 10-fold ratio is needed.**)**
+  - **(Correct:** the class and the notebook quoted "drain creatinine more than 10 times serum". Drain fluid creatinine higher than serum creatinine (typically more than 3 times) confirms urine. No fixed 10-fold ratio is needed.**)**
 - **Management:**
   1. Keep the drain.
   2. DJ stent + Foley catheter (to reduce back-pressure) for 2–3 weeks.
   3. PCN if needed.
   4. Percutaneous drainage of a urinoma.
   5. Re-exploration is the last resort (after 3–4 weeks).
+- **Notebook management order:** stenting + per-urethral catheter (if not already in situ); ultrasound-guided aspiration; ultrasound-guided PCN; exploration. **[case sheet]**
 
 ### Delayed haematuria
-- Pseudoaneurysm or AV fistula.
-- **Timing:** usually within 1–3 weeks; the class quoted "within 7 days" and also "7–14 days".
+- Pseudoaneurysm or AV fistula (A-V malformation). **[case sheet]**
+- **Timing:** usually within 1–3 weeks; the class and the notebook quoted "within 7 days", and the class also "7–14 days". **[case sheet]**
   - **(Correct:** pseudoaneurysm after PN typically presents within the first 2–3 weeks, with a median of about 10–14 days. It can occur from a few days up to several weeks.**)**
-- **Management:** resuscitate, check Hb, CT angiography, selective angioembolisation.
+- **Management:** resuscitate, check Hb, CT renal angiography, selective renal branch angioembolisation. **[case sheet]**
 
 ### Positive surgical margin
 - **Rate:** about 2–8% after PN.
@@ -1053,7 +1047,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - ISUP grade.
   - Sarcomatoid or rhabdoid features.
   - Necrosis, histotype, LVI.
-- **Impact:** a positive margin increases the risk of local recurrence but has no proven effect on cancer-specific or overall survival. Most local recurrences after PN are microsatellite or de novo lesions away from the resection margin. **(standard answer)**
+- **Immediate re-surgery for a positive margin:**
   - **(Correct/nuance:** the EAU does not recommend immediate re-surgery for a focal positive margin. Gross or high-risk margins need revision or radical nephrectomy.**)**
 - **Management:**
   - Low grade or focal margin: surveillance, which depends on patient anxiety.
@@ -1077,7 +1071,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 ---
 
-## 17. Radical nephrectomy, lymph node dissection and adrenalectomy
+## 17. Radical nephrectomy and lymph node dissection
 
 ### Indications for radical nephrectomy
 - A renal mass not amenable to PN, with a normal contralateral kidney:
@@ -1090,9 +1084,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **(Correct:** EAU allows PN for selected cT3a tumours if technically feasible and oncologically safe.**)**
 - **PCS invasion with haematuria:** the class said "offer radical".
   - **(Correct:** PCS invasion is pT3a in TNM 8. Partial nephrectomy is still possible if technically feasible. PCS invasion by itself is not an indication for radical nephrectomy.**)**
-- **Disadvantages of radical nephrectomy:** it predisposes to CKD, which increases cardiovascular events and mortality (about 20% cardiovascular mortality at 5 years, per Pratik Shah).
+- **Disadvantages of radical nephrectomy:** it predisposes to CKD, which increases cardiovascular events and mortality.
 
 ### Principles and technique
+- The notebook lists the details of radical nephrectomy as a must-know topic. **[case sheet]**
 - **Remove the specimen outside Gerota's fascia,** because about 25% of patients have microscopic perinephric fat involvement.
 - **Ligate the artery first, then the vein.** This shrinks the kidney and its collaterals and avoids venous congestion.
 - **Left renal artery:** approach posteriorly to avoid the SMA, which lies 1–2 cm above the left renal artery.
@@ -1105,11 +1100,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   2. Suction and packing.
   3. Do not clamp blindly.
   4. Clamp the aorta or IVC if needed.
-- **Vascular injuries (standard answer):**
-  - IMA: can be ligated (marginal artery of Drummond).
-  - SMA: cannot be ligated and must be repaired.
-  - IMV: can be ligated.
-  - SMV: cannot be ligated (portal vein; bowel oedema, splanchnic hypertension).
 - **Incisions:**
   - Flank.
   - Anterior subcostal or Chevron: good for obese patients, best hilar access, easy control of the aorta/IVC, both kidneys reachable, but more painful.
@@ -1138,31 +1128,14 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Drainage figures (class):** the right kidney drains substantially to interaortocaval nodes (about 13–14%); the left kidney drains to para-aortic and pre-aortic nodes, with few interaortocaval (about 3–5%).
 - **LND in cytoreductive nephrectomy:** no survival benefit. Remove enlarged nodes.
 
-### Ipsilateral adrenalectomy (standard answer)
-- **Indications:**
-  - Upper pole tumour with radiological involvement of the adrenal.
-  - Locally advanced (T3/T4) tumour.
-  - Large (>10 cm) tumour.
-  - An abnormal adrenal on CT.
-- **Otherwise, preserve the adrenal.**
-
-### Angioembolisation before nephrectomy (standard answer)
-- **Indications:**
-  - Selected IVC thrombus.
-  - Hilar mass or hilar nodes making hilar ligation difficult.
-  - Bleeding tumour.
-  - Palliation in an unfit patient.
-- **Timing:** within 24–48 hours before surgery (oedema helps dissection and reduces blood loss).
-- **Drawbacks:** post-embolisation syndrome, tumour lysis, non-target embolisation, cost.
-- Many institutions do not use routine pre-operative embolisation.
-
 ---
 
 ## 18. Renal vein and IVC tumour thrombus
 
 ### Facts
 - IVC involvement occurs in about 10% of RCCs.
-- RCC is the commonest adult tumour with an IVC thrombus. **(standard answer) Other adult tumours with an IVC thrombus:** adrenocortical carcinoma, retroperitoneal sarcoma, lymphoma, UTUC (rare). In children, Wilms tumour.
+- RCC is the commonest adult tumour with an IVC thrombus.
+- The notebook lists renal vein and IVC thrombus as a must-know topic. **[case sheet]**
 - **Terminology:**
   - **Extension:** tumour thrombus growing in the lumen.
   - **Invasion:** tumour invading the vein wall (MRI is best).
@@ -1177,7 +1150,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Filling defect.
   - Enhancing thrombus.
   - Collaterals.
-- **False positive on the right:** the right renal vein is short, and mass effect can mimic involvement. **(standard answer)**
 
 ### Mayo (Neves–Zincke) classification of tumour thrombus
 
@@ -1189,7 +1161,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | III | Intrahepatic (retrohepatic) IVC, below the diaphragm |
 | IV | Above the diaphragm or into the right atrium |
 
-- **The class gave an alternative version:** renal vein = 1, infrahepatic = 2, retrohepatic = 3, supradiaphragmatic = 4. Pratik Shah gives the same (I renal vein, II infrahepatic, III retrohepatic, IV atrium).
+- **The class gave an alternative version:** renal vein = 1, infrahepatic = 2, retrohepatic = 3, supradiaphragmatic = 4.
   - **(Correct:** use the Mayo system above, which has level 0 for renal vein only and level I for IVC ≤2 cm.**)**
 - **Ciancio subdivision of level III:**
   - IIIa: up to the hepatic vein ostia.
@@ -1207,12 +1179,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Thrombus expanding the IVC (large AP diameter at the ostium).
   - Complete occlusion.
   - When these are present, keep a graft (PTFE/Dacron) and a vascular surgeon ready. It is an injustice to the patient to find a grossly infiltrated IVC with no graft available.
-- **Supradiaphragmatic thrombus:** do a coronary angiogram as well, because CABG can be done at the same sitting while the patient is on cardiopulmonary bypass. **(standard answer)**
-
-### Peri-operative points (standard answer)
-- **LMWH from diagnosis:** reduces the risk of PE and may shrink bland thrombus.
-- **IVC filter is not routine:** it can cause contralateral renal vein thrombosis and makes thrombectomy difficult.
-- **Neoadjuvant systemic therapy to shrink the thrombus:** no guideline support.
 
 ### Surgery for a renal vein thrombus (level 0)
 - **Use a midline incision,** so that the renal vein can be controlled proximal to the thrombus first, avoiding embolisation.
@@ -1238,11 +1204,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   10. Release the clamps in sequence.
 - **Unclamping order:**
   - The class gave two versions: suprarenal first, then contralateral renal vein, then infrarenal; and infrarenal first.
-  - **(Correct:** textbooks differ. A common sequence is infrarenal IVC first, to back-bleed and de-air, then the contralateral renal vein, then the suprarenal IVC (and porta) last. The key points are de-airing before the final knot and restoring flow promptly. Pratik Shah's clamping order is: infrarenal IVC, contralateral renal vein, porta hepatis, suprarenal IVC.**)**
-- **Left-sided RCC with IVC thrombus is harder (standard answer):**
-  - The IVC is difficult to reach from the left; both colons must be mobilised.
-  - Clamping the right renal vein congests the right kidney, because the right renal vein has no collaterals. Clamp the right renal artery too, or keep the clamping time short.
-  - The left renal vein has collaterals (gonadal, adrenal, lumbar), so clamping it for a right-sided tumour is well tolerated.
+  - **(Correct:** textbooks differ. A common sequence is infrarenal IVC first, to back-bleed and de-air, then the contralateral renal vein, then the suprarenal IVC (and porta) last. The key points are de-airing before the final knot and restoring flow promptly.**)**
 - **Clamp time:** aim for an IVC clamp time under 20 minutes. A healthy kidney tolerates about 30 minutes of venous occlusion.
 - **IVC wall invasion:**
   - Resect the wall to a negative margin.
@@ -1260,7 +1222,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   5. Clamping sequence: infrarenal IVC, contralateral renal vein, porta hepatis, suprarenal IVC.
   6. Cavotomy and thrombectomy; close the IVC.
   7. Tack the liver ligaments back to prevent torsion.
-- **Haemodynamics of total IVC occlusion (standard answer):** cardiac output falls by about 40% and preload by about 60%. If BP falls by more than 30% or cardiac output by more than 50%, the patient will not tolerate clamping; bypass is needed.
 - **Indications for venovenous or cardiopulmonary bypass:**
   - Contralateral renal dysfunction.
   - Hepatic or cardiac dysfunction.
@@ -1295,6 +1256,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | BAP1 tumour predisposition | BAP1, 3p21 | Clear cell RCC | Mesothelioma, uveal melanoma |
 | Others | MITF, chromosome 3 translocation | RCC | — |
 
+- **Know the details of VHL and TSC.** **[case sheet]**
 - **MEN syndromes are not RCC syndromes.**
 - **VHL biology:**
   - pVHL (with elongin B/C and CUL2, forming an E3 ubiquitin ligase) targets HIF-α for degradation.
@@ -1316,14 +1278,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Syndromic features.
   - Specific histology (FH-deficient, SDH-deficient, BHD-type hybrid tumours, papillary type 2).
   - Not needed for an older patient with a unilateral, unifocal tumour and no family history.
-- **(standard answer) Screening for RCC (standard answer):**
-  - Not for the general population.
-  - High-risk groups:
-    - Acquired cystic kidney disease on dialysis: start screening after 3 years of haemodialysis.
-    - VHL: annual ultrasound from childhood, then MRI.
-    - TSC: periodic imaging.
-  - Native kidneys after renal transplant also need screening.
-
 ### Bilateral RCC
 - **Incidence:** 2–4% of RCCs. Synchronous or metachronous; consider hereditary syndromes.
 - **Bilateral tumours are an absolute (imperative) indication for NSS.** But first assess:
@@ -1339,7 +1293,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   3. Biopsy, then neoadjuvant targeted therapy or IO (e.g. axitinib) for 3–5 months to downsize and allow NSS. This is individualised and a shared decision, not standard.
 - **Which side first in staged surgery:**
   - The class said the larger/complex side first, citing literature that showed better survival.
-  - **(Correct/standard answer:** most texts (Campbell) advise doing the PN first on the side most suited to NSS. Once that kidney has recovered and is shown to work, do the contralateral (more complex or radical) side. The patient is then not left anephric if the first operation fails. Practice varies.**)**
+  - **(Correct:** most texts (Campbell) advise doing the PN first on the side most suited to NSS. Once that kidney has recovered and is shown to work, do the contralateral (more complex or radical) side. The patient is then not left anephric if the first operation fails. Practice varies.**)**
 
 ---
 
@@ -1379,7 +1333,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Sunitinib alone was non-inferior to CN + sunitinib in intermediate/poor-risk metastatic ccRCC.
   - Median OS was 18.4 months with sunitinib alone versus 13.9 months with CN + sunitinib.
   - **Critiques:** low-volume centres (5–10 nephrectomies per year), high tumour burden, slow accrual (450 of the planned 576 patients), and many patients did not receive the assigned therapy.
-  - Pratik Shah also notes that intermediate-risk patients and good responders who later had deferred nephrectomy did better.
 - **SURTIME:**
   - Deferred versus immediate CN.
   - 99 patients, underpowered.
@@ -1408,12 +1361,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### Metastasectomy
 - **A solitary metastasis has different biology.** Aim for complete resection (R0), to reach "no evidence of disease" (NED): CN + metastasectomy.
   - A few lung nodules in one lobe: nephrectomy + lobectomy or wedge resection.
-- **(standard answer) Favourable features (standard answer):**
-  - Solitary lesion.
-  - In the lung.
-  - Under 4 cm.
-  - Age under 60.
-  - Disease-free interval over 1 year.
 - **Alternatives to surgery:**
   - SBRT, RFA or cryoablation.
   - Brain: stereotactic radiosurgery/RT or surgery.
@@ -1423,7 +1370,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - Adjuvant pembrolizumab (KEYNOTE-564), or observation.
   - The class view was that there is no strong evidence for systemic therapy (RCC is immunogenic with spontaneous regression, immediate TKI gives no OS benefit, and toxicity is avoided).
   - **(Correct/update:** KEYNOTE-564 included M1 NED patients resected within 1 year. Adjuvant pembrolizumab for 1 year is now an option, with a weak EAU recommendation.**)**
-- **Brain metastases:** bevacizumab is relatively contraindicated (vascular leak, oedema). **(standard answer)**
 - **Liver metastases** carry a very poor prognosis.
 
 ---
@@ -1439,22 +1385,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 3. Later lines: cabozantinib (MET/AXL/VEGFR), lenvatinib.
 4. Nivolumab after TKI (CheckMate 025: OS 25 versus 19.6 months compared with everolimus).
 5. **IO-based combinations, now the standard first line.**
-- Earlier immunotherapy approaches (adoptive cell therapy, vaccines, allogeneic stem cell transplant) are of historical interest. **(standard answer)**
 
-### First-line options for clear cell RCC (standard answer, updated)
-
-| Regimen | Trial | Risk group |
-|---|---|---|
-| Pembrolizumab + axitinib | KEYNOTE-426 | All risk groups |
-| Nivolumab + cabozantinib | CheckMate 9ER | All risk groups |
-| Pembrolizumab + lenvatinib | CLEAR | All risk groups |
-| Nivolumab + ipilimumab | CheckMate 214 | Intermediate/poor risk |
-| Sunitinib or pazopanib (single TKI) | — | When IO cannot be given (cost, contraindication); favourable risk |
-| Cabozantinib | CABOSUN | Intermediate/poor risk if IO not possible |
-
+### First-line choices
 - **Very small burden, asymptomatic, favourable risk:** active surveillance with deferred systemic therapy.
 - **Sarcomatoid RCC responds particularly well to IO.**
-- **Later lines:** cabozantinib, belzutifan (LITESPARK-005), lenvatinib + everolimus, axitinib, nivolumab.
 
 ### Non-clear cell RCC
 - Guidelines are mainly for clear cell. Non-clear cell (papillary, chromophobe, others) is treated differently.
@@ -1471,7 +1405,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Toxicity:**
   - TKI: hypertension, hand–foot syndrome, diarrhoea, hypothyroidism, fatigue, mucositis.
   - IO: immune-related colitis, hepatitis, pneumonitis, thyroiditis and nephritis. IO can be nephrotoxic, so involve nephrology in a patient with a solitary kidney or CKD.
-- **(standard answer) Sorafenib (standard answer):** 400 mg BD without food. Side effects: rash, hand–foot syndrome, hypertension. TARGET trial: PFS 5.5 months versus placebo.
 - **Bone metastases:**
   - Analgesics, calcium and vitamin D.
   - Bone-targeted agents (denosumab or zoledronic acid).
@@ -1525,22 +1458,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - CT at 12, 18 and 24 months.
   - Yearly chest X-ray, or CT chest if symptoms.
 
-### EAU-type schedule (standard answer)
-
-| Risk | Imaging (CT chest/abdomen; USG/CXR acceptable for low risk) |
-|---|---|
-| Low | 12 months, then yearly or every 2 years to 5 years |
-| Intermediate | 6 months, 12 months, then yearly to 5 years, then every 2 years |
-| High | 3–6 months, then 6-monthly to 3 years, then yearly to 5 years, then every 2 years |
-
 - **(Correct:** the class schedules are reasonable. The EAU high-risk schedule is CT at 3–6 months, then 6-monthly up to 3 years, then yearly to 5 years, then every 2 years.**)**
-- **Each visit:** history, examination, creatinine/eGFR (CKD), CBC, LFT/ALP, calcium. Look for paraneoplastic recurrence.
 
-### Local recurrence after radical nephrectomy (standard answer)
-- **Rate:** about 2%. Sites: renal fossa, ipsilateral adrenal, ipsilateral nodes.
-- **Predictors:** high grade, node positivity, advanced T stage.
-- **More than 50% have metastases as well,** so do a full metastatic work-up.
-- **Management:** complete en-bloc resection with the surrounding organs (no role for debulking), or ablation, SBRT or systemic therapy.
+### Local recurrence after radical nephrectomy
 - **Example (radiology lecture):** a renal fossa recurrence invading the tail of the pancreas, needing distal pancreatectomy.
 - **Distinguish a distant solitary metastasis** (e.g. a rib) from local recurrence.
 
@@ -1552,16 +1472,17 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - A benign mesenchymal tumour (PEComa) of blood vessels, smooth muscle and fat.
 - About 80% are sporadic (single, middle-aged women). About 20% occur in TSC (multiple, bilateral, younger patients, larger and more likely to bleed).
 - **Imaging:**
-  - **CT:** macroscopic fat (negative HU, below −10 to −20; typically −20 to −100 HU) on unenhanced CT, soft tissue and vessels, **no calcification** (calcification suggests RCC).
+  - **CT:** macroscopic fat (negative HU, below −10 to −20 – the notebook gives HU below −10 as the way to tell AML from RCC **[case sheet]**; typically −20 to −100 HU) on unenhanced CT, soft tissue and vessels, **no calcification** (calcification suggests RCC).
   - **Ultrasound:** homogeneously hyperechoic with posterior acoustic shadowing.
-  - **MRI:** fat suppression and chemical shift. Fat-poor AML shows signal drop on out-of-phase images and mimics RCC; it may be operated on as RCC.
+  - **MRI:** if CT leaves doubt between RCC and AML, do a contrast-enhanced MRI of the abdomen and pelvis **[case sheet]**. Fat suppression and chemical shift. Fat-poor AML shows signal drop on out-of-phase images and mimics RCC; it may be operated on as RCC.
   - **Fat-poor (atypical) AML** enhances and needs biopsy or surgery when equivocal.
-  - Biopsy is not needed for a classic AML, which is vascular.
+  - Biopsy is not needed for a classic AML, which is vascular: avoid biopsy; AML is a radiological diagnosis. **[case sheet]**
 - **Look for:** haemorrhage, intratumoural aneurysm, and TSC features (seizures, learning disability, facial angiofibromas/adenoma sebaceum, ash-leaf macules, shagreen patch, family history, LAM).
 - **Risk factors for bleeding:**
-  - Size >4 cm.
+  - Size >4 cm. **[case sheet]**
   - Intratumoural aneurysm >5 mm.
-  - Pregnancy, or women of childbearing age.
+  - Pregnancy, or women of childbearing age. **[case sheet]**
+  - Delayed presentation. **[case sheet]**
   - TSC.
   - Non-compliance or no access to emergency care.
   - Hypertension.
@@ -1773,7 +1694,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - Renal failure: no oedema.
 > - Thyroid: no symptoms of hyper- or hypothyroidism.
 >
-> **Past / personal / family history:** comorbidities, smoking; family history of thyroid/renal tumours (Cowden: thyroid + RCC; standard answer).
+> **Past / personal / family history:** comorbidities, smoking; family history of thyroid/renal tumours (Cowden: thyroid + RCC).
 >
 > **General & systemic examination:** thyroid swelling (examine fully); no nodes or oedema.
 >
@@ -2143,7 +2064,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 > - Metastasis: no cough, bone pain or weight loss.
 > - Bleeding: no anticoagulants.
 >
-> **Past / personal / family history:** comorbidities, smoking, family history (standard answer: record).
+> **Past / personal / family history:** comorbidities, smoking, family history.
 >
 > **General & systemic examination:** normal.
 >
@@ -2460,7 +2381,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 >
 > **Past / personal / family history:** non-smoker; occasional alcohol.
 >
-> **General & systemic examination:** pallor, nodes (supraclavicular), **testicular examination** (standard answer).
+> **General & systemic examination:** pallor, nodes (supraclavicular).
 >
 > **Local examination:** **ill-defined left flank lump 10 × 8 cm, firm, moves with respiration, ballotable, bimanually palpable; fullness of the left renal angle; loss of resonance.**
 >
@@ -2861,11 +2782,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Why remove the specimen outside Gerota's fascia? | ≈25% have microscopic perinephric fat involvement |
 | Which trial showed no benefit of LND in cN0 RCC? | EORTC 30881 |
 | Blute criteria for LND? | Grade 3/4, sarcomatoid, ≥10 cm, pT3/pT4, necrosis (≥2 → LND) |
-| Indications for ipsilateral adrenalectomy? | Radiological adrenal involvement, upper pole large/locally advanced tumour |
 | Mayo levels of tumour thrombus? | 0 renal vein; I IVC ≤2 cm; II infrahepatic; III retrohepatic below diaphragm; IV supradiaphragmatic/atrium |
 | Incision for renal vein thrombus? | Midline (proximal vein control first) |
 | Order of IVC clamping? | Infrarenal IVC → contralateral renal vein → suprarenal IVC (± Pringle) |
-| Why is a left-sided tumour with IVC thrombus harder? | IVC access from left; right renal vein has no collaterals (clamping congests right kidney) |
 | Post-op day-4 hypotension after IVC thrombectomy? | Pulmonary embolism until proved otherwise – echo, CTPA |
 | VHL gene and locus? | VHL tumour suppressor, 3p25 |
 | What does pVHL do? | Targets HIF-α for degradation; loss → HIF accumulation → VEGF/PDGF |
@@ -2883,7 +2802,6 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Chemotherapy in RCC? | No role in ccRCC; gemcitabine–cisplatin for collecting duct/medullary |
 | Adjuvant therapy with OS benefit? | Pembrolizumab × 1 year (KEYNOTE-564) |
 | KEYNOTE-564 eligibility? | ccRCC: pT2 G4/sarcomatoid, pT3, pT4, N+, or M1 NED within 1 year |
-| Favourable features for metastasectomy? | Solitary, lung, <4 cm, disease-free interval >1 year, good PS |
 | Cell of origin of ccRCC and chromophobe? | ccRCC – proximal tubule; chromophobe/oncocytoma – intercalated cells of collecting duct |
 | IHC to confirm renal origin of a metastasis? | PAX8, CA-IX, CD10, RCC marker |
 | IHC to separate oncocytoma from chromophobe? | CK7, CD117, Hale's colloidal iron |
