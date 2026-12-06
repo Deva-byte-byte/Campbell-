@@ -25,7 +25,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 
 - **ATLS first, urology second.** The first sentence in every trauma answer: *"I will assess airway, breathing and circulation, resuscitate, and find out whether the patient is haemodynamically stable."*
 - Then: primary survey → resuscitation → secondary survey (head to toe) → FAST → decide stable vs unstable → imaging (contrast CT in stable patients) → grade the injury → management by stability and grade → monitoring → follow-up for late complications.
-- **Three factors decide surgery in renal trauma** (Pratik Shah): haemodynamic stability, accurate staging, associated organ injury.
+- **Three factors decide surgery in renal trauma** (standard answer): haemodynamic stability, accurate staging, associated organ injury.
 - Multidisciplinary from the start: general surgery, orthopaedics, interventional radiology, anaesthesia/ICU.
 - Think **top to bottom** for haematuria after trauma: kidney (parenchyma, PCS, pedicle), ureter, bladder, urethra.
 
@@ -50,11 +50,11 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 - Pelvis: pelvic compression test, perineal/scrotal haematoma (lift the scrotum), blood at the meatus.
 - External genitalia, PR (high-riding prostate, rectal injury, anal tone), spine and limbs.
 
-### Features that suggest renal injury (Pratik Shah)
+### Features that suggest renal injury (standard answer)
 - Trauma at or below the anterior axillary line, flank haematoma, flank tenderness, rib fractures, penetrating injury to the flank/lower chest.
 - **Degree of haematuria does not correlate with the severity** of renal injury (pedicle avulsion/thrombosis and PUJ disruption may have no haematuria).
 
-### Children are different (Pratik Shah)
+### Children are different (standard answer)
 - More prone to renal injury: less perinephric fat, weak abdominal muscles, lower kidney position, pliable thoracic cage, pre-existing anomalies.
 - Less tendency to haematuria; **hypotension appears late** (high sympathetic tone) — image a child with >5 RBC/HPF whether or not hypotensive.
 
@@ -82,7 +82,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 - **Phases:** arterial/early (vascular injury, active extravasation, pseudoaneurysm), **nephrographic (~80–100 s)** (parenchymal lacerations, enhancement) and **delayed excretory (~10 minutes)** — collecting system injury and urine extravasation are missed without the delayed phase.
 - **Ask for the delayed (urographic) images** when haematuria is present — in class the student was reminded that a CT for trauma must include the delayed film to check the integrity of the PCS.
 - CT tells: contralateral kidney, parenchymal lacerations, urinary extravasation, vascular injury, retroperitoneal haematoma size, associated solid organ and bowel injury.
-- **CT signs of major injury (Pratik Shah):** medial haematoma (vascular injury), medial urinary extravasation (PUJ/pelvic injury), global absence of parenchymal enhancement (renal artery thrombosis); or two of: haematoma >3.5 cm, medial laceration, vascular contrast extravasation.
+- **CT signs of major injury (standard answer):** medial haematoma (vascular injury), medial urinary extravasation (PUJ/pelvic injury), global absence of parenchymal enhancement (renal artery thrombosis); or two of: haematoma >3.5 cm, medial laceration, vascular contrast extravasation.
 - **Venous injury on CT:** medial haematoma with normal arterial perfusion, normal parenchyma and contrast in the PCS.
 - **Reading a trauma CT systematically:** name the study and phase → solid organs (liver, spleen, pancreas) → bowel and free gas → right kidney → left kidney (enhancement, lacerations, depth, PCS involvement on delayed films, haematoma size and whether confined to Gerota's fascia, active extravasation, artery visualisation) → ureters and bladder → bones → AAST grade.
 - Note incidental findings (e.g. a small calculus in the contralateral kidney).
@@ -139,7 +139,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 
 ### Angioembolisation
 - **Indications:** active contrast extravasation (blush) in a stable or transiently responding patient, pseudoaneurysm, AV fistula, delayed/secondary haemorrhage, persistent haematuria; selected grade IV–V in a stable patient.
-- Superselective embolisation preserves parenchyma; may need repeat. Post-embolisation fever → culture urine/blood, CT for collection; aspirate if fever persists >96 h (Pratik Shah).
+- Superselective embolisation preserves parenchyma; may need repeat. Post-embolisation fever → culture urine/blood, CT for collection; aspirate if fever persists >96 h (standard answer).
 - **Endovascular stenting** for an intimal tear/incomplete renal artery occlusion seen early (within a few hours) — can be tried when the artery is not completely avulsed.
 
 ### Exploration
@@ -255,7 +255,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 - Sites in gynaecological surgery: at the **infundibulopelvic ligament**, where the **uterine artery** crosses the ureter, and at the **vaginal cuff/anterior fornix** — mostly the distal third.
 - **Mechanisms:** ligation, crush (clamp), transection/laceration, suture through the ureter, thermal (cautery) injury, devascularisation (ischaemic necrosis presents late — 1–4 weeks).
 
-### When to suspect (Pratik Shah)
+### When to suspect (standard answer)
 - Penetrating trauma, blunt trauma with gross haematuria, significant deceleration, associated organ injury.
 - After pelvic surgery: flank pain, fever, ileus, prolonged drain output (check drain fluid creatinine), urine leak per vagina (ureterovaginal fistula), anuria (bilateral ligation or solitary kidney), rising creatinine, urinoma.
 
@@ -294,7 +294,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 
 ## 10. Bladder injury: intraperitoneal and extraperitoneal rupture
 
-### Facts (Pratik Shah)
+### Facts (standard answer)
 - 85–90% of bladder ruptures have a pelvic fracture, but only 5–10% of pelvic fractures have a bladder rupture.
 - **Intraperitoneal rupture:** blow to a full bladder (dome is the weakest part); also during cystoscopy/TURBT, MCU under anaesthesia, spontaneous rupture of a diseased bladder.
 - **Extraperitoneal rupture:** pelvic fracture (bone spicule or shearing of fascial attachments); commonest type overall.
@@ -313,7 +313,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 
 ### Management
 - **Extraperitoneal:** urethral catheter drainage for ~2 weeks (large-bore catheter, ensure free drainage), antibiotics, then cystogram before catheter removal; **do not disturb the perivesical haematoma**.
-- **Indications for surgery (Pratik Shah):** intraperitoneal rupture, penetrating injury, inadequate drainage (clots), bladder-neck injury, associated rectal/vaginal injury, open pelvic fracture, bone fragments in the bladder, and when laparotomy is being done for other reasons (also during ORIF of the pelvis — repair extraperitoneal tear at the same time).
+- **Indications for surgery (standard answer):** intraperitoneal rupture, penetrating injury, inadequate drainage (clots), bladder-neck injury, associated rectal/vaginal injury, open pelvic fracture, bone fragments in the bladder, and when laparotomy is being done for other reasons (also during ORIF of the pelvis — repair extraperitoneal tear at the same time).
 - **Intraperitoneal:** laparotomy, two-layer closure, inspect bowel, drain; catheter ± SPC (urethral catheter alone is often enough after repair in uncomplicated cases **(standard answer)**). Conservative management of intraperitoneal rupture is reported only in very selected cases (small iatrogenic perforation, no peritonitis).
 - **Complications:** sepsis, clot retention, fistula (vesicovaginal, vesicocutaneous), urinoma, incontinence (bladder-neck injury).
 
@@ -386,7 +386,7 @@ Compiled from the trauma cases discussed in the ward-round and OSCE classes (a 2
 - **Indications for exploration:** testicular rupture (tunical disruption), large or expanding haematocele, penetrating injury, uncertain imaging. Early exploration saves the testis (debride extruded tubules, close tunica; tunica vaginalis graft if needed).
 - Small haematoceles with intact tunica: scrotal support, analgesia, ice.
 
-### Penile amputation (Pratik Shah)
+### Penile amputation (standard answer)
 - Transport the amputated part wrapped in saline-moistened gauze in a sterile plastic bag, placed in a second bag of ice slush (ice must not touch the tissue).
 - **Warm ischaemia tolerance ~6 hours; cold ischaemia up to ~16 hours** (Pratik Shah figures).
 - **Microsurgical replantation:** urethra and corpora approximation then dorsal artery, dorsal veins and dorsal nerves microanastomosis (Pratik Shah listed the sequence artery → vein → nerve → urethra → corpora; the usual operative order is urethra and corpora first for a stable base, then microvascular and nerve repair **(standard answer)**).
