@@ -1,6 +1,6 @@
 # PUJ Obstruction – Practical Exam Notes
 
-Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy with infected hydronephrosis and 51-year-old man with duplex upper-moiety PUJO), the "multiple PUJO scenarios" class (48-year-old woman with a crossing vessel, 4-year-old girl, the antenatal/postnatal ultrasound protocol, NORA and diuretic protocols with a nuclear medicine specialist), the fourth PUJO session (24-year-old with paper-thin kidney, 2-month-old with a palpable kidney, 52-year-old with a parapelvic cyst mimic, and the postnatal hydronephrosis talk), the pyeloplasty/endopyelotomy lecture with the expert follow-up talk and the live ultrasound demonstration of AP-diameter measurement, the 68-year-old woman with right PUJO and left papillary necrosis with sepsis, the prenatal hydronephrosis case series from the paediatric class, the duplex lower-moiety PUJO and other ward-round cases, and the renogram teaching from the nuclear medicine classes. Megaureter, VUR and PUV are covered in their own notes and appear here only where they bear on PUJO. Every point taught or asked is included, arranged by topic, with repeated points merged. Anything added from textbooks/guidelines (mainly Pratik Shah's notes, Part 2, PUJO chapter p456, and Campbell) is marked **(standard answer)**. Points from the handwritten *urology case sheets* notebook are marked **[case sheet]**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case class (11-year-old boy with infected hydronephrosis and 51-year-old man with duplex upper-moiety PUJO), the "multiple PUJO scenarios" class (48-year-old woman with a crossing vessel, 4-year-old girl, the antenatal/postnatal ultrasound protocol, NORA and diuretic protocols with a nuclear medicine specialist), the fourth PUJO session (24-year-old with paper-thin kidney, 2-month-old with a palpable kidney, 52-year-old with a parapelvic cyst mimic, and the postnatal hydronephrosis talk), the pyeloplasty/endopyelotomy lecture with the expert follow-up talk and the live ultrasound demonstration of AP-diameter measurement, the 68-year-old woman with right PUJO and left papillary necrosis with sepsis, the prenatal hydronephrosis case series from the paediatric class, the duplex lower-moiety PUJO and other ward-round cases, and the renogram teaching from the nuclear medicine classes.) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. Megaureter, VUR and PUV are covered in their own notes and appear here only where they bear on PUJO. Every point taught or asked is included, arranged by topic, with repeated points merged. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
 
 1. The case flow for a PUJO case
 2. The standard case sheet: history
@@ -76,7 +76,9 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 | Associated nausea/vomiting, sweating | Severity |
 | Episodes in the past; what was done | |
 
-- **Dietl's crisis:** severe acute attack of abdominal/loin pain with nausea and vomiting associated with an increased urine output that distends the renal pelvis **(standard answer)**. In a child of 10–11 a diuresis-related pain is unlikely; in a 20–30-year-old (alcohol) it is plausible. Elicit it, but in a short case say "no specific aggravating or relieving factors" and bring Dietl's crisis out only if asked.
+- **Characterise the flank pain** [case sheet]: dull aching or colicky; intermittent or continuous; radiating or non-radiating; progression (e.g. initially mild, now moderate); associated fever, nausea / vomiting; aggravated by exertion or posture (standing); relieved by medication / rest.
+
+- **Dietl's crisis — ask for it in the history:** pain precipitated by a fluid load, with the pain relieved (and the swelling decreasing) after passing a large amount of urine. [case sheet] In a child of 10–11 a diuresis-related pain is unlikely; in a 20–30-year-old (alcohol) it is plausible. Elicit it, but in a short case say "no specific aggravating or relieving factors" and bring Dietl's crisis out only if asked.
 - **Crossing vessels cause intermittent, not constant, obstruction:** the pelvis fills, sags over the vessel and kinks; with a change of posture the kink straightens and a large volume of urine passes with relief of pain. This *is* the typical Dietl's picture. (A student answer that "Dietl's crisis is not associated with crossing vessels" was corrected in class.) Constant extrinsic compression is the picture of retroperitoneal fibrosis or malignancy.
 
 ### History of presenting illness: fever
@@ -84,6 +86,13 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 
 ### Lump (child)
 - When noticed, by whom, size change, **whether it varies in size** (a tense kidney during Dietl's crisis can disappear in 48 hours after the crisis settles).
+
+### Extra history points for PUJO [case sheet]
+- Take the history routinely as for flank pain / flank mass, then add:
+  1. **Antenatal history** (details as in the paediatric case sheet).
+  2. **Dietl's crisis** (above); **history of trauma**.
+  3. **Causes of secondary PUJO in adults:** renal calculi; previous surgery; TB; ureteric malignancy.
+  4. **In children:** VUR or an obstructive megaureter can kink the ureter → secondary PUJO.
 
 ### Negative history (grouped by disease)
 - **Stone disease:** no lithuria, haematuria, burning micturition, strangury; no previous stone passage (3–4 stone-related questions must be ready to rule stone out).
@@ -101,14 +110,14 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 
 ### Antenatal, birth and developmental history (child)
 - Antenatal scans: hydronephrosis, **AP diameter of the renal pelvis and the gestational age at which it was seen**, oligohydramnios, the opposite kidney, ureter, bladder.
-- Full term/preterm, mode of delivery, cried at birth, NICU stay.
+- In children take the birth and developmental history [case sheet]: full term/preterm, mode of delivery, cried at birth, NICU stay.
 - Postnatal scans and events; immunisation; milestones; growth, failure to thrive, recurrent febrile illnesses.
 - **Use judgement:** in a 1-year-old the antenatal history is very important; in an 11-year-old a short "antenatal, birth and postnatal history uneventful, immunised, milestones normal" is enough. Digging hard for antenatal hydronephrosis in an older child tells the examiner you know the diagnosis.
 
 ### Personal and family history
-- Diet, sleep, bowel and bladder habits, addictions (adults), fluid intake.
+- Diet, habits, addictions (adults), sleep, bowel and bladder habits, appetite, allergies, fluid intake. [case sheet]
 - Family: similar complaints, renal disease (PUJO is occasionally familial), consanguinity.
-- Female adults: menstrual and obstetric history; antenatal scans done during pregnancy may have shown the kidneys.
+- Female adults: **do not forget the menstrual and obstetric history** [case sheet]; antenatal scans done during pregnancy may have shown the kidneys.
 
 ### Summarise the history
 - *"So this is an 11-year-old boy with right flank pain of 2 weeks and high-grade fever with chills of 7 days, with no LUTS or previous episodes; I suspect right pyelonephritis and would look for an underlying cause – obstruction (stone, congenital PUJ/VUJ obstruction), reflux, or rarely an infected cyst."*
@@ -122,8 +131,6 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 
 **Abdominal mass in a child [case sheet]:** hydronephrosis, Wilms tumour, neuroblastoma, MCDK (neonate).
 
-**Cystic lump in a child (standard answer):** ARPKD, MCDK, hydronephrosis (PUJO, VUJO), cystic Wilms tumour.
-
 **Flank pain + fever (class):** pyelonephritis; infected obstruction from stone; infected congenital obstruction (PUJO/VUJO, megaureter); infected cyst; perinephric abscess. In a 24-year-old the two differentials worth naming are "stone disease with infection" and "simple pyelonephritis"; anything beyond needs a reason from the history.
 
 ---
@@ -133,12 +140,13 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### General examination
 - Temperature, pulse, BP (hypertension), respiratory rate, SpO2, pallor, oedema, facial puffiness, lymphadenopathy, hydration.
 - Child: weight, height, growth chart, features of syndromes (VATER).
-- **Interpret, don't just record:** "Respiratory rate 20 and diastolic 90 in a 24-year-old are not normal; they are explained by pain and fever." **qSOFA** respiratory-rate cut-off is ≥22/min **(standard answer)** (asked in class; the candidate was unsure between 16 and 22).
+- **Interpret, don't just record:** "Respiratory rate 20 and diastolic 90 in a 24-year-old are not normal; they are explained by pain and fever." The **qSOFA** respiratory-rate cut-off was asked (the candidate was unsure between 16 and 22).
 
 ### Per abdomen
 - **Inspection:** fullness in the loin/renal angle, visible lump moving with respiration, scars.
+- **Always mention the hernial sites.** [case sheet]
 - **Palpation:** renal angle tenderness, lump in the lumbar region – size, surface, consistency (cystic, tense), bimanually palpable, ballotable, moves with respiration.
-- **Renal vs liver/splenic lump (asked as an MBBS-level question, must be answered):**
+- **Renal vs liver/splenic lump (asked as an MBBS-level question, must be answered)** — features of a renal lump: fingers can be insinuated beneath the costal margin; bimanually palpable; ballotable; anterior band of colonic resonance on percussion; moves with respiration [case sheet]:
 
 | Feature | Renal lump | Liver/spleen |
 |---|---|---|
@@ -148,7 +156,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 | Percussion | Band of colonic resonance anteriorly | Dull, continuous with liver/splenic dullness |
 | Movement with respiration | Yes, less | Yes, more |
 
-- **Why is the kidney ballotable?** Not because of a long pedicle. It is because the kidney is surrounded by perinephric fat (a soft, low-density medium) that gives it space to move – the same principle as a fetus surrounded by liquor.
+- **Why is the kidney ballotable?** Not because of a long pedicle. It is because the kidney is surrounded by low-density perinephric fat that gives it space to move and allows ballottement of the kidney on its pedicle – the same principle as a fetus surrounded by liquor (ballottement is classically felt in the fetus). [case sheet]
 - **Perinephric abscess vs hydronephrotic kidney:** local rise of temperature, oedema of the skin, marks of the bedsheet/clothes on the skin, hip held in flexion (psoas spasm), tenderness.
 - Suprapubic fullness, external genitalia (phimosis in a boy with infection, meatus), circumcision status.
 
@@ -165,6 +173,10 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### Provisional diagnosis (how to say it)
 - *"Right-sided pyelonephritis, probably due to an obstructive cause – infected hydronephrosis from congenital PUJ obstruction – to be differentiated from stone disease and VUR."*
 - After imaging: *"Right PUJ obstruction with infected hydronephrosis, with preserved/poor function."* Use "poorly functioning" until the renogram proves "non-functioning".
+
+### Basic urine tests [case sheet]
+- **Sample for urine routine/microscopy and culture:** fresh, clean-catch, midstream.
+- **Dipstick:** nitrites — detect bacteria (nitrates converted to nitrites); peroxidase test — haemoglobin; leucocyte esterase — suggests WBCs.
 
 ---
 
@@ -184,29 +196,11 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - High insertion of the ureter (usually secondary rather than primary).
 
 **Extrinsic:**
-- Crossing (lower-polar) vessels – found in 40–63% of adults with PUJO (Quillin) **(standard answer)**. The vessel often accompanies an intrinsic lesion; the dilated pelvis drapes over it.
+- Crossing (lower-polar) vessels. Know the terms **accessory / aberrant vessel** and the **anteriorly crossing posterior segmental vessel**. [case sheet] The vessel often accompanies an intrinsic lesion; the dilated pelvis drapes over it.
 - Bands, adhesions, kinks.
 
 **Acquired/secondary:**
 - VUR (kinking of a tortuous ureter), stone, post-operative scarring, post-inflammatory (TB), upper tract urothelial carcinoma.
-
-### Terminology (standard answer)
-- **Aberrant vessel:** arises from a vessel other than the aorta or main renal artery. **Accessory vessel:** additional vessel supplying the same segment (lower-pole accessory vessels are the usual crossing vessels). Examiners prefer the term **crossing vessel**.
-- **Primary vs secondary PUJO:** primary has a funnel-shaped pelvis even when large and needs surgical correction; secondary (to a dilated, kinked ureter) gives an "inverted L" shape and often improves when the underlying cause is treated.
-- **Kaff's classification:** volume-dependent (intrinsic; appears with a fluid load) vs pressure-dependent (extrinsic compression).
-
-### Presentation (standard answer)
-- Fetal: antenatal hydronephrosis (commonest presentation today; prenatal USG anomaly in 1–3% of pregnancies).
-- Neonate: palpable flank mass.
-- Infant: UTI, vomiting, failure to thrive, raised creatinine (bilateral/solitary).
-- Child/adult: intermittent flank/abdominal pain ± nausea, vomiting (Dietl's crisis), haematuria after minor trauma, UTI/pyonephrosis, secondary stones, hypertension, incidental finding.
-- Usual adult age 20–40 years.
-- **Why does a congenital lesion present in adult life?** Progressive replacement of muscle by collagen, increased diuresis (alcohol, fluid), infection, secondary stone, trauma, change in collagen of the renal pelvis; ultimately an enigma.
-- **Pain in hydronephrosis:** capsular stretch and cytokines released from urothelial stretch.
-- **Haematuria in PUJO:** spontaneous or after minor trauma, infection or stone.
-
-### Associated anomalies (standard answer)
-- Contralateral PUJO 10–40%; VUR (usually low grade) 5–20% (Pratik Shah; Campbell quotes lower figures in some series); contralateral MCDK, renal agenesis, dysplasia; imperforate anus, VATER association; duplex kidney (usually lower-moiety PUJO); horseshoe kidney.
 
 ---
 
@@ -225,6 +219,8 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 5. Calyceal dilatation: **central vs peripheral**.
 6. Ureter: seen/not seen, dilated or not, to what level.
 7. Bladder: wall thickness, pre- and post-void volume, ureterocele, dilated distal ureters behind the bladder.
+8. Posterior urethra (in children).
+- The notebook list for every USG: parenchymal thickness, echogenicity, CMD, PCS dilatation, AP diameter of the pelvis (at the level of the hilum), ureter, bladder; posterior urethra in children. [case sheet]
 - Plus (antenatal) amniotic fluid; plus signs on radiology (e.g. abrupt cut-off at the PUJ, ballooned pelvis, internal echoes).
 - **Example of an inadequate report** (11-year-old): "gross hydronephrosis, abrupt cut-off at PUJ, dense echoes, irregular bladder wall 5.2 mm". Missing: AP diameter, parenchymal thickness and echogenicity, central/peripheral calyces, ureter, pre/post-void volumes.
 
@@ -250,13 +246,10 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - Variation between centres (e.g. 31, 34, 27 mm over one week in three centres) comes from hydration, bladder filling, position and measurement technique, not from reflux.
 - **Example from practice:** a boy advised bilateral pyeloplasty at 3 months needed only one side. Six years later every non-specific pain sends him to a sonologist who reports "PUJ obstruction" on the unoperated side; that kidney drains well – the AP diameter drops in prone.
 
-### Ultrasound features: hydronephrosis vs cysts (standard answer)
-- Hydronephrosis: central dilatation; all dilated calyces communicate with the pelvis.
-- Polycystic/multicystic kidney: multiple non-communicating cysts throughout.
+### Dilated pelvis with undilated calyces; parapelvic cyst
+- **Dilated pelvis with undilated calyces** → probably a large extrarenal pelvis, which takes the maximum brunt of the PUJO (and protects the parenchyma). [case sheet]
+- **Parapelvic cysts** are the cysts that usually compress the upper ureter. [case sheet]
 - **Parapelvic cyst** can mimic a dilated pelvis on ultrasound (see Case 6): the calyces are not dilated; on CT it does not opacify and does not communicate with the calyces. A good sonologist will say "dilated extrarenal pelvis or parapelvic cyst; calyces not dilated".
-
-### Doppler (standard answer)
-- Resistive index ≥0.70 (adults) or a difference of >0.1 between kidneys suggests obstruction; ureteric jets reduced on the obstructed side. Children normally have RI >0.7.
 
 ---
 
@@ -264,7 +257,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 
 ### Ways of grading hydronephrosis on ultrasound
 1. APD (anteroposterior renal pelvic diameter).
-2. SFU (Society for Fetal Urology) grading.
+2. SFU (Society for Fetal Urology) grading (know it) [case sheet].
 3. Onen grading and modified Onen grading.
 4. UTD (urinary tract dilatation) classification.
 5. Radiological (IVU) grading.
@@ -294,14 +287,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - Key message: **stop using "hydronephrosis"** because it implies obstruction in every reader's mind (like "pus cells" implies infection); use **urinary tract dilatation**, which covers anything from top to bottom.
 - Parameters: APD, central/peripheral calyceal dilatation, parenchymal thickness, parenchymal appearance (echogenicity, CMD, cysts), ureter, bladder, and (antenatal) unexplained oligohydramnios.
 
-| Category | Antenatal (A) | Postnatal (P) |
-|---|---|---|
-| Normal | APD <4 mm (16–27 wk), <7 mm (≥28 wk) | APD <10 mm, no calyceal dilatation |
-| Low risk | **A1:** APD 4–<7 mm (16–27 wk) or 7–<10 mm (≥28 wk) ± central calyceal dilatation | **P1:** APD 10–<15 mm or central calyceal dilatation |
-| Intermediate | **A2–3:** APD ≥7 mm (16–27 wk) or ≥10 mm (≥28 wk), or peripheral calyceal dilatation, or abnormal parenchyma/ureter/bladder, or unexplained oligohydramnios | **P2:** APD ≥15 mm or peripheral calyceal dilatation or dilated ureter |
-| High | (as A2–3) | **P3:** any of the above + abnormal parenchymal thickness/echogenicity or abnormal bladder |
-
-**(standard answer for the exact cut-offs; the class described them broadly correctly.)**
+- **UTD classification as in the notebook** [case sheet]: antenatal (second-trimester and third-trimester criteria) and postnatal (low, intermediate and high risk). **Advantages:** low risk → follow-up; intermediate risk → follow-up, surgery if it worsens; high risk → surgery.
 
 - **Antenatal A2–3:** repeat scan every 4 weeks till birth; consider delivery at a higher centre; counsel parents.
 - **Postnatal follow-up (class):** P1 repeat USG within 1–6 months; P2 at 1–3 months (+ renogram/VCUG as indicated); P3 within 1 month.
@@ -314,13 +300,14 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 7. Antenatal and postnatal hydronephrosis (the PUJO-relevant protocol)
 
 ### What the obstetrician must tell you
+- Read about antenatal hydronephrosis in detail. [case sheet]
 - "Moderate to gross hydronephrosis" means nothing. Ask: what is the status of the other kidney; is there an associated hydroureter; what is the APD (or SFU grade) and at what gestation; amniotic fluid; bladder.
 - **If amniotic fluid is normal up to the third trimester there is nothing much to worry about;** the baby can be delivered normally and treated later. Unilateral PUJO does not cause oligohydramnios.
 
 ### Timing of the first postnatal ultrasound
-- **Not within the first 48 hours:** the neonate is relatively dehydrated (and oliguric), so hydronephrosis is underestimated.
+- **Not within the first 48 hours** [case sheet]: the neonate is relatively dehydrated (and oliguric), so hydronephrosis is underestimated.
 - Do it at 48–72 hours or later; experts wait 5–7 days (one waits about 7–10 days for unilateral disease, another calls the patient back at about a week).
-- **Exceptions – scan within 24–48 hours (before mother and baby go home):** suspected PUV/lower tract obstruction, bilateral hydronephrosis, solitary kidney with hydronephrosis (especially APD >15 mm in the third trimester), oligohydramnios.
+- **Exceptions – scan within 24–48 hours (before mother and baby go home)** (the notebook lists PUV and a solitary kidney with hydronephrosis [case sheet]): suspected PUV/lower tract obstruction, bilateral hydronephrosis, solitary kidney with hydronephrosis (especially APD >15 mm in the third trimester), oligohydramnios.
 - **Serum creatinine** in the first 48 hours reflects maternal levels; repeat after the oliguric and polyuric phases (about 2 weeks, ideally 4–6 weeks).
 
 ### First postnatal scan normal (prenatal hydronephrosis)
@@ -355,7 +342,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ## 8. CT, MRU, IVU, RGP and Whitaker: role of each
 
 ### No CT in children
-- **In the paediatric age group (up to about 15–16 years) do not do CT/CT urography to evaluate hydronephrosis.** A good ultrasound gives the anatomy; the renogram gives the function; biochemistry; very rarely a VCUG. Stones are uncommon in young children; history, ultrasound and an X-ray KUB exclude them.
+- **In the paediatric age group (up to about 15–16 years) do not do CT/CT urography to evaluate hydronephrosis** unless the USG leaves a doubt — only USG + DTPA/MAG3/EC [case sheet]. A good ultrasound gives the anatomy; the renogram gives the function; biochemistry; very rarely a VCUG. Stones are uncommon in young children; history, ultrasound and an X-ray KUB exclude them.
 - A US study found about 56% of paediatric radiation exposure came from CT; one CT IVP is more than 100 chest X-rays; gonads/ovaries are exposed. Even with paediatric low-dose protocols, in the exam **avoid CT in children**; if shown a CT IVP in a child, say "this investigation was not needed".
 - If anatomy is ambiguous (ectopic insertion, duplex), **MRU** gives every detail without radiation (needs sedation, as CT does).
 - If the surgeon is unsure of the anatomy of the PUJ (rotation, approach), a retrograde study just before pyeloplasty can be done instead of CT.
@@ -365,18 +352,10 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - In infection with a severely obstructed paper-thin kidney, CT before drainage adds little; the CT will not show excretion and cannot be used to call a kidney "non-functioning". Drain first.
 - **Contrast CT does not measure function** (it shows vascularity/enhancement only). **(Correct: CT IVP reconstructions can make a poorly functioning kidney look good; always do a renogram when function is in question.)**
 - Read with careful words: on a single-time-point image you cannot say "delayed drainage"; say "excreting". Comment on parenchymal thickness and every finding (e.g. a small stone in the other kidney).
-- **Signs of PUJO on IVU/CTU (standard answer):** dilated PCS, delayed contrast clearance, abrupt narrowing at the PUJ, normal-calibre or non-visualised ureter. A good opacification on IVU implies some function (IVU needs about 20–25% function; GFR 20–30 mL/min).
-- **CECT vs IVU (standard answer):** no bowel preparation, anatomy seen even without function, parenchymal thickness, crossing vessel/external compression, ureteric mass; one-time radiation acceptable in an adult.
-
-### MR urography (standard answer)
-- Gadolinium + furosemide, T1-weighted: calyceal transit time <4 min normal, 4–8 min equivocal, >8 min obstruction; good anatomical and functional detail without radiation; needs sedation in children.
+- **For PUJO in an adult: contrast-enhanced CT (CT urogram) with a delayed phase**; also look for **crossing vessels** — an accessory lower-polar artery or an anteriorly crossing posterior segmental artery (as written) **(Correct: crossing vessels are usually anterior lower-pole segmental or accessory vessels)**. [case sheet]
 
 ### RGP
 - See section 14 for the policy (adults: on table before pyeloplasty; children: rarely needed). It delineates the distal ureter, confirms the diagnosis, and helps decide the incision.
-- **Hydronephrotic drip (standard answer):** when the ureteric catheter crosses the obstructed PUJ, urine drips from its outer end; historically confirmed position before fluoroscopy.
-
-### Whitaker test (standard answer)
-- PCN needle + bladder catheter; saline infused at 10 mL/min; renal pelvic pressure minus bladder pressure: <15 cmH2O unobstructed, 15–22 equivocal, >22 obstructed. Measures pressure and flow across the PUJ. Indications: equivocal non-invasive tests, persistent pain with a non-obstructive renogram. Practically obsolete.
 
 ---
 
@@ -390,19 +369,21 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 3. As a **baseline** for comparison after surgery (and medico-legally: document poor function before you touch a kidney, or later loss will be attributed to you).
 4. To decide whether to **keep the kidney or remove it** (nephrectomy if DRF <10–15%).
 - Even if the examiner says "it is obviously obstructed", give all four reasons, then say "this is why I want a renogram".
+- **The notebook's list** [case sheet]: a DTPA scan is for (1) confirmation of obstruction, (2) differential function, (3) follow-up. Advantages of DTPA / MAG3 / EC over CT (= indications for a renogram in spite of a diagnostic CT): (1) no radiation; (2) quantification of renal function (<40% → indication for surgery); (3) differentiates a non-obstructed dilated pelvis from true obstruction; (4) baseline for post-operative comparison; (5) nephrectomy planning. Know all the details of the renogram.
 
 ### Which tracer
 - **MAG3, or EC in its absence (EC is used in India because it is made locally and cheaper; qualitatively, quantitatively and in imaging it is interchangeable with MAG3).** Both are tubular agents, highly protein bound (stay in the vascular compartment) and extracted mostly in one pass, so background activity is low, images are sharp and DRF is more accurate.
 - DTPA is glomerular, poorly protein bound (<5%), takes 4–5 passes to be extracted (about 20% extraction per pass), leaks into the extravascular space → high background, blurred images, fallacious DRF in hydronephrotic or immature kidneys. Its unique advantage: it **gives GFR**, which EC/MAG3 do not (they give tubular clearance/ERPF).
 - **Avoid DTPA in infants:** the class said "never below 2 years"; the nuclear physicians said "under 1 year" (6 months theoretical cut-off), and one said after 3 months DTPA works as well. **(Correct: tubular agents – MAG3/EC – are preferred in infants under 1 year and whenever function is impaired (creatinine above about 2–3 mg/dL); EANM recommends MAG3 for obstruction at any age.)**
-- In an adult with normal function and normal creatinine, DTPA and EC give similar information; images are "cosmetically better" with EC.
+- In an adult with normal function and normal creatinine, DTPA and EC give similar information; images are "cosmetically better" with EC. **EC images are better than DTPA in deranged renal function.** [case sheet]
+- **Notebook rule:** MAG3 / EC if creatinine >2.5 mg/dL, and in children under 3 months. [case sheet]
 - **DMSA** gives the most accurate pure DRF (no background), useful when deciding whether to keep a grossly hydronephrotic or ectopic kidney, but tells nothing about drainage.
 
 ### Protocol (class consensus)
-- **F0 is the default:** a meta-analysis of 17 years' pooled data found F0 best irrespective of the degree of hydronephrosis; EANM and SNMMI agreed a joint protocol in 2019 endorsing F0; Ramesh Babu's Indian comparison found F0 at least as good as F-15. F0 = tracer and furosemide together, single prick (ideal in children; shorter study).
+- **F0 is the default** (F−15 for a grossly dilated system) [case sheet]: a meta-analysis of 17 years' pooled data found F0 best irrespective of the degree of hydronephrosis; EANM and SNMMI agreed a joint protocol in 2019 endorsing F0; Ramesh Babu's Indian comparison found F0 at least as good as F-15. F0 = tracer and furosemide together, single prick (ideal in children; shorter study).
 - **F-15:** furosemide 15 min before the tracer; for grossly dilated systems (maximal diuresis from the start), equivocal results, and to provoke the obstruction in suspected Dietl's crisis; also used to repeat a scan showing delayed decompensation.
 - **F+20 (classical "well-tempered" renogram):** furosemide only if the pelvis is still full at 20 min; physiological first phase; time consuming, more equivocal results. **F+10:** if used, the study must continue at least 20 min after furosemide (a 30–40 min study).
-- **Furosemide dose:** 1 mg/kg (0.5–1 mg/kg), maximum 40 mg; adults 40 mg; children about 20 mg as a standard in one centre. Larger doses do not "show more obstruction"; hydration is what matters.
+- **Furosemide dose:** 1 mg/kg (0.5–1 mg/kg), maximum 40 mg; adults 40 mg; children about 20 mg as a standard in one centre. Larger doses do not "show more obstruction"; hydration is what matters. The notebook gives adults 40 mg, children 10–20 mg [case sheet] **(Correct: children usually 1 mg/kg, maximum 20–40 mg)**. **Furosemide takes about 20 minutes to reach its peak action.** [case sheet]
 - **Hydration** is the most important preparation (oral fluids; ideally IV in infants). **Bladder catheter** (infant feeding tube) is advised in the well-tempered renogram but rarely used; a full bladder impairs drainage.
 - The student's answer "F-15 for this 1-month-old" was acceptable; the protocol depends on the degree of dilatation (gross → F-15; mild/moderate → F0).
 
@@ -421,26 +402,19 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 |---|---|
 | DRF | <40% (normal 44/45–55/56%); fall >5 percentage points on serial scans significant (class: >10% in some sources) |
 | T½ after furosemide | >20 min (10–20 equivocal; <10 normal) |
-| NORA at 60 min (counts at 60 min ÷ counts at 2 min) | Class 1: <0.5 good drainage, 0.5–1.8 partial, >1.8 poor; Class 2: <0.5 non-obstructed, 0.5–0.7 indeterminate, >0.7 obstructed |
-| Cortical (parenchymal) transit time | >3 min (visual: tracer should reach the pelvis by the 3rd minute; Pratik Shah: intrarenal transit <4 min) |
+| NORA at 60 min (counts at 60 min ÷ counts at 2 min) | Class 1 (also the notebook's figures [case sheet]): <0.5 good drainage, 0.5–1.8 partial, >1.8 poor; Class 2: <0.5 non-obstructed, 0.5–0.7 indeterminate, >0.7 obstructed |
+| Cortical (parenchymal) transit time | >3 min (visual: tracer should reach the pelvis by the 3rd minute) |
 | Delayed/post-void images | Persistent retention in the pelvis |
 | Curve | Rising (type 2/3b) despite furosemide |
 
-- **NORA thresholds depend on the time point and protocol – always state when NORA was calculated** (e.g. "NORA at 60 min") **(standard answer)**.
+- **Definitive signs of obstruction (notebook)** [case sheet]: (1) T½ >20 min; (2) a rising renogram curve in spite of the diuretic; (3) significant retention on delayed films; (4) DRF <40%.
+- **Why NORA:** T½ can look prolonged in a dilated PCS; NORA is the ratio of counts at 60 min to counts at 2 min. [case sheet]
+- **Reservoir effect** [case sheet]: unless the pelvis is completely filled it will not drain. Two aspects: (1) capacity and compliance of the pelvis; (2) the effect of a full bladder and gravity. **In a child the bladder fills quickly, so keep a per-urethral catheter in situ during the scan.**
 - **NORA (Piepsz, Belgium)** accounts for the three things that falsify T½: pelvic capacity/compliance (reservoir effect), full bladder (the 60-min image is post-void) and gravity (the patient has been upright/mobile). Hence it is a better indicator of drainage than T½.
 - **Use "poor/partial/good drainage", not "obstructed/non-obstructed"** in the report and answer (one expert's strong recommendation).
 - **T½ is unreliable:** >90% of successful pyeloplasties still have T½ >20 min; a recent study following drainage for 1.5 hours found T½ >75 min = definitely obstructed, <5 min = definitely not, and 5–75 min equivocal – impractical. T½ became established at 20 min from a 1982 paper on adolescents/adults with symptomatic PUJO, and from the era of gamma probes without images. **In the exam still say "T½ >20 min suggests poor drainage, upgoing curve"**, then add DRF, CTT and NORA.
 - **The single most important predictor is falling DRF;** when DRF falls the curve also worsens.
 - **The T½ cut-offs come from adult kidneys.** GFR reaches adult values only at about 2 years; in infants diuretic curves and T½ are poorly interpretable – reservoir effect, immature kidney, poor function, dehydration, massively dilated system, full bladder/no catheter. Several experts never look at curves or T½ in children; the new Campbell says T½ values are not indicative of obstruction in children. In children rely on DRF, cortical transit time (visual) and NORA.
-
-### Curve types (O'Reilly; standard answer)
-| Type | Pattern | Meaning | Action |
-|---|---|---|---|
-| 1 | Rapid peak, prompt fall | Normal | Nothing |
-| 2 | Continuous rise despite diuretic | Obstructed | Operate |
-| 3a | Rise, rapid fall after diuretic | Dilated non-obstructed | Follow up; repeat at 6 months; intervene if DRF falls >10% |
-| 3b | Rise, slow/partial fall after diuretic | Equivocal / partially obstructed | Close follow-up or operate depending on DRF, symptoms |
-| 4 | Fall after diuretic then rise again (delayed decompensation) | Obstruction unmasked at high flow (e.g. Dietl's, VUJO) | Operate; repeat with F-15 to confirm |
 
 ### DRF pitfalls in PUJO
 - **Gross hydronephrosis with a thin cortex can give a falsely high DRF** (pooling of tracer in the pelvis within the ROI, background activity). An 11-year-old with a grossly hydronephrotic kidney showed 46.8%; a paper-thin kidney showed 16% while the cortex suggested far less. Counsel parents/patients that the post-operative DRF may be *lower* than the pre-operative figure – the post-operative value is the accurate one.
@@ -448,42 +422,42 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - **ROI errors:** the DRF depends heavily on the region of interest drawn. In a 19-year-old with a markedly enlarged right kidney on CT, the renogram described the right kidney as "small" and gave 24% – the ROI was drawn too small. Correlate the renogram with CT/USG.
 - **Technician errors:** some centres report 43–45% where the true function is 20–25%; "there is a man behind the machine". Choose your nuclear medicine centre carefully.
 - **Bilateral hydronephrosis:** DRF stays "normal" even as both kidneys deteriorate; follow absolute GFR/clearance.
-- **Infection:** do not do the renogram during active infection; function is erroneously low (the class was briefly confused about high vs low). The class advised 10–14 days of antibiotics, clinical and laboratory confirmation that infection is controlled (CBC, CRP, repeat culture), then the renogram. After decompression of an obstructed infected kidney, wait for recovery (3–4 weeks or more) before judging function **(standard answer: many centres wait 4–6 weeks after an acute febrile episode or decompression)**.
-- **Renogram with a DJ stent or PCN:** in the first 2 minutes the vascular/uptake phase is not affected by a stent or PCN, so **DRF can be measured**; drainage cannot be judged with a stent. With a PCN, clamp it (and keep a bladder catheter if a stent is in, to prevent reflux of tracer) **(standard answer)**. Doing a DTPA with creatinine 5 in sepsis is meaningless.
-- **Pratik Shah's list of false positives (standard answer):** giant hydronephrosis, poorly functioning kidney, high-grade VUR, dehydration, immature kidneys (neonates up to 6 months).
-- **Non-salvageable kidney (standard answer):** DRF <15% and GFR <10 mL/min; if unclear, drain (DJ/PCN) and repeat the scan after about 6 weeks. Minimum function for endopyelotomy about 25%.
+- **Infection:** do not do the renogram during active infection; function is erroneously low (the class was briefly confused about high vs low). The class advised 10–14 days of antibiotics, clinical and laboratory confirmation that infection is controlled (CBC, CRP, repeat culture), then the renogram. After decompression of an obstructed infected kidney, wait for recovery (3–4 weeks or more) before judging function.
+- **Renogram with a DJ stent or PCN:** in the first 2 minutes the vascular/uptake phase is not affected by a stent or PCN, so **DRF can be measured**; drainage cannot be judged with a stent. With a PCN, clamp it. Doing a DTPA with creatinine 5 in sepsis is meaningless.
+- **Cause of a fallacious reading** [case sheet]: hydronephrosis and reflux give higher counts, which are misinterpreted as higher function.
 
 ### Reading a scan in the exam (example from class)
 - *"This is a diuretic EC renogram, F0 protocol, posterior view. Perfusion is maintained in both kidneys. The left kidney shows prompt uptake, Tmax 4 min and prompt drainage. The right kidney shows good cortical uptake but a photopenic area in the region of a dilated pelvis with progressive accumulation of tracer that persists on post-void and 60-minute images; cortical transit is delayed (>6 min on the 1–6, 7–12, 13–18 min frames). DRF right 46%, left 54%. The curve on the right rises despite furosemide; T½ not achieved. Impression: right hydronephrosis with preserved function and poor drainage; given the gross hydronephrosis and thin parenchyma, the DRF may be overestimated."*
 - Tmax (time to peak) is not T½; do not confuse them.
 
+### Reading a renogram — the notebook's order [case sheet]
+- Renogram phases: **perfusion, cortical phase, excretory phase**.
+- **Always start with a comment on the differential function**: *"This is a DTPA scan showing: differential function …; on the initial images, perfusion …; on the later images, tracer retention in the PCS (T½) with delayed excretion; on the renogram the right curve … and the left curve …"*
+- For a diuretic renogram comment on the **curve pattern and the diuretic T½**.
+
 ---
 
 ## 10. Indications for intervention and counselling
 
-### Indications for surgery (lecture + standard answer)
+### Indications for surgery (lecture)
 - **Symptoms:** pain (Dietl's crisis), nausea/vomiting.
 - **Impaired overall function** (bilateral PUJO, solitary kidney).
 - **Impaired or progressively falling ipsilateral function:** DRF <40%, or a **fall of >10% on follow-up renograms** (the nuclear physician regards >5 percentage points as significant).
 - **Progressive hydronephrosis** on serial ultrasound (increasing APD, parenchymal thinning, rise in AP diameter in prone).
 - Complications: **stone, infection (pyelonephritis/pyonephrosis), hypertension**, haematuria.
-- Bilateral PUJO with APD >3 cm and parenchymal thickness <5 mm (Pratik Shah) **(standard answer)**.
 - In children: APD >30 mm with poor drainage/parenchymal thinning and DRF <40% or falling.
 - **Functional obstruction** (lecture definition): progression of hydronephrosis on ultrasound or a 10% reduction in DRF on diuretic renogram.
 
 ### When not to operate
 - Asymptomatic, stable DRF (>40%), stable or improving hydronephrosis, no infection, reliable follow-up – observe with serial ultrasound (and renogram if ultrasound worsens). Example: a 7-year-old with APD 40 mm followed from 2013 to 2018 with DRF 46–48.5% and the same dilatation – managed conservatively and now plays state-level cricket.
-- **Adults with an incidental, asymptomatic, non-significant obstruction (standard answer):** serial follow-up with scans; about 25% later need surgery (symptoms, worsening obstruction or >10% fall in function).
 
 ### The asymptomatic adult with a good kidney and a crossing vessel
 - If symptomatic and the CT shows a crossing vessel at the PUJ with an equivocal renogram, intervention is justified even with preserved DRF (the large extrarenal pelvis "takes the brunt" and protects the parenchyma).
 
-### Counselling before intervention (standard answer)
-- Intervention prevents further renal damage; **lost function generally does not recover** (in children function may improve in about 40%).
-- Stone formation and infection will reduce.
-- **Post-operative ultrasound will still show some dilatation – this is expected** and not a sign of failure.
-- Post-operative DRF may be lower than the pre-operative figure (pre-operative overestimate).
-- Stent will be needed for 4–6 weeks with a second procedure for removal (adults).
+### Counselling before intervention [case sheet]
+- **Always counsel the patient before any surgical procedure:** give the options, with the advantages and disadvantages of each.
+- Then: written informed consent → anaesthesia fitness → preparation → stop anticoagulants, DVT prophylaxis, bowel preparation.
+- Know the surgical steps and types of pyeloplasty and endopyelotomy.
 
 ---
 
@@ -516,7 +490,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 | In children | Easy to say, difficult for child and parents to maintain | |
 | Before pyeloplasty | Preferred | **Avoid:** periureteric inflammation and oedema make the pyeloplasty difficult |
 
-- **Pratik Shah (standard answer):** pre-operative DJ is not advisable in PUJO; whenever diversion is needed put a PCN. PCN before surgery for: severe obstruction with fever, thick pyuria, azotemia.
+- **DJ stent as a test:** if in doubt whether the flank pain is due to the PUJO, a DJ stent can be placed to see whether the pain subsides. But a stent causes local inflammation and oedema, which makes the reconstruction difficult — so avoid it, **except** for infection, severe intractable pain in an unfit patient, or a raised serum creatinine. [case sheet]
 - **Drainage indications before definitive repair (lecture):** infection, azotemia from bilateral obstruction or a solitary kidney, unrelenting pain not controlled by medication.
 - **In adults with infection, a DJ works as well as a PCN in most cases;** choose PCN when there is very thick pus or a very poorly functioning kidney where nephrectomy is contemplated (daily output decides salvageability). With a tight PUJ, 90% of urine flows outside the stent, so a DJ may not drain a hydronephrotic sac.
 - **Size of PCN:** in a child 8–10 Fr was suggested; experts prefer **12–14 Fr** for pus. Rule of thumb: aspirate with an 18 G needle – turbid urine → even 12 Fr is fine; thick pus → larger bore.
@@ -541,8 +515,6 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### Antegrade endopyelotomy
 - Prerequisites: sterile urine culture; secure access across the PUJ.
 - Steps: cystoscopy, open-ended ureteric catheter, RGP (± guidewire across the PUJ); prone; mid-posterior or superolateral calyx puncture; nephroscopy; second (safety) guidewire; **hook-shaped cold knife** (or laser/electrocautery) **full-thickness incision under vision until periureteric/peripelvic fat is seen**; confirm extravasation on contrast; endopyelotomy stent (e.g. 14/7 Fr) + nephrostomy and catheter.
-- **Direction of incision: posterolateral/lateral** (no vessels there; crossing vessels lie anteriorly) **(standard answer)**.
-- Tubes (standard answer): catheter POD 1, nephrostomy 48 h, stent 6 weeks.
 - Stone + PUJO: remove the stone first (prevents migration of fragments into perinephric fat); if PUJ oedema/impaction suggests the narrowing is secondary, do only the stone surgery and re-evaluate.
 
 ### Retrograde (ureteroscopic) endopyelotomy
@@ -561,7 +533,7 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 ### Results and follow-up
 - Success in experienced hands quoted as **86–90%**, falling to about **42% with a crossing vessel** (class). **(Correct: most series report 65–85% for antegrade and retrograde endopyelotomy, lower with a crossing vessel, a large pelvis or poor function; it remains inferior to pyeloplasty.)**
 - Complications: restricture, bleeding (including arteriovenous fistula/pseudoaneurysm), urine leak, stent migration, infection, ureteric avulsion, all complications of PCNL.
-- Follow-up: after stent removal – history, examination, urinalysis, diuretic renogram; if normal re-evaluate at 6–12 months; **most recurrences occur within the first 2 years (Pratik Shah: within 3 years)**; follow up at least 2 years.
+- Follow-up: after stent removal – history, examination, urinalysis, diuretic renogram; if normal re-evaluate at 6–12 months; **most recurrences occur within the first 2 years**; follow up at least 2 years.
 - **Failed endopyelotomy:** re-evaluate with CT urography to exclude a crossing vessel; best treated by laparoscopic/open pyeloplasty (80–85% success). After a failed pyeloplasty, endopyelotomy is a reasonable option (Jabbour 1998).
 
 ---
@@ -599,17 +571,13 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 7. DJ stent: retrograde before surgery, or antegrade during surgery.
 - Universally applicable regardless of ureteric insertion; allows reduction of a redundant pelvis, straightening of the ureter, complete excision of the abnormal PUJ, and transposition over a crossing vessel. Recurrence about 5%.
 - **Not suitable for** long or multiple proximal strictures, or an inaccessible intrarenal pelvis.
-- **History (standard answer):** Küss described dismemberment; Nesbit made it elliptical; Anderson and Hynes (plastic surgeons, 1949) first did it for a retrocaval ureter – non-reduction, non-stented, elliptical. The modern "modified Anderson–Hynes" is a reduction, stented, diamond-shaped, spatulated, dismembered pyeloplasty.
-- **Sutures (standard answer):** PDS/polyglactin 4-0 to 5-0 in adults (3-0/4-0 in some texts), 5-0 to 6-0 in children; continuous non-locking suturing is practical (interrupted classically).
-- **Tension-free check (standard answer):** cut ends should overlap by about 1 cm. If the ends are far apart: mobilise ureter upwards, mobilise the kidney downwards (free the upper pole, nephropexy), stent and drain, Davis intubated technique. If the anastomosis is under tension after completion: further mobilisation, or small relieving cuts on the convex border of the pelvis (**"splash" pyeloplasty**, healing by secondary intention).
 
 ### Reduction pyeloplasty vs simple excision
 - Literature shows little difference; one expert's philosophy: **if the pelvis is markedly dilated, trim it off as much as possible and make a dependent anastomosis**.
 
 ### Crossing vessel
 - **Dismember and anastomose anterior to the vessel** (transposition) – current standard.
-- **Hellström (vascular hitch) procedure:** the pelvis is pushed away and the vessel displaced upwards/tucked into the pelvic wall so it no longer kinks the PUJ. Popular early in laparoscopic/robotic practice (and reported as good from big robotic centres for adolescents/young adults with crossing vessels); with expertise most now dismember. Simple lysis of bands is not enough – the aperistaltic segment remains (standard answer).
-- **Never divide a lower-polar vessel** (segmental infarction) **(standard answer)**.
+- **Hellström (vascular hitch) procedure:** the pelvis is pushed away and the vessel displaced upwards/tucked into the pelvic wall so it no longer kinks the PUJ. Popular early in laparoscopic/robotic practice (and reported as good from big robotic centres for adolescents/young adults with crossing vessels); with expertise most now dismember.
 
 ### Flap (non-dismembered) pyeloplasties
 | Procedure | Indication | Technique |
@@ -623,12 +591,6 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - **Indications:** extensive scarring around the PUJ/failed pyeloplasty, **small intrarenal pelvis**, long segment stricture, horseshoe kidney, with a **dilated lower calyx**.
 - **Technique:** dissect the lower pole; **amputate the lower-pole parenchyma** (guillotine) to expose a dilated calyx (avoid leaving parenchyma over the anastomosis); spatulate the ureter; place all sutures first (lateral edge, then medial edge) and then tie; anastomose over a stent; **close the capsule but leave it open over the anastomotic site** (closure there causes narrowing); nephrostomy and drain.
 
-### Other procedures (standard answer)
-- **Nephropexy:** 2–3 sutures fixing the lower pole to the posterior abdominal wall in giant hydronephrosis, tilting the lower calyces for gravity drainage.
-- **Nephroplication:** three ribbon-like vertical sutures (anterior, lateral, posterior) to plicate a giant kidney.
-- **Giant hydronephrosis:** >1 L of urine, or >1.6% of body weight (4% at birth, 2% at puberty); may cross the midline; thin cortex.
-- **Bridging lengths:** uretero-ureterostomy 2–3 cm, ureteroneocystostomy 4–5 cm, renal descent 4–5 cm, psoas hitch 5–10 cm, Boari flap 10–15 cm.
-
 ### Success rates (lecture)
 - Open pyeloplasty about 95%.
 - Laparoscopic quoted as 85–90% **(Correct: laparoscopic and robotic pyeloplasty achieve >90–95% success, comparable to open)**.
@@ -641,12 +603,11 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 
 ### RGP before pyeloplasty
 - **Expert policy:** in **children, practically never** ("I don't remember doing an RGP in a child in the last decade"); in **adults, always** (personal preference). If the sonologist has proved beyond doubt that it is a true PUJO, ultrasound + renogram are enough. Doing RGP in a child is not wrong.
-- **Pratik Shah (standard answer):** RGP must be done on table before pyeloplasty in adults (not in children); delineates distal ureteric patency (especially if not seen on IVU), helps place the incision, confirms the diagnosis.
 - **Do the RGP in the same sitting as the pyeloplasty** (students' consensus): confirms distal patency, excludes VUJ obstruction, marks the incision.
 - **Two practical rules after an RGP:**
   1. **If you have manipulated the VUJ (even passing a 3/5 Fr ureteric catheter), put a stent or wire across it at the same time.** Oedema at the VUJ may later prevent an antegrade DJ from passing (it coils in the ureter) and the patient ends up with a drain leaking urine for a long time. Place a guidewire or ureteric catheter up to just below the PUJ to guide antegrade stenting.
   2. **Do not overfill the pelvis** during RGP, especially with a crossing vessel – the kink worsens and even a guidewire may not cross the PUJ. If ultrasound already shows the hydronephrosis, a little contrast to see the ureter is enough.
-- **Do not leave the ureteric catheter draining** after RGP; it empties the pelvis and makes dissection difficult (standard answer). (Some students suggested leaving a ureteric catheter to identify the ureter; the safer answer is a wire/stent placed as above.)
+- Leaving a ureteric catheter to identify the ureter was suggested; the safer answer is a wire/stent placed as above.
 
 ### Stent or no stent
 - **In the exam always say "stented pyeloplasty":** it protects the anastomosis (oedema, bleeding, leak); if you say "stentless" you will have to defend it. Stentless pyeloplasty is done and is acceptable in selected children.
@@ -654,10 +615,8 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - **Adults:** always stent – we do not know how the pyeloplasty will behave and removal is easier (local anaesthesia).
 - Stent should be placed in an inflamed pelvis or a hugely dilated pelvis that was not reduced.
 - **Retrograde stenting before the operation (or at least a guidewire placed retrogradely, over which the stent is passed) is the safest;** the stent definitely lies in the bladder. Juniors should not place antegrade stents for the first 5–10 years: "we have removed any number of stents lying above the bladder by ureteroscopy".
-- **Disadvantages of stents (standard answer):** infection, storage LUTS, haematuria, a second procedure for removal.
-- **DJ stent vs PCN alone (class):** a nephrostomy alone keeps the anastomosis dry (urine diverted); we want it wet. A dry anastomosis leads to synechiae (standard answer).
+- **DJ stent vs PCN alone (class):** a nephrostomy alone keeps the anastomosis dry (urine diverted); we want it wet.
 - **DJ size in an 11-year-old:** length ≈ age + 10 cm → 20–22 cm; 4–5 Fr (definitely not 3 Fr at this age).
-- If a DJ cannot be negotiated (standard answer): nephrostomy tube across the anastomosis, infant feeding tube across as a stent, Cummings/Salle-type nephrostent.
 
 ### Nephrostomy after pyeloplasty
 - **Indications:** infection/pyonephrosis, anastomosis under tension, redo pyeloplasty, solitary kidney, pyeloplasty with stone removal, ureterocalicostomy, poorly functioning kidney. Otherwise a DJ alone. If a PCN was already placed pre-operatively, keep it clamped with the DJ.
@@ -668,14 +627,12 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
   - **Remove the Foley first;** with a stent there is some reflux; if the drain does not rise 24 hours after catheter removal, remove the drain.
   - **"30 mL" is an adult rule.** In a child with a 12–15% kidney, 30 mL in the drain is significant. And remember the tubing from drain to bag holds at least 25 mL when there is a continuous column of urine.
   - If no DJ was kept, no urethral catheter is needed – only a drain.
-- **Pratik Shah (standard answer):** catheter out at 48 h; drain out 24 h later if no increase; if drain output rises, replace the catheter for a week. DJ for 6 weeks: mucosal healing occurs early but muscular backing/strength needs about 6 weeks.
-- **Urine leak/rising drain (standard answer):** catheter back, ensure stent position (X-ray), keep drain, consider PCN if persistent.
 
 ---
 
 ## 15. Follow-up and criteria of success
 
-### Standard follow-up (textbook and Pratik Shah)
+### Standard follow-up (the textbook protocol, as described in class)
 - Stent removal at 4–6 weeks (urine culture before removal; treat infection first).
 - **Ultrasound at 2–3 months; diuretic renogram 3–6 months after surgery (or 6 weeks after stent removal).**
 - Older protocol: USG at 3 and 6 months, renogram at 1 and 2 years. Current: USG at 3 months and renogram at 6 months, then extended per requirement/experience.
@@ -695,27 +652,24 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
   3. **Improved NORA** (improves far more than T½).
   4. Relief of symptoms; no infection.
   5. Reduced hydronephrosis/AP diameter, falling in prone.
-- **Pratik Shah (standard answer):** success at 1 year = symptom-free, UTI-free, stable renal function. Failure = unrelieved symptoms, worsening hydronephrosis, worsening renogram parameters. A non-obstructive renogram at 3 months with T½ <20 min makes recurrence unlikely; renal function can improve up to 1 year (maximum by about 6 months).
 - **Post-pyeloplasty drainage may never look normal:** the pelvis loses its pliability; good cortical function with a not-quite-smooth drainage curve can persist indefinitely (nuclear physician).
 
 ### Persistent hydronephrosis after pyeloplasty
 - Typical scenario: pre-op DRF 30%, APD 25 mm; 3 months post-op APD 15 mm, DRF 35% – a success. A year later a sonologist sees APD 20–22 mm and reports "moderate to gross hydronephrosis, suggestive of PUJO" – the pelvis stretches again with time. After 5–10 years patients return with such reports.
 - **Explain to the radiologist that the hydronephrosis will persist.** This is where the post-operative renogram matters: if function is maintained on a repeat renogram, the pyeloplasty has been conclusively successful.
 - **Practical check before stent removal:** do a USG before removing the DJ; then at 1 and 3 months from the same centre; compare. If there is no pain, no infection, no increase in hydronephrosis and the GFR has improved, the surgery is a success even if the renogram "still shows obstruction".
-- **Problems with USG for follow-up (standard answer):** subjective, slow improvement, residual hydronephrosis, hydration-dependent.
-- **Can DRF drop after pyeloplasty?** Yes; the pre-operative figure may have been falsely high from pooling in a redundant pelvis; the post-operative figure is more accurate (standard answer).
 
 ---
 
 ## 16. Failure and redo surgery
 
-### Causes of failure (lecture + standard answer)
+### Causes of failure (lecture)
 - Poor surgical technique (tension, non-dependent anastomosis, twisting, inadequate excision of the abnormal segment).
 - Irreparable pelvicalyceal system / PUJ ischaemia leading to restenosis.
 - **Anastomotic leak → urinoma → inflammation and fibrosis.**
 - **Missed crossing vessel** (crossing vessels found in up to ~62% in some series).
 - Stent malfunction; inflammation (e.g. diabetes, infection).
-- Prolonged dry anastomosis (PCN without stent); operation at a very young age (<6 months) (Pratik Shah).
+- Prolonged dry anastomosis (PCN without stent).
 - Most failures present within the first **2 years**.
 
 ### Management of failure
@@ -724,7 +678,6 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - CT angiography/CTU to look for a crossing vessel, stricture length.
 - **After failed endopyelotomy:** laparoscopic/open pyeloplasty (80–85% success).
 - **After failed pyeloplasty:** retrograde/antegrade endopyelotomy for short segments, redo pyeloplasty, ureterocalicostomy (scarred PUJ, intrarenal pelvis), buccal graft ureteroplasty for long segments, nephrectomy if the kidney is non-functioning.
-- **Redo pyeloplasty: always place a nephrostomy** (with the stent) **(standard answer)**.
 
 ---
 
@@ -734,23 +687,13 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 - Associated reflux is far more common than associated VUJ obstruction.
 - **The pyeloplasty takes precedence.** Reflux can take a back seat; it may subside with time; reimplantation can be done later if needed.
 - **Never do pyeloplasty and ureteric reimplantation at the same time:** disconnecting the ureter at both ends almost guarantees ischaemia and stricture of the intervening ureter.
-- High-grade VUR can itself cause kinking at the PUJ (secondary PUJO); MCU distinguishes a refluxing secondary dilatation (inverted-L, dilated ureter) from primary PUJO **(standard answer)**. VUR also gives false-positive renograms (catheterise during the scan).
+- High-grade VUR (or an obstructive megaureter) can itself kink the ureter at the PUJ (secondary PUJO) [case sheet]. VUR also gives false-positive renograms (catheterise during the scan).
 - **If there is reflux there is no obstruction to drain:** do not put a PCN for a refluxing, non-obstructed dilated system.
 
 ### PUJO with VUJ obstruction
 - Very rare. Often "diagnosed" by surgeons who cannot pass an antegrade DJ – that is a technical problem (oedema), not VUJ obstruction.
-- If genuinely present: pyeloplasty first (standard answer); evaluate the distal ureter later.
 
 ### PUJO with stone
-- Distinguish **PUJO causing stone** from **stone causing PUJ narrowing (standard answer):**
-
-| Feature | PUJO causing stone | Stone causing PUJ obstruction |
-|---|---|---|
-| Stone | Smooth, round, multiple, lower calyx (stasis) | Any shape, spiculated, single, impacted at PUJ |
-| Parenchyma | Thinned | Comparatively healthy |
-| PCS dilatation | More | Less |
-| Presentation | Chronic dull pain | Acute, with nausea/vomiting |
-
 - If in doubt: PCNL first; look at the PUJ; if no oedema or impaction, endopyelotomy in the same sitting; if oedema, stent and re-evaluate later.
 - At open/laparoscopic pyeloplasty: remove the stones through the pyelotomy (pick small stones whole; flexible nephroscope if needed). **Do not fragment stones before a pyeloplasty**; fragments migrate and later lodge at the anastomosis, causing obstruction and fibrosis.
 - A stone at the PUJ in a large pelvis makes the lower-calyx-to-PUJ angle acute (torque on the scope; consider an upper-calyx access) – from the stone classes.
@@ -1305,7 +1248,6 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 | Where do you measure the APD? | Transverse section at the renal hilum, maximum intrarenal (within the parenchymal border) diameter of the pelvis |
 | Supine vs prone APD? | Measure both at the same place; >10% fall in prone suggests good drainage, >10% rise suggests poor drainage |
 | UTD classification – who and when? | Nguyen et al., 2014 multidisciplinary consensus; A1, A2–3 antenatal; P1, P2, P3 postnatal |
-| Minimum postnatal APD for UTD P1? | 10–15 mm with central calyceal dilatation; P2 ≥15 mm or peripheral calyces; P3 adds parenchymal abnormality |
 | When is the first postnatal scan done? | After 48 hours (day 3–7); earlier (24–48 h) for suspected PUV, bilateral HN, solitary kidney, oligohydramnios |
 | Which tracer in a 2-month-old? | MAG3 (or EC); DTPA has low extraction in immature kidneys |
 | Earliest age for a useful renogram? | 4–6 weeks (ideally after 6–8 weeks); results more reliable after 3 months |
@@ -1333,9 +1275,8 @@ Compiled from the PUJ obstruction classes: the PUJO case class (11-year-old boy 
 | How is success defined? | Symptom relief, reduced HN on USG, improved drainage on renogram, stable/improved DRF |
 | Commonest cause of failure? | Ischaemia/fibrosis at the anastomosis, missed crossing vessel, technical (non-dependent, tension, twist) |
 | Management of failed pyeloplasty? | Drain (PCN/DJ); redo pyeloplasty, ureterocalicostomy or endopyelotomy after 3 months |
-| PUJO with VUR – which first? | Treat the PUJO first if obstruction significant; low-grade VUR resolves; high-grade VUR with UTI may be reimplanted first |
+| PUJO with VUR – which first? | Pyeloplasty first; reflux takes a back seat (may subside; reimplant later if needed); never both together |
 | PUJO in duplex – commonest moiety? | Lower moiety |
-| Whitaker test values? | <15 cmH2O non-obstructed, 15–22 equivocal, >22 obstructed (at 10 mL/min) |
 
 ---
 

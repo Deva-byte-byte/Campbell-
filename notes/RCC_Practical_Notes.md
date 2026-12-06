@@ -235,6 +235,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - **Guarding:** contraction of the abdominal wall muscles on palpation; voluntary guarding disappears when the patient is distracted (talk to the patient).
   - **Rigidity:** sustained contraction even when not palpating; board-like rigidity.
   - **Rebound tenderness:** over a mildly tender area, press the hand down slowly with respiration, then withdraw it suddenly. Acute pain on withdrawal = rebound tenderness (inflamed parietal peritoneum over an inflamed organ).
+
 **Deep palpation** – palpate the lump in detail first, then the rest of the abdomen.
 
 - **Intra-abdominal or extra-abdominal:** feel the swelling with the hand at its lower border.

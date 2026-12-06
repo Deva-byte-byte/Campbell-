@@ -1,6 +1,6 @@
 # Urogenital Fistula – Practical Exam Notes
 
-Compiled from the class transcripts (the fistula classes: an English/Hindi class with four short scenarios — post-hysterectomy VVF, vesicouterine fistula, ureteric injury after laparoscopic hysterectomy and bilateral ureteric ligation in a duplex system — and a long-case class with a 43-year-old and a 50-year-old with ureterovaginal fistula; the garbled Hindi fistula classes with 61-year-old and 32-year-old women; and a ward-round case of faecal discharge per urethra after radical cystectomy) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked [case sheet]. Where the class or notebook taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
+Compiled from the class transcripts (the fistula classes: an English/Hindi class with four short scenarios — post-hysterectomy VVF, vesicouterine fistula, ureteric injury after laparoscopic hysterectomy and bilateral ureteric ligation in a duplex system — and a long-case class with a 43-year-old and a 50-year-old with ureterovaginal fistula; the garbled Hindi fistula classes with 61-year-old and 32-year-old women; and a ward-round case of faecal discharge per urethra after radical cystectomy) and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**. Where the class or notebook taught something wrong or outdated, the point is kept and the **correct version follows in brackets** as **(Correct: ...)**. Every case opens with an ideal case-sheet block.
 
 1. Definitions and types of urogenital fistula
 2. The standard case sheet: history
@@ -10,7 +10,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 6. Investigations: imaging, cystoscopy, EUA
 7. VVF: conservative management, timing and routes of repair
 8. VVF repair techniques and interposition flaps
-9. Post-operative care, failure and counselling
+9. Post-operative care and urinary diversion
 10. Ureterovaginal fistula and ureteric injury: management
 11. Boari flap, psoas hitch and other ureteric reconstructions
 12. Vesicouterine fistula
@@ -84,7 +84,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 | Flank pain, fever, vomiting | UVF with obstruction or urinoma |
 | Haematuria, passage of tissue, weight loss, bleeding | Malignancy |
 
-### Surgical/obstetric event — ask in detail (very important) [case sheet]
+### Surgical/obstetric event — ask in detail (very important) **[case sheet]**
 - Type of surgery — C/S, hysterectomy (vaginal/abdominal/laparoscopic) or any other surgery; indication (C/S → e.g. obstructed labour; hysterectomy → benign/malignant: fibroid, DUB, prolapse, malignancy); intra-operative findings and any known intra-/post-operative complication; **route (abdominal/vaginal/laparoscopic)** — laparoscopic is more prone to ureteric injury; difficult surgery, duration, blood loss/transfusion, **whether another surgeon (urologist) was called intra-operatively** (suggests an event).
 - Catheter: present or absent, how long kept, when removed; leak with the catheter in or after removal; how many days/weeks after removal; **did she void well at any time after removal**; drain output; re-catheterisation and its effect on the leak; any post-operative acute retention.
 - Post-operative course: **fever, pain, prolonged ileus/abdominal distension, peritonitis, wound discharge, haematuria**, prolonged stay.
@@ -104,7 +104,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - **Notebook negatives:** (1) no LUTS, (2) no burning micturition, (3) no haematuria/pyuria/lithuria, (4) no fever, nausea, vomiting, (5) no weight loss, malaise, cough, jaundice, loss of appetite (malignancy), (6) no radiotherapy for malignancy (radiation), (7) no obstructed labour in the past (obstetric cause), (8) no trauma. **[case sheet]**
 - **Notebook negative history / complications, grouped:** UTI — fever, pyuria, burning micturition, flank pain, haematuria; renal failure — decreased output (difficult to measure), pedal oedema, facial puffiness, lethargy, anorexia, nausea, vomiting; malignancy — weight loss, known malignancy, radiotherapy; local complications — excoriation, pruritus, pain. **[case sheet]**
 
-### Past, personal, drug history [case sheet]
+### Past, personal, drug history **[case sheet]**
 - Past: DM, HTN, COPD, TB; any surgery or similar complaints in the past.
 - Personal: diet; smoking/alcohol; addiction; bowel habits.
 - Drug history: anticoagulants, allergy, any drug for the complaint.
@@ -180,7 +180,8 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
   - **Upper swab wet but not blue (clear/yellow urine):** UVF.
 
 ### Double dye test (phenazopyridine + methylene blue)
-- **Oral phenazopyridine (Pyridium) ~200 mg, 1–2 hours before** (colours urine from the kidneys orange); then intravesical methylene blue and vaginal tampon/swabs.
+- **Oral phenazopyridine (Pyridium) ≈200 mg, 1–2 hours before** (notebook: 2 hours before; colours urine from the kidneys orange); then intravesical diluted methylene blue and vaginal tampon/swabs. **[case sheet]**
+- Notebook tip: do not bring up the double-dye test unless you are asked. **[case sheet]**
   - **Orange stain at the top of the tampon:** UVF.
   - **Blue stain (middle):** VVF.
   - **Both:** combined VVF + UVF.
@@ -199,12 +200,13 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ## 6. Investigations: imaging, cystoscopy, EUA
 
 ### Basic
-- **Urine routine and culture** (pooled vaginal urine contaminated — catheter specimen; treat UTI before repair), CBC (anaemia), creatinine, electrolytes, sugar, LFT; fluid creatinine if doubt about urine.
-- **Ultrasound KUB:** an extension of the clinical examination — hydronephrosis (UVF/obstruction), bladder capacity and wall, collection/urinoma, fluid pooling in the vagina. Do not over-read it; say what matters and ask for the next test.
+- **Urine routine and culture** (pooled vaginal urine contaminated — catheter specimen; treat UTI before repair), CBC (anaemia), creatinine (RFT), electrolytes, sugar, LFT; fluid creatinine if doubt about urine. **[case sheet]**
+- **Ultrasound KUB:** an extension of the clinical examination — hydronephrosis (UVF/obstruction), bladder capacity and wall, collection/urinoma, fluid pooling in the vagina. Do not over-read it; say what matters and ask for the next test. Notebook: USG KUB as an extension of the clinical examination — upper tracts (hydronephrosis), any pelvic collection, the bladder (if the fistula is small enough for the bladder to fill). **[case sheet]**
 
 ### CT urography with delayed CT cystography (investigation of choice)
 - **CT IVU (plain, nephrographic, delayed excretory) with delayed images of the filled bladder ("delayed CT cystography")** — shows ureteric course, hydroureteronephrosis, abrupt cut-off, extravasation/urinoma, contrast in the vagina, associated VVF.
 - **Why "delayed":** in an early phase the bladder is not yet filled with contrast and a VVF is missed.
+- Notebook: **contrast-enhanced CT abdomen and pelvis with delayed phase with CT cystogram** — why? Upper-tract changes → UVF and its location; the fistula tract. **[case sheet]**
 - Do not ask for "CT urography with CT cystogram" unless you mean retrograde contrast filling of the bladder; the bladder images are part of the CT urogram. Retrograde CT cystography is added when a small VVF is suspected and not seen.
 - Ask for the **lateral/sagittal images**: bladder and vagina are not superimposed.
 - Conventionally: IVU (with high oblique/lateral films) + voiding cystogram with lateral films — now replaced by CT.
@@ -214,12 +216,13 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - Advantages: objective demonstration of the tract, bladder capacity, bladder neck, cystocele.
 
 ### MRI
-- Complex fistulas involving the bladder neck/urethra or surrounding structures; malignancy; radiation.
+- Complex fistulas involving the bladder neck/urethra or surrounding structures; malignant and radiation-induced fistulas. **[case sheet]**
 
-### Cystoscopy (mandatory in all VVF; Pratik Shah)
+### Cystoscopy + examination under anaesthesia (important) **[case sheet]**
+- Notebook list: location of the fistula; number and size; margins (induration/inflammation); relation to the ureteric orifice; foreign body/suture/stone; bladder capacity. **Mature fistula:** fibrosed, well-marginated, smooth margin. **Immature fistula:** bullous oedema around the fistula with indurated, irregular margins. **[case sheet]**
 - **Number, size, site** (relation to trigone, bladder neck, **ureteric orifices**), maturity (mature: smooth edges, distinct ostium; immature: oedema and bullous inflammation around an indistinct opening — not ready), surrounding mucosa, **suture material/foreign body/stone in the bladder**, slough, **bladder capacity** (small bladder may need augmentation; fistula near the orifice may need reimplantation), urine jets from both orifices, **biopsy** if malignancy suspected or after radiotherapy.
 - A guide wire through the fistula from the bladder that comes out of the vagina confirms the track.
-- **RGP** if CT is equivocal or to evaluate the ureter near the fistula (not routinely as the first test).
+- **RGP** only if CT-IVU findings are doubtful/equivocal or to evaluate the ureter near the fistula (not routinely as the first test). **[case sheet]**
 - **EUA package:** P/S + P/V + cystoscopy ± RGP; can be done separately or immediately before the repair.
 
 ---
@@ -231,21 +234,21 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - Catheter also controls the leak, odour and excoriation; but prolonged catheterisation causes bladder overactivity and psychological distress.
 
 ### Criteria for conservative / minimally invasive management
-- Class: fistula ≤3 mm, recent (<3 weeks), long oblique track, leak decreasing after catheterisation, no infection/inflammation, re-evaluate at 4–6 weeks.
-- **Notebook indications for conservative treatment:** (1) fistula ≤3 mm, (2) long and oblique tract, (3) early detection → PUC placement + anticholinergics → reassess at 3 weeks. **[case sheet]**
+- Fistula ≤3 mm, recent (<3 weeks; early detection), long oblique track, leak decreasing after catheterisation, no infection/inflammation → PUC placement + anticholinergics; re-evaluate at 3 weeks (notebook) to 4–6 weeks (class). **[case sheet]**
 - **Contraindications to conservative trial:** radiation-induced, malignancy, extensive scarring, >6 weeks old, leak not decreasing after 4–6 weeks of catheterisation.
 
 ### Timing of repair
-- **Intra-operatively recognised / within 72 hours ("golden period")** → immediate repair.
-- **Uncomplicated post-gynaecological (post-hysterectomy) fistula:** can be repaired early (2–3 weeks) if tissues are healthy; otherwise wait about **3 months** (classical).
-- **Obstetric fistula:** wait **3–6 months** for demarcation of the ischaemic necrotic area and resolution of inflammation.
-- **Post-radiation fistula:** wait **6–12 months (some advise 12–18 months)** until obliterative endarteritis declares itself; biopsy to exclude recurrence.
+- **Intra-operatively recognised / within 72 hours ("golden period")** → immediate repair (notebook: a post-surgical fistula diagnosed within 72 hours, if simple and small, → immediate repair can be considered; after 72 hours → wait 3 months). **[case sheet]**
+- **Uncomplicated post-gynaecological (post-hysterectomy) fistula:** can be repaired early (2–3 weeks) if tissues are healthy; otherwise wait about **3 months** (classical; notebook: 3 months for post-gynaecological/post-surgical). **[case sheet]**
+- **Obstetric fistula:** wait **3–6 months** **[case sheet]** for demarcation of the ischaemic necrotic area and resolution of inflammation.
+- **Post-radiation (and malignant) fistula:** wait **6–12 months (some advise 12–18 months)** **[case sheet]** until obliterative endarteritis declares itself; biopsy to exclude recurrence.
 - **Benefits of waiting:** less inflammation and oedema, pliable tissue, clear planes, less bleeding, easy approximation.
 - **Why VVF waits but UVF does not:** in VVF the repair is at the inflamed site of injury and the kidney is not at risk, so waiting improves success; in UVF the repair (reimplantation) uses normal ureter above and normal bladder away from the injury, and the kidney is at risk from obstruction — **repair UVF early** (Section 10).
 
 ### Excise the tract or not?
 - Not routinely; excision enlarges the defect, causes bleeding (cautery → more ischaemia), may involve the ureteric orifice; the fibrous edge holds sutures well. Excise in malignancy (biopsy/staging) or to freshen a very scarred edge.
-- If excising, freshen only 1–1.5 cm around; wider (3–4 cm) dissection bleeds and may leave an underactive bladder.
+- If excising, freshen only 1–1.5 cm around (notebook: dissect about 1–2 cm around the fistula); wider (3–4 cm) dissection bleeds and may leave an underactive bladder. **[case sheet]**
+- **Notebook pros and cons:** non-excision — the fibrotic ring holds sutures better, but healing is poorer; excision — better healing and, as written, "decreases the size of the fistula" **[case sheet]**. **(Correct: excision enlarges the defect.)**
 
 ### Choice of route
 | Transvaginal | Transabdominal (transvesical/transperitoneal, open/lap/robotic) |
@@ -254,13 +257,14 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 | Short operation, less pain, quick recovery, short stay, no bivalving of bladder, anti-incontinence surgery possible | More pain and morbidity, bivalving may cause overactivity, longer stay, scar |
 | Disadvantages: vaginal shortening, dyspareunia, urologists less familiar with vaginal anatomy, difficult for high vault fistula | Combined abdominal + vaginal for large complex/recurrent fistula |
 
+- **Notebook choice of route:** transabdominal → supratrigonal (high) fistula, narrow vagina, fistula near the ureteric orifice, small bladder capacity, associated UVF; transvaginal → low-lying fistula, capacious vagina. **[case sheet]**
 - In expert hands both routes give >90% success; choose by fistula characteristics and your training. Purely transvesical repair without opening the abdomen (excise tract, close bladder vertically and horizontally) also gives good results in published series (class experience of 50 cases).
 
 ---
 
 ## 8. VVF repair techniques and interposition flaps
 
-### Principles of repair (notebook) [case sheet]
+### Principles of repair (notebook) **[case sheet]**
 - Decide: excision vs no excision; sending the tract for HPE or not (**HPE in a malignant/post-malignant fistula**); how much dissection around the fistula (**about 1–2 cm**); **non-overlapping suture lines, perpendicular to each other**; SPC or not (**SPC optional — for a complex fistula**).
 - **Definitive surgery:** abdominal — open/laparoscopic/robotic (read all details); transvaginal — Raz, Latzko, Webster and two more.
 
@@ -284,12 +288,14 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 
 ---
 
-## 9. Post-operative care, failure and counselling
+## 9. Post-operative care and urinary diversion
 
 ### Post-operative care
-- **Continuous bladder drainage: SPC + urethral catheter** ideally (one may block → distension → disruption); 2–3 weeks (vaginal repair 10–14 days to 3 weeks); **cystogram/dye test before catheter removal**.
+- **Continuous bladder drainage: SPC + urethral catheter** ideally (one may block → distension → disruption); 2–3 weeks (vaginal repair 10–14 days to 3 weeks); **cystogram/dye test before catheter removal**. Notebook: catheter removal after 3–4 weeks. **[case sheet]**
 - Anticholinergics to prevent bladder spasms; antibiotics; vaginal pack out on day 1; light work after 1–2 weeks; avoid strenuous activity for 4 weeks; **no intercourse for 3 months**; regular urine examinations.
 - **Pregnancy:** avoid for 1 year; deliver by elective LSCS (if uterus preserved).
+- **Advice at discharge (notebook):** avoid straining; avoid sexual activity; high-fibre diet; laxative if constipated; anticholinergics; catheter care; maintain hygiene. **[case sheet]**
+- **After catheter removal (notebook):** timely voiding; hygiene; avoid strenuous activity for 1 month; avoid sexual activity for 3 months. **[case sheet]**
 
 ### Indications for urinary diversion in VVF
 - Malignancy where repair is impossible, severe radiation damage, multiple failed repairs, huge obstetric fistula with loss of the bladder neck/urethra — conduit, or ureteric ligation with lifelong PCN as palliation.
@@ -299,19 +305,22 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ## 10. Ureterovaginal fistula and ureteric injury: management
 
 ### Diagnosis
+- **Investigation of choice: CT-IVU with delayed phase.** **[case sheet]**
 - Continuous leak with normal voiding; flank pain, fever, ileus; mild hydronephrosis; CT IVU: hydroureteronephrosis with abrupt narrowing/cut-off near the VUJ, periureteric collection, contrast in the vagina; RGP; cystoscopy to exclude a coexisting VVF.
 - Complete transection usually shows **a large collection and little hydronephrosis** (system drains freely); a partial injury/narrowing with leak shows mild fullness of the kidney and ureter and contrast reaching the bladder.
 
 ### Management algorithm (agreed in class)
-1. Septic/uraemic/unfit, large infected collection → **PCN** (± drain of the collection); definitive repair once fit. Indications for bilateral PCN as primary treatment: poor nutrition, uraemia/sepsis at presentation, terminal malignancy, post-radiation cases unfit for repair.
-2. Stable, no significant collection → **cystoscopy, RGP and retrograde DJ stenting** (guide wire first as a pathfinder; if it does not pass, **ureteroscopy** to find the opening and pass a wire; success in more than half of cases nowadays). Stent 4–6 weeks; RGP at stent removal.
+1. Septic/uraemic/unfit, large infected collection → **PCN** (± drain of the collection); definitive repair once fit. Indications for bilateral PCN as primary treatment: poor nutrition, uraemia/sepsis at presentation, terminal malignancy, post-radiation cases unfit for repair. **[case sheet]** Notebook: if sepsis/azotaemia → bilateral PCN → delayed repair after 3 months. **[case sheet]**
+2. Stable, no significant collection → **cystoscopy, RGP and retrograde DJ stenting** (guide wire first as a pathfinder; if it does not pass, **ureteroscopy** to find the opening and pass a wire; success in more than half of cases nowadays). Notebook sequence: initial cystoscopy → attempt guide-wire insertion → RGP ± ureteroscopy (stenting) → if it fails → definitive repair (know the bladder capacity). **[case sheet]** Stent 4–6 weeks; RGP at stent removal.
 3. Stent not possible → **early definitive repair** (reimplantation) — do not wait. Some prefer PCN and repair later; if PCN is chosen, justify it: drainage settles periureteric oedema/inflammation and the collection, patient is dry until repair, possibly more ureteric length.
-4. **Intra-operative or within 72 hours** recognition → immediate repair.
+4. **Intra-operative or within 72 hours** recognition → immediate repair. Notebook: in VVF/UVF, if a post-surgical fistula is diagnosed early (on CT) and the patient is stable and fit for re-exploration → re-explore immediately. **[case sheet]**
 5. Malignancy needing chemo-/radiotherapy → **repair first** (radiation makes later surgery very difficult; chemotherapy may delay surgery for months); reimplant early with a DJ stent and proceed with oncological treatment once healed.
 
 - **Why no waiting in UVF:** the kidney is at risk; the repair joins a normal ureter above the injury to a normal bladder — no surgery at the inflamed site; uncomplicated UVF can be repaired as soon as it is diagnosed (class experience: reimplantation with Boari flap on day 5–6 after hysterectomy without problems).
 - **Stent alone heals ~30%** (Hindi class) of injuries; a complete transection with a gap will heal by fibrosis (stricture) or keep leaking — needs repair. A fistula very close to the VUJ seldom heals on a stent.
 - **Neoureterocystostomy:** do not go to the injury site; dissect as distally as is healthy; reimplant into a mobile bladder with psoas hitch/Boari flap as needed.
+
+- Timing of repair — read UVF in detail. **[case sheet]**
 
 ### DJ stent duration after reimplantation or stent-alone treatment
 - 4–6 weeks; RGP/ultrasound at removal; follow for stricture (ultrasound, renogram).
@@ -321,11 +330,11 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ## 11. Boari flap, psoas hitch and other ureteric reconstructions
 
 ### Psoas hitch
-- Bladder mobilised (divide contralateral superior vesical pedicle and peritoneal attachments), dome fixed to the psoas minor tendon/psoas fascia above the iliac vessels with non-absorbable sutures (avoid the genitofemoral and femoral nerves), ureter reimplanted (tunnelled, non-refluxing where possible) — bridges defects of the lower ureter up to ~5–6 cm **(standard answer for figures)**.
+- Bladder mobilised (divide contralateral superior vesical pedicle and peritoneal attachments), dome fixed to the psoas minor tendon/psoas fascia above the iliac vessels with non-absorbable sutures (avoid the genitofemoral and femoral nerves), ureter reimplanted (tunnelled, non-refluxing where possible).
 - Requires a good-capacity, compliant bladder.
 
 ### Boari flap
-- Anterior bladder wall flap based posterolaterally on the ipsilateral side, rolled into a tube to bridge longer defects (up to 10–15 cm, reaching the mid ureter); **flap base at least 4 cm wide, length-to-base ratio not more than 3:1** to preserve blood supply **(standard answer)**; combined with psoas hitch; ureter tunnelled into the flap.
+- Anterior bladder wall flap based posterolaterally on the ipsilateral side, rolled into a tube to bridge longer defects (up to 10–15 cm, reaching the mid ureter); combined with psoas hitch; ureter tunnelled into the flap.
 - Contraindicated in a small, irradiated or neurogenic bladder.
 
 ### Other options
@@ -337,26 +346,18 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ## 12. Vesicouterine fistula
 
 - Commonest cause: **LSCS** (especially repeat caesarean, prolonged labour, bladder adherent to the lower segment); also uterine rupture, curettage, IUCD.
-- **Youssef syndrome:** **cyclical haematuria (menouria), apparent amenorrhoea, and urinary continence** (the cervical sphincter mechanism keeps urine in the uterus) — some have intermittent leak per vaginum when the bladder is very full.
+- **Youssef syndrome** (seen in vesicouterine fistula **[case sheet]**): **cyclical haematuria (menouria), apparent amenorrhoea, and urinary continence** (the cervical sphincter mechanism keeps urine in the uterus) — some have intermittent leak per vaginum when the bladder is very full.
 - **Examination:** P/S may show urine/blood from the cervical os; often nothing seen — it is a radiological/endoscopic diagnosis.
-- **Investigations:** CT urography with delayed images, **hysterosalpingography/hysterography**, cystogram (lateral films), MRI; **cystoscopy** (supratrigonal posterior wall opening; guide wire passes into the cervix/vagina).
-- **Management:** small fistulas may heal with hormonal suppression (amenorrhoea induction) and catheter **(standard answer)**; definitive: **transabdominal (O'Conor-type) repair** — separate the bladder from the uterus, close both, **interpose omentum**; preserve the uterus in young women who want children (hysterectomy if family complete or uterine pathology).
+- **Investigations:** CT urography with delayed images, **hysterosalpingography/hysterography**, cystogram (lateral films), MRI; **cystoscopy** (supratrigonal posterior wall opening; guide wire passes into the cervix/vagina). Notebook sequence: CT-IVU with CT cystogram, or hysterosalpingography, or VCUG, or diagnostic cystoscopy. **[case sheet]**
+- **Management:** definitive: **transabdominal (O'Conor-type) repair** — separate the bladder from the uterus, close both, **interpose omentum**; preserve the uterus in young women who want children (hysterectomy if family complete or uterine pathology). Notebook: wants to preserve the uterus → transabdominal repair with an interposed omental flap; if not → hysterectomy. **[case sheet]**
 - After repair with uterus preserved: avoid pregnancy for 1 year; elective LSCS for future delivery.
 
 ---
 
 ## 13. Recto-urethral (and colo-urethral) fistula
 
-### Causes (standard answer, with the class case)
-- **Radical prostatectomy** (rectal injury, especially after radiotherapy or salvage surgery), **radiation/brachytherapy/HIFU/cryotherapy** for prostate cancer, rectal surgery, trauma (pelvic fracture, penetrating), TB/Crohn's, and **radical cystectomy with an unrecognised or repaired rectal injury** (class case).
-- **Presentation:** faecaluria, pneumaturia, **urine per rectum during voiding** (watery stools), recurrent UTI, faecal discharge per urethra (when urethral stump retained after cystectomy).
-
-### Investigations (standard answer)
-- Urine culture; DRE (palpable defect on the anterior rectal wall); **RGU + MCU** (contrast into the rectum), cystoscopy and proctoscopy/sigmoidoscopy (size, site, distance from the anal verge, radiation changes), CT with rectal contrast, MRI; **biopsy** if radiation/malignancy.
-
-### Management (standard answer)
-- Small, non-irradiated, recent fistula: **urinary diversion (catheter/SPC) ± faecal diversion**; some close spontaneously.
-- Persistent: **faecal diversion (colostomy/ileostomy)** + urinary diversion, then repair at 3–6 months: **York-Mason (transanal trans-sphincteric posterior approach)**, **transperineal approach with gracilis or dartos interposition** (best for large/irradiated fistulas), transanal (Latzko-type/rectal advancement flap), abdominal approach with omental interposition; irradiated large fistulas may need urinary diversion and proctectomy.
+- **Cause in the class case:** radical cystectomy with an unrecognised or repaired rectal injury.
+- **Presentation:** faecal discharge per urethra (when the urethral stump is retained after cystectomy) — see Case 9.
 
 ---
 
@@ -588,7 +589,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - Hindsight: with a rectal injury during cystectomy, some would do a diverting stoma on the table; primary three-layer repair of a clean cut with a rectal tube is acceptable.
 - Investigation to confirm site (single or multiple), but **contrast CT**: distended small bowel, **large right pelvic collection** occupying the lumbar, hypogastric and pelvic regions; site of leak not seen; oral contrast if tolerated.
 - With faecal matter discharging and peritonitis: **laparotomy**, washout, drain the collection, **faecal diversion**. Debate: colostomy vs proximal **ileostomy** — the class preferred a proximal loop ileostomy (protects the ileo-ileal anastomosis too; a colostomy placed in a patient with possible ileal leak or ileus may not function). Decide on the table.
-- Re-operating day 15 after cystectomy with two anastomoses and faecal contamination is difficult — a stoma, drainage and later fistula repair are the safe steps; urethrectomy/fistula repair later **(standard answer)**.
+- Re-operating day 15 after cystectomy with two anastomoses and faecal contamination is difficult — a stoma, drainage and later fistula repair are the safe steps.
 
 ---
 
@@ -634,17 +635,13 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 | Latzko repair | High partial colpocleisis for vault fistula |
 | Raz repair layers | Bladder/fistula, perivesical fascia, flap, vaginal flap — non-overlapping |
 | O'Conor repair | Transvesical bivalving, excise tract, close vagina and bladder, omental interposition |
-| Martius flap blood supply | External pudendal, internal pudendal, obturator |
-| Best pedicle for omental flap | Right gastroepiploic artery |
 | Drainage after VVF repair | SPC + urethral catheter 2–3 weeks; cystogram before removal |
 | Sex and pregnancy after repair | Intercourse after 3 months; pregnancy after 1 year, deliver by LSCS |
 | Youssef syndrome | Cyclical haematuria, amenorrhoea, continence — vesicouterine fistula after LSCS |
 | Hutch criteria | Immediate identification, watertight closure, extraperitoneal drain, prolonged catheter |
-| Boari flap ratio | Base ≥4 cm, length:base ≤3:1 |
 | Duplex system reimplant | Common-sheath reimplantation |
 | Fluid creatinine for urine leak | Much higher than serum (ratio well above 1–2) |
 | Stress cystogram | Fill to desire to void, films during straining, AP/oblique + drainage |
-| Recto-urethral fistula repair | Faecal ± urinary diversion, then York-Mason or transperineal with gracilis interposition |
 
 ---
 
@@ -662,6 +659,6 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - **Timing answers:** VVF — golden period 72 h; 3 months classical; 3–6 obstetric; 6–12+ radiation. UVF — repair early; first try a stent.
 - Approach answers should end with: *"Ultimately it depends on the fistula characteristics and my training; in expert hands both vaginal and abdominal routes give >90% success."*
 - Institutional protocol should be your last justification, not the first.
-- Be ready for one-liners: classifications (WHO, size/complexity), father of fistula surgery, Martius blood supply, Youssef syndrome.
+- Be ready for one-liners: classifications (read them), father of VVF surgery (Sims), first transabdominal VVF repair (Trendelenburg), Youssef syndrome. **[case sheet]**
 
 ---

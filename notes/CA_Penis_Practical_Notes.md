@@ -1,6 +1,6 @@
 # Carcinoma Penis (and Penile Abscess) – Practical Exam Notes
 
-Compiled from the carcinoma penis classes: an overview of penile lesions, then five cases.
+Compiled from the class transcripts (the carcinoma penis classes: an overview of penile lesions, then five cases) and the handwritten notebooks (Practicals Cases; urology case sheets).
 
 - A 78-year-old with phimosis, discharge and a verrucous glans growth.
 - A 46-year-old with a T4 tumour after condyloma, with a positive left groin.
@@ -8,13 +8,12 @@ Compiled from the carcinoma penis classes: an overview of penile lesions, then f
 - A glans tumour after ayurvedic treatment, with pN3 disease.
 - A coronal ulcer with enlarged but benign-looking nodes.
 
-The ward-round case of an infected penile (corporal) abscess in a CML patient is also included. These are merged with the handwritten *urology case sheets* notebook (Ca penis case sheet), Dr Pratik Shah's ward/clinic notes (Part 1, Ca penis chapter), and the EAU–ASCO 2023 and NCCN guidelines. Every point taught or asked is included, arranged by topic, with repeated points merged.
+The ward-round case of an infected penile (corporal) abscess in a CML patient is also included. Every point taught or written is included, arranged by topic, with repeated points merged.
 
 Marking conventions:
 
-- **[case sheet]** — points from the case-sheet notebook.
-- **(standard answer)** — points added from textbooks, guidelines or Pratik Shah notes that were not taught in class.
-- **(Correct: …)** — where something taught in class was wrong or outdated, the correct version follows in brackets.
+- **[case sheet]** — points from the notebooks.
+- **(Correct: …)** — where something taught in class or written in the notebook was wrong or outdated, the correct version follows in brackets.
 
 1. The case flow for a carcinoma penis case
 2. The standard case sheet: history
@@ -27,7 +26,7 @@ Marking conventions:
 9. Treatment of the primary: glansectomy, partial, total and radical penectomy
 10. Groin management: cN0 (DSNB, modified/superficial ILND)
 11. Groin management: cN1–cN3, pelvic LND, timing
-12. Inguinal lymph node dissection: templates, steps, complications, flaps
+12. Inguinal lymph node dissection: postoperative care, complications, flaps
 13. Chemotherapy and radiotherapy (neoadjuvant, adjuvant, organ-sparing)
 14. Follow-up
 15. Case A: 78M phimosis, discharge, verrucous growth on the glans (cN0)
@@ -60,7 +59,11 @@ Marking conventions:
 
 ## 2. The standard case sheet: history
 
+### Opening [case sheet]
+- *"Mr [name], a [age]-year-old male from [place], a [occupation] by occupation (religion; married, with issues or not), has come with chief complaints of …"*
+
 ### Chief complaints (list as the patient gives them) [case sheet]
+- Lesion over the penis.
 - Ulcerative / proliferative growth on the penis.
 - Discharge from the penile lesion (foul-smelling, yellowish-white).
 - Decreased urinary stream; haematuria / pus discharge per urethra.
@@ -69,9 +72,10 @@ Marking conventions:
 - Cachexia and symptoms of metastasis.
 
 ### History of presenting illness
+- **Notebook outline [case sheet]:** onset, progression, aggravating factors; associations — LUTS, inguinal swelling.
 - **The growth:**
-  - Site, duration, onset, **rate of growth**, any sudden increase in size.
-  - Pain, discharge, bleeding from the lesion.
+  - Site, duration, onset, **rate of growth**, any sudden increase in size; any decrease in size [case sheet].
+  - Pain, discharge, bleeding from the lesion (foul-smelling) [case sheet].
   - Who noticed it is irrelevant in a 78-year-old — do not waste time on it.
   - Most patients hide the lesion for months out of embarrassment. "Rapid growth = malignant" is not a strong argument.
 - **Phimosis:**
@@ -83,7 +87,7 @@ Marking conventions:
   - **Urinary fistula** (complex cases) [case sheet].
   - Recurrent UTI, fever.
 - **Groin:** inguinal swelling, pain, ulceration, discharge [case sheet].
-- **Sexual history:**
+- **Sexual history** — important because of the **HPV association** [case sheet]:
   - Erections; painful erection or curvature [case sheet].
   - Sexual exposure, multiple partners, partner with cervical disease (HPV) — ask sensibly for the age; and the **relationship between the last exposure and the development of the ulcer** [case sheet].
 - **Previous treatment:**
@@ -102,10 +106,11 @@ Marking conventions:
 
 ### Past, drug, personal and family history [case sheet]
 - **Past:** similar complaints; DM, HTN, COPD, TB; previous surgery or interventions (and other cancers — for example a past gastrectomy for carcinoma of the stomach).
-- **Drug:** anticoagulants, drug allergy, **PUVA/psoralen therapy** (standard answer).
+- **Drug:** anticoagulants, drug allergy.
 - **Personal:** diet, **smoking/tobacco chewing**, alcohol, other addictions; bowel and bladder habits.
 - **Family/social:** married, children; extramarital sexual exposure; multiple partners.
-- **Barefoot walking** — leg infections cause reactive groin nodes (standard answer).
+
+### Summarise the history [case sheet]
 
 ---
 
@@ -116,23 +121,25 @@ Marking conventions:
 - Built and nourishment, weight; **performance status (ECOG/KPS)**.
 - Temperature, pulse, BP, respiratory rate.
 - Pallor, icterus, cyanosis, lymphadenopathy (supraclavicular — **Troisier's sign on the left**), pedal oedema.
-- **Anaemia in carcinoma penis** has three causes: bleeding from the lesion, cancer cachexia, and vessel blow-out from groin nodes (standard answer).
+- **Mention ECOG in all cases** [case sheet].
+- Facial puffiness [case sheet]; inguinal nodes are described in the local examination [case sheet].
 
 ### Systemic
 - Abdomen: shape, umbilicus, fullness, scars, sinuses; **suprapubic fullness** (retention); quadrant movement; tenderness; liver/spleen; organomegaly; pelvic/abdominal masses (iliac nodes) [case sheet].
-- Chest, CVS, CNS.
+- Chest, CVS, CNS → NAD [case sheet].
 
 ### Local examination — inspection [case sheet]
 - **Prepuce:** present or absent; can it be retracted; is the **meatus seen** (phimosis)?
 - **Ulcer** — describe:
   - site, size, shape, extent, margins, surrounding skin;
   - floor, bleeding/discharge;
-  - number; any satellite lesions.
+  - number; any satellite lesions; any redness of the surrounding skin [case sheet].
 - **Proliferative lesion** — describe:
   - site, size, shape, extent;
   - **pedunculated or sessile**;
   - bleeding, discharge, ulceration, number, surrounding skin.
 - Rest of the penis, glans and shaft; scrotum.
+- **Notebook summary [case sheet]:** examine the lesion in detail — size, shape, appearance, number, location; comment on the **meatus and prepuce**; whether it **bleeds on touch** or not; any discharge; **skip lesions**; inguinal swelling/nodes.
 - **Always start with exactly where the lesion is** (glans, corona, coronal sulcus, prepuce, shaft), then describe systematically. The **relation to the corona** matters for treatment planning (glansectomy vs partial penectomy).
 
 ### Local examination — palpation [case sheet]
@@ -146,8 +153,9 @@ Marking conventions:
 - **Stretched penile length** — always document it. It decides whether a functional stump will remain after partial penectomy.
 - Scrotum, testes, perineum, root of the penis, prepubic fat (induration).
 
-### Groin examination (both sides)
-- Inspection: swelling, skin involvement, ulceration, fungation, sinus.
+### Groin examination (both sides) — important, study it [case sheet]
+- Inspection: swelling/fullness, skin involvement (peau d'orange, inflammation), ulceration, discharge, fungation, sinus; unilateral or bilateral [case sheet].
+- **Notebook palpation scheme [case sheet]:** anatomical group (horizontal/vertical); then as for any swelling — tenderness, temperature, site, size, shape, number, situation, surface, margin, consistency (type; uniform or variable), separate or matted, fixed or mobile.
 - Palpation:
   - Number, size, consistency, tenderness.
   - **Mobility** — mobile, restricted, or fixed.
@@ -160,11 +168,15 @@ Marking conventions:
   - Attachment to the deep fascia gives **restricted mobility**.
   - Infiltration of the muscle or the femoral vascular sheath makes it **fixed (immobile)**.
   - A "fixed groin mass" is usually a **conglomerate of nodes bound by extranodal extension**.
-- **cN0 definition:** no palpable or visibly enlarged inguinal nodes on examination (and on imaging if done) — know it; it is asked repeatedly.
+- **cN0 definition:** no palpable or visibly enlarged inguinal nodes on examination (and on imaging if done) — know it; it is asked repeatedly. Notebook definition [case sheet]: **non-palpable**; **no suspicious node on USG**; if USG shows suspicious nodes they must be proven negative by **FNAC or excision biopsy**.
 
 ### DRE
+- Notebook: DRE for **perineal body involvement** [case sheet].
 - In a 78-year-old with poor flow, the right reason is simply: *"to assess the prostate as part of a complete examination — he has a reduced flow rate."*
 - Do **not** claim that DRE assesses "pelvic deposits" or "skip lesions in the prostate" from penile cancer — such spread is a once-in-a-lifetime case report. Spread to the prostate would be by direct extension through the corpus spongiosum/urethra in advanced disease.
+
+### Back and spine [case sheet]
+- Normal.
 
 ### Differentials of a penile growth / ulcer (commonest first in an elderly uncircumcised man)
 - Squamous cell carcinoma.
@@ -214,15 +226,19 @@ Marking conventions:
 - **Penile intraepithelial neoplasia (PeIN)** — dysplastic squamous epithelium with intact basement membrane:
   - **HPV-associated** (warty/basaloid, undifferentiated): high-risk HPV E6 protein degrades **p53**, E7 inactivates **Rb (chromosome 13)** → unchecked cell cycle; **p16(INK4a) overexpression on IHC is the surrogate marker**.
   - **HPV-independent (differentiated PeIN):** associated with lichen sclerosus; hyperplastic epithelium with keratin pearls; hard to distinguish from pseudoepitheliomatous hyperplasia — always biopsy.
-- Pratik Shah grouping (standard answer): probably associated — BXO, cutaneous horn, bowenoid papulosis; highly associated — PeIN III, keratotic balanitis (pseudoepitheliomatous micaceous and keratotic balanitis, PEMKB), Bowen's disease, erythroplasia, extramammary Paget's. Principle: organ preservation for CIS with close follow-up; invasive disease → penectomy with groin management.
 
 ---
 
 ## 5. Aetiology, HPV pathways, natural history and spread
 
 - **Age:** usually 6th decade (50–60 years), but ≈ 20% are < 40 and many < 55 — relevant for organ preservation.
-- **Risk factors (standard answer):** **phimosis** (the strongest — smegma and chronic irritation), poor hygiene, **HPV infection** (HPV 16 most common; detected in ≈ 30–50% of invasive SCC and most CIS), multiple partners, **tobacco (smoking and chewing)**, chronic balanitis, **lichen sclerosus**, penile trauma/tears, **PUVA therapy**, HIV/immunosuppression.
-- **Neonatal circumcision** reduces the risk (≈ 3–5-fold); adult circumcision is less protective; it **does not protect against CIS**. Benefits also include fewer UTIs, STDs, HIV. HPV vaccination (Gardasil) is recommended for boys **(standard answer)**.
+- **Risk factors [case sheet]:** know them all — premalignant lesions and others. The **commonest risk factor in India is the uncircumcised penis** (smegma causing irritation).
+- **Notebook epidemiology and HPV [case sheet]:**
+  - Incidence of carcinoma penis in India ≈ 1 in 1 lakh; **Globocan** is the website that records all cancers worldwide.
+  - HPV-associated penile cancer: 60–80% in the West and 20–30% in India (as written in the notebook). **(Correct:** worldwide about 30–50% of penile SCC are HPV-related.**)**
+  - **HPV diagnosis:** histopathology → **p16** IHC; swab test → HPV RNA.
+  - **HPV-associated carcinoma penis has a better prognosis** than HPV-independent disease.
+- **Neonatal circumcision** reduces the risk (≈ 3–5-fold); adult circumcision is less protective; it **does not protect against CIS**. Benefits also include fewer UTIs, STDs, HIV.
 - **Buck's fascia** is the main barrier to corporal invasion.
 - **Spread:**
   - Local → corpora → urethra → scrotum/perineum/prostate (direct).
@@ -237,7 +253,8 @@ Marking conventions:
 ### Biopsy
 - **Wedge (incisional) biopsy at the edge** including normal tissue — gives depth of invasion, grade, LVI, perineural invasion. A central biopsy yields necrotic tissue.
 - Purposes: confirm diagnosis, grade, depth, LVI.
-- A biopsy may be skipped if the lesion is obviously malignant and definitive excision with frozen section is planned, but histology is needed before groin treatment decisions **(standard answer)**.
+- **Notebook [case sheet]:** obtain a **wedge biopsy**; avoid the central necrotic area and the superficial scab. Look for: (1) histological type; (2) grade of differentiation; (3) invasion of the lamina propria; (4) lymphovascular invasion; (5) perineural invasion.
+- The notebook says "remember: all glans lesions are directly T2". **(Correct:** per TNM 8, a glans lesion invading only the lamina propria is T1a/T1b; T2 means invasion of the corpus spongiosum.**)** [case sheet]
 - **After dorsal slit/circumcision** under anaesthesia when phimosis hides the lesion — examine the lesion fully (EUA) and biopsy.
 
 ### Histology
@@ -265,7 +282,6 @@ Marking conventions:
 | pN3 | **ENE or pelvic** nodal metastases |
 | M1 | Distant metastasis (including nodes outside the true pelvis) |
 
-- **(Correct:** Pratik Shah's table gives pN2 as "≥ 2" nodes — it is ≥ 3 unilateral, or bilateral.**)**
 - Changes in the 8th edition: T1 split by LVI/PNI/grade; T2 = spongiosum, T3 = cavernosum (previously both were T2 and T3 meant urethra).
 
 ### Risk of occult nodal metastasis (cN0)
@@ -276,6 +292,7 @@ Marking conventions:
 | Intermediate | T1a G2 (no LVI) | ≈ 15–30% |
 | High | T1b (LVI, G3), T2–T4 | > 30–50% (up to ≈ 70% with LVI) |
 
+- **Notebook risk stratification [case sheet]:** low risk → Tis, Ta, T1G1; intermediate → T1G2; high → T2 onwards (and T1G3).
 - Class figures: TaG1 < 5%, T1G1 ≈ 10%, T2G2 ≈ 30% and above — that is why groin staging is planned in intermediate/high risk.
 - **Negative imaging (USG, CT, PET) does not exclude micrometastases** in cN0 — invasive staging (DSNB or mILND) is needed.
 
@@ -285,15 +302,18 @@ Marking conventions:
 
 ### The primary
 - **Clinical examination first** — most primaries need no imaging. Do not jump to USG/MRI.
-- **High-frequency ultrasound** (the standard answer for local staging) — when the depth/corporal invasion is clinically uncertain; also for skip lesions (rare).
+- **High-frequency ultrasound** (the usual answer for local staging) — when the depth/corporal invasion is clinically uncertain; also for skip lesions (rare).
+- **No role for CT or FDG-PET in the initial diagnosis** of the primary [case sheet].
+- **Notebook roles of MRI [case sheet]:** gives an idea of the **depth of invasion**; if the growth is near the **base of the penis**, shows the proximal extent; gives some idea of the inguinal and pelvic nodes.
 - **MRI (with artificial erection/prostaglandin optional)** — when induration crosses toward the **root of the penis**, the whole shaft is involved, there is prepubic oedema/induration, a hard area is felt in the urethra through the scrotum, or to decide between partial, total and radical penectomy; also shows the nodes and vessel wall involvement in fixed nodes (resectability). MRI is expensive — use it judiciously.
 - Skip lesions are found either as a palpable lesion beyond a normal shaft (very rare) or when the pathologist reports tumour at an unexpected level (frozen section/emboli).
 
 ### The groins
+- **Notebook investigations [case sheet]:** urine R/M, urine C/S; CBC, RFT, serum electrolytes; **USG of both inguinal regions** (especially in obese patients, after previous inguinal surgery, and with non-palpable nodes); penile lesion wedge biopsy. If USG shows suspicious nodes → **USG-guided FNAC + contrast-enhanced CT abdomen and pelvis** (for pelvic nodal status).
 - **cN0:** groin USG ± FNAC of abnormal nodes. **USG has low sensitivity for micrometastases** (≈ 35–40%); CT picks up only large nodes; **PET-CT has no role in cN0** (spatial resolution limited — misses micrometastases).
 - **Abnormal node features on USG:** loss of the **echogenic fatty hilum**, round shape (short/long-axis ratio > 0.5), increased cortical thickness, peripheral/chaotic vascularity, intranodal necrosis, calcification. Size alone (1 cm) is not the criterion; **enlarged nodes with a preserved fatty hilum are usually reactive**.
-- **cN+ (palpable):** **USG-guided FNAC** (sensitivity ≈ 93% for palpable nodes); if FNAC negative but suspicion persists → repeat FNAC/excision biopsy (Pratik: in low/intermediate risk, negative FNAC → excision biopsy; in high risk, FNAC does not change management).
-- **Staging in cN+ (or pN+):** **CT abdomen/pelvis + chest CT (or chest X-ray)**; **FDG PET-CT is an option**, particularly when CT is equivocal, and is increasingly used for pelvic/distant staging in cN+ disease (sensitivity > 90% for pelvic nodes in N+ patients). Read guideline priorities in order — the first-listed test is the standard; PET is "an option" **(standard answer)**.
+- **cN+ (palpable):** **USG-guided FNAC** (sensitivity ≈ 93% for palpable nodes); if FNAC negative but suspicion persists → repeat FNAC/excision biopsy.
+- **Staging in cN+ (or pN+):** **CT abdomen/pelvis + chest CT (or chest X-ray)**; **FDG PET-CT is an option**. Read guideline priorities in order — the first-listed test is the standard; PET is "an option".
 - PET may complicate decisions in borderline enlarged nodes because **infected/reactive nodes are also FDG-avid**.
 - **Read reports carefully:** in Case A the abdominal USG reported a **pre-aortic node** — this needs CT to clarify. Do not over-read a sonography image ("epigastric swelling" on a film is not a sonographic finding).
 
@@ -301,9 +321,8 @@ Marking conventions:
 
 ## 8. Treatment of the primary: penile preservation
 
-### Indications (standard answer)
-- Low- and intermediate-risk tumours: **Tis, Ta, T1a, selected T1b/T2 confined to the glans/prepuce**, size < 4 cm, not involving spongiosum/urethra deeply; patient willing for close follow-up. **Local treatment of the primary does not depend on the inguinal node status.**
-- Rationale: many patients are < 55; amputation destroys sexual function and quality of life.
+### Principle
+- **Local treatment of the primary does not depend on the inguinal node status** (Case C).
 
 ### Options
 
@@ -315,7 +334,6 @@ Marking conventions:
 | Radiotherapy | **Brachytherapy** (interstitial; T1–T2 < 4 cm on glans/prepuce) or **EBRT ± chemotherapy**; circumcision first |
 
 - Do not list Mohs first — practically nobody does it. Do not forget the simple options (circumcision, wide local excision). Always give the **complete** answer — topical agents are **creams/ointments**, not "lotions".
-- **Penile disassembly technique** — dissecting the glans/distal corpora, urethra and dorsal neurovascular bundle apart to allow excision of distal tumours with maximum preservation; not a lengthening procedure (division of the suspensory ligament is a lengthening add-on, not organ preservation) **(standard answer)**.
 - Is partial penectomy "penile preserving"? Glansectomy and everything short of total penectomy preserve some of the penis, but "penile-preserving" in guidelines means organ-sparing surgery (circumcision, WLE, resurfacing, glansectomy) and RT.
 
 ### Local recurrence rates (class and EAU)
@@ -332,10 +350,9 @@ Marking conventions:
 
 ### Radiotherapy for organ preservation
 - Selection: T1–T2 lesions < 4 cm on the glans/prepuce, patient refusing surgery, reliable for follow-up; **circumcision beforehand** (proper dosimetry, avoids radiation phimosis/balanitis).
-- **Brachytherapy** (preferred — local control ≈ 80%): interstitial needles in 2–3 parallel planes 12–18 mm apart (template; 2 × 2, 3 × 3, 2 × 3 arrangements); LDR/PDR ≈ 60–65 Gy, or HDR in twice-daily fractions (e.g. 3–3.2 Gy BID to ≈ 38–39 Gy) **(standard answer)**. Only the lesion is covered with a small margin.
-- **EBRT:** ≈ 60–70 Gy in 2 Gy fractions (± concurrent cisplatin as a radiosensitiser), with the penis held in a wax block/water bath through a lead window **(standard answer)**.
+- **Brachytherapy** (preferred — local control ≈ 80%): LDR/PDR/HDR, twice-daily fractions. Only the lesion is covered with a small margin.
+- **EBRT:** the penis held in a wax block/water bath through a lead window, patient prone.
 - **(Correct:** the doses quoted in class ("66–74 Gy over 5–7 weeks"; "3 Gy six-hourly for 6 days") were uncertain. EBRT to the primary is about 60–70 Gy; HDR brachytherapy is typically about 3 Gy twice daily to about 38–40 Gy. Also, "nobody uses chemoradiation in penile cancer" is too strong: EAU (weak) and NCCN accept **chemoradiation for the primary** in non-resectable or locally advanced disease or for patients who refuse surgery, and NCCN lists adjuvant groin CRT.**)**
-- Complications: early desquamation; late **meatal stenosis**, urethral stricture, soft-tissue ulceration/necrosis, sexual dysfunction, hyperpigmentation; recurrence is hard to distinguish from fibrosis. SCC is relatively radio-resistant and needs high doses **(standard answer)**.
 
 ---
 
@@ -345,31 +362,31 @@ Marking conventions:
 - **Glansectomy:** removal of the glans **in the avascular plane between the glans (spongiosum) and the tips of the corpora cavernosa (tunica albuginea)**, without opening the corpora — like the plane in hypospadias dissection. For tumours confined to the glans not reaching the corpora. Dissection starts above Buck's fascia; if Buck's fascia is involved go below it but do not enter the corpora. Neourethral meatus at the tip; corporal tips covered with a split-skin graft (neoglans). Some sensation and sexual function are preserved. The plane becomes familiar only after doing a few — the first ones often open the corpora.
 - **Partial penectomy:** amputation of the distal penis with a negative margin, leaving a **functional stump — the patient can pass urine standing without soiling the scrotum/clothes** (classically ≥ 2–3 cm; "minimum 2 cm, maximum — whatever can be saved"; do not cut normal shaft just to keep "2 cm"). The definition is functional, not a fixed length.
 - **Total penectomy:** removal of the entire penis including the corpora down to their crural attachments, with **perineal urethrostomy**. For tumours where a functional stump cannot remain (e.g. within ≈ 1 cm of the root).
-- **Subtotal vs total vs radical (class definitions):** removal at the suspensory ligament (dividing it) = subtotal; dissecting the corpora down to just short of scraping them off the ischiopubic rami = total; scraping each crus off the ischiopubic ramus = radical. Pratik Shah: total penectomy removes the penis up to the suspensory ligament (so the name is a misnomer), while radical penectomy dissects the corpora to the ischiopubic rami. **(standard answer)** Campbell: total penectomy removes the corpora to their crura; **radical penectomy / emasculation** adds scrotectomy and orchidectomy (for scrotal involvement). Indications for radical penectomy (Pratik): proximal penile sarcoma, metastatic lesions, advanced urethral carcinoma.
+- **Subtotal vs total vs radical (class definitions):** removal at the suspensory ligament (dividing it) = subtotal; dissecting the corpora down to just short of scraping them off the ischiopubic rami = total; scraping each crus off the ischiopubic ramus = radical.
+- **Notebook [case sheet]:** radical penectomy = complete excision of the penis with the suspensory ligament. If a total penectomy is planned, always say **"total penectomy with perineal urethrostomy"**.
 
 ### Margins
 - Class teaching: 3 mm for G1 (well differentiated), 5 mm for G2, **8 mm–1 cm for G3**; "at least 1 cm for the corpora and 0.5 cm for the urethra" (data extrapolated from head and neck SCC).
 - **(Correct:** EAU 2023 states that **a tumour-free margin of any width (even a few millimetres) is adequate**; the old 2 cm rule is obsolete. Grade-based margins (3/5/8 mm) are a reasonable working answer but not a requirement. Take a wider margin when there is extensive inflammatory induration proximal to the tumour.**)**
 - **Frozen section of the proximal (corporal and urethral) margin:** not mandatory in every case per the literature (no proven long-term oncological impact), but strongly advisable when available — tumour emboli in the corpora can be present beyond a grossly normal cut, and a positive final margin means a second surgery that is hard to explain. Ideal answer: *"I would send the margins for frozen section where available; if not, take a wider margin in doubtful cases."*
 
-### Steps of partial penectomy (standard answer)
-- Tourniquet at the base; cover the tumour with a glove/condom; circumferential incision with the planned margin; ligate the dorsal vein and arteries; transect the corpora cavernosa; dissect the urethra 1–1.5 cm longer than the corporal stump (spatulated); close the tunica albuginea transversely; frozen section; spatulate the urethra and evert it to the skin (neomeatus); catheter for 5–7 days.
+### Partial penectomy: planning [case sheet]
+- Tailor the decision to the patient: check the **scrotum** for any swelling (hydrocele) and the **pubic fat** (especially a buried penis).
+- The length after partial penectomy should be adequate for **voiding standing without soiling the clothes** and for **penetration**.
 
 ### Steps of total penectomy with perineal urethrostomy
 1. Elliptical incision at the base of the penis; divide the suspensory ligament; ligate the dorsal neurovascular bundle.
 2. Separate the corpus spongiosum (urethra) from the corpora cavernosa proximally to the bulb; transect the urethra with an adequate length.
 3. Divide the corpora at the crura (transfix).
 4. Inverted-U (lambda/∩-shaped) perineal incision; pass a clamp from the perineal wound to the base incision, catch a marking suture on the urethra and **bring the urethra out through the perineum**.
-5. **Length of urethra:** neither too short nor too long — the urethra should run **straight without angulation** from its attachment at the bulb to the perineal opening (angulation makes later catheterisation difficult without a scope/guidewire); bring it out **without tension**, leaving 1–2 cm beyond the skin level, then cut — spare length acts as a reserve if the sutures give way or the stoma gets infected; spatulate and mature the urethrostomy (end urethrostomy) **(standard answer for details)**.
-- Pratik Shah: **end urethrostomy** (urethra mobilised, inverted-∩ incision) vs **ventral flap urethrostomy** (∩-flap without mobilisation, flap anastomosed to the urethra).
-- Penile reconstruction (phalloplasty — radial forearm/ALT flap) can be offered later **(standard answer)**.
+5. **Length of urethra:** neither too short nor too long — the urethra should run **straight without angulation** from its attachment at the bulb to the perineal opening (angulation makes later catheterisation difficult without a scope/guidewire); bring it out **without tension**, leaving 1–2 cm beyond the skin level, then cut — spare length acts as a reserve if the sutures give way or the stoma gets infected.
 
 ---
 
 ## 10. Groin management: cN0 (DSNB, modified/superficial ILND)
 
 - **Intermediate/high-risk primary with cN0 groins → invasive nodal staging**: **dynamic sentinel node biopsy (DSNB)** where available, or **modified inguinal lymph node dissection (mILND)** bilaterally. Low-risk (Tis, Ta, T1a G1) → surveillance.
-- Early (prophylactic) node dissection in cN0 intermediate/high risk improves survival compared with delayed dissection when nodes become palpable **(standard answer)**.
+- Know the lymph node management approach, **DLNB/SLNB** and the details of inguinal lymph node dissection [case sheet].
 - In Case A (clinically T2 G2, cN0): partial penectomy with **bilateral DSNB or bilateral mILND**.
 
 ### DSNB (Netherlands Cancer Institute)
@@ -382,7 +399,6 @@ Marking conventions:
 4. Small inguinal incisions; **gamma probe** for "hot" nodes and visual identification of blue nodes; remove all hot/blue nodes; palpate the wound for suspicious nodes.
 5. Pathology: **serial 2 mm sectioning with IHC** (cytokeratin).
 6. If positive → **ipsilateral complete (radical) ILND**.
-- False-negative rate fell from ≈ 18% to ≈ 7% with refinements: preoperative USG, serial sectioning + IHC, exploration of groins without visualisation, combined dye and tracer, high-volume centres (≥ 20 cases/year) **(standard answer)**.
 - False negatives: poor sectioning, tumour blocking the node (tracer reroutes), wrong node selection.
 - Disadvantages: cost, training, expertise, availability.
 
@@ -391,7 +407,7 @@ Marking conventions:
 - **Modified ILND (mILND):** shorter incision, **preserves the long saphenous vein**, excludes the area lateral to the femoral artery and caudal to the fossa ovalis (dissects central and superior zones), no sartorius transposition — removes the sentinel node region with lower morbidity; the field is narrower laterally and inferiorly.
 - Class points: the main difference is the **lateral (and inferior) extent**; **all nodes from an mILND must go for frozen section** — if positive, convert to radical ILND on that side. There is a ≈ 9–13% chance of missing a positive node with mILND vs sILND; the longer sILND incision means more morbidity.
 - Without frozen section: either refer to a centre with frozen section, or do a complete ILND (with deep nodes) and wait for histology, then address the pelvis if positive — counsel the patient for a possible second operation. (Older practice: superficial ILND in all, frozen section, proceed to deep + pelvic dissection if positive.)
-- **VEIL** (video-endoscopic ILND, Tobias-Machado): same template endoscopically; equal node yield, less skin necrosis; **not for cN3/bulky disease** **(standard answer)**.
+- **VEIL** (video-endoscopic ILND): **not for cN3/bulky disease** (Case D).
 
 ---
 
@@ -412,21 +428,13 @@ Marking conventions:
 - Response rate ≈ 40–50% (objective); pathological complete response ≈ 10–15%.
 
 ### Timing: primary and groins together or staged?
-- Pratik Shah: **stage the procedures** (penile surgery first, ILND later) to reduce infection and wound morbidity — "a safe answer for exams".
 - Class answer: simultaneous primary surgery and ILND is acceptable when the primary is clean; **defer the nodal dissection when the primary is infected/ulcerated with slough** (infective emboli to the groin → wound complications) — by about **2–3 weeks** (not a fixed 6 weeks), after antibiotics, when reactive nodes may also shrink.
 - "Simultaneous because FNAC is positive" is not a reason in itself.
 - Bilateral radical ILND in one sitting has more morbidity than radical on one side + modified on the other; the contralateral side may also be done at an interval.
 
 ---
 
-## 12. Inguinal lymph node dissection: templates, steps, complications, flaps
-
-### Radical (complete) ILND (standard answer)
-- **Boundaries (femoral triangle, extended):** superior — inguinal ligament (or a line ASIS to pubic tubercle, with the external oblique aponeurosis); lateral — **sartorius**; medial — **adductor longus**; floor — femoral vessels, pectineus, iliopsoas; apex — where sartorius crosses adductor longus.
-- **Daseler zones** (five zones around the saphenofemoral junction): superomedial (most often involved), superolateral, inferomedial, inferolateral, central.
-- Incision parallel to and below the inguinal ligament (blood supply runs lateral to medial); raise skin flaps **with Camper's fascia** (nodes lie deep to Camper's — keep flaps thick enough to stay viable, thin enough to clear the nodes).
-- Remove superficial and deep nodes (deep — medial to the femoral vein, including the node of Cloquet); ligate the saphenous vein (or preserve in modified); **sartorius transposition to cover the femoral vessels**; suction drain.
-- Removing **≥ 16 nodes** per groin (or ≥ 8 per side in some series) is associated with better staging and survival **(standard answer)**.
+## 12. Inguinal lymph node dissection: postoperative care, complications, flaps
 
 ### Postoperative care
 - Bed rest for 2–3 days (now earlier mobilisation), leg elevation, **DVT prophylaxis**, compression stockings, prolonged antibiotics, watch the flaps for necrosis; remove the drain when output < 50 mL/day.
@@ -444,7 +452,6 @@ Marking conventions:
   - Options for the drain: remove it (but fluid may leak out of the drain site; frequent dressing) or put a stitch at that site. Replacing a drain in the same space is difficult.
 
 ### Flaps for groin cover
-- **Indications (Pratik):** dissection of fixed/fungating nodes, post-RT groin, wound dehiscence, large defects, closure under tension. **Advantages:** healthy vascular tissue, tension-free closure, less dead space/seroma, allows postoperative RT, shorter stay.
 - **Always cover the femoral vessels with a sartorius flap** (transposition), even under a flap or primary closure.
 - Flap choices:
   - **Anterolateral thigh (ALT)** pedicled flap — the workhorse: robust, pedicled, can be skin + muscle, tolerates later CRT.
@@ -453,14 +460,12 @@ Marking conventions:
   - Gracilis, rectus femoris.
   - Local rotation/advancement flaps for small defects.
   - The latissimus dorsi flap is used in breast reconstruction, not the groin.
-- Pratik Shah: sartorius — type IV (segmental supply); gracilis — type II (ascending branch of medial circumflex femoral); TFL — type I (ascending branch of lateral circumflex femoral); rectus abdominis — type III (superior and inferior epigastric); rectus femoris — type II.
 
 ---
 
 ## 13. Chemotherapy and radiotherapy (neoadjuvant, adjuvant, organ-sparing)
 
 ### Neoadjuvant chemotherapy
-- **Indications (standard answer):** fixed/bulky inguinal nodes (cN3, > 4 cm per NCCN), **pelvic nodal disease**, bilateral bulky nodes, borderline resectable disease.
 - Regimen: **TIP** — paclitaxel 175 mg/m² day 1, ifosfamide 1,200 mg/m² days 1–3, cisplatin 25 mg/m² days 1–3, every 3–4 weeks × 4 (Pagliaro; objective response ≈ 50%). Older: cisplatin + 5-FU. **(Correct:** "PIP" in class — the regimen is **TIP**.**)**
 - Responders/stable → consolidative ILND ± pelvic LND; progression → RT/CRT/palliation/clinical trials. Second-line options are limited (immunotherapy, EGFR inhibitors in trials).
 
@@ -470,14 +475,8 @@ Marking conventions:
 - Indian data (Tata Memorial Hospital, Rajiv Gandhi Cancer Institute) in pN3 (ENE/pelvic nodes): **adjuvant CRT gave better survival than chemotherapy alone** (5-year OS ≈ 30% vs worse), and NCCN cites this. EAU 2023 gives only weak support for RT/CRT (non-resectable advanced primary or locally advanced disease refusing surgery).
 - Why are surgeons reluctant to use groin RT? Lymphoedema, wound breakdown, femoral vessel damage, and lack of strong randomised evidence.
 
-### Radiotherapy roles (standard answer)
-- **No role for prophylactic groin RT in cN0** (inaccurate staging, no histology).
-- Adjuvant — multiple nodes, ENE (reduces local recurrence).
-- Palliative — fixed or ulcerated nodes, bone metastasis, bleeding.
-- For T3–T4 or unresectable N+: ≈ 45–50 Gy to the penis and inguinal region.
-
 ### Metastatic disease
-- Platinum-based chemotherapy (TIP or cisplatin/5-FU); poor prognosis; immune checkpoint inhibitors, EGFR inhibitors (cetuximab, panitumumab), and HPV-targeted therapies are under study **(standard answer)**. Do not bring these into an answer about organ preservation.
+- Do not bring systemic agents for metastatic disease into an answer about organ preservation.
 
 ---
 
@@ -487,7 +486,6 @@ Marking conventions:
 - **Clinical examination of the primary and groins** at every visit, with groin USG ± FNAC as needed; CT/PET for high-risk pN+ patients.
 - Schedule: **every 3 months for the first 2 years**, then **every 6 months to 5 years**.
 - Most recurrences occur within the first 2 years. A patient with no recurrence in 2 years has a ≈ 95% chance of staying disease-free; with none at 5 years, ≈ 98%. In pN0 disease, 5-year cancer-specific survival is > 90–95%.
-- **(standard answer)** After penile-preserving treatment, late local recurrences occur. EAU advises continued self-examination and longer follow-up, so follow-up need not stop at 5 years for these patients.
 
 ---
 
@@ -556,7 +554,7 @@ Marking conventions:
 >
 > **Past / personal / family history:** comorbidities (diabetes); multiple sexual partners (HPV); smoking/tobacco; marital status.
 >
-> **General & systemic examination:** to be documented; look for leg oedema, supraclavicular nodes **(standard answer)**.
+> **General & systemic examination:** ECOG/KPS; pallor, jaundice, lymphadenopathy, pedal oedema, facial puffiness; CVS, RS, CNS **[case sheet]**.
 >
 > **Local examination:** ulceroproliferative growth covering the glans and the **whole penile shaft, extending to the root and onto the scrotum**; meatus not seen separately; induration all around up to the root. Groins: palpable nodes (to be described — size, mobility, fixity).
 >
@@ -586,11 +584,11 @@ Marking conventions:
 >
 > **Chief complaint:** adult male with a growth under the foreskin and burning micturition (short case; no comorbidities).
 >
-> **History of presenting illness:** growth noted under a partially retractable prepuce; duration, bleeding, discharge, pain; burning micturition **(standard answer for details)**.
+> **History of presenting illness:** growth noted under a partially retractable prepuce; burning micturition; site, duration, onset, progression, pain, discharge/bleeding from the lesion **[case sheet]**.
 >
-> **Negative history:** no groin swelling, weight loss, bone pain (spread); no fever (infection) **(standard answer)**.
+> **Negative history:** no inguinal swelling, loss of weight or appetite, pedal oedema, bone pain, jaundice, chest pain, haemoptysis, breathing difficulty **[case sheet]**.
 >
-> **Past / personal / family history:** tobacco, sexual history, previous penile lesions **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB; smoking/alcohol; sexual exposure, multiple partners **[case sheet]**.
 >
 > **General & systemic examination:** normal.
 >
@@ -602,7 +600,7 @@ Marking conventions:
 - Biopsy: moderately differentiated SCC. **Groin USG:** small enlarged nodes with a **normal fatty hilum — reactive**.
 - **Dorsal slit / EUA:** a **1 cm lesion, mostly on the inner prepuce**, extending only a few millimetres onto the glans → **complete circumcision** with histology (penile-preserving approach); examine the groins under anaesthesia. Keep the groin plan unchanged by on-table findings.
 - **HPE:** invasive moderately differentiated SCC of the foreskin/corona/glans (reported 3.8 cm), **HPV-16 positive, p16 positive**, clear margins, **no LVI, no perineural invasion → pT1a G2**. Ask also for the **pattern of invasion** (pushing vs infiltrative).
-- **Groin decision:** pT1a without LVI was treated as favourable intermediate risk → **surveillance**. **(standard answer)** EAU–ASCO 2023 advises surveillance for pT1a and invasive nodal staging (DSNB/mILND) for pT1b and above; older EAU versions placed T1G2 in the intermediate group and suggested DSNB.
+- **Groin decision:** pT1a without LVI was treated as favourable intermediate risk → **surveillance**.
 
 ### Questions on this case
 - **Penile-preserving approaches:**
@@ -623,11 +621,11 @@ Marking conventions:
 > **History of presenting illness:**
 >
 > - Swelling on the glans, no difficulty in passing urine; **circumcision showed a verrucous lesion**; then took **ayurvedic treatment**; after 6 months presented again with an ulceroproliferative glans lesion with discharge.
-> - Groin swellings: duration, pain, discharge, ulceration **(standard answer)**.
+> - H/o inguinal swelling, pain, ulceration **[case sheet]**.
 >
-> **Negative history:** no weight loss, bone pain, cough (metastasis); no leg infection (reactive nodes) **(standard answer)**.
+> **Negative history:** no loss of weight or appetite, bone pain, jaundice, chest pain, haemoptysis, breathing difficulty **[case sheet]**.
 >
-> **Past / personal / family history:** tobacco, sexual history **(standard answer)**.
+> **Past / personal / family history:** smoking/alcohol; sexual exposure, multiple partners **[case sheet]**.
 >
 > **General & systemic examination:** fit; look for pedal oedema and supraclavicular nodes.
 >
@@ -656,13 +654,13 @@ Marking conventions:
 >
 > **Chief complaint:** adult male with an ulceroproliferative lesion on the penis and swellings in both groins.
 >
-> **History of presenting illness:** duration and progression of the ulcer, discharge, bleeding; groin swellings — duration, pain, change in size; recent infections of the legs/feet **(standard answer)**.
+> **History of presenting illness:** ulcer — site, duration, onset, progression, pain, discharge/bleeding; inguinal swelling, pain, ulceration **[case sheet]**.
 >
-> **Negative history:** no fever (infection); no weight loss, bone pain (metastasis) **(standard answer)**.
+> **Negative history:** no fever, recurrent UTI, retention; no loss of weight or appetite, pedal oedema, bone pain, chest pain, haemoptysis **[case sheet]**.
 >
-> **Past / personal / family history:** tobacco, sexual history **(standard answer)**.
+> **Past / personal / family history:** similar complaints; DM, HTN, COPD, TB; smoking/alcohol; sexual exposure, multiple partners **[case sheet]**.
 >
-> **General & systemic examination:** normal **(standard answer)**.
+> **General & systemic examination:** ECOG/KPS; pallor, jaundice, lymphadenopathy, pedal oedema; CVS, RS, CNS **[case sheet]**.
 >
 > **Local examination:** shaft normal; **ulcerative lesion at the corona extending onto the glans**, minimal slough, no discharge, does not bleed on touch. **Bilateral palpable inguinal nodes, non-tender, mobile.**
 >
@@ -694,11 +692,10 @@ Marking conventions:
 >
 > **History of presenting illness:**
 >
-> - Previous procedure: a **glans-to-corporal (distal) shunt** had been attempted, with one stitch to close it — an inference, as priapism is a known complication of CML **(standard answer for the link)**.
+> - Previous procedure: a **glans-to-corporal (distal) shunt** had been attempted, with one stitch to close it.
 > - A few days later: fever, penile swelling, then discharge.
 > - Ask: duration of priapism, number of aspirations/shunts, voiding, retention, erectile function before the episode.
->
-> **Negative history:** no trauma other than the procedure; no diabetes (check); no other foci of infection; no Fournier's spread to the perineum/abdominal wall (pain, crepitus) **(standard answer)**.
+
 >
 > **Past / personal / family history:** **chronic myeloid leukaemia (on treatment)**; sexual history; marital status.
 >
@@ -725,7 +722,7 @@ Marking conventions:
 ### Erectile function afterwards
 - Corporal fibrosis → **erectile dysfunction** is expected; take a sexual history (young man).
 - **Penile prosthesis in a fibrotic corpus is difficult:** dilating fibrotic corpora risks urethral perforation or a false (subcutaneous) passage.
-- First use a **vacuum erection device for 6–12 months** to stretch the corpora and reduce fibrosis; implant success rates are then much higher. Otherwise use special techniques: excavation, downsized/narrow implants, cavernotomes **(standard answer)**.
+- First use a **vacuum erection device for 6–12 months** to stretch the corpora and reduce fibrosis; implant success rates are then much higher.
 
 ---
 
@@ -760,7 +757,6 @@ Marking conventions:
 | Most important prognostic factor | Nodal status (then grade, LVI) |
 | Groin staging in cN0 high risk | DSNB or bilateral modified ILND |
 | DSNB tracers | Tc-99m nanocolloid + patent blue ± ICG |
-| False-negative rate of DSNB now | ≈ 7% |
 | Template of radical ILND | Inguinal ligament, sartorius, adductor longus |
 | Modified (Catalona) ILND | Smaller field, saphenous vein spared, no area lateral to femoral artery/below fossa ovalis, no sartorius transposition |
 | Pelvic LND indication (EAU) | ≥ 2 positive inguinal nodes or ENE |
@@ -773,7 +769,6 @@ Marking conventions:
 | Organ preservation candidates | Tis, Ta, T1a, selected T1b/T2 on glans/prepuce, < 4 cm |
 | Recurrence after laser / WLE / amputation | ≈ 20% / ≈ 10% / ≈ 3–4% |
 | Prerequisite for penile RT | Circumcision |
-| Brachytherapy needle spacing | 12–18 mm in 2–3 parallel planes |
 | Role of PET-CT in cN0 | None |
 | Abnormal node on USG | Loss of fatty hilum, round shape, necrosis, increased vascularity |
 | Flap of choice for groin defect | ALT; cover vessels with sartorius |
