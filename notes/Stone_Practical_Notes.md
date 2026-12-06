@@ -729,7 +729,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 
 **Temperature and pressure safety in RIRS**
 - **Laser power in the kidney:** recommendations have dropped (25 W, then 15 W, then about 6–10 W). There is a risk of **"baking the kidney"** and there are no heat sensors in the scope.
-- **Temperature depends on total power and on irrigation flow** more than on pulse energy.
+- **Temperature depends on total power and on irrigation flow** more than on pulse energy. (Class: "for temperature it is the frequency that matters, not the energy"; continuous lasing at high frequency raises the temperature a lot. Strictly it is the total power, energy × frequency.) Newer machines have preset **pulse-width** settings: a longer pulse gives more dusting, a shorter pulse more fragmentation. Some surgeons rely mainly on fragmentation mode, with popcorning only for a few seconds to half a minute at the end. The flexible scope's working channel is only about 3.6 Fr, so any device in it cuts the flow.
 - **Measures:**
   - Keep total power low.
   - **Ensure outflow** through an access sheath.

@@ -211,6 +211,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 ## 5. Differential diagnosis of a scrotal swelling and the acute scrotum
 
 ### Enumerating scrotal swellings (when asked to "enumerate", classify)
+- One simple framework the class used: **luminal / extraluminal / wall** swellings; the commoner way is to group them by type, as below.
 - **Wall:** sebaceous cyst, oedema, Fournier gangrene, filarial thickening.
 - **Fluid:** tunica vaginalis hydrocele, encysted hydrocele of cord, epididymal cyst, spermatocele, haematocele, pyocele.
 - **Inflammation:** epididymo-orchitis (acute, chronic), TB, gumma.
@@ -337,7 +338,7 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 - The landing-zone template for a left tumour runs from the left renal vein down to the left common iliac artery bifurcation.
 - **Why is the para-aortic node the commonest node involved on CT?** Because nodes from both sides eventually drain through the para-aortic/interaortocaval region.
-- **Spread:** predictable lymphatic spread without skip lesions → cisterna chyli → thoracic duct → **left supraclavicular node (Virchow's)**; haematogenous to **lung, liver, bone, brain** (choriocarcinoma has the highest propensity; NSGCT more than seminoma).
+- **Spread:** predictable lymphatic spread without skip lesions → cisterna chyli → thoracic duct → **left supraclavicular node (Virchow's)**; haematogenous to **lung, liver, bone, brain** (in that order; choriocarcinoma has the highest propensity; NSGCT more than seminoma, but advanced seminoma can also spread by blood).
 - **Why pelvic (iliac) or inguinal nodes?** Retrograde spread from bulky retroperitoneal disease; previous scrotal/inguinal surgery or scrotal violation (aberrant drainage); tumour invading the epididymis/scrotal wall.
 
 ---
@@ -1000,6 +1001,11 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 - **Bimodal age:** neonatal (extravaginal torsion — the whole tunica and cord twist above the tunica, usually prenatal) and peripubertal (intravaginal torsion — bell-clapper deformity: high investment of the tunica vaginalis so the testis hangs free).
 - **Degree of twist:** the class gave a range of 90° to 720°. **(Correct:** complete ischaemia generally needs ≥ 360°; twists of 180° may give partial ischaemia; up to 1,080° and beyond are described. The degree and duration together decide salvage.**)**
 - **TLC 13,400** is non-specific (stress leucocytosis); a raised count does not mean infection.
+- **Basic investigations (CBC, creatinine, urine)** are still sent: to detect superinfection of a long-standing torsion, and as the pre-anaesthetic work-up.
+- **First steps at the bedside:** give analgesia and explain to the parents; examine the **normal side first**, then the affected side gently.
+- **Cremasteric reflex** is absent in about 30% of normal people, so its absence alone does not make the diagnosis.
+- **Consent:** scrotal exploration ± orchidectomy and fixation of the opposite testis.
+- **Elderly man with recurrent scrotal pain:** Doppler showed flow, he was treated as orchitis, and at surgery it was a torsion with superinfection — in the elderly or doubtful case MRI helps; in the young, explore.
 
 ### Comparison table
 
@@ -1018,10 +1024,10 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 ### Imaging
 - **Clinical diagnosis — do not delay surgery for imaging.** Book the OT, consent and call the anaesthetist **at the same time** as the Doppler; admission, Doppler and OT preparation run in parallel.
-- **Doppler:** absent or reduced intratesticular flow compared with the normal side; **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late, non-viable testis. Reduced (not absent) flow can occur in partial torsion — still explore.
+- **Doppler:** absent or reduced intratesticular flow compared with the normal side (class report: diminished flow, minimal fluid, heterogeneous patchy parenchyma, bulky epididymis); **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late, non-viable testis. Reduced (not absent) flow can occur in partial torsion — still explore.
 - Doppler is useful in **doubtful cases** and for **medico-legal documentation**; a normal Doppler does not exclude intermittent/partial torsion.
 - **MRI** is an option in equivocal cases when time allows (rarely practical); scintigraphy is historical.
-- **Negative exploration is acceptable**; a missed torsion is not.
+- **Negative exploration is acceptable** (rates up to 30–40% are accepted); a missed torsion is not.
 
 ---
 
@@ -1029,18 +1035,22 @@ Compiled from the class transcripts (testicular tumour classes: stage I NSGCT an
 
 ### Manual detorsion (bridge, not a substitute for surgery)
 - Under analgesia, rotate the testis **outwards — medial to lateral, like "opening a book"** — i.e. viewed from the foot end facing the patient, the **right testis is turned anticlockwise and the left clockwise**. **(Correct:** "right clockwise, left anticlockwise" is the reverse; most torsions twist medially, so detorsion is lateral. About one-third twist laterally, so if pain worsens, rotate the other way.**)**
+- Often too painful for the child: make a single gentle attempt only if he tolerates it; success is low (one surgeon's salvage ≈ 3%). Detorsion under anaesthesia without fixing at the same time is pointless.
 - Success = sudden pain relief, testis descends to a lower position with a vertical lie, Doppler flow returns. **Proceed to fixation anyway** (on the same admission) — the anomaly persists and retorsion can occur; residual twist is common.
 
 ### Exploration
-- **Midline scrotal raphe incision** or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour, any haemorrhagic fluid, and the bell-clapper anomaly.
+- **Midline scrotal raphe incision** or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour (dark bluish), any haemorrhagic fluid, and the bell-clapper anomaly.
+- **Dusky testis with no visible twist:** either an intravaginal torsion that has already untwisted (too late), or an **extravaginal torsion** — look outside the tunica vaginalis.
 - **Detort** and assess viability after **10–15 minutes** wrapped in **warm saline swabs**, with **100% oxygen** by the anaesthetist; papaverine/lignocaine to the cord was discussed (not standard).
-- **Viability tests:** return of colour, bleeding from the cut surface. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
-- **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand that orchidectomy may be needed.
-- **Always fix the contralateral testis** in the same sitting (the anomaly is usually bilateral).
+- **How long to wait:** there is no fixed time; if there is no change in 7–10 minutes recovery is unlikely; the maximum is about 25–30 minutes with all measures (warm packs, 100% O₂, papaverine).
+- **Viability tests:** return of colour, bleeding from a small incision in the tunica albuginea. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
+- **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand that orchidectomy may be needed. A black testis: **photograph it, show the relatives and send it for histopathology** (medico-legal).
+- **Always fix the contralateral testis** in the same sitting (the anomaly is usually bilateral, and the solitary remaining testis must be protected). Exception: in a chronic torsion with an infected testis, delay fixing the other side.
 - Late presentation (> 24–48 h): still explore — orchidectomy and contralateral fixation. Counsel: fertility is usually preserved with one normal testis; a salvaged testis may atrophy (review at 3–6 months); a prosthesis can be offered later.
 
 ### Orchidopexy: the suture debate
-- **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, not four — posteriorly lie the vessels and the epididymis, so a posterior stitch risks injury. Take care with the **lower-pole stitch** (vas and epididymal tail).
+- **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, not four — posteriorly lie the vessels and the epididymis, so a posterior stitch risks injury. Take care with the **lower-pole stitch** (vas and epididymal tail): it must not be too low; one surgeon uses two lateral stitches instead. Say "three-point fixation" in the exam. Why three: two stitches stop rotation on one axis, the third stops rotation on the other.
+- Alternative to suture fixation: **Jaboulay eversion / plication of the tunica** to create adhesions.
 - The class discussion: one view used **Prolene 4-0, three-point**; the counter-view was that non-absorbable sutures cause sinuses and granulomas and that **Vicryl three-point fixation is enough** because adhesions form within about 90 days. **(Correct:** there is no consensus on the suture material; most texts prefer fine non-absorbable suture with three-point fixation because retorsion has been reported after absorbable sutures; a dartos pouch is an accepted alternative.**)**
 
 ---
