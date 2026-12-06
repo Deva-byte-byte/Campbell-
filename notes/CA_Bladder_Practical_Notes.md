@@ -1,6 +1,6 @@
 # Carcinoma Bladder – Practical Exam Notes
 
-Compiled from about ten CA bladder classes and merged with the two general resources: the handwritten *Practicals Cases* notes and the *urology case sheets* notebook. The classes were long and short cases of haematuria, NMIBC, MIBC, recurrence after cystectomy, post-cystectomy complications and metastatic disease, plus lectures on bladder preservation/radiotherapy and systemic therapy. Every point taught or asked is included, arranged by topic, with repeated points merged. Points from the two PDFs are marked **[case sheet]**; they make up the standard history, negative history and examination at the start, and the checkpoints at the start of each case type. Where a question was asked but the answer in class was incomplete, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as (Correct: …).
+Compiled from about ten CA bladder classes and merged with the two general resources: the handwritten *Practicals Cases* notes and the *urology case sheets* notebook. The classes were long and short cases of haematuria, NMIBC, MIBC, recurrence after cystectomy, post-cystectomy complications and metastatic disease, plus lectures on bladder preservation/radiotherapy and systemic therapy. Every point taught or asked is included, arranged by topic, with repeated points merged. Points from the two PDFs are marked **[case sheet]**; they make up the standard history, negative history and examination at the start, and the checkpoints at the start of each case type. This edition adds an **ideal case-sheet block** (chief complaint, history of presenting illness, negative history grouped by disease, past/personal/family history, general and local examination with DRE, provisional diagnosis and differentials) as a template in section 2, for each case type, and for every class case (section 31); the NMIBC update lecture and its cases, interstitial cystitis as the bladder-pain differential and the mitomycin drug station (sections 29–30); the bladder-mass case from the renal-mass classes; and the rectal injury at cystectomy case. Where a question was asked but the answer in class was incomplete, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as (Correct: …).
 
 1. The case flow for a bladder cancer case
 2. The standard case sheet: history
@@ -30,9 +30,12 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 26. Bladder preservation: trimodality therapy and radiotherapy
 27. Locally advanced disease, obstruction, bleeding and the frail patient
 28. Metastatic bladder cancer: systemic therapy
-29. All the cases at a glance
-30. Rapid-fire viva questions
-31. Exam technique
+29. NMIBC update lecture: biomarkers, BladderPath, intermediate-risk sub-stratification, chemoablation and new intravesical agents
+30. Bladder pain and the drug station: interstitial cystitis, radiation cystitis, mitomycin C
+31. The class cases: ideal case sheets and write-ups
+32. All the cases at a glance
+33. Rapid-fire viva questions
+34. Exam technique
 
 ---
 
@@ -65,6 +68,26 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ## 2. The standard case sheet: history
 
 > Points in this section and the next come from the two general PDFs (the handwritten *Practicals Cases* notes and the *urology case sheets* notebook), merged with what was taught in class. Points from the PDFs are marked **[case sheet]**.
+
+### The ideal case sheet for a haematuria / bladder tumour case (template)
+
+> **Ideal case sheet — template for any painless haematuria / bladder tumour case [case sheet]**
+>
+> **Chief complaint:** *"Mr [name], a [age]-year-old male from [place], **a [job] by occupation**, a smoker of [n] pack-years, has come with complaints of painless gross haematuria × [duration], passage of clots × [duration] and [storage LUTS] × [duration]."* Complaints in chronological order, each with its duration.
+>
+> **History of presenting illness:** haematuria — onset, **initial/terminal/total**, intermittent or continuous, painless or painful, progression, **clots and their shape (amorphous = bladder; vermiform = upper tract)**, **tissue bits**, number of episodes, **transfusions/admissions**, clot retention; LUTS split into storage and voiding with **IPSS and QoL**; any previous **cystoscopy, TURBT (dates, histology), intravesical BCG/MMC (doses, side effects)**, any reports or treatment taken.
+>
+> **Negative history (grouped):** no fever, burning, pyuria (UTI); no colic, lithuria (stone); no flank pain, reduced urine output, facial puffiness, pedal oedema, nausea/vomiting (obstructive uropathy/renal failure); no pelvic pain, leg swelling, rectal symptoms (locally advanced disease); no weight loss, anorexia, bone pain, breathlessness, cough, jaundice, headache/seizure (metastases); no trauma, instrumentation, catheterisation; **no bleeding disorder, anticoagulant/antiplatelet use** (must be asked in every haematuria case), no transfusion; no previous radiation or chemotherapy; no TB (for BCG). **[case sheet]**
+>
+> **Past / surgical / drug history:** DM, HTN, IHD (PTCA/CABG — on antiplatelets?), COPD, CKD, TB, previous pelvic RT, cyclophosphamide; previous TURP/stone surgery; drugs (antiplatelets, anticoagulants, SGLT2 inhibitors, pioglitazone **(standard answer)**, aristolochic acid/herbal), allergy. **[case sheet]**
+>
+> **Personal / family history:** **smoking in pack-years and years since quitting**, **tobacco chewing**, alcohol; **occupation (dyes, rubber, leather, paint, aromatic amines, petrochemicals)**; diet, bowel and bladder habits, sleep; family history of urothelial cancer/Lynch syndrome (UTUC) **(standard answer)**. **[case sheet]**
+>
+> **General & systemic examination:** conscious, oriented; **ECOG/KPS**; **pallor**, pulse and BP (**tachycardia/hypotension = significant bleed → admit**), oedema, lymph nodes, signs of CKD; chest, CVS, CNS (cisplatin fitness: hearing, neuropathy, cardiac). **[case sheet]**
+>
+> **Local examination:** abdomen — scars, **palpable bladder (clot retention) or suprapubic mass (T4)**, ballotable kidney, liver, hernial orifices; external genitalia (meatus, urethra, testes); **DRE — prostate (size, consistency, nodule), induration at the bladder base, fixity to rectum/pelvic side wall**; per vaginum/speculum in women (anterior vaginal wall); bimanual examination under anaesthesia at TURBT, not in the ward. **[case sheet]**
+>
+> **Provisional diagnosis & differentials (commonest first):** in an elderly smoker with painless total haematuria and amorphous clots: **carcinoma bladder (urothelial)** → upper-tract urothelial carcinoma → renal cell carcinoma → prostatic bleeding (BPE/carcinoma prostate) → stone, UTI/cystitis (incl. radiation, TB) — each with a reason. Individualise to the patient (e.g. after recent TURP/cystolithotripsy/VIU, infection and recurrent stone come first).
 
 ### Opening line
 - *"Mr/Mrs [name], a [age]-year-old male/female from [place], a [job] by occupation, has come with chief complaints of …"* **[case sheet]**
@@ -799,6 +822,22 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ## 13. NMIBC risk stratification
 
+> **Ideal case sheet — case type: NMIBC (new or recurrent) [case sheet]**
+>
+> **Chief complaint:** *"[age]-year-old male, [occupation], [n] pack-year smoker, with painless total haematuria with amorphous clots × [duration]"*; or *"a known case of NMIBC, TURBT on [date] for [stage/grade], on BCG (dose [n] of induction/maintenance), for follow-up/recurrence"*.
+>
+> **History of presenting illness:** haematuria details (timing, clots, episodes, transfusion); storage LUTS (IPSS); **previous TURBTs (number, dates) and their histology (stage, grade, muscle in specimen, CIS, LVI, variant)**; **intravesical therapy — SI given?, BCG/MMC induction and maintenance, number of doses, side effects (cystitis, fever, haematuria) and interruptions**; check-cystoscopy findings.
+>
+> **Negative history:** upper-tract symptoms (flank pain, colic, vermiform clots); metastatic symptoms (bone pain, weight loss, breathlessness); **TB, immunosuppression, steroid use (BCG contraindications)**; anticoagulants/antiplatelets; active UTI; previous pelvic RT.
+>
+> **Past / personal / family history:** comorbidities and fitness for repeated GA and for radical cystectomy if needed; smoking (advise cessation); occupation.
+>
+> **General & systemic examination:** ECOG; pallor; nodes.
+>
+> **Local examination:** abdomen (bladder not palpable); genitalia; **DRE (prostate, base of bladder)**.
+>
+> **Provisional diagnosis & differentials:** *"Primary/recurrent [Ta/T1] [low/high]-grade NMIBC, [single/multiple, size], [EAU/AUA risk group]"* — the risk group must be stated.
+
 > **Case-sheet checkpoint for an NMIBC case [case sheet]:** opening line with occupation and smoking (pack-years); haematuria details (timing, clots, episodes, transfusion); **previous TURBTs and their histology; intravesical therapy taken (BCG/MMC), number of doses and side effects**; **TB history (for BCG)**; anticoagulants; negative history for upper-tract and metastatic symptoms; ECOG; DRE.
 
 - **Purpose:** predicts recurrence and progression; decides adjuvant intravesical therapy and the surveillance schedule. **Always say "I will risk-stratify the patient"** and place the patient in a category; don't just list factors.
@@ -907,6 +946,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Start 2–4 weeks after TURBT**, once the urothelium has healed (about day 15 in one faculty's practice).
 - **Induction:** weekly × 6.
 - **Maintenance:** **3 weekly instillations at 3, 6, 12, 18, 24, 30 and 36 months.**
+- **Lamm's schedule is this SWOG schedule.** One class called the Lamm schedule "monthly × 10". (Correct: Lamm = SWOG 3-weekly maintenance; monthly instillations for 10–12 months are an intravesical chemotherapy schedule.) A student named a "Mexican" strain. (Correct: the strains are Moscow-I/Russian, Danish 1331, Tokyo-172, TICE, Connaught, RIVM.)
 - **Classic timeline:** TURBT → 2-week gap → 6 weekly doses (to week 8) → ~4 weeks' rest → **check cystoscopy + cytology at 3 months**.
 - **Why wait until 3 months:** the immune effect takes 4–6 weeks after completion, and an early cystoscopy shows **BCG cystitis (red patches) mimicking CIS or tumour**. Biopsies then show only BCG cystitis, and NBI fails. Don't call it "tubercle formation"; describe red patches/BCG cystitis.
 - **Adequate BCG = at least 5 of 6 induction doses + at least 2 of 3 doses of the first maintenance course** (or ≥2 of 6 doses of a second induction). One class said 5 of 6 induction alone. (Correct: maintenance doses are part of the definition.)
@@ -1077,6 +1117,22 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ---
 
 ## 19. MIBC: work-up, staging and counselling
+
+> **Ideal case sheet — case type: MIBC [case sheet]**
+>
+> **Chief complaint:** *"[age]-year-old male, [occupation], [n] pack-year smoker, with painless haematuria with clots × [duration] and storage LUTS × [duration]"* (± *"TURBT done on [date] showing muscle-invasive high-grade urothelial carcinoma"*).
+>
+> **History of presenting illness:** haematuria (episodes, clots, **transfusions, admissions**, clot retention); **LUTS**; **flank pain, reduced urine output, facial puffiness, pedal oedema, nausea/vomiting** (obstructive uropathy); **pelvic pain, leg oedema, rectal symptoms** (locally advanced); **weight loss, anorexia, bone pain, breathlessness, jaundice** (metastatic).
+>
+> **Negative history:** each of the above stated as a negative when absent; no anticoagulants, bleeding disorder, previous RT/chemotherapy.
+>
+> **Past / personal / family history:** comorbidities for **fitness for cisplatin (renal function, hearing, neuropathy, cardiac — NYHA) and for surgery**; previous abdominal surgery (bowel for diversion), IBD, stoma care ability, manual dexterity (neobladder/CIC); smoking pack-years and occupation; social support and affordability (immunotherapy/EV).
+>
+> **General & systemic examination:** **pallor, ECOG/KPS**, pulse/BP, oedema, nodes, signs of CKD, hearing **(standard answer)**.
+>
+> **Local examination:** palpable bladder/suprapubic mass (large T4), ballotable kidney (hydronephrosis), **DRE for rectal fixity, induration of the base and prostate**; per vaginum in women; bimanual examination under anaesthesia at TURBT.
+>
+> **Provisional diagnosis & differentials:** *"cT[2–4a] N[0–3] M0 high-grade urothelial carcinoma of the bladder, [with/without hydronephrosis], cisplatin-[eligible/ineligible]"*.
 
 > **Case-sheet checkpoint for an MIBC case [case sheet]:** haematuria (episodes, clots, **transfusions, admissions**); **LUTS**; **flank pain, reduced urine output, facial puffiness, pedal oedema, nausea/vomiting** (obstructive uropathy); **pelvic pain, leg oedema, rectal symptoms** (locally advanced); **weight loss, anorexia, bone pain, breathlessness, jaundice** (metastatic); comorbidities for **fitness for cisplatin and surgery** (hearing, neuropathy, cardiac, renal); smoking pack-years and occupation. Examination: **pallor, ECOG/KPS**, palpable bladder/suprapubic mass (large T4), ballotable kidney, lymph nodes, signs of CKD, **DRE for rectal fixity and prostate**, bimanual under anaesthesia.
 
@@ -1311,6 +1367,22 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ## 24. Post-operative care and complications of cystectomy and diversion
 
+> **Ideal case sheet — case type: post-cystectomy patient [case sheet / class]**
+>
+> **Chief complaint:** *"[age]-year-old male, post radical cystectomy + bilateral PLND + [ileal conduit/neobladder] on [date] for [stage], now with [flank pain/fever/stoma problem/no complaints — follow-up]"*.
+>
+> **History of presenting illness:** date and type of surgery and diversion; **final histopathology (pT, pN, nodes retrieved, margins including ureteric and urethral, LVI, variant)**; **NAC/adjuvant therapy given** (drug, cycles); current symptoms — flank pain, fever, **stoma output and appliance problems**, bowel function, vomiting/distension, weight loss, bone pain; for neobladder — continence day/night, CIC, mucus, retention.
+>
+> **Negative history:** no fever/rigors (pyelonephritis), no flank pain (uretero-ileal stricture), no haematuria/urethral discharge (urethral recurrence), no bone pain, cough, jaundice (metastases), no diarrhoea (B12/bile salt), no fatigue/breathlessness (acidosis) **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, renal function before surgery, smoking now.
+>
+> **General & systemic examination:** pallor, hydration, oedema, nodes, **acidotic breathing**; ECOG.
+>
+> **Local examination:** **stoma (colour, health, spout, peristomal skin, parastomal hernia, stenosis)**, incision/incisional hernia, abdominal lump, ballotable kidney, **urethra if retained (palpable induration, discharge)**, pedal oedema.
+>
+> **Provisional diagnosis & differentials:** *"post-RC + [diversion] for p[T][N], [disease-free / with suspected recurrence / with a diversion complication: e.g. right uretero-ileal stricture]"*. Bloods: electrolytes, **bicarbonate (VBG)**, creatinine, **B12**.
+
 > **Case-sheet checkpoint for a post-cystectomy case [case sheet / class]:** date and type of surgery and diversion; final histopathology (pT, pN, nodes retrieved, margins, LVI, variant); NAC/adjuvant therapy given; current symptoms (flank pain, fever, stoma output, bowel function, weight loss, bone pain); examination: **stoma colour and health, parastomal hernia, incision/incisional hernia, lymph nodes, abdominal lump, urethra if retained**, pedal oedema; bloods: electrolytes, bicarbonate (VBG), creatinine, B12.
 
 ### Post-op ward monitoring
@@ -1516,6 +1588,22 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ## 28. Metastatic bladder cancer: systemic therapy
 
+> **Ideal case sheet — case type: metastatic/recurrent bladder cancer [case sheet / class]**
+>
+> **Chief complaint:** *"[age]-year-old male, treated for [stage] bladder cancer with [TURBT/RC/chemo] in [year], now with [symptom by site] × [duration]"*.
+>
+> **History of presenting illness:** **previous treatment timeline** (each admission chronologically: TURBT, RC, chemo, cycles, **date of last platinum**); symptoms by site — **bone pain, seizure/headache, breathlessness, jaundice, leg oedema, flank pain**; any alternative therapy taken.
+>
+> **Negative history:** each site-specific symptom stated when absent; no cord-compression symptoms; no bleeding.
+>
+> **Past / personal / family history:** comorbidities; **platinum fitness: ECOG/KPS, weight loss, CrCl, hearing, neuropathy, cardiac status**; **affordability** (IO, EV, FGFR inhibitor); patient expectations and goals.
+>
+> **General & systemic examination:** ECOG/KPS, pallor, nodes (supraclavicular), oedema, chest, liver, **neurological examination** if seizures/back pain.
+>
+> **Local examination:** stoma/neobladder, abdominal or pelvic mass, ballotable kidney, DRE/PV (pelvic recurrence).
+>
+> **Provisional diagnosis & differentials:** *"Metastatic/recurrent urothelial carcinoma (sites), [platinum-eligible/ineligible], [time since last platinum]"*; benign mimics (reactive nodes, granuloma, second primary) — biopsy a new lesion.
+
 > **Case-sheet checkpoint for a metastatic/recurrent case:** previous treatment timeline (each admission chronologically: TURBT, RC, chemo, cycles, dates of last platinum); symptoms by site (bone pain, seizure, breathlessness, jaundice, leg oedema, flank pain); **ECOG/KPS, weight loss, CrCl, hearing, neuropathy, cardiac status** (platinum fitness); **affordability**; patient expectations.
 
 ### General approach
@@ -1570,7 +1658,632 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ---
 
-## 29. All the cases at a glance
+## 29. NMIBC update lecture: biomarkers, BladderPath, intermediate-risk sub-stratification, chemoablation and new intravesical agents
+
+> From the NMIBC management lecture in the last class (exam-oriented: what the guidelines say and the trials whose names you should know).
+
+### Diagnosis
+- Usual path: **painless gross haematuria → USG KUB → CT urography → cystoscopy + TURBT**.
+- **Urinary biomarkers** (RNA-, DNA- and methylation-based tests) are **not recommended by the guidelines**; **AUA: they should not replace cystoscopy or TURBT for diagnosis or surveillance**. **Cytology** has good specificity, poor sensitivity (for low grade); it may be used in surveillance. No marker replaces cystoscopy.
+- **MRI with VI-RADS** distinguishes NMIBC from MIBC (and to some extent T3) well. **BladderPath (UK, JCO)** randomised **TURBT-first vs MRI-first** pathways: MRI-first sent VI-RADS-defined MIBC straight to definitive treatment and reserved TURBT for NMIBC, shortening time to treatment. **But in exam/Indian practice MRI does not replace TURBT**: TURBT gives histology and **variant histology** (which MRI cannot), and **a complete TURBT is therapeutic** — it improves results of intravesical therapy, chemotherapy and trimodality bladder preservation (better pT0/ypT0).
+- **Even with an obviously advanced tumour, resect what is resectable** when the patient has bled: he may become unfit for later surgery, may choose bladder preservation, or may go elsewhere. For a tumour filling the bladder or clearly extravesical, a biopsy (± maximal safe resection) may suffice.
+- **Monopolar vs bipolar vs en-bloc (laser)**: RCTs in up to three tumours of 1–3 cm show **lower 1-year recurrence, more detrusor in the specimen and fewer obturator reflexes with en-bloc laser resection**, but **similar long-term oncological outcomes**. In the exam, use the technique you have done; **a complete TURBT matters more than the energy**.
+- **Re-TURBT** within **2–6 weeks** for **T1** or **high grade** in the first specimen (AUA, EAU, NCCN agree).
+
+### Risk stratification: the grey zones
+- **Low risk:** solitary, <3 cm, low-grade Ta (papillary). **High risk:** any T1 high grade, any CIS, multiple/recurrent high-grade Ta, variant histology.
+- **High-grade Ta <3 cm** is **intermediate in AUA** but **high risk in EAU**. **Exam rule: call any high-grade tumour high risk** (the view of senior uro-oncologists, e.g. Ashish Kamat).
+- **Low-grade T1** is AUA intermediate; many uropathologists say it barely exists — **get the slides reviewed** (section 11, case 6 and the new case below).
+- **IBCG sub-stratification of intermediate risk** by **risk factors: number of tumours (multiple), tumour size >3 cm, early recurrence (<1 year), frequent recurrence (>1/year), previous intravesical treatment**:
+
+| Risk factors | Behaves like | 5-year recurrence / progression (as taught) | Management |
+|---|---|---|---|
+| 0 | Low risk | ~38.5% / <5% | Observation, office fulguration, **chemoablation**, or single course of intravesical chemo |
+| 1–2 | Intermediate | — | **Intravesical chemotherapy** induction ± maintenance (or BCG) |
+| ≥3 | High risk | ~78% / ~17% | **Intravesical BCG** induction + maintenance (or chemo) |
+
+- (Correct: IBCG recommends **intravesical chemotherapy or BCG** for 1–2 factors and **BCG (induction + 1 year maintenance)** for ≥3 factors; the lecture slide said "intravesical chemotherapy" for both.)
+
+### Management by risk group (lecture summary)
+- **Low risk:** TURBT + **single immediate MMC 40 mg**; cystoscopy at **3 months, then 12 months, then yearly for 5 years**; **no routine cytology or CT**.
+- **Intermediate risk (AUA):** **intravesical chemotherapy first**; BCG if recurrence after chemo. Schedule: **6-week induction + monthly maintenance for 1 year**. Follow-up: cystoscopy at 3 months, **6-monthly for 2 years, then yearly** (to 10 years in the lecture; EAU: yearly to 5 years then individualised **(standard answer)**).
+- **High risk:** **BCG induction + maintenance**; **very high risk (NCCN/EAU)** — **BCG-unresponsive/refractory, variant histology, LVI, prostatic urethral involvement, T1 HG with CIS, multiple/large/recurrent T1 HG** — **consider early cystectomy**, because intravesical results are poor.
+
+### Recurrent low-grade, low-risk tumours: avoiding repeated TURBT
+- Options: **office fulguration** of small recurrences, **active surveillance**, or **chemoablation** (intravesical chemotherapy given to ablate rather than resect).
+- **DaBlaCa-13 (Danish, JCO 2022):** **short-term intensive MMC — three instillations a week for 2 weeks** — vs TURBT for recurrent low-grade tumours: well tolerated, few needed a procedure over 2 years.
+- **UGN-102** (FDA-approved): **mitomycin in a reverse-thermal hydrogel, 75 mg**: liquid when cold, **gels at body temperature** and stays 6–8 hours, so voiding doesn't wash it out. **ATLAS** (RCT vs TURBT alone — criticised because TURBT alone without adjuvant intravesical therapy is not standard) and **ENVISION** (single-arm phase 3, 6 weekly instillations): good 3-month complete response, **~80% durable at 1 year**, more but tolerable side effects, discontinuation <3–4%. **Very costly, not available in India**, and for a disease often manageable by fulguration or observation — still a question mark.
+
+### BCG failure and newer agents (names to know)
+- **BCG failure carries ~40% risk of progression to MIBC**; don't miss the window for cystectomy.
+- **Adequate BCG = at least 5 of 6 induction doses + at least 2 maintenance doses** (EAU: 2 of 3 doses of the first maintenance course).
+- Practical categories: **BCG-refractory** (no response, persistent/immediate recurrence), **BCG-relapsing** (initial response, then recurrence months/years later), **BCG-intolerant** (could not complete adequate BCG because of toxicity); **BCG-unresponsive** is the trial category (refractory + early relapse). Definitions in section 17.
+- **Gemcitabine–docetaxel** (sequential intravesical) is the alternative actually used (BCG-unresponsive and even BCG-naïve); **BRIDGE trial** (BCG vs Gem/Doce in high-grade NMIBC) awaited.
+- **Nadofaragene firadenovec:** adenovirus vector delivering the **interferon alfa-2b gene** into urothelial cells; **75 mL single instillation every 3 months**.
+- **TAR-200:** pretzel-shaped intravesical device placed cystoscopically, with an osmotic pump releasing **gemcitabine** for ~3 weeks per device over up to 12 weeks (**SunRISe** trials); **TAR-210** releases **erdafitinib** (an **FGFR inhibitor**; the lecture said "EGFR") (**MoonRISe** trials).
+- **Immunotherapy with BCG** to improve efficacy: **durvalumab, atezolizumab, sasanlimab** (2025 data). Promising, but **not used in practice and not yet in guidelines**.
+- **Early vs timely cystectomy:** **early** = for **very high-risk T1/NMIBC** before progression; **timely** = for **T2 (MIBC)**, where other modalities could be tried but cystectomy is offered without delay.
+- **Very high-risk T1 HG is as dangerous as high-volume T3b prostate cancer** (a comparison made by Kamat): don't waste time with new agents in BCG-refractory/very high-risk disease — **the exam answer is radical cystectomy**.
+
+### Variant histology in NMIBC
+- **Micropapillary, plasmacytoid, sarcomatoid** → **immediate (early) radical cystectomy**.
+- **Squamous or glandular differentiation, nested variant** → manage like urothelial carcinoma (TURBT, intravesical therapy), with cystectomy if it fails.
+- **Small cell** → **neoadjuvant chemotherapy (etoposide–platinum) then cystectomy** (section 11).
+
+---
+
+## 30. Bladder pain and the drug station: interstitial cystitis, radiation cystitis, mitomycin C
+
+### Interstitial cystitis / bladder pain syndrome (BPS) — the differential of bladder pain and storage LUTS
+- **Names:** interstitial cystitis, **painful bladder syndrome, bladder pain syndrome (IC/BPS)**, chronic pelvic pain.
+- **Clinical picture:** usually **young/middle-aged women**; **suprapubic (bladder) pain related to filling, relieved by voiding, with urgency, frequency and dysuria** — pain + urgency is a diagnostic criterion; dietary triggers: **carbonated drinks, caffeine, chocolate, citrus, high-dose vitamin C** (also spicy food, alcohol, artificial sweeteners **(standard answer)**).
+- **Diagnosis:** exclude **UTI, CIS/bladder cancer (cytology, cystoscopy ± biopsy), stones, TB, radiation cystitis, drug cystitis (ketamine, cyclophosphamide)** **(standard answer for the list)**. Know the criteria: **ESSIC** (European Society for the Study of IC), **NIDDK** (research criteria) and AUA clinical criteria. **Cystoscopy under anaesthesia with hydrodistension:** **glomerulations** (several patches, each with several glomerulations, in at least three quadrants — the class said "several patches with a few glomerulations each"; NIDDK: ≥10 per quadrant in ≥3 quadrants **(standard answer)**) and **Hunner lesions** (ulcers). Compliance and capacity fall in the chronic phase.
+- **Spot diagnosis — IC vs radiation cystitis on cystoscopy:** IC shows a **generalised angry, pink mucosa with fine capillaries/glomerulations**; **post-radiation bladder mucosa is pale**, with **patchy telangiectasia and patchy congestion** (not generalised), until infected. History differentiates in the clinic; the picture differentiates in the casualty.
+- **Treatment ladder (no cure; chronic disease):** education, diet and stress modification → oral drugs (amitriptyline, pentosan polysulfate, hydroxyzine, cimetidine) **(standard answer)** → **intravesical** therapy (DMSO, heparin, lidocaine, hyaluronic acid/chondroitin) → **hydrodistension**, **fulguration/resection of Hunner lesions** → **botulinum toxin A** → neuromodulation → **augmentation/substitution cystoplasty or urinary diversion** as the last resort (one unpublished series patched bowel onto the bladder rather than a formal augmentation with good results).
+- **Botox in IC/BPS (as asked):**
+  - **Mechanism:** botulinum toxin A cleaves **SNAP-25**, blocking acetylcholine (and sensory neuropeptide) release at the nerve terminal → reduced detrusor contraction and afferent sensitisation **(standard answer for SNAP-25)**.
+  - **Indications given in class:** refractory to other treatment (for over a year), **sterile urine culture**, and **urodynamics without poor detrusor contractility** (risk of retention; CIC must be acceptable).
+  - **Preparation:** powder reconstituted with saline, **not shaken**, diluted (e.g. 20–30 mL); cystoscopic injection needle; **submucosal/intradetrusor injections** about 1–2 cm apart, aspirate first, raise a bleb, rows working outwards ("pyramidal").
+  - **Dose:** the class quoted **150–200 U, sparing the trigone**. (Correct: the **AUA IC/BPS guideline uses 100 U** (bladder body ± trigone; trigonal injection is acceptable in IC/BPS); 200 U gives more retention.)
+  - **Duration and repeats:** effect about **6–10 months**; repeat when symptoms return — the class said "maximum 2–3 times, at least 6 months apart". (Correct: no fixed maximum number; repeat on symptom recurrence, usually not before 3 months.)
+  - Side effects: **retention/raised PVR (needs CIC)**, UTI, haematuria.
+
+### Mitomycin C (drug station)
+- **Class:** **alkylating antitumour antibiotic** (from *Streptomyces caespitosus*) that **cross-links DNA and inhibits DNA synthesis**; purple powder.
+- **Uses:** (1) **single immediate post-TURBT instillation** to destroy floating cells and prevent implantation; (2) **adjuvant intravesical chemotherapy** (induction ± maintenance) in intermediate-risk NMIBC or when BCG fails/is unavailable; (3) device-assisted (hyperthermic/electromotive) forms; (4) **chemoablation** (DaBlaCa-13, UGN-102); (5) after nephroureterectomy (single instillation reduces bladder recurrence).
+- **Single instillation:** **40 mg** in 40–50 mL saline/water (section 14 for concentration), **within 24 hours, ideally within 6 hours**, **under gravity**, **dwell 1 hour** (1–2 h), then drain. **Only for non-invasive-looking tumours**: if the tumour is obviously invasive, it has no purpose.
+- **Contraindications:** **gross haematuria (active bleeding), bladder perforation (known or suspected)**, **allergy to mitomycin**, extensive resection.
+- **Induction schedule (BCG failure / intermediate risk):** 40 mg **weekly × 6 starting about 2–4 weeks (class: one month) after TURBT**, then **monthly for up to 10–12 months** (maintenance).
+- **Side effects:** chemical cystitis, **palmar/genital skin rash (contact dermatitis — wash hands and genitals after voiding)**, reduced capacity, rarely calcification/necrosis with perforation **(standard answer)**.
+
+---
+
+## 31. The class cases: ideal case sheets and write-ups
+
+> Each case opens with the ideal case-sheet block built from the details presented in class; items the class did not record are filled with the standard case-sheet points and marked **(standard answer)**. Management already explained in the topic sections is cross-referenced.
+
+### Case 1: 67-year-old, haematuria on dual antiplatelets, T1 high grade → BCG-unresponsive → cystectomy
+
+> **Ideal case sheet — Case 1: high-risk NMIBC (T1 HG) in a man on dual antiplatelets after PTCA**
+>
+> **Chief complaint:** 67-year-old male with **painless haematuria, increased frequency and burning micturition × 15 days**, and **passage of clots × 7 days**.
+>
+> **History of presenting illness:** haematuria of sudden onset, painless, progressive over 15 days — **initially terminal, now total with every void**; no aggravating/relieving factors; **2–4 small amorphous clots per void × 7 days**, no tissue bits; daytime frequency from 3–4-hourly to almost hourly; burning through the stream since the haematuria began; **IPSS 5/35 (frequency only), QoL 4**; sexual activity affected × 15 days.
+>
+> **Negative history:** no abdominal pain, fever, lithuria, pyuria (UTI/stone); no urgency, nocturia, retention, incontinence, hesitancy, intermittency, poor stream (BOO); no nausea, vomiting, jaundice, facial puffiness, breathlessness, oedema (renal failure); no backache, bone pain, weight loss (metastasis); no bleeding disorder, transfusion or radiation.
+>
+> **Past / surgical / drug history:** **IHD — PTCA 2 years ago; on aspirin + clopidogrel + atorvastatin, last dose the night before presentation**; catheterised at PTCA, uneventful.
+>
+> **Personal / family history:** **social drinker; tobacco chewer** (non-smoker); occupation to be stated in the opening line if relevant; family history non-contributory **(standard answer)**.
+>
+> **General & systemic examination:** BP 142/76, vitals stable, general examination normal; ECOG 0–1 **(standard answer)**.
+>
+> **Local examination:** abdomen normal; circumcised; **DRE: grade I prostate, firm, smooth, non-tender, median sulcus felt, mucosa mobile, no blood on the finger**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder (age, clots, tobacco) → UTI/haemorrhagic cystitis (burning, pus cells) aggravated by antiplatelets → bladder stone → upper-tract tumour.
+
+- **Investigations:** urine 10–12 pus cells, plenty of RBCs; **cytology SHGUC (Paris category 4)**; USG: 2.5 × 2.5 cm polypoidal lesion left posterolateral wall; a second USG/Doppler called a **31 × 18 mm avascular echogenic area "query clot"**; **CTU: 16 × 22 × 10 mm enhancing pedunculated mass with a 5 mm stalk on the posterior wall, no shift on prone images** → tumour, not clot.
+- **Antiplatelets:** stop clopidogrel only with **cardiology clearance** (continue aspirin); PT/INR.
+- **TURBT: T1 HG with scanty muscle** → **high risk** → **re-TURBT at ~4 weeks** (scar only) → **BCG induction + maintenance for 3 years**.
+- **Course:** BCG fever (managed per section 16); **high-grade recurrence at 6 months = BCG-unresponsive → radical cystectomy**.
+
+### Case 2: 58-year-old, nodal recurrence after radical cystectomy and adjuvant GC
+
+> **Ideal case sheet — Case 2: recurrent/metastatic urothelial carcinoma after RC**
+>
+> **Chief complaint:** 58-year-old male, **post radical cystectomy + ileal conduit (2015)** for an early cystectomy (pT1 G3 solid tumour), now with **right lower-limb oedema, severe right flank and lower abdominal pain** after 3 months of alternative therapy.
+>
+> **History of presenting illness:** **cystectomy histology: high-grade solid UC into perivesical fat = pT3a, PNI+, margins free; nodes right 1/8, left 0/6 (14 total)**; **adjuvant gemcitabine–cisplatin × 6 (Oct 2015–Mar 2016)**; Dec 2016 USG: right iliac node 1.5 cm; **PET-CT: active abdominal, retroperitoneal and both common iliac nodes; tiny inactive lung nodules**; node cytology: metastatic high-grade carcinoma; then **3 months of alternative therapy**; now leg oedema and flank pain.
+>
+> **Negative history:** no bone pain, seizures, jaundice, breathlessness **(standard answer)**; no fever (infected obstruction) **(standard answer)**.
+>
+> **Past / personal / family history:** **PS 2, weight loss, low creatinine clearance** at relapse; affordability (drug holiday later because of cost).
+>
+> **General & systemic examination:** ECOG 2, **right leg oedema**, nodes **(standard answer for the rest)**.
+>
+> **Local examination:** stoma functioning; right flank tenderness; abdominal/pelvic nodal mass **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **nodal recurrence (common iliac = N3; retroperitoneal = M1a) with an iliac nodal mass compressing the right ureter → right hydroureteronephrosis and a small subcapsular urinoma**; cisplatin-ineligible.
+
+- **Treatment:** **nivolumab** (cisplatin-unfit) — response within a week of starting (oedema fell), 8 cycles, PET response; **3-month drug holiday (cost)**; CT normal Nov 2017.
+- **Enlarging node with a negative FNAC → excision biopsy** (FNAC negative is not reassuring): **sinus histiocytosis (benign)**; remained in remission (to 2022).
+- **Today:** almost the same; the alternative is **platinum rechallenge then avelumab maintenance** (section 28).
+
+### Case 3: 60-year-old, single episode of painless haematuria + right staghorn → MIBC → brain metastasis
+
+> **Ideal case sheet — Case 3: MIBC with a coexisting staghorn calculus (long case)**
+>
+> **Chief complaint:** 60-year-old male, retired businessman from Mumbai, vegetarian, with **one episode of sudden painless gross haematuria 2 days ago**.
+>
+> **History of presenting illness:** bright red, **total**, stopped on its own, **no clots**; no previous episodes.
+>
+> **Negative history:** no burning, dysuria, fever (UTI); no abdominal pain, lithuria (stone); no LUTS; no vomiting, facial puffiness, breathlessness, oedema (renal failure); no back/bone pain; no instrumentation, trauma, retention; **no blood thinners — the drug history must be asked in every haematuria case (it was missed and criticised)**.
+>
+> **Past / personal / family history:** no comorbidities, no previous surgery; non-smoker **(standard answer)**; family history non-contributory.
+>
+> **General & systemic examination:** pulse 80, BP 110/80, **KPS 100**, no pallor, cyanosis, clubbing, lymphadenopathy.
+>
+> **Local examination:** abdomen normal; circumcised, normal meatus, hernial sites normal, no urethral thickening, testes normal; no fissure/fistula/haemorrhoids, anal tone normal; **DRE grade 1, firm, smooth, upper border reached, median sulcus felt, mobile mucosa, no blood on the glove**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder → upper-tract tumour/RCC → stone disease → prostatic bleeding (unlikely with grade 1 gland).
+
+- **Investigations:** Hb 12, TLC 8000, creatinine 0.71, INR 1.01; urine 10–15 pus cells, 20–30 RBC/hpf; **cytology should have been sent**. USG: **4.3 × 3 cm hyperechoic vascular lesion, right posterolateral wall**; bilateral non-obstructing calculi, cysts, fatty liver. **CTU: sessile lobulated mass right lateral/posterolateral wall, possibly into muscle, perivesical stranding; right staghorn; no HUN**.
+- **PCNL + TURBT in the same sitting** (stone cleared by the time histology returns; tell the patient the second procedure may be staged if the first bleeds) → **HG UC invading muscularis propria, PNI+** → X-ray KUB for clearance; CT chest/abdomen staging negative.
+- **Robotic RC + ileal conduit** (**NAC not given — it should have been offered**) → **pT3 N0 (0/21), LVI+, PNI+**, no adjuvant therapy.
+- **1.5 years later:** one **generalised tonic–clonic seizure**, MRI brain lesion, ALP 340 → **brain metastasis**. Exam answer: **FDG PET-CT + MRI brain** for staging (CT + MRI used here for cost).
+
+### Case 4: 77-year-old ex-smoker, storage LUTS + haematuria, multifocal cT2N0, creatinine 1.8
+
+> **Ideal case sheet — Case 4: multifocal MIBC in a 77-year-old with borderline renal function**
+>
+> **Chief complaint:** 77-year-old male with **gross haematuria × 7 days, clots × 5 days, and frequency, nocturia and dysuria × 7 months**.
+>
+> **History of presenting illness:** haematuria insidious, increasing, painless, worse at the end of micturition; **amorphous clots, more frequent over 2 days**, no tissue bits; mild burning through the stream; **frequency from 2–3-hourly to half-hourly over 7 months; nocturia 2–3 → 4–5**; occasional dysuria; **IPSS 9/35, QoL 4**; sexually inactive.
+>
+> **Negative history:** no fever, abdominal pain, lithuria, pyuria; no urgency, retention, incontinence, hesitancy, intermittency, poor stream; no nausea, vomiting, jaundice, constitutional symptoms, facial puffiness, exertional breathlessness, pedal oedema, backache, bone pain, weight loss; no bleeding disorder, anticoagulants, transfusion, radiation or chemotherapy.
+>
+> **Past / surgical / drug history:** **hypertension on telmisartan + hydrochlorothiazide 40/12.5 mg**; **IHD with PTCA, off blood thinners for 5 years**; catheterised at PTCA.
+>
+> **Personal / family history:** **smoker, 40 pack-years over 25 years, quit 6 years ago** (record pack-years and years since quitting); no alcohol or tobacco chewing; family history non-contributory.
+>
+> **General & systemic examination:** ECOG, pallor, oedema, signs of CKD **(standard answer)**.
+>
+> **Local examination:** abdomen normal, DRE benign **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder (smoker, clots, storage LUTS — consider CIS) → UTI → stone → BPE with bleeding → upper-tract tumour.
+
+- **Two lesions** (inferior wall near the right VUJ; posterolateral) → **complete TURBT, no SI (multifocal, suspected invasion)** → **cT2 N0**.
+- **Creatinine 1.8:** **don't call him cisplatin-ineligible on one creatinine** — measure CrCl (Cockcroft–Gault/24-hour urine), involve the nephrologist; options: GC if eligible, **EV-pembrolizumab** if affordable, otherwise upfront RC or TMT (sections 20–21, 26).
+
+### Case 5: ~74-year-old, RC + ileal conduit without NAC, pT2b N1, early pelvic recurrence
+
+> **Ideal case sheet — Case 5: post-cystectomy early recurrence**
+>
+> **Chief complaint:** ~74-year-old male, **post radical cystectomy + ileal conduit** (late December) for MIBC, now **3–4 months later** with pelvic/perineal symptoms [details not stated].
+>
+> **History of presenting illness:** **creatinine 1.8 mg/dL that did not fall** (hence conduit, not neobladder); **no NAC**; no tumour spillage at surgery; **final pathology pT2b N1** (not "ypT0" — "y" only after neoadjuvant therapy); no adjuvant therapy.
+>
+> **Negative history:** bone pain, weight loss, flank pain, rectal bleeding/tenesmus to be asked **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, renal function **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, pallor, nodes **(standard answer)**.
+>
+> **Local examination:** stoma; **perineal/pelvic mass on DRE** **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **early pelvic/perineal recurrence** (PET SUVmax 10.1, now involving the rectum) after pT2b N1 disease.
+
+- **Why conduit:** age 74 and raised creatinine — a neobladder means more reabsorption, chronic retention, metabolic acidosis and worsening renal function; neobladder suits young, motivated patients who accept CIC (no fixed age limit).
+- **Lessons:** review pathology for an aggressive variant; **NAC or perioperative immunotherapy** would have been ideal; **adjuvant therapy matters in N1**; if tumour spills, wash out (povidone-iodine/sterile water).
+
+### Case 6: 82-year-old, T1 low grade, report silent on muscle → intermediate risk
+
+> **Ideal case sheet — Case 6: pT1 LG NMIBC in an 82-year-old diabetic hypertensive**
+>
+> **Chief complaint:** 82-year-old male with **painless, total, intermittent gross haematuria with amorphous clots × 1 month** and **increased frequency × 15 days**.
+>
+> **History of presenting illness:** sudden onset, non-progressive, self-limiting episodes; **IPSS 12**.
+>
+> **Negative history:** no stone history or colic; no instrumentation; no jaundice, oedema, bone pain, weight loss; no bleeding disorder or anticoagulants; no prior radiation/chemotherapy.
+>
+> **Past / surgical / drug history:** **hypertension and diabetes × 13 years (telmisartan 40 mg OD; plain insulin 8 units)**; **no TB** (relevant for BCG).
+>
+> **Personal / family history:** non-smoker, non-alcoholic; family history **(standard answer)**.
+>
+> **General & systemic examination:** normal.
+>
+> **Local examination:** abdomen normal; **DRE grade 1, firm**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder → upper-tract tumour → BPE bleeding (unlikely, small gland) → stone/UTI.
+
+- **Investigations:** creatinine 1.13, calcium 9.9, HbA1c 6.7, **PSA 1.2**; USG: circumferential irregular wall thickening (9 mm) and a **28 × 23 × 35 mm left lateral wall mass**, small prostate (~20 cc); CECT: **single 23 × 23 × 17 mm enhancing lesion, fat planes preserved, no nodes; small right kidney (7.6 cm)**.
+- **TURBT: pT1 LG** but the report said "submitted tissue free of tumour" without stating whether **muscularis propria was present — the report must state it** → **re-TURBT: deep muscle free** → **pT1 LG**.
+- **Risk:** EAU 2021 puts T1 LG in high risk only with **≥2 of: age >70, multiple tumours, size ≥3 cm** → he has only age → **intermediate risk** (the student was faulted for calling him high risk without counting factors). → BCG (or an alternative if contraindicated).
+
+### Case 7: 70-year-old, painless haematuria, left VUJ tumour with HUN, thermal artefact → slide review → MIBC
+
+> **Ideal case sheet — Case 7: MIBC at the left VUJ with hydroureteronephrosis**
+>
+> **Chief complaint:** 70-year-old male with **painless haematuria** × [duration not stated]; nothing else positive in the history.
+>
+> **History of presenting illness:** haematuria details (timing, clots); LUTS; left flank pain **(standard answer for the details)**.
+>
+> **Negative history:** no fever, colic, oliguria, puffiness (obstructed/infected left kidney); no bone pain, weight loss **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, smoking, occupation **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, pallor **(standard answer)**.
+>
+> **Local examination:** left renal angle; DRE **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder involving the left VUJ with obstruction vs distal ureteric tumour protruding into the bladder.
+
+- **Investigations:** cytology negative; **uroflow Qmax 13.1, voided volume 130 mL — under 150 mL is uninterpretable; repeat**; USG: 27 × 13 mm broad-based vascular mass near the left VUJ, **left HUN**, right 5 mm stone, cysts; **CTU: enhancing thickening with polypoidal component involving the left VUJ and intramural ureter, moderate HUN, 3.9 × 1.2 × 3.3 cm, close to the left SV; good nephrograms**.
+- **TURBT under GA with relaxation; stent and ureteroscope on standby** (look up the ureter if tumour comes out of the orifice).
+- **HPE: HG carcinoma with lamina propria invasion, foci suspicious for deep muscle, marked thermal artefact** → **slide review (or re-TURBT)** → **detrusor invasion confirmed = MIBC**. CT chest normal; doubtful liver lesion = calcification.
+- **Plan:** RC + PLND + diversion with **NAC discussion**; complete staging before offering definitive treatment.
+
+### Case 8: 74-year-old retired man, painless haematuria, Hb 6.6, tachycardia, cT4a
+
+> **Ideal case sheet — Case 8: locally advanced MIBC presenting with significant bleeding**
+>
+> **Chief complaint:** 74-year-old retired male with **painless haematuria × 1 month** and **burning micturition and increased frequency × 15 days**.
+>
+> **History of presenting illness:** sudden onset, painless, non-progressive, **total, intermittent, with clots**; no LUTS before 1 month; storage symptoms gradually progressive.
+>
+> **Negative history:** no lithuria, no pain with haematuria, no instrumentation, no facial puffiness, no back pain, no bleeding disorder, no anticoagulants, no radiation.
+>
+> **Past / personal / family history:** **hypertensive × 15 years**; non-diabetic; non-smoker, non-alcoholic; family history not significant.
+>
+> **General & systemic examination:** weight 60 kg; **pulse 106/min, BP 106/70, pallor** → he is bleeding significantly → **"I would like to admit this patient."**
+>
+> **Local examination:** abdomen normal, **bladder not palpable** (look for clot retention); **DRE grade 1, normal**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder with significant haemorrhage; DD upper-tract tumour, prostatic bleeding.
+
+- **Investigations:** **Hb 6.6** (transfuse); CT: multiple polypoidal tumours (largest 7 × 4.2 cm) with clots, **left VUJ involvement with HUN, perivesical spread, prostatic base involvement, iliac and para-aortic nodes, vertebral wedge fractures; HRCT GGOs and effusions (?lymphangitis)**; bone scan not convincing.
+- **Stage cT4a; N+ debatable** (short-axis diameters not given).
+- **Plan:** tap the effusion (cytology); **GC × 2 → restage → up to 4 → RC + ileal conduit + urethrectomy (prostatic involvement)**; left PCN to improve eGFR for cisplatin if needed; operate even if NAC gives minimal downsizing (section 27).
+
+### Case 9: 82-year-old PT teacher (also presented as an 81-year-old retired clerk), single 4.7 cm tumour, Ta LG → BCG; Gleason 6 prostate cancer at 9 months
+
+> **Ideal case sheet — Case 9: large solitary low-grade tumour in an octogenarian with BPE**
+>
+> **Chief complaint:** 82-year-old male **sports (PT) teacher** with **painless haematuria × 10 days** (in the second presentation: 81-year-old retired clerk with **haematuria × 9 days and difficulty passing urine × 1 month**).
+>
+> **History of presenting illness:** sudden onset, non-progressive, **total, intermittent, no clots**; LUTS — **IPSS 12/35, QoL 2**; nocturia disturbs sleep.
+>
+> **Negative history:** no dysuria, lithuria, pain with haematuria; no instrumentation or catheterisation; no vomiting; no back or bone pain; no bleeding disorder or transfusion; no prior radiation/chemotherapy; no fever.
+>
+> **Past / surgical / drug history:** **known BPH on an alpha-blocker (silodosin 8 mg) × 2 years**; no HTN/DM (second version: IHD, **aspirin 75 mg OD**).
+>
+> **Personal / family history:** no addictions, no family history of malignancy (second version: smoker "6 pack-years", alcohol).
+>
+> **General & systemic examination:** normal; PR ~70, BP ~130/90.
+>
+> **Local examination:** abdomen normal (CT later showed small bilateral inguinal hernias); **DRE: prostate grade 2–3, smooth, firm, mobile**.
+>
+> **Provisional diagnosis & differentials:** lower-tract source: **carcinoma bladder (commonest in the elderly with painless haematuria)** → bleeding from the prostate (median lobe, benign or malignant) → upper-tract tumour.
+
+- **Investigations:** urine 15–20 pus cells, innumerable RBCs, culture sterile; **cytology negative**; uroflow voided 160–220 mL with Qmax <15 (BOO); USG prostate 66–74 g; **CTU: single broad-based enhancing 4.7 × 2.0 × 4.7 cm left posterolateral wall mass with peripheral calcification, close to (not involving) the left VUJ, no HUN, no nodes**.
+- **TURBT under GA with muscle relaxation** (lateral wall → obturator jerk; if unfit for GA, spinal + obturator block); complete resection including deep muscle; record **distance from the left orifice**; **MMC 40 mg within ~15 minutes**.
+- **HPE: pTa LG, deep muscle uninvolved** → **intermediate risk (age >70, >3 cm, but solitary)** → **BCG induction + 1 year maintenance; no re-TURBT** (one faculty would do a check cystoscopy at 6–8 weeks for a 5 cm broad-based tumour, but the guideline answer is BCG).
+- **Follow-up:** three negative check cystoscopies with negative biopsies; at **9 months a prostatic growth biopsied = Gleason 3+3 adenocarcinoma** → double-malignancy counselling by life expectancy (see CA prostate notes, case 24; section 18 here).
+
+### Case 10: small 2 cm pedunculated papillary tumour, en-bloc resection, HG without muscle
+
+> **Ideal case sheet — Case 10: single small papillary tumour**
+>
+> **Chief complaint:** adult male with **painless haematuria** × [age and duration not stated].
+>
+> **History of presenting illness / negative history / past and personal history:** standard haematuria history and negatives (template above) **(standard answer)**.
+>
+> **General & systemic examination:** normal **(standard answer)**.
+>
+> **Local examination:** DRE benign; **USG prostate 21 g, PVR 16 mL**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder (papillary, low-intermediate looking).
+
+- **USG:** 2.2 × 1 cm vascular polypoidal growth, left posterolateral wall; cytology negative; CT: lesion near but not involving the left VUJ.
+- **Cystoscopy:** single papillary tumour with fronds, **narrow (pedunculated) base, ~2 cm** (sized against the ~1 cm loop), away from the orifice → **en-bloc resection**; **SI MMC appropriate** (looked low/intermediate).
+- **HPE: high grade, detrusor absent → re-TURBT** mandatory; then **BCG induction** (alternatives: intravesical MMC, device-assisted chemotherapy).
+
+### Case 11: large tumour above the bladder neck with a sarcomatoid focus
+
+> **Ideal case sheet — Case 11: very high-risk NMIBC with variant histology (TURBT done outside)**
+>
+> **Chief complaint:** adult male with haematuria × [details not stated], referred after **TURBT elsewhere**.
+>
+> **History of presenting illness:** outside TURBT: **single tumour >4.5 cm just above the bladder neck, deep, resection felt incomplete**; HPE **urothelial carcinoma with focal spindle-cell/sarcomatoid transformation; muscle not involved in the tissue submitted**.
+>
+> **Negative history / past / personal history:** standard (template) **(standard answer)**.
+>
+> **General & systemic examination:** normal; creatinine normal.
+>
+> **Local examination:** DRE, bimanual at re-resection **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **very high-risk NMIBC (variant histology), possibly understaged**; post-TURBT change vs residual tumour on imaging.
+
+- **CT 3 weeks after TURBT:** ill-defined 1 × 1.8 cm enhancing lesion of the anterior wall, plaque-like thickening of anterior/superior walls up to 1.1 cm, mild perivesical stranding — post-TURBT change confuses CT.
+- **Plan:** (1) **review of the slides**; (2) **MRI with VI-RADS** (4–5 → definitive treatment); (3) **re-TURBT** if urothelial carcinoma is confirmed. **Variant histology = very high risk → offer radical cystectomy** after counselling.
+
+### Case 12: recurrent low-grade tumours, 200 mL bladder, BCG intolerant, new left HUN
+
+> **Ideal case sheet — Case 12: recurrent low-grade NMIBC with a small, symptomatic bladder**
+>
+> **Chief complaint:** male on **2-year follow-up** for multiple bladder tumours, now with **nocturia 5–6 times and day-time holding of only 1 hour**.
+>
+> **History of presenting illness:** initially multiple bladder lesions plus one in the **prostatic urethra**; resected **3–4 times, always low grade**; **BCG not tolerated / could not be given; relapse within 6 months**.
+>
+> **Negative history:** flank pain, fever, haematuria to be asked **(standard answer)**.
+>
+> **Past / personal / family history:** **(standard answer)**.
+>
+> **General & systemic examination:** **(standard answer)**.
+>
+> **Local examination:** DRE; cystoscopic capacity **200 mL**.
+>
+> **Provisional diagnosis & differentials:** recurrent NMIBC (? true grade) with a contracted bladder and **new left hydronephrosis** — orifice fibrosis from repeated resections vs tumour at the orifice vs upper-tract tumour.
+
+- **USG:** focal thickening left inferolateral wall, **new moderate left HUN** (absent 2 months earlier), negligible PVR; **cytology: atypical cells**.
+- **Cystoscopy:** 3.5 cm mass resected to muscle; **fibrosis around the left orifice**; **RGP: no filling defect** → **DJ stent** (save the kidney despite theoretical seeding); multiple biopsies; prostatic urethra clear.
+- **HPE "T1 low grade" → slide review** (T1 LG is very rare; MRI won't help).
+- **Plan:** counsel **early radical cystectomy** (recurrent, BCG failure/intolerance, severe symptoms, small capacity); if refused: MMC, gemcitabine, gem–doce, pembrolizumab. **No augmentation cystoplasty** with active/high-risk tumour (only after a long tumour-free interval, practically 2–3 and preferably ~5 years).
+
+### Case 13: 66-year-old security guard, haematuria after TURP + cystolithotripsy + VIU → cT3a MIBC
+
+> **Ideal case sheet — Case 13: MIBC presenting after recent endourological procedures**
+>
+> **Chief complaint:** 66-year-old male **security guard** with **painless, intermittent, total haematuria with clots × 10 days**.
+>
+> **History of presenting illness:** similar episode **8 months ago**; no clots before this episode; no LUTS now **(standard answer)**.
+>
+> **Negative history:** no fever, flank pain, lithuria (stone/UTI); no burning or retention; no anticoagulants; no weight loss, bone pain, jaundice, oedema.
+>
+> **Past / surgical history:** **TURP + cystolithotripsy 8 months ago** (bladder stone, voiding difficulty, haematuria; cystoscopy showed only the stone; **TURP HPE benign — always ask for the HPE of prior chips**); **cystoscopy + VIU 5 months ago** for a stricture (thin stream); **long-term antibiotics** for the stricture; **hypertensive × 5 years**.
+>
+> **Personal / family history:** **non-smoker**; occupation recorded (security guard — no dye/rubber exposure); family history non-contributory **(standard answer)**.
+>
+> **General & systemic examination:** pallor (Hb 10.3), vitals stable **(standard answer)**.
+>
+> **Local examination:** abdomen normal, **bladder not palpable**; meatus, urethra; DRE: post-TURP fossa, small gland **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **individualise the differential** — after TURP, stone and VIU, think first of **infection/cystitis, recurrent stone, regrowth (unlikely within 10–15 years), stricture-related infection**; keep **carcinoma bladder** (missed CIS under stone-irritated mucosa, stone-induced malignancy) and check by cytology/imaging.
+
+- **Investigations:** Hb 10.3, creatinine 0.8, **PSA 1.3**; urine RBCs full field, pus 2–3, culture sterile (long-term antibiotics); **cytology suspicious/atypical on 2 days**; USG 3.2 × 1.5 cm left lateral wall thickening, PVR 21 mL; **CTU: mild left HUN to the VUJ, plaque-like enhancing thickening left posterolateral wall involving the VUJ, perivesical stranding, subcentimetric left external iliac node**.
+- **TURBT: HG muscle-invasive UC → cT3a N0 M0**; counsel NAC + RC (standard), upfront RC, TMT (must be informed).
+- **Refused NAC → robotic RC + PLND + intracorporeal ileal conduit.** POD 6 small-bowel obstruction from an **unclosed mesenteric defect** → laparoscopy converted to open, resection–anastomosis.
+- **Final HPE pT4a (prostate ± SV), LVI+, N0, right ureteric margin low-grade dysplasia** → adjuvant chemotherapy.
+- **Right HUN after 4 cycles** → right PCN → **abrupt cut-off at the right uretero-ileal anastomosis (stricture)** → restaging CT, brush cytology (positive margin), combined antegrade–retrograde attempt; otherwise open revision.
+
+### Case 14: elderly man with Alzheimer's disease, multiple tumours after TURP, pT2b N0, gastric dilatation after RC
+
+> **Ideal case sheet — Case 14: multifocal MIBC with BPE history and dementia**
+>
+> **Chief complaint:** 6x-year-old male with **painless, intermittent, total haematuria with clots × 2 months** and **voiding difficulty × 1 month**.
+>
+> **History of presenting illness:** **IPSS 14/35, bother score 2**; on BPH medication.
+>
+> **Negative history:** no fever, flank pain, lithuria, bone pain, weight loss, anticoagulants **(standard answer)**.
+>
+> **Past / surgical / drug history:** **TURP 2 years ago** (ask for the HPE); **Alzheimer's disease** (history partly from relatives — record the informant and reliability).
+>
+> **Personal / family history:** smoking, occupation **(standard answer)**.
+>
+> **General & systemic examination:** higher mental functions, capacity to consent, ECOG **(standard answer)**.
+>
+> **Local examination:** abdomen normal; DRE post-TURP **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** multifocal carcinoma bladder → recurrent prostatic bleeding/regrowth → upper-tract tumour.
+
+- **USG:** multiple broad-based lesions on the left lateral wall, dome and inferior wall; kidneys normal → with large multiple tumours and gross haematuria, **CTU before TURBT**; chest CT after histology.
+- **TURBT: HG invasive papillary UC with detrusor invasion (on review), LVI.** **DTPA GFR 67 mL/min** (done outside; no routine role — useful only for cisplatin planning); PET-CT done before referral.
+- **RC → pT2b N0 (0/29), margins clear → observation** (no adjuvant indication).
+- **POD ~6: upper abdominal distension, NG aspirate 1.2–1.5 L/day, contrast not beyond the jejunum → acute gastric dilatation**; NG repositioned, settled by day 7–8. **Lower girth constant + upper distension = stomach, not mechanical obstruction.** Ileus also blamed on **drinking excess water early** (advise 15–20 mL every half hour).
+
+### Case 15: 84-year-old, tumour over both orifices, creatinine 7.8 → bilateral PCN → haemostatic RC
+
+> **Ideal case sheet — Case 15: locally advanced MIBC with bilateral obstructive uropathy**
+>
+> **Chief complaint:** 84-year-old male with **haematuria with clots** and features of renal failure × [duration not stated].
+>
+> **History of presenting illness:** clot retention needing cystoscopic clot evacuation; oliguria, vomiting, breathlessness, puffiness to be asked **(standard answer)**.
+>
+> **Negative history:** fever (infected obstruction), bone pain, weight loss **(standard answer)**.
+>
+> **Past / personal / family history:** comorbidities, smoking **(standard answer)**; **very well built, good functional status**.
+>
+> **General & systemic examination:** **pallor (Hb 7)**, hydration, acidotic breathing, oedema, ECOG **(standard answer)**.
+>
+> **Local examination:** bilateral renal angles, bladder; DRE **prostate ~78 g** **(standard answer for the DRE findings)**.
+>
+> **Provisional diagnosis & differentials:** **carcinoma bladder involving both ureteric orifices → bilateral HUN → obstructive renal failure (AKI on ? CKD)**; DD BOO from the prostate with bilateral back-pressure.
+
+- **Investigations:** Hb 7, **creatinine 7.8**, INR 1, urine innumerable RBC/WBC; USG gross bilateral HUN to the VUJ, multiple masses (5.8 × 3, 2.7 × 2.8, 3.4 × 1.4 cm).
+- **Order:** electrolytes first → **dialysis only for refractory hyperkalaemia, severe acidosis or instability**; otherwise **bilateral PCN** → creatinine 7.8 → 3.2 in 7 days.
+- **PET:** active bladder lesions, ? right external iliac node.
+- **Haemostatic/palliative RC** without chemotherapy (5 cm and 3 cm masses will keep bleeding; fit patient); unfit → maximal TURBT + RT. Two episodes of ileus; discharged with creatinine 2.37.
+
+### Case 16: 75-year-old tobacco chewer, haematuria + LUTS, 78 cc prostate, cytology AUC × 3 → TURP + TURBT → MIBC
+
+> **Ideal case sheet — Case 16: carcinoma bladder with coexisting bothersome BPE**
+>
+> **Chief complaint:** 75-year-old male with **intermittent painless haematuria × 20 days**, **increased frequency × 10 days** and **amorphous clots × 2 days**.
+>
+> **History of presenting illness:** haematuria total (presenter first said terminal — settle it before presenting); frequency with mild burning, **poor flow, nocturia 2–3, incomplete emptying; IPSS 13/35**; no previous episodes.
+>
+> **Negative history:** no flank pain, lithuria, fever; no instrumentation; no anticoagulants or bleeding disorder; no radiation or chemotherapy; no weight loss, bone pain.
+>
+> **Past / drug history:** not diabetic (HbA1c 5.4) **(standard answer for the rest)**.
+>
+> **Personal / family history:** **tobacco chewer × 40 years**; vegetarian; family history **(standard answer)**.
+>
+> **General & systemic examination:** **ECOG 1**; vitals stable.
+>
+> **Local examination:** circumcised, meatus, testes and cords normal; **DRE grade 3, firm, smooth, non-tender, median sulcus obliterated, no nodules, mucosa mobile**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder (tobacco) with BPE → bleeding from BPE → UTI → stone.
+
+- **Investigations:** Hb 9.8, creatinine 0.73, **PSA 2.9**; USG prostate ~78 cc with IPP, one 14 × 12 mm lesion; **cytology AUC (Paris 3) × 3 = broadly non-diagnostic**; **CTU: multiple enhancing lesions (largest 2 × 1 cm posterior wall), perivesical fat preserved** — USG showed one, CT several.
+- **TURP + TURBT in one sitting** (large gland, bothersome LUTS, small tumours) → **deep biopsy HG UC infiltrating deep muscle = MIBC; no re-TURBT**.
+- Metastatic work-up negative → **RC + PLND + ileal conduit; NAC should be offered first** (section 20).
+
+### Case 17: urine leak after ileal conduit
+
+> **Ideal case sheet — Case 17: post-cystectomy urine leak**
+>
+> **Chief complaint:** post-RC + ileal conduit patient with **high drain output (1 L/day) alongside 1 L/day conduit output** in the early post-operative period.
+>
+> **History of presenting illness:** DJ stents in situ; abdominal pain, distension, fever, ileus to be asked **(standard answer)**.
+>
+> **Negative history / past / personal history:** **(standard answer)**.
+>
+> **General & systemic examination:** hydration, sepsis, abdomen **(standard answer)**.
+>
+> **Local examination:** stoma colour, conduit output, drain character.
+>
+> **Provisional diagnosis & differentials:** **urine leak** (uretero-ileal anastomosis or conduit) → ileo-ileal anastomotic leak → lymphatic leak/ascites.
+
+- **Drain creatinine = urine creatinine** (drain : serum ratio >1.5–3 suggests urine) → CT could not localise (anastomoses close together) → **gentle loopogram: right uretero-ileal anastomotic leak**.
+- **Bilateral PCN** (left urine would still leak through the conduit end) → leak stopped in 48–72 h → after >7 days dry: clamp left, then right; drain out after 48–72 h; nephrostogram normal → PCNs out.
+- **Long-term DJ stents for 6–8 months** to buy time if a stricture develops.
+
+### Case 18: woman with urine per rectum 15 days after ileal conduit
+
+> **Ideal case sheet — Case 18: internal urinary fistula after diversion**
+>
+> **Chief complaint:** adult woman, **15 days after RC + ileal conduit**, readmitted with **no conduit output and watery fluid per rectum every 30–60 minutes**.
+>
+> **History of presenting illness:** eating, no pain or vomiting.
+>
+> **Negative history:** no fever, distension, pain (peritonitis); antibiotic-associated diarrhoea considered first.
+>
+> **Past / personal / family history:** **(standard answer)**.
+>
+> **General & systemic examination:** well hydrated, **pulse 100–104**, afebrile; Hb 9.5 stable; creatinine normal.
+>
+> **Local examination:** abdomen soft, no distension; stoma healthy but dry.
+>
+> **Provisional diagnosis & differentials:** **conduit/ileo-ileal anastomotic fistula into bowel** (behaves like a ureterosigmoidostomy) vs antibiotic-associated diarrhoea vs C. difficile colitis.
+
+- **Rectal fluid creatinine in the urine range** → fistula confirmed.
+- Options: **(a) explore and redo** (general surgical principle for anastomotic breakdown, mandatory if septic/peritonitic); **(b) bilateral PCN**; **(c) observe** if well with a low-output internal fistula. (c) was chosen; it closed in 2–3 weeks.
+
+### Case 19: 56-year-old office worker, multifocal high-grade Ta (pujo2 NMIBC class)
+
+> **Ideal case sheet — Case 19: high-risk multifocal NMIBC in a 56-year-old diabetic with LUTS**
+>
+> **Chief complaint:** 56-year-old male **office worker** with **red-coloured urine × 2 months**, **passage of clots × 1.5 months** and **increased frequency × 10 days**.
+>
+> **History of presenting illness:** painless, intermittent, total haematuria; amorphous clots; **IPSS 11**; **similar episode 1 year ago** (not investigated).
+>
+> **Negative history:** no fever, flank pain, lithuria (UTI/stone); no retention, straining (BOO); no anticoagulants or bleeding disorder; no weight loss, bone pain, jaundice, oedema; no radiation.
+>
+> **Past / drug history:** **diabetes on metformin**; no TB **(standard answer — ask before BCG)**.
+>
+> **Personal / family history:** **social drinker**; smoking status (record pack-years) and occupational exposure **(standard answer)**; family history non-contributory.
+>
+> **General & systemic examination:** pallor (Hb 10.3), vitals stable, ECOG 0.
+>
+> **Local examination:** abdomen normal; **DRE grade 2, firm, smooth, non-tender**.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder → left renal calculus with haematuria → BPE bleeding → UTI.
+
+- **Investigations:** Hb 10.3, **PSA 3.4** (age-appropriate, no UTI); **USG: multiple bladder lesions, left renal calculus, gallstones, prostate 34 mL**; **CT: multiple lesions, largest 1.6 cm, upper tracts normal, mesenteric panniculitis**.
+- **Small single tumour (<3 cm) with negative cytology and no gross haematuria can go straight to TURBT; with gross haematuria the exam answer is CTU** (section 6).
+- **SI MMC:** only for presumed low/intermediate risk — **solitary, <3 cm, papillary, primary or recurrence rate ≤1/year**; not after extensive resection or perforation.
+- **TURBT: HG papillary Ta, multifocal.** The student first called it low risk. **(Correct: any HG tumour is at least high risk — EAU high risk for HG Ta; AUA high risk for HG Ta >3 cm or multifocal.)**
+- **Re-TURBT at 2–6 weeks** (residual tumour in up to half; **upstaging in ~30%** of T1; for HG Ta re-TURBT is optional if detrusor was present but taught here).
+- **BCG induction 80 mg weekly × 6, then SWOG maintenance** (3, 6, 12, 18, 24, 30, 36 months; 3 weekly instillations each). Class said "**Lamm schedule = monthly × 10**". **(Correct: Lamm's schedule IS the SWOG 3-weekly maintenance; monthly instillations are an intravesical chemotherapy schedule.)** Strain called "Mexican". **(Correct: Moscow-I (Russian), Danish 1331, Tokyo-172, TICE, Connaught.)**
+- **Pre-BCG checks:** no gross haematuria, no traumatic catheterisation, UTI treated, 2 weeks after TURBT, no active TB, not immunosuppressed; urine routine before each dose.
+- **LUTS during BCG:** grade cystitis (section 16); **check PVR**; an **alpha-blocker** helps; anticholinergic for storage symptoms.
+- **Tumour inside a diverticulum:** class true/false item "diverticular tumours need cystectomy" → **(Correct: false as a rule — no muscle means any invasion is ≥pT3, so careful TURBT is allowed for small, low-grade-looking tumours at the mouth; HG/large → diverticulectomy, partial or radical cystectomy.)**
+- **Tumour at the orifice:** resect with pure cutting current over the orifice; **stent only if obstruction/HUN** — class quoted "7–8% tumour seeding" from stenting. **(Correct: upper-tract recurrence after orifice resection or stenting is a reflux-associated risk; there is no established 7–8% seeding figure for a stent; stent if needed to protect the kidney.)**
+
+### Case 20: 66-year-old, TURP + TURBT (2023), T1 LG treated with BCG → intramural ureteric stricture (pujo2)
+
+> **Ideal case sheet — Case 20: NMIBC on surveillance with a new upper-tract obstruction**
+>
+> **Chief complaint:** 66-year-old male, **TURP + TURBT in 2023**, now with **severe right flank pain** × [duration not stated].
+>
+> **History of presenting illness:** TURBT HPE **LG papillary UC with minimal lamina propria invasion**; **BCG induction given**; now right colic, no haematuria; storage LUTS with **bladder capacity ~250 mL**.
+>
+> **Negative history:** fever (infected obstruction), lithuria, haematuria (recurrence), weight loss, bone pain **(standard answer)**.
+>
+> **Past / drug history:** BCG course — ask for BCG cystitis, fever, TB history **(standard answer)**.
+>
+> **Personal / family history:** smoking **(standard answer)**.
+>
+> **General & systemic examination:** vitals, sepsis signs **(standard answer)**.
+>
+> **Local examination:** right renal angle tenderness; DRE post-TURP **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **right intramural ureteric stricture from coagulation at TURBT** → tumour recurrence at the orifice/upper tract → **GU TB after BCG** → stone.
+
+- **T1 LG:** first get a **slide review** (T1 LG is rare). **AUA: intermediate risk.** Class said "EAU high risk because it is T1". **(Correct: EAU 2021 places T1 LG in high risk only with ≥2 additional risk factors (age >70, multiple, ≥3 cm); otherwise intermediate.)**
+- **What should have been done:** intravesical chemotherapy (or BCG) as intermediate risk — **BCG with 1-year maintenance**, and **no routine re-TURBT** for LG.
+- **Course:** severe right flank pain, **gross right HUN** → **failed retrograde stenting** → **PCN** → antegrade study: intramural stricture.
+- **TB question:** **urine AFB culture is falsely positive after BCG** (it grows M. bovis) → **bladder biopsy** (granulomas + clinical picture) if TB is suspected.
+- **No antegrade stent forcing** if contrast doesn't pass; **no TUU** (contralateral ureter at risk); **avoid augmentation in NMIBC until tumour-free for 2–5 years**.
+- **Definitive: Lich–Gregoir ureteric reimplantation after 1 year of negative surveillance.**
+
+### Case 21: 6x-year-old man, intermittent haematuria × 3–4 months, right VUJ mass with HUN (rcc/all.txt bladder-mass chapter)
+
+> **Ideal case sheet — Case 21: suspected MIBC at the right VUJ with hydroureteronephrosis**
+>
+> **Chief complaint:** 6x-year-old male with **intermittent painless haematuria × 3–4 months**.
+>
+> **History of presenting illness:** total, intermittent; clots; LUTS; right flank discomfort **(standard answer for the details)**.
+>
+> **Negative history:** no fever, colic, lithuria; no anticoagulants; no weight loss, bone pain, jaundice, oedema **(standard answer)**.
+>
+> **Past / personal / family history:** smoking, occupation, comorbidities **(standard answer)**.
+>
+> **General & systemic examination:** ECOG, pallor **(standard answer)**.
+>
+> **Local examination:** right renal angle; DRE **(standard answer)**.
+>
+> **Provisional diagnosis & differentials:** **MIBC involving the right VUJ with obstruction**; DD distal ureteric tumour prolapsing into the bladder; second lesion = multifocal tumour vs median lobe.
+
+- **USG:** 38 × 23 × 47 mm lesion at the **right VUJ with moderate HUN**, second 15 × 10 mm lesion near the bladder neck. **CT: 55 × 26 mm, 45 → 92 HU enhancement, involving the right VUJ, reduced right renal enhancement; creatinine 0.8.**
+- **Still do TURBT/biopsy** (histology, variants, MDT) — **but no 6-week delay for re-TURBT** when invasion is already evident.
+- **MRI/VI-RADS cannot replace TURBT**; VI-RADS 3 ≈ two-thirds invasive. **DTPA only if creatinine is deranged** (split function before RC with a poorly functioning kidney).
+- **NAC:** class said "ddMVAC is the best". **(Correct: cisplatin-based GC or ddMVAC are both standard; VESPER showed ddMVAC better than GC for local control/PFS, but GC remains acceptable and better tolerated.)** **Reassess with CT after 2 cycles**; non-responders → early cystectomy.
+- **Micropapillary variant → early cystectomy** (poor NAC response).
+
+### Case 22: 66-year-old, RC + ileal conduit with a rectal injury repaired primarily → pelvic collection and faecal urethral discharge
+
+> **Ideal case sheet — Case 22: rectal injury at radical cystectomy**
+>
+> **Chief complaint:** 66-year-old male, **POD 15 after RC + ileal conduit** for MIBC, with **progressive lower abdominal pain** and **scrotal/penile oedema**; **faecal discharge per urethra on POD 18**.
+>
+> **History of presenting illness:** **small rectal injury at surgery, repaired primarily in three layers**, rectal tube left, **no colostomy**; then progressive pain, distension.
+>
+> **Negative history:** vomiting, fever, conduit output change, wound discharge **(standard answer)**.
+>
+> **Past / personal / family history:** **no prior pelvic radiation** (radiation would change the repair) **(standard answer)**.
+>
+> **General & systemic examination:** sepsis — pulse, temperature, BP **(standard answer)**.
+>
+> **Local examination:** distended tender lower abdomen; **scrotal and penile oedema**; faeculent discharge from the urethral remnant.
+>
+> **Provisional diagnosis & differentials:** **rectal repair breakdown → pelvic abscess and recto-urethral fistula**; DD urine leak, ileo-ileal anastomotic leak.
+
+- **Investigations:** Hb 9.7, **TLC 19,900, PCT 1.2, CRP 212**, creatinine 1.3; **CT: large right pelvic collection, distended small bowel**.
+- **Management: laparotomy, washout and faecal diversion** — the faculty preferred a **proximal (loop) ileostomy over colostomy**.
+- **On-table rectal injury (standard answer):** recognise it (air test/inspection), **two-layer repair**, **omental interposition** between the rectum and the urethral stump/neobladder, anal dilatation/rectal tube; **diverting colostomy/ileostomy if large, irradiated, contaminated, or delayed**; broad-spectrum antibiotics. Avoid an orthotopic neobladder after a rectal injury.
+
+### Case 23: frail 84–85-year-old with a 2 cm bleeding tumour who wants one-time treatment
+
+> **Ideal case sheet — Case 23 (scenario): frail elderly patient with a bleeding tumour**
+>
+> **Chief complaint:** 84–85-year-old with **recurrent haematuria with clots** from a ~2 cm tumour [details scenario-based].
+>
+> **History / negatives / past history:** transfusions needed, clot retention, comorbidities, frailty **(standard answer)**.
+>
+> **Examination:** pallor, ECOG/frailty (G8), cognition **(standard answer)**.
+>
+> **Provisional diagnosis:** carcinoma bladder (stage unknown) causing significant bleeding in a frail patient.
+
+- **Control bleeding** (TURBT is diagnosis + haemostasis; then embolisation, haemostatic RT, alum/formalin as escalating options); **treat by stage**, not by age alone (section 27).
+
+### Case 24: 85-year-old with a tumour inside a diverticulum
+
+> **Ideal case sheet — Case 24 (scenario): tumour in a bladder diverticulum**
+>
+> **Chief complaint:** 85-year-old male with **painless haematuria** and LUTS (BOO causing the diverticulum) **(standard answer)**.
+>
+> **History / negatives / past history:** LUTS, retention, previous BPE treatment **(standard answer)**.
+>
+> **Examination:** DRE gland size; ECOG **(standard answer)**.
+>
+> **Provisional diagnosis:** carcinoma in a bladder diverticulum (no muscle layer → any invasion is ≥pT3).
+
+- **Small, low-grade-looking tumour at the mouth → careful TURBT**; otherwise **diverticulectomy / partial or radical cystectomy + PLND**; treat the BOO (section 18).
+
+---
+
+## 32. All the cases at a glance
 
 | Case | Key findings | Decision and teaching point |
 |---|---|---|
@@ -1594,14 +2307,36 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | Woman, urine per rectum 15 days after conduit | Rectal fluid creatinine = urine | Internal fistula; conservative, settled in 2–3 weeks |
 | Frail 84–85-year-old, 2 cm bleeding tumour | Wants one-time treatment | Control bleeding (TURBT, embolisation, haemostatic RT); treat by stage |
 | 85-year-old, tumour inside a diverticulum | No muscle in the wall | ≥pT3; careful TURBT only if small, low-grade-looking at the mouth; else diverticulectomy/partial or radical cystectomy + PLND |
+| 56 M office worker, haematuria 2 months + clots, DM, IPSS 11 (pujo2) | Multiple lesions (largest 1.6 cm), left renal stone; TURBT HG Ta | **High risk, not low** → re-TURBT 2–6 weeks → BCG 80 mg × 6 + SWOG maintenance (Lamm = SWOG, not monthly) |
+| 66 M, TURP + TURBT 2023, T1 LG given BCG, then right flank pain (pujo2) | Gross right HUN, failed retrograde stent, capacity 250 mL | Slide review; T1 LG = EAU intermediate unless ≥2 factors; **intramural stricture from TURBT coagulation** → PCN; TB after BCG needs bladder biopsy; **Lich–Gregoir reimplant after 1 tumour-free year**; no augmentation |
+| 6x M, haematuria 3–4 months, right VUJ mass with HUN (renal-mass class) | 55 × 26 mm enhancing mass, second lesion at the neck, creatinine 0.8 | TURBT still needed (variants, MDT) but **no re-TURBT delay**; NAC GC or ddMVAC, CT after 2 cycles; micropapillary → early RC; VI-RADS doesn't replace TURBT |
+| 66 M, RC + conduit, rectal injury repaired primarily without diversion | POD 15 pain, scrotal oedema, faeces per urethra POD 18; CRP 212, pelvic collection | **Laparotomy, washout, proximal ileostomy**; on-table: 2-layer repair, omental interposition, divert if large/irradiated/contaminated |
 
 ---
 
-## 30. Rapid-fire viva questions
+## 33. Rapid-fire viva questions
 
 | Question | Answer |
 |---|---|
 | Amorphous vs vermiform clots | Bladder vs upper tract |
+| IBCG intermediate-risk sub-stratification factors | Multiple tumours, size >3 cm, early recurrence (<1 year), frequent recurrence (>1/year), previous intravesical treatment: 0 → treat as low risk, 1–2 → intravesical chemo or BCG, ≥3 → BCG induction + 1 year maintenance |
+| BladderPath | UK RCT of MRI-first vs TURBT-first: MRI-defined MIBC went straight to definitive treatment (shorter time to treatment); in the exam MRI does not replace TURBT |
+| DaBlaCa-13 | Short-term intensive MMC chemoresection (3 instillations a week × 2 weeks) vs TURBT for recurrent low-grade tumours; most avoided a procedure |
+| UGN-102 | Mitomycin reverse-thermal hydrogel, 75 mg weekly × 6, chemoablation of recurrent LG intermediate-risk NMIBC (ENVISION, ATLAS) |
+| TAR-200 / TAR-210 | Intravesical devices: TAR-200 gemcitabine (SunRISe-1, BCG-unresponsive CIS); TAR-210 erdafitinib, an FGFR inhibitor (MoonRISe) |
+| Adequate BCG | ≥5 of 6 induction + ≥2 of 3 of the first maintenance (or ≥2 of a second induction) |
+| Early vs timely cystectomy (NMIBC) | Early = for very high-risk disease before BCG; timely = at BCG-unresponsiveness; delay beyond that worsens survival |
+| IC/BPS diagnosis | Pain/pressure/discomfort related to the bladder with ≥1 urinary symptom for >6 weeks (AUA) / >6 months (ESSIC), other causes excluded; cystoscopy for Hunner lesions |
+| Botox for IC/BPS | **100 U** intradetrusor (AUA fourth-line) ± hydrodistension; no fixed maximum dose |
+| MMC instillation contraindications | Perforation or suspected perforation, extensive resection, gross haematuria, pregnancy; wash hands/genitals after voiding (dermatitis) |
+| Stent after orifice resection? | Only for obstruction/HUN or a deeply resected orifice; protect the kidney (no established seeding percentage) |
+| TB suspected after BCG | Urine AFB culture is falsely positive (M. bovis) → bladder biopsy |
+| Augmentation cystoplasty in NMIBC | Avoid until tumour-free for 2–5 years |
+| T1 LG risk group (EAU 2021) | Intermediate unless ≥2 of: age >70, multiple tumours, ≥3 cm → high |
+| HG Ta, multifocal — risk group | High risk (never low) |
+| Faecal discharge per urethra after RC with primary rectal repair | Pelvic collection/recto-urethral fistula → laparotomy, washout, faecal diversion (proximal ileostomy preferred) |
+| Rectal injury at cystectomy, on table | Two-layer repair, omental interposition, divert if large/irradiated/contaminated; avoid neobladder |
+| VI-RADS 3 | About two-thirds invasive — still needs TURBT |
 | Terminal haematuria site | Bladder neck, trigone, prostate |
 | 1 pack-year | 20 cigarettes/day for 1 year |
 | Smoking and bladder cancer | ~50% of cases; risk 2–4× (class: 2–6×) |
@@ -1677,8 +2412,12 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ---
 
-## 31. Exam technique
+## 34. Exam technique
 
+- **Every case opens with the ideal case-sheet block** (section 31): chief complaint with age, sex, occupation, smoking and durations; HPI; negatives grouped by disease (UTI/stone, BOO, renal failure, metastasis, bleeding disorder); past/drug (antiplatelets, TB for BCG), personal and family history; general examination with ECOG; local examination with DRE; provisional diagnosis with ranked differentials.
+- **Individualise the differential:** after a recent TURP/stone/VIU, infection and stone come first; in a fresh painless haematuria, cancer until proven otherwise.
+- **Count risk factors aloud** before naming an NMIBC risk group (T1 LG, intermediate-risk sub-stratification); any HG tumour is high risk.
+- **For bladder pain without a tumour,** give IC/BPS, radiation cystitis, CIS, TB and stone as the differential, and remember cystoscopy/biopsy to exclude CIS before calling it IC.
 - **History fast and fluent (2–3 minutes), then interpretation, not repetition.** Localise the organ first (upper vs lower tract); give a short ranked differential with the reason for the first one.
 - **Say it in the opening line:** age, sex, **occupation**, **smoking (pack-years)**, then *"painless total gross haematuria with amorphous clots"*.
 - **Use precise terms:** voiding/storage LUTS; enlarged prostate / BOO, not "BPH"; IPP, not "median lobe"; NMIBC, not "superficial"; "re-TURBT / restaging TURBT"; "BCG-unresponsive"; "preoperative/downstaging chemo" for N+; "contrast CT abdomen and pelvis with urography phases", not "CT"; "bladder muscle", not "bladder wall".

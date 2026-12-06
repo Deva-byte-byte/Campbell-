@@ -31,9 +31,9 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 27. Case 5: 28M post-orchidectomy (outside) NSGCT with rising markers, growing mass after EP
 28. Case 6: 39M right NSGCT, intermediate risk, progression with normal markers
 29. Case 7 (ward): 34M right seminoma, pT2, para-aortic nodes
-30. Torsion of the testis: case sheet, diagnosis and decisions
-31. Torsion: scrotal exploration, viability, detorsion and orchidopexy
-32. Torsion cases (14M, 15M, 17M) and the epididymo-orchitis specimen
+30. Torsion testis: case sheet, diagnosis and imaging
+31. Scrotal exploration, viability, detorsion and orchidopexy
+32. Torsion cases from the classes, and the epididymo-orchitis specimen
 33. All the cases at a glance
 34. Rapid-fire viva questions
 35. Exam technique
@@ -1031,3 +1031,206 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **Markers after 3–4 weeks**, then stage. If nodes are not significant: high-risk stage I (> 4 cm, rete testis) → surveillance / carboplatin AUC 7 / RT. With para-aortic nodes ≤ 2 cm → **stage IIA → RT 30 Gy to the para-aortic and ipsilateral iliac nodes (modified dog-leg) or chemotherapy (3 × BEP / 4 × EP)**. **(Correct:** the ward answer "stage I high risk → radiotherapy to the lymph nodes" mixes the two settings; for stage I the RT field is para-aortic only (20 Gy), and for stage IIA the dose is 30 Gy with the iliac field. Carboplatin alone is not used for stage II.**)**
 
 ---
+
+## 30. Torsion testis: case sheet, diagnosis and imaging
+
+> **Ideal case sheet — Torsion testis (ward case): 14-year-old boy with acute left scrotal pain**
+>
+> **Chief complaint:** 14-year-old boy with sudden-onset severe pain in the left scrotum × 6 hours, which began while playing on the ground.
+>
+> **History of presenting illness:**
+>
+> - **Exact time of onset** (the clock starts here — the viability window is 6 hours), sudden onset, severe, constant, radiating to the groin/lower abdomen.
+> - Nausea and vomiting (typical in torsion, uncommon in epididymo-orchitis).
+> - Previous similar self-limiting episodes (intermittent torsion) **(standard answer)**.
+> - Swelling and redness of the scrotum since the pain began.
+>
+> **Negative history:** no fever, dysuria, frequency, urethral discharge, recent mumps/parotitis, UTI or instrumentation (epididymo-orchitis/orchitis); no direct trauma (testicular rupture, haematocele); no swelling that comes with coughing or straining, no constipation (obstructed inguinal hernia); no previous scrotal swelling (tumour presenting with haemorrhage).
+>
+> **Past / personal / family history:** undescended testis or orchidopexy; previous scrotal surgery; torsion in a sibling (bell-clapper anomaly can run in families) **(standard answer)**.
+>
+> **General & systemic examination:** in pain, tachycardia; afebrile or low-grade fever; abdomen soft (look for an inguinal hernia and an empty hemiscrotum — torsion of an undescended testis).
+>
+> **Local examination:** left hemiscrotum swollen and red; **testis high-riding with a horizontal lie**, exquisitely tender; epididymis may lie anterior; **cremasteric reflex absent**; **Prehn's sign negative** (elevation does not relieve pain); the opposite testis lies horizontally (bell-clapper) **(standard answer)**.
+>
+> **Provisional diagnosis & differentials (commonest first in this age):** left testicular torsion; torsion of the appendix testis (blue-dot sign, pain localised to the upper pole); acute epididymo-orchitis; obstructed inguinal hernia; trauma; idiopathic scrotal oedema, Henoch–Schönlein purpura (younger children).
+
+### Key facts
+- **Bimodal age:** neonatal (extravaginal torsion — the whole tunica and cord twist above the tunica, usually prenatal) and peripubertal (intravaginal torsion — bell-clapper deformity: high investment of the tunica vaginalis so the testis hangs free).
+- **Degree of twist:** the class gave a range of 90° to 720°. **(Correct:** complete ischaemia generally needs ≥ 360°; twists of 180° may give partial ischaemia; up to 1,080° and beyond are described. The degree and duration together decide salvage.**)**
+- **Salvage by duration:** < 6 h ≈ 90–100%; 6–12 h ≈ 50%; 12–24 h ≈ 10–20%; > 24 h close to 0 **(standard answer)**.
+- **TLC 13,400** is non-specific (stress leucocytosis); a raised count does not mean infection.
+
+### Comparison table
+
+| Feature | Torsion | Epididymo-orchitis | Torsion of appendix testis |
+|---|---|---|---|
+| Age | Neonate, 12–18 years | Sexually active adults, older men | 7–12 years |
+| Onset | Sudden, often in sleep or after exercise | Gradual over 1–2 days | Sudden or subacute |
+| Nausea/vomiting | Common | Uncommon | Uncommon |
+| Fever, LUTS, discharge | Absent | Present | Absent |
+| Position of testis | High, horizontal lie | Normal | Normal |
+| Cremasteric reflex | Absent | Present | Present |
+| Prehn's sign | Negative (no relief) | Positive (relief on elevation) | Not useful |
+| Local sign | Whole testis tender | Epididymis tender, thickened | Blue-dot sign, upper-pole tenderness |
+| Doppler | Absent/reduced flow, whirlpool sign | Increased flow | Normal testis flow, avascular nodule |
+| Treatment | Emergency exploration | Antibiotics, analgesia, support | Analgesia (excise if doubt) |
+
+### Imaging
+- **Clinical diagnosis — do not delay surgery for imaging.** Book the OT, consent and call the anaesthetist **at the same time** as the Doppler; admission, Doppler and OT preparation run in parallel.
+- **Doppler:** absent or reduced intratesticular flow compared with the normal side; **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late, non-viable testis. Reduced (not absent) flow can occur in partial torsion — still explore.
+- Doppler is useful in **doubtful cases** and for **medico-legal documentation**; a normal Doppler does not exclude intermittent/partial torsion.
+- **MRI** is an option in equivocal cases when time allows (rarely practical); scintigraphy is historical.
+- **TWIST score** (testicular swelling 2, hard testis 2, absent cremasteric reflex 1, nausea/vomiting 1, high-riding testis 1): ≥ 5 high risk → straight to theatre; 0–2 low risk; 3–4 → ultrasound **(standard answer)**.
+- **Negative exploration is acceptable**; a missed torsion is not.
+
+---
+
+## 31. Scrotal exploration, viability, detorsion and orchidopexy
+
+### Manual detorsion (bridge, not a substitute for surgery)
+- Under analgesia, rotate the testis **outwards — medial to lateral, like "opening a book"** — i.e. viewed from the foot end facing the patient, the **right testis is turned anticlockwise and the left clockwise**. **(Correct:** "right clockwise, left anticlockwise" is the reverse; most torsions twist medially, so detorsion is lateral. About one-third twist laterally, so if pain worsens, rotate the other way.**)**
+- Success = sudden pain relief, testis descends to a lower position with a vertical lie, Doppler flow returns. **Proceed to fixation anyway** (on the same admission) — the anomaly persists and retorsion can occur; residual twist is common.
+
+### Exploration
+- **Midline scrotal raphe incision** (allows both sides through one incision) or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis, note the **degree and direction of twist**, colour, any haemorrhagic fluid, and the bell-clapper anomaly.
+- **Detort** and assess viability after **10–15 minutes** wrapped in **warm saline swabs**, with **100% oxygen** by the anaesthetist; papaverine/lignocaine to the cord was discussed (not standard).
+- **Viability tests:** return of colour, bleeding from the cut surface. **Mizuno/Arda tunica albuginea incision:** incise the tunica and watch the time to fresh arterial bleeding — grade I immediate (< 10 min, keep), grade II within 10 min (keep, may atrophy), grade III none in 10 min (remove) **(standard answer)**. Tunica albuginea **fasciotomy with a tunica vaginalis flap** can relieve compartment pressure in a borderline testis **(standard answer)**.
+- **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
+- **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand that orchidectomy may be needed.
+- **Always fix the contralateral testis** in the same sitting (the anomaly is usually bilateral).
+- Late presentation (> 24–48 h) with a clinically dead testis: still explore — orchidectomy and contralateral fixation.
+
+### Orchidopexy: the suture debate
+- **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, not four — posteriorly lie the vessels and the epididymis, so a posterior stitch risks injury. Take care with the **lower-pole stitch** (vas and epididymal tail).
+- The class discussion: one view used **Prolene 4-0, three-point**; the counter-view was that non-absorbable sutures cause sinuses and granulomas and that **Vicryl three-point fixation is enough** because adhesions form within about 90 days.
+- **(standard answer)** There is **no consensus** on the suture material. Most surgeons and texts (Campbell-Walsh, EAU paediatric guidelines) use **fine non-absorbable suture (e.g. 4-0/5-0 Prolene) with three-point fixation**, because **retorsion has been reported after fixation with absorbable sutures**. A **dartos (subdartos) pouch** fixation is an accepted alternative, and many combine the pouch with sutures. Sutures go through the tunica albuginea only superficially (avoid tubules); avoid the posterior aspect.
+- **Neonatal torsion:** usually extravaginal and non-salvageable; explore (prompt surgery if postnatal onset; elective/early for prenatal) with orchidectomy and contralateral fixation **(standard answer)**.
+
+### Post-operative counselling
+- Fertility is usually preserved with one normal testis; a salvaged testis may atrophy (follow up at 3–6 months clinically/USG); prosthesis can be offered later after orchidectomy.
+
+---
+
+## 32. Torsion cases from the classes, and the epididymo-orchitis specimen
+
+### Ward case: 14M left torsion (bilateral orchidopexy)
+- Played on the ground → sudden left scrotal pain; high-riding testis, absent cremasteric reflex; TLC 13,400.
+- **Doppler: diminished flow** on the left. Taken for exploration: **intravaginal torsion**; after detorsion and warm packs the colour returned; **bilateral orchidopexy** (three-point fixation).
+- Lessons: time of onset matters; do the OT booking, Doppler and admission together; detorsion direction; fix both sides.
+
+### Ward case: 15M torsion (same scenario)
+- Arrange OT, USG and admission simultaneously; negative exploration is acceptable.
+- **Manual detorsion by "opening the book"** relieved the pain and flow returned on Doppler; the testis was still **fixed** on the same admission.
+
+### Ward case: 17M torsion with a 720° twist
+- Operative photograph showing a **720° twist** of the cord.
+- Doppler valuable for medico-legal reasons and in doubtful cases; MRI if equivocal and time permits.
+- **Frozen section to judge viability is wrong.**
+- **Three-point fixation, not four** (posterior structures carry the vessels and epididymis).
+
+### Specimen station: epididymo-orchitis (scrotal orchidectomy specimen)
+
+> **Ideal case sheet — Chronic/abscessed epididymo-orchitis needing orchidectomy**
+>
+> **Chief complaint:** adult male with painful swelling of one side of the scrotum × 2 weeks with fever, not responding to antibiotics.
+>
+> **History of presenting illness:** gradual onset of pain and swelling; fever with chills; dysuria, frequency, urethral discharge; worsening despite oral antibiotics; pus discharge if an abscess has burst.
+>
+> **Negative history:** no sudden onset/vomiting (torsion); no previous painless swelling (tumour); no cough, weight loss, night sweats, haematuria, sterile pyuria (TB); no recent mumps.
+>
+> **Past / personal / family history:** catheterisation, instrumentation, LUTS/BPH or stricture (older men); sexual exposure (younger men — chlamydia/gonorrhoea); diabetes **(standard answer)**.
+>
+> **General & systemic examination:** febrile, tachycardic; look for sepsis; DRE for prostatitis.
+>
+> **Local examination:** red, oedematous, warm hemiscrotum; tender, enlarged epididymis and testis; fluctuation if abscess; reactive hydrocele; thickened tender cord; **Prehn's sign positive**.
+>
+> **Provisional diagnosis & differentials:** acute epididymo-orchitis with abscess; missed torsion (infarcted testis); tumour with necrosis; TB epididymo-orchitis.
+
+- Investigations: CBC, urine routine and culture, urethral swab/NAAT in young men, blood sugar; Doppler (increased flow, abscess, testicular infarction).
+- Treatment: antibiotics (under 35 / sexually acquired: ceftriaxone + doxycycline; older/enteric: fluoroquinolone), scrotal support, analgesia; drain abscess; **orchidectomy (scrotal approach acceptable because malignancy is not suspected)** for a destroyed or infarcted testis; treat the cause (stricture, BPH) **(standard answer)**.
+- **Specimen description:** testis and epididymis with cord stump; enlarged, oedematous, with areas of necrosis/pus; tunica thickened. Contrast with the tumour specimen (cord long, inguinal approach, solid cut surface).
+
+---
+
+## 33. All the cases at a glance
+
+| Case | Presentation | Key investigations | Diagnosis / stage | Management | Lesson |
+|---|---|---|---|---|---|
+| 1. 32M | Left painless mass 3 months, married, no children | AFP normal, hCG 6.5, LDH 633; CT para-aortic 15 mm node | Mixed GCT (seminoma 70% + yolk sac), pT1, CS IIA | HIO; lost to follow-up; relapse with ureteric obstruction; BEP; PC-RPLND (negative); urinoma → drain + PCN | Any NSGCT element = NSGCT; residual > 1 cm with normal markers → RPLND |
+| 2. 35M | Right mass 15 days, hard irregular, 5 mm inguinal node | LDH 334; USG 4 cm lower-pole lesion; small RP nodes | Seminoma with rete testis and cord involvement | HIO; stage I high-risk options (surveillance / carbo AUC 7 / RT 20 Gy) | No biopsy; pathology risk factors; no BEP for stage I seminoma |
+| 3. 31M | Infertility referral; right 3.7 cm mass, left small testis with 1.8 cm nodule | Testosterone 1,500, markers normal, LH/FSH normal; MRI; PET | Bilateral Leydig cell tumour | Bilateral orchidectomy, RPLND (negative), TRT | Partial orchidectomy criteria; onco-TESE; Leydig tumours chemo/RT resistant |
+| 4. 52M | Left 5 × 7 × 5 cm hard mass 1 month | LDH 478, AFP/hCG normal; CT 2.1 cm para-aortic node | DLBCL (non-GCB) | HIO; R-CHOP with haematology | Lymphoma in older men with normal AFP/hCG |
+| 5. 28M | Post-HIO outside, BMI 38.5, unmarried | Markers rising after HIO; CT 4.2 cm para-aortic | NSGCT (teratoma + yolk sac), stage IIB good risk | 4 × EP → markers normal, mass growing → bilateral PC-RPLND | Repeat markers after 4 half-lives; teratoma is chemoresistant; no PET in NSGCT |
+| 6. 39M | Right mass 5 months, two children | AFP 1,976; 3 cm interaortocaval node | NSGCT (YST 50%, EC 40%, teratoma), LVI, intermediate risk | 4 × BEP → new nodes with normal markers → open bilateral PC-RPLND | IGCCCG for metastatic disease; survivorship and fertility |
+| 7. 34M ward | Right 10 cm mass with dragging pain, inflammation | AFP normal, hCG 66, LDH 456; small RP nodes | Seminoma pT2 (LVI, rete testis) | HIO; stage IIA → RT 30 Gy para-aortic + iliac or chemo | Separate stage I and stage IIA RT fields/doses |
+| Torsion 14M | Sudden left pain while playing | Doppler reduced flow; TLC 13,400 | Intravaginal torsion | Exploration, detorsion, bilateral orchidopexy | OT, USG and admission in parallel |
+| Torsion 15M | Same | Doppler | Torsion | Manual detorsion, then fixation | Open the book; fix anyway |
+| Torsion 17M | Same | Doppler | 720° torsion | Exploration and fixation | Three-point fixation; no frozen section for viability |
+| EO specimen | Painful swollen scrotum not responding | Doppler, urine culture | Epididymo-orchitis with abscess | Scrotal orchidectomy | Scrotal approach acceptable for benign disease |
+
+---
+
+## 34. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Commonest testicular tumour in a 30-year-old? In a man over 60? | Seminoma (GCT overall); lymphoma |
+| Half-lives of AFP and hCG? | AFP 5–7 days; hCG 24–36 hours |
+| When to repeat markers after orchidectomy? | After 4–5 half-lives — about 3–4 weeks (AFP) |
+| AFP raised with "pure seminoma" on HPE? | Treat as NSGCT (missed yolk sac element or liver metastasis) |
+| Normal AFP? | < 10 ng/mL (lab-dependent) |
+| S1 values? | LDH < 1.5 × ULN, hCG < 5,000 mIU/mL, AFP < 1,000 ng/mL |
+| S3 values? | LDH > 10 × ULN, hCG > 50,000, AFP > 10,000 |
+| Other causes of raised AFP? | Hepatocellular carcinoma, hepatitis, cirrhosis, pregnancy, hereditary persistence |
+| Other causes of raised hCG? | Cross-reaction with LH (hypogonadism), marijuana, other tumours (lung, bladder) |
+| Why no scrotal biopsy? | Scrotal lymphatics drain to inguinal nodes; tumour spillage, local recurrence, upstaging |
+| Landing zone of a right tumour? | Interaortocaval, then precaval and paracaval |
+| Landing zone of a left tumour? | Para-aortic, then pre-aortic (below the left renal vein) |
+| Risk factors for relapse in stage I seminoma? | Tumour > 4 cm, rete testis invasion |
+| Risk factors in stage I NSGCT? | LVI (most important), embryonal carcinoma predominance |
+| Options for high-risk stage I seminoma? | Surveillance, carboplatin AUC 7 × 1, RT 20 Gy para-aortic |
+| Options for high-risk stage I NSGCT? | 1 × BEP, nerve-sparing RPLND, surveillance |
+| Treatment for good-risk metastatic NSGCT? | 3 × BEP or 4 × EP |
+| Intermediate/poor risk? | 4 × BEP (VIP if bleomycin contraindicated) |
+| Stage IIA seminoma? | RT 30 Gy para-aortic + ipsilateral iliac, or 3 × BEP / 4 × EP |
+| Residual seminoma mass > 3 cm? | PET at ≥ 6 weeks; PET positive → biopsy/treat; negative → observe |
+| Residual NSGCT mass > 1 cm, normal markers? | PC-RPLND (full bilateral template) |
+| Histology of PC-RPLND specimens? | Necrosis/fibrosis ~ 45%, teratoma ~ 40%, viable GCT ~ 15% |
+| Growing teratoma syndrome? | Growing mass with normal/falling markers during chemotherapy; treat by surgery |
+| Nerves preserved in nerve-sparing RPLND? | Sympathetic postganglionic fibres (L1–L4) and the hypogastric plexus — for antegrade ejaculation |
+| Partial orchidectomy criteria? | Solitary testis or bilateral tumours, < 30% volume/< 2 cm, normal testosterone |
+| Chevassu manoeuvre? | Inguinal delivery of the testis with cord clamped, frozen section of the lesion |
+| Marker for a growing teratoma? | None — markers are normal |
+| Leydig cell tumour features? | Gynaecomastia, precocious puberty in boys, high testosterone/oestrogen; malignant ones are chemo/RT resistant |
+| Commonest paediatric testis tumour? | Yolk sac tumour (prepubertal); teratoma is benign before puberty |
+| Microlithiasis follow-up? | Self-examination; USG only with risk factors |
+| Bleomycin toxicity? | Pulmonary fibrosis — PFT/DLCO; avoid high FiO₂ during anaesthesia |
+| Cisplatin toxicity? | Nephrotoxicity, ototoxicity, neuropathy |
+| Torsion salvage window? | Best < 6 hours |
+| Bell-clapper anomaly? | High investment of tunica vaginalis — intravaginal torsion |
+| Detorsion direction? | Medial to lateral ("open book") |
+| Number of fixation points? | Three (avoid posterior) |
+| Suture for orchidopexy? | No consensus; fine non-absorbable preferred by most (retorsion reported with absorbable); dartos pouch alternative |
+| Blue-dot sign? | Torsion of the appendix testis |
+| TWIST score threshold for theatre? | ≥ 5 |
+
+---
+
+## 35. Exam technique
+
+- **Opening:** chief complaint with age, occupation, marital status, children (fertility) and duration. Always ask about **undescended testis/orchidopexy** — the most commonly missed history point.
+- **In a scrotal swelling**, first decide: can I get above it? Is the testis separately palpable? Is it transilluminant? Is it reducible? Then: is it testicular or epididymal? Say these in that order.
+- Use **"loss of testicular sensation"** rather than "non-tender" for a tumour.
+- **Give two or three differentials**, commonest first, and justify why each is less likely.
+- **Never say "slightly raised marker"** — quote the value against the normal and give the S category.
+- **Ask for markers before orchidectomy** and after 4 half-lives; know half-lives.
+- **Do not offer biopsy** of a testicular mass; if pressed, explain why.
+- When the examiner asks the next step after a complication (e.g. flank pain), give the **simple, safe first step** (creatinine, USG) — let the examiner lead.
+- **Describe a CT** by modality, phase, site, size in two dimensions, relation to vessels, hydronephrosis, other organs; the examiner should be able to see the film with closed eyes.
+- **Name the regimen and the number of cycles** (3 × BEP, 4 × EP, carboplatin AUC 7 × 1); do not say "chemotherapy" alone.
+- **Use the correct risk system:** stage I risk factors only for N0; IGCCCG for metastatic disease.
+- **Specimen station:** identify and justify in one sentence (e.g. "radical orchidectomy specimen — long cord indicates the inguinal approach; homogeneous cream cut surface suggests seminoma").
+- **Fertility counselling and sperm banking** must be mentioned in every young man before orchidectomy, chemotherapy or RPLND — even if the family is complete (document refusal).
+- **Torsion:** say "this is a surgical emergency; I would not delay exploration for imaging" — and mention fixing the opposite side.
+- Pause for 10–20 seconds to think rather than repeating the question aloud.
