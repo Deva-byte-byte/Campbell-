@@ -1,6 +1,6 @@
 # Renal Cell Carcinoma and Renal Masses – Practical Exam Notes
 
-Compiled from the RCC case-discussion classes: localized disease and the small renal mass, partial nephrectomy, renal vein and IVC thrombus, bilateral RCC, metastatic RCC and systemic therapy, angiomyolipoma, and the radiology lecture on renal masses and Bosniak cysts. The renal-mass cases from the pyeloplasty/stone ward classes and the pathology specimen class are also included. The standard history, negative history and examination come from the Pratik Shah ward notes (Part 2, RCC chapter, p. 660–676) and the case-sheet notebooks. Every point taught or asked is included, arranged by topic, with repeated points merged. Textbook points are marked **(standard answer)**. Where a question was asked but the class answer was incomplete, the textbook or guideline answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. UTUC and the approach to haematuria are in a separate file, as are adrenal masses.
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). The classes covered localized disease and the small renal mass, partial nephrectomy, renal vein and IVC thrombus, bilateral RCC, metastatic RCC and systemic therapy, angiomyolipoma, and the radiology lecture on renal masses and Bosniak cysts; the renal-mass cases from the pyeloplasty/stone ward classes and the pathology specimen class are also included. Points from the notebooks are marked **[case sheet]**. Where something taught was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**. UTUC and the approach to haematuria are in a separate file, as are adrenal masses.
 
 1. The case flow for a renal mass case
 2. The standard case sheet: history
@@ -65,54 +65,119 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 
 ## 2. The standard case sheet: history
 
-> **Standard history for a renal mass (checklist)**
-> **Chief complaint** in the patient's words with duration, e.g. "dull aching left flank pain × 2 months and one episode of blood in urine 25 days ago".
-> **Pain:** site (flank, below the ribs, posterolateral), onset (insidious/sudden), character (dull aching, dragging, colicky), radiation, aggravating and relieving factors, severity, analgesic need, relation to haematuria (clot colic).
-> **Haematuria:** total (throughout the stream) / initial / terminal; painless or painful; continuous or intermittent; self-limiting or not; clots and their shape (vermiform/worm-like or serpiginous = upper tract; amorphous/globular = bladder); passage of tissue bits; number of episodes, previous treatment and transfusions.
-> **Lump:** when noticed, progression, pain.
-> **Locally advanced disease:** swelling of the legs, scrotal swelling or a varicocele that does not disappear on lying down, dilated veins on the abdomen.
-> **Metastatic disease:** cough, haemoptysis, breathlessness, bone pain, pathological fracture, backache or difficulty walking (spinal metastasis), headache, seizures, jaundice.
-> **Constitutional symptoms:** appetite loss, weight loss (quantify: >10% in 6 months is significant), fever, weakness.
-> **Paraneoplastic features:** fever, hypertension, symptoms of hypercalcaemia (thirst, constipation, confusion), polycythaemia, liver dysfunction.
-> **LUTS, previous stone passage, trauma, instrumentation.**
-> **Past history:** diabetes, hypertension (duration, drugs), CKD, dialysis (acquired cystic disease), TB, previous renal surgery, cardiac/respiratory disease, anticoagulants or antiplatelets, previous malignancy (a renal mass may be a metastasis).
-> **Personal history:** smoking in pack-years, alcohol, obesity, occupation.
-> **Family history:** renal tumours, VHL (brain/eye tumours, phaeochromocytoma), TSC (seizures, skin lesions), early-onset cancers, Lynch (colon, endometrium, upper tract).
+> **Standard case sheet — RCC / upper tract TCC / flank pain / flank mass: history** **[case sheet]**
+>
+> **Opening:** Mr/Mrs [name], [age]-year-old male/female patient from [place], a [occupation] by occupation, has come with the chief complaints of:
+> 1. Flank mass.
+> 2. Flank pain.
+> 3. Haematuria.
+> 4. Fever.
+> 5. Asymptomatic (incidental finding).
+> 6. Metastatic symptoms.
+>
+> **History of presenting illness** (which symptom came first?):
+> - **Flank pain:** type, onset, progression, duration, radiation, severity (mild, moderate, severe), intermittent or continuous, relief with medication, aggravating and relieving factors, whether the patient can do routine activities, associated complaints (fever, nausea/vomiting, haematuria, lithuria, pyuria – with details of each), relation to micturition.
+> - **Flank swelling / fullness:** how it was noticed (incidental or symptomatic); duration; growth (if present, its rate); any decrease in size (decrease after passing urine); pain; local effects – ulcer, discharge, bleeding.
+> - **Haematuria:** timing (initial, total, terminal); gross; clots and the type of clots; painful or painless; continuous or intermittent.
+>
+> **Negative history:**
+> - UTI: fever, pyuria; LUTS.
+> - Lithuria; any previous intervention (to rule out ureteric stricture).
+> - AKI / CKD: low urine output, pedal oedema, facial puffiness, nausea/vomiting (ADPKD etc.).
+> - Metastases: backache, cough, haemoptysis, breathlessness, jaundice, bone pain, loss of weight and appetite.
+> - IVC thrombus: scrotal swelling (varicocele), pedal oedema.
+>
+> **Past history:** similar complaints; diabetes, hypertension, COPD, TB; surgical history, any intervention in the past.
+>
+> **Drug history:** anticoagulants; drug allergy; analgesic abuse; drugs that cause high-coloured urine.
+>
+> **Personal history:** diet; smoking / alcohol; addictions; bowel and bladder habits.
+>
+> **Family history:** married, children; in women, menstrual and obstetric history (AML grows in pregnancy); family history of RCC or any other malignancy.
+>
+> **Summarise the history.**
 
-- **Negative history to record, grouped by disease:**
-  - Stone disease: no colicky pain, stone passage or fever.
-  - Urothelial malignancy: no worm-like clots, LUTS or bladder symptoms.
-  - Infection or TB: no fever, dysuria, evening rise of temperature or night sweats; no past TB or TB contact.
-  - Renal failure: no facial puffiness, pedal oedema or oliguria.
-  - IVC/venous involvement: no leg oedema or non-reducing varicocele.
-  - Metastasis: no cough, haemoptysis, breathlessness, bone pain, headache, seizures or jaundice.
-  - Bleeding: no bleeding disorder, anticoagulant use or transfusions.
-  - Syndromes: no seizures, skin lesions or visual problems.
-  - Previous treatment: no radiotherapy or chemotherapy.
+- **Club the negative history according to the differentials of the presenting symptom.** For flank pain: **[case sheet]**
+  1. Stone disease: lithuria.
+  2. Pyelonephritis / renal abscess: fever, nausea/vomiting, pyuria.
+  3. RCC: haematuria, flank mass, weight loss, lung symptoms.
+  4. UTUC: haematuria, flank mass, weight loss.
+  5. PUJO: flank pain of long duration.
+  6. GUTB: flank pain with LUTS, haematuria.
+- **Negative history written as single lines:** **[case sheet]**
+  - No history of haematuria, pyuria or lithuria.
+  - No associated lower urinary tract symptoms.
+  - No trauma.
+  - No surgical or urological intervention.
+  - No lump in the abdomen.
+  - No fever with chills.
+  - No nausea or vomiting.
+  - No weight loss.
+  - No cough or haemoptysis (RCC, GUTB, UTUC).
+  - No CKD / AKI symptoms (facial puffiness, pedal oedema, decreased urine output, exertional dyspnoea).
+  - No bone pain.
+  - No jaundice.
+  - In a patient with haematuria: no bleeding disorder or anticoagulation; no previous radiation or chemotherapy.
+  - Then past history and personal history.
 - **Smoking** is a risk factor for RCC, for upper tract urothelial cancer and (most strongly) for bladder cancer. Record pack-years: 1 pack = 20 cigarettes, and pack-years = packs per day × years smoked.
 - **Obesity and hypertension** are risk factors for RCC. In one case a patient had had bariatric surgery 7 years earlier, and that obesity counts as a risk factor.
 - **Family history:**
+  - Know the familial RCC syndromes: VHL, hereditary papillary RCC (HPRC), tuberous sclerosis. **[case sheet]**
   - A renal mass in a patient under 40–46 years suggests a familial syndrome.
   - Lynch syndrome relates to UTUC.
   - In stone disease, the family history points to primary hyperoxaluria, cystinuria, RTA or hypercalciuria.
   - Ask organ by organ: kidney, ureter, bladder, prostate, testis.
 - **Scars** (e.g. hysterectomy, cholecystectomy) matter because adhesions affect a transperitoneal, laparoscopic or robotic approach.
-- **(standard answer) Why a palpable mass is rare in RCC:** the kidney is well protected in the retroperitoneum, cushioned by perinephric fat and covered posteriorly by thick paraspinal muscles. **(standard answer)**
 
 ---
 
 ## 3. The standard case sheet: examination
 
-> **Standard examination for a renal mass (checklist)**
-> **General:** build, BMI, ECOG/KPS, pallor (haematuria, anaemia of chronic disease), icterus, cachexia, lymph nodes (left supraclavicular), pedal oedema, pulse and BP (tachycardia = significant bleeding; hypertension = paraneoplastic or renin-mediated), skin and syndromic stigmata (facial angiofibromas, ash-leaf macules, shagreen patch, fibrofolliculomas, cutaneous leiomyomas).
-> **Abdomen inspection:** fullness in the flank or renal angle, dilated abdominal wall veins (direction of flow below the umbilicus upwards = IVC block), scars.
-> **Palpation of the lump:** site, size, shape, surface, margins, consistency, tenderness, mobility with respiration, **ballotable** and **bimanually palpable**, whether you can get above it, whether fingers can be insinuated between it and the costal margin, whether it crosses the midline.
-> **Percussion:** band of colonic resonance in front of a renal mass; dullness over the renal angle.
-> **Auscultation:** bruit (AV malformation, hypervascular tumour).
-> **External genitalia:** varicocele (does it reduce on lying down?).
-> **DRE:** prostate, induration of the bladder base, blood on the glove.
-> **Systemic:** chest (effusion, consolidation), spine tenderness, bone tenderness, neurological deficit, liver.
+> **Standard case sheet — renal mass: examination** **[case sheet]**
+>
+> **General examination:**
+> - Conscious, oriented (time, place, person), cooperative; built and nourishment; weight; performance status (ECOG / KPS).
+> - Temperature, pulse, BP, respiratory rate (BP: ADPKD, RCC, CKD).
+> - Pallor, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD (dry skin, brittle nails).
+>
+> **Systemic examination:** CVS, RS, CNS – NAD.
+>
+> **Abdomen – inspection:**
+> - Shape and contour of the abdomen: normal, scaphoid, distended.
+> - Umbilicus: central or deviated.
+> - Movement of the quadrants with respiration.
+> - Scars, sinuses, dilated veins.
+> - Swelling / fullness: site (quadrant), approximate size, shape, surface, movement with respiration, skin over the swelling (discharge, ulcer, sinuses).
+> - Renal angle fullness in the sitting position.
+> - Fullness of the opposite flank.
+> - Hernial orifices; supraclavicular fullness.
+> - External genitalia (can be said separately): penis midline and normal; scrotum – any swelling, visible varicocele (in a female, see the CKD-with-stone case sheet).
+>
+> **Abdomen – palpation:**
+> - Temperature; tenderness – general and renal angle.
+> - **Lump:** temperature over the swelling, tenderness; site, size, extent below the costal margin; relation to the umbilicus; shape; surface (nodular in polycystic kidney); margins – defined or not, all margins felt; can you get above it (insinuation of the fingers at the upper border).
+> - Consistency.
+> - Movement: intrinsic (up/down, side to side), fixity, movement with respiration.
+> - **Intra-abdominal, parietal or retroperitoneal:** intra-abdominal versus parietal – rising test (leg-raising or head-raising test); intraperitoneal versus retroperitoneal – knee–elbow position.
+> - **Bimanual palpation and ballotability:** a renal mass is usually ballotable, but a large mass is only bimanually palpable.
+> - Liver, spleen, any other organomegaly.
+> - Bladder palpable or not; inguinal region.
+> - External genitalia: penis, testes, varicocele – all manoeuvres.
+> - Supraclavicular region.
+>
+> **Percussion:**
+> - General note of the abdomen; upper border of liver and spleen dullness.
+> - Over the lump: a renal lump has anterior resonance (bowel) only when it is small; a large mass is dull.
+> - Renal angle: usually resonant; dull with a renal mass.
+> - Ascites: fluid thrill.
+>
+> **Auscultation:** bowel sounds; bruits.
+>
+> **DRE:** haemorrhoids; prostate in a male; Blumer's shelf deposit.
+>
+> **Back and spine:** normal.
 
+- **Per abdomen, tenderness:** if absent, it rules out local inflammation, and stone disease is less likely. **[case sheet]**
 - **Ballotable mass:** on a bimanual push from behind, the mass is felt anteriorly. This means a retroperitoneal organ on a pedicle that is not fixed (locally mobile).
 - **Moves with respiration + ballotable + bimanually palpable + resonant band in front + renal angle fullness** = renal origin.
 - **Distinguishing a left upper quadrant mass:**
@@ -129,10 +194,82 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
   - A non-reducing left varicocele suggests a left renal mass or left renal vein thrombus.
   - A right-sided varicocele is rare, because an IVC thrombus extends upwards. It is seen only if the thrombus blocks the right gonadal vein; it can also be idiopathic.
   - In the exam say "any pathology obstructing the left renal vein or IVC". Do not jump to RCC.
-- **Lower limb oedema:** IVC thrombus, nodal compression, DVT, CKD, or hypoproteinaemia from liver metastases. **(standard answer)**
 - **Dilated abdominal wall veins:** collaterals of IVC block (unlikely in a 2-month history).
-- **(standard answer) Features suggesting IVC involvement:** lower limb oedema, caput medusae, isolated right varicocele, non-reducing varicocele, proteinuria, right atrial mass, non-function of the ipsilateral kidney. **(standard answer)**
 - **Pain without tenderness** means the clot colic has passed. There is no pyonephrosis, no tense hydronephrosis, no large mass and no extravasation.
+
+### Flank lump: differential diagnosis [case sheet]
+- **Renal:** RCC; cyst; gross hydronephrosis.
+- **Extrarenal:** adrenal mass; retroperitoneal mass (liposarcoma).
+
+### General proforma for examination of an abdominal lump [case sheet]
+
+**Inspection**
+- Patient supine with adequate exposure, legs semi-flexed at the knees.
+- **Contour of the abdomen:** scaphoid, normal or distended (check by placing a scale from the xiphisternum to the pubic symphysis).
+- **Distension:** uniform, or localised to one area.
+- In the sitting position, inspect for renal angle fullness (confirm on touch).
+- **Visible swelling:** location, approximate size, contour, visible margins.
+- **Skin over the abdomen:** redness, scars, striae, nodules, dilated veins.
+  - Dilated veins around the umbilicus with centrifugal flow = caput medusae (portal hypertension).
+  - Dilated vertical femoro-axillary veins = vena caval obstruction.
+  - Scar of previous surgery: note its location; a widened, ragged scar suggests wound infection.
+- **Umbilicus:** normally inverted and central (shifted by lumps).
+  - Position: normally in the midline midway between the xiphoid and the symphysis; displaced upwards by pelvic masses and downwards by ascites.
+  - Shape: smiling or transversely stretched in ascites; everted in umbilical hernia.
+  - Cough impulse over the umbilicus.
+- **Inspect from the side and from the foot end (important):** movement of the abdomen with respiration, visible peristalsis, visible pulsations.
+- **Movement of the lump with respiration:** lumps attached to the diaphragm (liver, gallbladder, spleen, stomach) move very well; a renal lump moves less.
+- **With the patient standing:**
+  - Inspect the scrotum for swelling.
+  - Look for an epigastric lump from para-aortic secondaries of a right testicular tumour.
+  - Inspect the hernial orifices; cough impulse.
+  - If the lump arises from the pelvis or is very large, look for bilateral lower-limb swelling.
+- **With the patient sitting, inspect the back:** spinal deformity; paraspinal swelling or sinus (a paraspinal sinus or scar strongly suggests tuberculosis of the spine); renal angle fullness.
+- **Lastly, inspect the left supraclavicular nodes:** enlargement in carcinoma of the stomach, colon or testis (Troisier's sign; Virchow's nodes).
+
+**Palpation**
+- Confirm the inspection findings, in the same position; warm the hands by rubbing them together.
+- **Superficial palpation:**
+  - Temperature over the abdomen: a local rise suggests acute inflammation.
+  - Palpate gently with a flat hand all over the abdomen; it is normally soft and elastic and non-tender. If tender, demarcate the exact area or point of tenderness.
+  - **Guarding:** contraction of the abdominal wall muscles on palpation; voluntary guarding disappears when the patient is distracted (talk to the patient).
+  - **Rigidity:** sustained contraction even when not palpating; board-like rigidity.
+  - **Rebound tenderness:** over a mildly tender area, press the hand down slowly with respiration, then withdraw it suddenly. Acute pain on withdrawal = rebound tenderness (inflamed parietal peritoneum over an inflamed organ).
+- **Deep palpation:** palpate the lump in detail first, then the rest of the abdomen.
+  - **Intra-abdominal or extra-abdominal:** feel the swelling with the hand at its lower border.
+    - If it moves with respiration, it is definitely intra-abdominal.
+    - If it does not move, it is either parietal or intra-abdominal.
+    - Ask the patient to raise the head to tense the abdominal muscles. If the swelling becomes less prominent and harder to feel, it is intra-abdominal; if it becomes more prominent and easier to feel, it is extra-abdominal (parietal). Raising the legs does the same, especially for lateral swellings.
+  - **Size, shape, consistency, location:**
+    - Identify the borders; measure the size with a scale.
+    - Note the location by quadrant and in relation to the costal margin, umbilicus, ASIS and symphysis pubis.
+    - Shape, surface and margins: a well-defined margin suggests a neoplasm; an ill-defined margin suggests an inflammatory swelling.
+    - Consistency: soft, cystic, firm or hard; the same throughout or variable.
+    - If cystic, test for fluctuation and fluid thrill.
+    - For a flank swelling, palpate bimanually: non-dominant hand on the back, dominant hand in front.
+    - For a subcostal swelling, check whether it extends under the costal margin and whether the fingers can be insinuated between the swelling and the costal margin.
+  - **Mobility:** hold the swelling between the fingers of both hands and move it vertically and horizontally; if mobile, look for restriction in any direction.
+  - **Ballottement (flank swelling):** right hand on the anterior abdominal wall in the lumbar region, left hand in the loin with the fingertips at the renal angle; palpate with both hands to check anteroposterior mobility. If the swelling is mobile but does not touch the anterior abdominal wall, keep the anterior hand gently on the flank and give a sudden forward push with the posterior hand. If the mass touches the anterior hand and falls back, it is ballotable. Most renal lumps are ballotable.
+  - **Pulsatility:** lastly, test whether the lump is pulsatile (transmitted pulsation).
+- **Rest of the abdomen:** palpate the liver, spleen, kidneys (note their relation to the lump) and bladder.
+  - Liver: start in the right iliac fossa along the mid-clavicular line with the fingers parallel to the liver border; press moderately during expiration and wait to feel the lower border during inspiration.
+  - Spleen: palpate from the right iliac fossa towards the left costal margin.
+  - Kidney: bimanually; in a very thin abdomen the lower pole of the right kidney may normally be palpable.
+- **Standing:** palpate the scrotum; check the hernial orifices and cough impulse; legs for oedema.
+- **Sitting (back):** palpate the spine for deformity or tenderness; look for renal angle tenderness.
+- **Lastly,** palpate the supraclavicular fossae from behind, particularly the left.
+
+**Percussion**
+- Over the lump: a solid swelling is dull; a retroperitoneal or deep lump (e.g. renal) is resonant because of overlying bowel.
+- Suspected renal lump: percuss the renal angle (between the 12th rib and the erector spinae). It is normally resonant because of the colon, and becomes dull when the kidney is enlarged.
+- **Ascites – shifting dullness:** percuss from the umbilicus to the flank. If the flank is dull, keep the pleximeter finger just lateral to the border of dullness, roll the patient to the opposite side, wait 20 seconds and percuss again. A change to resonance suggests free fluid.
+- **Fluid thrill** (large ascites or a large cystic lump): an assistant presses the ulnar border of the hand vertically over the centre of the swelling; keep one hand gently on one side and tap the opposite side with the right hand; the thrill is felt.
+- **Cystic thrill:** place three fingers of the left hand spread over the swelling and tap gently on the middle finger; the thrill is felt by the two lateral fingers.
+
+**Auscultation**
+- Abnormal sounds and peristalsis (auscultate over the periumbilical area for peristalsis).
+- Bruit over a pulsatile lump.
+- Bruit over the abdominal aorta and renal arteries.
 
 ---
 

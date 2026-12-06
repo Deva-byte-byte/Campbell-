@@ -730,6 +730,7 @@ Compiled from the class transcripts (the paediatric case-discussion classes: VUR
 - **Abdominal wall defects:** **foreshortened distance between the umbilicus and the anus**; inguinal hernia.
 - **Anorectal examination:** broad, short perineum; **anteriorly displaced anus**; rectal prolapse.
 - **Scrotum:** normal; testes, vas, cord and epididymis normal.
+
 ---
 
 ## 20. Undescended testis

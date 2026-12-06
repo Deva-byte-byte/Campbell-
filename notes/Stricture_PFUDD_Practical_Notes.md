@@ -567,33 +567,32 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 ### Timing of definitive repair
 - **At least 3 months after injury** (class: "3 months; 6 months also acceptable — depends on the injury and how well it has settled"). Some said investigate at 6 weeks; the accepted answer is evaluate and repair after 3 months.
 - Why 3 months: haematoma resolves, orthopaedic stability, patient mobilised (can take lithotomy), inflammation/infection settled, extent of injury can be defined.
-- Until then: SPC changed every 4 weeks, treat infection, document erections.
+- Until then: SPC changed every 4 weeks (notebook: ensure it is changed within 1 month), treat infection, document erections. **[case sheet]**
+- Notebook: RGU after 6 weeks; surgery after 3 months (phases of healing, Section 8). **[case sheet]**
+- **After history and examination, what next (notebook):** urine R/M; urine C/S; routine bloods (CBC, RFT); HHH (HIV, HBsAg, HCV — for the RGU–MCU); RGU–MCU. **[case sheet]**
 
-### Pre-operative checklist (Pratik Shah + class)
+### Pre-operative checklist
 - Sexual function: morning erections; **penile Doppler** (papaverine/PGE1) to document ED objectively for medicolegal purposes and counselling, and when vascular insufficiency is suspected (complex/redo cases, bilateral bulbar artery sacrifice risk).
+- **Why penile Doppler (notebook):** if the patient complains of ED; for documentation, so that the patient cannot later say the ED is due to surgery. Values: **peak systolic velocity <25 cm/s = arterial insufficiency; 25–35 = equivocal; >35 = normal; resistive index <0.75 = venous insufficiency**; acceleration time. **[case sheet]**
 - Anal tone and perianal sensation; distal pulses.
-- **Ability to squat** (if he can squat in OPD he can tolerate exaggerated lithotomy); hip/knee mobility; orthopaedic clearance.
+- **Ability to squat** (if he can squat in OPD he can tolerate exaggerated lithotomy); hip/knee mobility; orthopaedic clearance — **if lithotomy is difficult, take an orthopaedic opinion**. **[case sheet]**
 - X-ray pelvis: healing callus, bony fragments, **bladder stone** (stones form in long-standing SPC — remove at the same time).
 - Urine culture sterile; Hb, LFT (look for associated liver injury/hepatitis after multiple transfusions — one class patient had raised bilirubin and enzymes), viral markers, cross-match.
 - **RGU + MCU simultaneously** (alpha-blocker beforehand); MRI or up-and-down scopy when the posterior urethra is not seen or the case is complex.
-- **Cystoscopy (through SPC) indications:** bladder neck not opened on MCU, to rule out bladder stone (Pratik Shah).
+- **SP and PU scopy** as in Section 7 (bladder neck, mucosa, posterior urethra, stone; confirm VCUG/RGU findings; combined scopy for length). **[case sheet]**
 - **Beaked/funnel bladder neck on MCU:** only tells you to counsel about a higher risk of incontinence; preoperative appearance does not reliably predict post-operative continence and does not change management.
 - Concomitant bladder-neck injury: do not reconstruct the bladder neck in the same stage.
 - Concomitant anterior urethral stricture: higher risk of compromising the blood supply after bulbar mobilisation — repair with caution.
-- Indication for MRI gapometry: pie-in-the-sky prostate, major corporal separation, previously operated case, complex PFUDD.
+- MRI and gapometry as in Section 7. **[case sheet]**
 
 ### Counselling (how to explain to the patient)
+- **Treatment of choice: end-to-end (anastomotic) urethroplasty.** Notebook points to explain: complex procedure; chance of bleeding and transfusion; various steps to bridge the gap; an abdominal approach may be needed; risk of post-operative erectile dysfunction; risk of stricture at the anastomotic site. **[case sheet]**
 1. What happened: the injury separated the urethra from the bladder side and left a gap; the operation bridges the gap and restores continuity.
 2. How: perineal incision, 3–4 hours, under anaesthesia; sequential steps are taken only as needed to get a tension-free join; an abdominal (abdominoperineal/transpubic) approach may be needed if the upper end cannot be reached.
 3. Consequences of each step: blood loss, possible penile shortening with crural separation/pubectomy.
 4. Post-operative: catheter and SPC for about 3–4 weeks.
 5. Complications: infection, bleeding, positional injuries, recurrence/re-stenosis, ED, incontinence (rare), chordee/shortening.
 6. Success rate: about 85–90% (or more) in expert hands.
-
-### Abdominoperineal / transpubic repair (PAPA) indications (Pratik Shah)
-- Severe fibrosis, bladder-neck injury, previous failed repair, periurethral/bladder-base fistula (rectourethral), paediatric cases (poorly developed corpus, less elasticity), long gap/high gapometry index, complex PFUDD with abdominal complications.
-- **Advantages of transpubic repair:** tension-free, wide exposure, omentum can be wrapped, fistula and bladder neck can be repaired, bladder stone removed.
-- **Complications of pubectomy:** penile shortening, destabilised (dorsally angled) erection, pelvic instability, chronic pelvic pain.
 
 ---
 
