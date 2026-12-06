@@ -1401,6 +1401,10 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **CRP >10: take it seriously.**
 - **The pseudoaneurysm came from the percutaneous puncture** (a poorly aligned upper-calyx puncture), not from the URS.
 - **Extreme caution with the surviving kidney.** Stage, and do RIRS after a week.
+- **A DJ past a stricture with a stone above it succeeds only about half the time**: take consent for DJ and PCN before going in. If only a PCN goes in, the same tract can later be used for mini-PCNL, with the stricture repaired open, laparoscopically or robotically.
+- **A bleeding patient: no exploration until the minimally invasive options (angioembolisation) are exhausted.** With platelets of 28,000 nobody explores a retroperitoneal haematoma. In ICU, say **arterial line and central line** (monitor intake/output and manage a crash) and correct the coagulopathy; "shift to ICU" alone is not an answer.
+- **DTPA even when the CT kidney "opacifies":** the class skipped DTPA because the whole hydronephrotic kidney opacified on contrast CT (judged > 15% function), and regretted it. Reconstructed CT images can make a compromised kidney look functional; with moderate–severe HDN, thinned cortex or repeated surgery, always get a baseline DTPA and say so in the exam.
+- The mild left fullness was explained by extrinsic pressure (severe endometriosis, previous ovarian cyst surgery) or intermittent obstruction by a small stone that had passed.
 - Measuring stones: on digital images; a vertebral body is about 3.5 cm and about 1000 HU. **A stone with central lucency** = infection or a papillary-necrosis nidus.
 
 ### Case 8 – A 52-year-old diabetic woman: left obstructing upper ureteric stone + right staghorn, TLC 28,000
