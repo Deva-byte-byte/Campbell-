@@ -1,6 +1,8 @@
 # Carcinoma Bladder – Practical Exam Notes
 
-Compiled from about ten CA bladder classes and merged with the two general resources: the handwritten *Practicals Cases* notes and the *urology case sheets* notebook. The classes were long and short cases of haematuria, NMIBC, MIBC, recurrence after cystectomy, post-cystectomy complications and metastatic disease, plus lectures on bladder preservation/radiotherapy and systemic therapy. Every point taught or asked is included, arranged by topic, with repeated points merged. Points from the two PDFs are marked **[case sheet]**; they make up the standard history, negative history and examination at the start, and the checkpoints at the start of each case type. This edition adds an **ideal case-sheet block** (chief complaint, history of presenting illness, negative history grouped by disease, past/personal/family history, general and local examination with DRE, provisional diagnosis and differentials) as a template in section 2, for each case type, and for every class case (section 31); the NMIBC update lecture and its cases, interstitial cystitis as the bladder-pain differential and the mitomycin drug station (sections 29–30); the bladder-mass case from the renal-mass classes; and the rectal injury at cystectomy case. Where a question was asked but the answer in class was incomplete, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as (Correct: …).
+Compiled from the class transcripts and the handwritten notebooks (Practicals Cases; urology case sheets). Points from the notebooks are marked **[case sheet]**.
+
+The classes: about ten CA bladder classes with long and short cases of haematuria, NMIBC, MIBC, recurrence after cystectomy, post-cystectomy complications and metastatic disease; lectures on bladder preservation/radiotherapy, systemic therapy and the NMIBC update; interstitial cystitis as the bladder-pain differential and the mitomycin drug station; the bladder-mass case from the renal-mass classes; and the rectal injury at cystectomy case. Every point taught or asked is arranged by topic, with repeated points merged. The notebooks give the standard history, negative history and examination (section 2–3) and the checkpoints at the start of each case type. An **ideal case-sheet block** opens the template (section 2), each case type, every class case (section 31) and the notebook cases (section 32). Where something taught in class or written in the notebooks was wrong or outdated, the **correct version follows in brackets** as (Correct: …).
 
 1. The case flow for a bladder cancer case
 2. The standard case sheet: history
@@ -33,9 +35,10 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 29. NMIBC update lecture: biomarkers, BladderPath, intermediate-risk sub-stratification, chemoablation and new intravesical agents
 30. Bladder pain and the drug station: interstitial cystitis, radiation cystitis, mitomycin C
 31. The class cases: ideal case sheets and write-ups
-32. All the cases at a glance
-33. Rapid-fire viva questions
-34. Exam technique
+32. Notebook cases: MIBC long case and NMIBC case
+33. All the cases at a glance
+34. Rapid-fire viva questions
+35. Exam technique
 
 ---
 
@@ -67,7 +70,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ## 2. The standard case sheet: history
 
-> Points in this section and the next come from the two general PDFs (the handwritten *Practicals Cases* notes and the *urology case sheets* notebook), merged with what was taught in class. Points from the PDFs are marked **[case sheet]**.
+> Points in this section and the next come from the two notebooks (*Practicals Cases* and *urology case sheets*), merged with what was taught in class. Points from the notebooks are marked **[case sheet]**.
 
 ### The ideal case sheet for a haematuria / bladder tumour case (template)
 
@@ -79,9 +82,9 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Negative history (grouped):** no fever, burning, pyuria (UTI); no colic, lithuria (stone); no flank pain, reduced urine output, facial puffiness, pedal oedema, nausea/vomiting (obstructive uropathy/renal failure); no pelvic pain, leg swelling, rectal symptoms (locally advanced disease); no weight loss, anorexia, bone pain, breathlessness, cough, jaundice, headache/seizure (metastases); no trauma, instrumentation, catheterisation; **no bleeding disorder, anticoagulant/antiplatelet use** (must be asked in every haematuria case), no transfusion; no previous radiation or chemotherapy; no TB (for BCG). **[case sheet]**
 >
-> **Past / surgical / drug history:** DM, HTN, IHD (PTCA/CABG — on antiplatelets?), COPD, CKD, TB, previous pelvic RT, cyclophosphamide; previous TURP/stone surgery; drugs (antiplatelets, anticoagulants, SGLT2 inhibitors, pioglitazone **(standard answer)**, aristolochic acid/herbal), allergy. **[case sheet]**
+> **Past / surgical / drug history:** DM, HTN, IHD (PTCA/CABG — on antiplatelets?), COPD, CKD, TB, previous pelvic RT, cyclophosphamide; previous TURP/stone surgery; drugs (antiplatelets, anticoagulants, SGLT2 inhibitors, aristolochic acid/herbal), allergy, analgesic abuse, drugs causing high-coloured urine. **[case sheet]**
 >
-> **Personal / family history:** **smoking in pack-years and years since quitting**, **tobacco chewing**, alcohol; **occupation (dyes, rubber, leather, paint, aromatic amines, petrochemicals)**; diet, bowel and bladder habits, sleep; family history of urothelial cancer/Lynch syndrome (UTUC) **(standard answer)**. **[case sheet]**
+> **Personal / family history:** **smoking in pack-years and years since quitting**, **tobacco chewing**, alcohol; **occupation (dyes, rubber, leather, paint, aromatic amines, petrochemicals)**; other addiction; diet, bowel and bladder habits, sleep; married, children; in women menstrual and obstetric history; family history of malignancy and similar complaints. **[case sheet]**
 >
 > **General & systemic examination:** conscious, oriented; **ECOG/KPS**; **pallor**, pulse and BP (**tachycardia/hypotension = significant bleed → admit**), oedema, lymph nodes, signs of CKD; chest, CVS, CNS (cisplatin fitness: hearing, neuropathy, cardiac). **[case sheet]**
 >
@@ -138,7 +141,6 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - Drug allergy.
 - **Analgesic abuse**: papillary necrosis, and a link with upper-tract urothelial carcinoma.
 - Drugs that colour the urine red (rifampicin, beetroot, phenazopyridine), to separate pseudo-haematuria.
-- **Cyclophosphamide** (haemorrhagic cystitis, bladder cancer) and **pioglitazone** **(standard answer)**.
 
 ### Personal history [case sheet]
 - Diet; bowel and bladder habits; sleep.
@@ -148,7 +150,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - Bidi: count it like cigarettes.
   - Ask about chewing tobacco as well.
 - Alcohol and other addictions.
-- **Occupation** (starred): exposure to aromatic amines, dyes, rubber, leather, paint, aluminium smelting and diesel exhaust **(standard answer)**.
+- **Occupation** (starred: important). The exposures are listed in section 4.
 
 ### Family history [case sheet]
 - Married, children.
@@ -222,14 +224,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - 20% = very sick.
   - 10% = moribund.
   - 0% = dead.
-  - (Correct: the PDF table put "with effort, mild symptoms" at 90% and "sedentary + self-care" at 80%. The standard KPS is as listed above: 90% = normal activity with minor symptoms, 80% = normal activity with effort, 70% = self-care only.)
-- **Rough conversion:**
-  - ECOG 0 ≈ KPS 100.
-  - ECOG 1 ≈ 80–90.
-  - ECOG 2 ≈ 60–70.
-  - ECOG 3 ≈ 40–50.
-  - ECOG 4 ≈ 10–30.
-  - **(standard answer)**
+  - (Correct: the notebook table put "with effort, mild symptoms" at 90% and "sedentary + self-care" at 80%. The standard KPS is as listed above: 90% = normal activity with minor symptoms, 80% = normal activity with effort, 70% = self-care only.)
 
 ### Systemic examination [case sheet]
 - **CVS:** S1 S2 heard, normal, no murmurs.
@@ -348,7 +343,6 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Aromatic amines: 2-naphthylamine, 4-aminobiphenyl, benzidine.**
   - Dye, paint, rubber, leather, petrochemical and perfume industries; benzene and toluene; diesel exhaust; chimney sweeps.
 - **Aristolochic acid** (China, Taiwan; Balkan nephropathy): upper-tract urothelial cancer. **Arsenic** in drinking water.
-- **Cyclophosphamide** and **pelvic radiotherapy** for previous cancers; pioglitazone; chronic catheter or schistosomiasis (squamous cell carcinoma) **(standard answer)**.
 - **Slow acetylators (NAT2)** are more prone to bladder cancer; examiners may ask.
 - **Molecular changes:** DNA adducts → DNA damage; TP53 (17p), chromosome 7 changes, RB mutation.
 - **Age:** the class said bladder cancer is more likely around 50 and BPE at 60+. (Correct: the median age at diagnosis of bladder cancer is about 69–73 years. Any visible haematuria in a man over 40–50 needs cystoscopy + CTU.)
@@ -537,7 +531,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 | 4 | Likely |
 | 5 | Highly likely (invasion beyond the bladder wall) |
 
-- **Cut-off ≥3** (≥4 for higher specificity). **Pooled sensitivity about 83–90%, specificity about 86–90%** **(standard answer)**. The class said VI-RADS 1–2 makes you "100% sure" there is no muscle invasion. (Correct: NPV is high but not 100%.)
+- **Cut-off ≥3** (≥4 for higher specificity). The class said VI-RADS 1–2 makes you "100% sure" there is no muscle invasion. (Correct: NPV is high but not 100%.)
 - VI-RADS helps in lesions >1.5–2 cm. If MRI shows VI-RADS 5, aggressive resection may not be needed; a confirmatory biopsy may be enough.
 - **Timing:** VI-RADS is designed for use **before TURBT**. After TURBT, MRI is less accurate (oedema, inflammation); intervals of 2–6 weeks were quoted, and "at least 6 weeks" in one class. **After BCG** MRI is also less accurate (BCG inflammation).
 - **Limits:** long scan time, machine availability, need for an expert radiologist.
@@ -1047,7 +1041,6 @@ Compiled from about ten CA bladder classes and merged with the two general resou
   - **Pembrolizumab 200 mg IV every 3 weeks for up to 24 months (KEYNOTE-057;** CIS cohort CR ≈41%; FDA 2020). "Checkpoint inhibitors are lower down the list"; not commonly used locally.
   - **Nadofaragene firadenovec** (Adstiladrin): adenovirus vector IFN-α2b gene therapy (2022).
   - **TAR-200** (gemcitabine-releasing intravesical system; SunRISe trials; "STARS 200" in the transcript); approved 2025.
-  - Nogapendekin alfa (N-803) + BCG (2024); cretostimogene under study **(standard answer)**.
 - **Late BCG relapse:** still offer radical cystectomy first; if refused, a **second BCG induction**, or gemcitabine–docetaxel.
 - **Repeat (second) BCG induction:** for Ta/CIS persistent at 3 months after induction (refractory but not yet unresponsive), late relapse, low-grade recurrence after ≈1 year. Response 30–60% quoted. (Correct: patients who meet BCG-unresponsive criteria should not get a second induction.)
 - **BCG-intolerant / contraindicated / unavailable (high risk):** intravesical chemotherapy (MMC, gemcitabine, docetaxel, gem–doce), device-assisted MMC.
@@ -1128,7 +1121,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 >
 > **Past / personal / family history:** comorbidities for **fitness for cisplatin (renal function, hearing, neuropathy, cardiac — NYHA) and for surgery**; previous abdominal surgery (bowel for diversion), IBD, stoma care ability, manual dexterity (neobladder/CIC); smoking pack-years and occupation; social support and affordability (immunotherapy/EV).
 >
-> **General & systemic examination:** **pallor, ECOG/KPS**, pulse/BP, oedema, nodes, signs of CKD, hearing **(standard answer)**.
+> **General & systemic examination:** **pallor, ECOG/KPS**; conscious, oriented, cooperative, built and nourishment, vitals, cyanosis, jaundice, lymphadenopathy, pedal oedema, facial puffiness, signs of CKD as in the template. **[case sheet]**
 >
 > **Local examination:** palpable bladder/suprapubic mass (large T4), ballotable kidney (hydronephrosis), **DRE for rectal fixity, induration of the base and prostate**; per vaginum in women; bimanual examination under anaesthesia at TURBT.
 >
@@ -1573,12 +1566,6 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 ### Intractable haematuria
 - **Scope the patient first:** endoscopic clot evacuation/TURBT usually stops the bleeding.
 - **Haemostatic radiotherapy:** single **8 Gy** fraction (also 5 or 8–10 Gy quoted) → thrombosis of tumour vessels. **[Practicals Cases]** haemostatic radiation preferred, 8–10 Gy.
-- **Other options (standard answer):**
-  - 21 Gy/3 fractions or 20 Gy/5 fractions
-  - intravesical alum or formalin
-  - hyperbaric oxygen (radiation cystitis)
-  - **internal iliac (anterior division) embolisation**
-  - palliative cystectomy.
 - **Palliative RT for bulky nodes:** limited, usually 2–3 months' benefit (local opinion).
 
 ### Unfit, cisplatin-ineligible or 80-year-old MIBC
@@ -1686,7 +1673,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ### Management by risk group (lecture summary)
 - **Low risk:** TURBT + **single immediate MMC 40 mg**; cystoscopy at **3 months, then 12 months, then yearly for 5 years**; **no routine cytology or CT**.
-- **Intermediate risk (AUA):** **intravesical chemotherapy first**; BCG if recurrence after chemo. Schedule: **6-week induction + monthly maintenance for 1 year**. Follow-up: cystoscopy at 3 months, **6-monthly for 2 years, then yearly** (to 10 years in the lecture; EAU: yearly to 5 years then individualised **(standard answer)**).
+- **Intermediate risk (AUA):** **intravesical chemotherapy first**; BCG if recurrence after chemo. Schedule: **6-week induction + monthly maintenance for 1 year**. Follow-up: cystoscopy at 3 months, **6-monthly for 2 years, then yearly** (to 10 years in the lecture).
 - **High risk:** **BCG induction + maintenance**; **very high risk (NCCN/EAU)** — **BCG-unresponsive/refractory, variant histology, LVI, prostatic urethral involvement, T1 HG with CIS, multiple/large/recurrent T1 HG** — **consider early cystectomy**, because intravesical results are poor.
 
 ### Recurrent low-grade, low-risk tumours: avoiding repeated TURBT
@@ -1716,12 +1703,11 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ### Interstitial cystitis / bladder pain syndrome (BPS) — the differential of bladder pain and storage LUTS
 - **Names:** interstitial cystitis, **painful bladder syndrome, bladder pain syndrome (IC/BPS)**, chronic pelvic pain.
-- **Clinical picture:** usually **young/middle-aged women**; **suprapubic (bladder) pain related to filling, relieved by voiding, with urgency, frequency and dysuria** — pain + urgency is a diagnostic criterion; dietary triggers: **carbonated drinks, caffeine, chocolate, citrus, high-dose vitamin C** (also spicy food, alcohol, artificial sweeteners **(standard answer)**).
-- **Diagnosis:** exclude **UTI, CIS/bladder cancer (cytology, cystoscopy ± biopsy), stones, TB, radiation cystitis, drug cystitis (ketamine, cyclophosphamide)** **(standard answer for the list)**. Know the criteria: **ESSIC** (European Society for the Study of IC), **NIDDK** (research criteria) and AUA clinical criteria. **Cystoscopy under anaesthesia with hydrodistension:** **glomerulations** (several patches, each with several glomerulations, in at least three quadrants — the class said "several patches with a few glomerulations each"; NIDDK: ≥10 per quadrant in ≥3 quadrants **(standard answer)**) and **Hunner lesions** (ulcers). Compliance and capacity fall in the chronic phase.
+- **Clinical picture:** usually **young/middle-aged women**; **suprapubic (bladder) pain related to filling, relieved by voiding, with urgency, frequency and dysuria** — pain + urgency is a diagnostic criterion; dietary triggers: **carbonated drinks, caffeine, chocolate, citrus, high-dose vitamin C**.
+- **Diagnosis:** exclude the other causes of bladder pain. Know the criteria: **ESSIC** (European Society for the Study of IC), **NIDDK** (research criteria) and AUA clinical criteria. **Cystoscopy under anaesthesia with hydrodistension:** **glomerulations** (several patches, each with several glomerulations, in at least three quadrants — the class said "several patches with a few glomerulations each") and **Hunner lesions** (ulcers). Compliance and capacity fall in the chronic phase.
 - **Spot diagnosis — IC vs radiation cystitis on cystoscopy:** IC shows a **generalised angry, pink mucosa with fine capillaries/glomerulations**; **post-radiation bladder mucosa is pale**, with **patchy telangiectasia and patchy congestion** (not generalised), until infected. History differentiates in the clinic; the picture differentiates in the casualty.
-- **Treatment ladder (no cure; chronic disease):** education, diet and stress modification → oral drugs (amitriptyline, pentosan polysulfate, hydroxyzine, cimetidine) **(standard answer)** → **intravesical** therapy (DMSO, heparin, lidocaine, hyaluronic acid/chondroitin) → **hydrodistension**, **fulguration/resection of Hunner lesions** → **botulinum toxin A** → neuromodulation → **augmentation/substitution cystoplasty or urinary diversion** as the last resort (one unpublished series patched bowel onto the bladder rather than a formal augmentation with good results).
+- **Treatment ladder (no cure; chronic disease):** education, diet and stress modification → oral drugs → **intravesical** therapy (DMSO, heparin, lidocaine, hyaluronic acid/chondroitin) → **hydrodistension**, **fulguration/resection of Hunner lesions** → **botulinum toxin A** → neuromodulation → **augmentation/substitution cystoplasty or urinary diversion** as the last resort (one unpublished series patched bowel onto the bladder rather than a formal augmentation with good results).
 - **Botox in IC/BPS (as asked):**
-  - **Mechanism:** botulinum toxin A cleaves **SNAP-25**, blocking acetylcholine (and sensory neuropeptide) release at the nerve terminal → reduced detrusor contraction and afferent sensitisation **(standard answer for SNAP-25)**.
   - **Indications given in class:** refractory to other treatment (for over a year), **sterile urine culture**, and **urodynamics without poor detrusor contractility** (risk of retention; CIC must be acceptable).
   - **Preparation:** powder reconstituted with saline, **not shaken**, diluted (e.g. 20–30 mL); cystoscopic injection needle; **submucosal/intradetrusor injections** about 1–2 cm apart, aspirate first, raise a bleb, rows working outwards ("pyramidal").
   - **Dose:** the class quoted **150–200 U, sparing the trigone**. (Correct: the **AUA IC/BPS guideline uses 100 U** (bladder body ± trigone; trigonal injection is acceptable in IC/BPS); 200 U gives more retention.)
@@ -1734,13 +1720,13 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 - **Single instillation:** **40 mg** in 40–50 mL saline/water (section 14 for concentration), **within 24 hours, ideally within 6 hours**, **under gravity**, **dwell 1 hour** (1–2 h), then drain. **Only for non-invasive-looking tumours**: if the tumour is obviously invasive, it has no purpose.
 - **Contraindications:** **gross haematuria (active bleeding), bladder perforation (known or suspected)**, **allergy to mitomycin**, extensive resection.
 - **Induction schedule (BCG failure / intermediate risk):** 40 mg **weekly × 6 starting about 2–4 weeks (class: one month) after TURBT**, then **monthly for up to 10–12 months** (maintenance).
-- **Side effects:** chemical cystitis, **palmar/genital skin rash (contact dermatitis — wash hands and genitals after voiding)**, reduced capacity, rarely calcification/necrosis with perforation **(standard answer)**.
+- **Side effects:** chemical cystitis, **palmar/genital skin rash (contact dermatitis — wash hands and genitals after voiding)**, reduced capacity.
 
 ---
 
 ## 31. The class cases: ideal case sheets and write-ups
 
-> Each case opens with the ideal case-sheet block built from the details presented in class; items the class did not record are filled with the standard case-sheet points and marked **(standard answer)**. Management already explained in the topic sections is cross-referenced.
+> Each case opens with the ideal case-sheet block built from the details presented in class; items the class did not record are filled from the notebook case-sheet template (sections 2–3) and marked **[case sheet]**. Management already explained in the topic sections is cross-referenced.
 
 ### Case 1: 67-year-old, haematuria on dual antiplatelets, T1 high grade → BCG-unresponsive → cystectomy
 
@@ -2282,7 +2268,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ---
 
-## 32. All the cases at a glance
+## 33. All the cases at a glance
 
 | Case | Key findings | Decision and teaching point |
 |---|---|---|
@@ -2313,7 +2299,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ---
 
-## 33. Rapid-fire viva questions
+## 34. Rapid-fire viva questions
 
 | Question | Answer |
 |---|---|
@@ -2411,7 +2397,7 @@ Compiled from about ten CA bladder classes and merged with the two general resou
 
 ---
 
-## 34. Exam technique
+## 35. Exam technique
 
 - **Every case opens with the ideal case-sheet block** (section 31): chief complaint with age, sex, occupation, smoking and durations; HPI; negatives grouped by disease (UTI/stone, BOO, renal failure, metastasis, bleeding disorder); past/drug (antiplatelets, TB for BCG), personal and family history; general examination with ECOG; local examination with DRE; provisional diagnosis with ranked differentials.
 - **Individualise the differential:** after a recent TURP/stone/VIU, infection and stone come first; in a fresh painless haematuria, cancer until proven otherwise.
