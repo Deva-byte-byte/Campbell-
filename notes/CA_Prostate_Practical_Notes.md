@@ -1,0 +1,1109 @@
+# Carcinoma Prostate – Practical Exam Notes
+
+Compiled from twelve CA prostate classes: lectures on metastatic hormone-sensitive disease (two versions), CRPC, MRI/PI-RADS, ADT side effects and medical oncology, plus about 20 long and short cases covering raised PSA, localised, locally advanced, metastatic, post-prostatectomy and castration-resistant disease. Every point taught or asked is included and arranged by topic, and repeated points are merged. Where a question was asked but the answer in class was incomplete or garbled, the standard answer is added and marked **(standard answer)**. Where something taught in class was wrong or outdated, the **correct version follows in brackets** as **(Correct: …)**.
+
+1. The oncology case flow
+2. History
+3. Examination and DRE
+4. PSA: screening, testing, repeat PSA and PSA indices
+5. Ultrasound and uroflowmetry
+6. Multiparametric MRI and PI-RADS
+7. Prostate biopsy
+8. Pathology: Gleason, grade groups and the biopsy report
+9. TNM staging and risk stratification
+10. Staging investigations: PSMA PET, bone scan, CT, FDG PET
+11. Localised disease: active surveillance and watchful waiting
+12. Localised disease: counselling for surgery vs radiotherapy
+13. Radical prostatectomy: approach, nerve sparing, continence
+14. Radiotherapy for localised and locally advanced disease
+15. After radical prostatectomy: pathology report and follow-up
+16. PSA persistence, biochemical recurrence and post-op radiotherapy
+17. Locally advanced and high-risk disease
+18. Metastatic hormone-sensitive disease (mHSPC): work-up and volume
+19. Androgen deprivation therapy (ADT)
+20. Add-on therapy in mHSPC: ARPIs, docetaxel, triplet
+21. Local treatment, MDT, bone health, genetics, prognosis and follow-up in mHSPC
+22. Acute presentations: cord compression, retention, haematuria, hydronephrosis, pain
+23. Side effects of ADT and their management
+24. Castration-resistant disease (CRPC)
+25. All the cases at a glance
+26. Rapid-fire viva questions
+27. Exam technique
+
+---
+
+## 1. The oncology case flow
+
+> The same skeleton works for every prostate cancer case, and for every urological malignancy:
+> **History → examination → clinical diagnosis → investigations (diagnosis + staging + fitness) → risk stratification → counselling → treatment → follow-up (BCR / recurrence / metastasis).**
+
+- **Risk stratification is the midway step that decides everything after it.** Say it out loud: *"At this stage I would like to stratify the risk."*
+- After stratification: **metastatic work-up** (except low risk), then **counselling**.
+- Where **two equally effective treatments** exist (localised disease: surgery vs radiotherapy), counselling must be **detailed and unbiased**, not two lines. Where only one treatment applies, counselling is directed to that treatment.
+- After definitive treatment the examiner will **always** move to **biochemical recurrence, local recurrence and distant metastasis**. Prostate and testis are the two urological cancers with a reliable tumour marker, so this discussion is expected.
+- Know the **landmark trials** for each step (list in section 26).
+- In metastatic cases the flow is: history → examination → investigations → **low volume vs high volume** → treatment options.
+
+---
+
+## 2. History
+
+### Presenting the history
+- Get through history **fast** and push the examiner on to investigations. *"Don't get stuck in the basics. Investigations are an easier playing field than history and basics."*
+- Present as **ODP** for each complaint: **onset, duration, progression**. Then the other LUTS, the **IPSS as a fraction** (e.g. 17/35) with the **QoL (bother) score**, then **sexual activity**, then negatives, then past/drug/family/personal history.
+- Better than listing symptoms: *"This 68-year-old has voiding LUTS. I would elaborate the history to calculate the IPSS and assess the bother."*
+- Use **"voiding"** and **"storage"**, not "obstructive" and "irritative".
+- Ask about **constipation** and **fluid intake** in a LUTS history.
+- **Explain why** you ask each question: it should test one of your differentials.
+
+### Frequency and the IPSS
+- **Frequency:** ≥8 voids in the day.
+- **IPSS question 2** asks: *"How often have you had to urinate again less than 2 hours after you finished urinating?"* (not at all / <1 in 5 / <half / about half / >half / almost always). (Correct: a man who voids every 2–3 hours is **not** voiding within 2 hours, so he scores low on this item, not 4–5. The class went back and forth on this; score it on the "<2 hours" wording.)
+
+### Differential diagnosis from the history
+- **Do not give an anatomical/histological diagnosis from history alone.** Say *"bladder outlet obstruction, most probably due to the prostate, which may be benign or malignant"*, and move on. Saying "BPE" or "benign prostatic obstruction" invites a grilling.
+- Keep **3–4 differentials only**, common to rare, each with a reason:
+  1. BOO due to **benign prostatic enlargement** (most common; BPH should come **before** carcinoma when the DRE is benign).
+  2. BOO due to **carcinoma prostate**.
+  3. **Urethral stricture** (only if instrumentation/catheterisation/trauma history).
+  4. **Neurogenic bladder / underactive bladder** (e.g. long-standing diabetes → neuropathy, hypotonic bladder).
+  5. **Bladder stone**: only if the history fits (sudden interruption of stream, pain referred to the glans, relief on lying down because the stone falls off the trigone, haematuria). Don't add it without a supporting symptom.
+  6. **Bladder cancer**: storage LUTS with haematuria.
+- **Phimosis** can cause voiding LUTS. Ballooning is absent when the prepuce is **adherent to the glans** (chronic balanoposthitis).
+- **Against an underactive bladder:** short history (3 months), urgency and hesitancy.
+- **New-onset LUTS of 1 month at 80** raises suspicion of cancer, but BPH is still commoner; keep BPH first.
+- Bilateral flank pain / upper back pain with LUTS → think of **bilateral ureteric obstruction** (by cancer, TB or BPH) or **spinal metastasis**.
+
+### Points to ask in a suspected cancer
+- **Constitutional:** weight loss (how much, over how long), loss of appetite, malaise.
+- **Bone pain / backache:** site, onset, character, radiation, aggravating/relieving factors, night pain. **Lower-limb weakness, paraesthesia, bladder and bowel control** (cord compression: see section 22).
+- **Haematuria, lithuria, fever, retention, catheterisation, instrumentation, previous TURP / biopsy**.
+- Organise the cancer history as: symptoms of the **primary**, of **local spread**, of **obstruction / back-pressure** (uraemia: puffiness, oedema, breathlessness), and of **distant metastasis**.
+- **Drugs:** alpha-blockers, 5-ARIs (halve the PSA), anticholinergics; drugs that precipitate retention (anticholinergics, antihistamines, antidepressants, antipsychotics, decongestants, opioids). A 4-month history is unlikely to be drug-induced.
+- **Anticoagulants / antiplatelets** (biopsy planning), **SGLT2 inhibitors** (glycosuria → UTI; flag to the physician), **metformin** (hold around iodinated contrast).
+- **Comorbidity and performance status** (ECOG / Karnofsky). Always mention them in an oncology case, even a short case.
+
+### Family history
+- **Strong family history of prostate cancer:** **father or brother** (or multiple relatives) diagnosed **before 60**, or who **died of prostate cancer**. A father diagnosed at 80 is **not** a strong family history.
+- First-degree relative → about **2× risk**; two first-degree relatives → about **4×**.
+- Also ask about **breast, ovarian and pancreatic cancer** in the family, and cancers diagnosed **under 50** (BRCA1/2, Lynch).
+- **BPH can also be familial** (heritable in up to about half of early-onset, large-gland cases) (standard answer).
+- In a short case simply say *"family history non-contributory"* unless asked.
+
+### Smoking
+- Pack-years = packs per day × years.
+- **Smoking is linked mainly to bladder (and upper-tract urothelial) cancer and renal cancer.** It is not a strong cause of prostate cancer, but smokers with prostate cancer do worse.
+
+### Hypertension in urology (asked as a side question)
+- Renal parenchymal disease, obstructive uropathy, renovascular disease, stones, adrenal tumours (phaeochromocytoma, Conn's, Cushing's).
+
+---
+
+## 3. Examination and DRE
+
+### General and systemic examination
+- **ECOG / Karnofsky** = general condition. Vitals, pallor, oedema, lymphadenopathy (supraclavicular), BMI.
+- **Spine:** tenderness, deformity.
+- **Focused neurological examination** in any patient with back pain, LUTS and diabetes: power, tone, reflexes, sensation, **saddle (S2–S4) sensation, anal tone, bulbocavernosus reflex**. Know these; don't stay silent when asked.
+- Abdomen: bladder, hernias (inguinal hernia is common with BOO), scars.
+- **Ultrasound is an extension of the clinical examination.**
+
+### DRE: what to describe
+- **Anal tone** (at rest and voluntary squeeze), perianal sensation, fissure/haemorrhoids.
+- **Size/grade, consistency (firm vs hard), surface (smooth vs nodular), nodule (side, lobe, size in cm), median sulcus (palpable / obliterated), upper border (reached or not), tenderness, rectal mucosa (mobile or fixed), seminal vesicles, blood/mucus on the glove.**
+- Always **name the side and size** of a nodule (e.g. "1 × 1 cm hard nodule in the left lobe").
+- **Rectal mucosa mobility matters only when you suspect cancer.** Fixed mucosa = rectal involvement (cT4).
+- **Don't write "faecal staining on the glove".** It means nothing (there will always be some), and it sends the examiner in a different direction. Record **loaded rectum / hard stool** only if present.
+
+### Grading of prostatomegaly on DRE (asked)
+- **Clinical (most commonly used):** grade 1 = small, easily felt all round; grade 2 = upper border reached with little effort, lateral sulci felt; grade 3 = upper border reached with a lot of effort, median sulcus obliterated; grade 4 = upper border cannot be reached.
+- **By projection into the rectum** (one classification quoted in class as Barnes 1959): grade 1 <2 cm, grade 2 2–3 cm, grade 3 3–4 cm, grade 4 >4 cm (standard answer).
+- Most standard textbooks don't grade on DRE; size is better given by ultrasound or cystoscopy. Any reasonable system is accepted.
+
+### Position for DRE
+- **Left lateral (Sims)** is the routine. Knee-elbow (knee-chest), standing bent forward, lithotomy and supine (dorsal) also work. Knee-chest gives the best feel of the upper prostate but is uncomfortable.
+
+### Differential diagnosis of a hard prostate (asked repeatedly; know five)
+1. **Carcinoma prostate**
+2. **Chronic prostatitis** (including granulomatous prostatitis, e.g. after BCG)
+3. **Tuberculous prostatitis**
+4. **Prostatic calculi / calcification**
+5. **Post-biopsy / post-TURP fibrosis**
+6. **Lymphoma / sarcoma** of the prostate (rare)
+
+---
+
+## 4. PSA: screening, testing, repeat PSA and PSA indices
+
+### Screening vs testing a symptomatic man
+- **Screening** (asymptomatic population) is different from testing a man with LUTS.
+- **USPSTF:** **55–69 years: grade C**, individual shared decision after explaining benefits and harms (biopsy, over-diagnosis, treatment side effects). **≥70 years: grade D**, recommend against screening. (Correct: the class quoted "50–70" and "below 70"; the USPSTF band is 55–69.)
+- PSA is reasonable in a man with a **life expectancy >10 years**. A man aged 55 who is expected to live 10+ years can be tested.
+- **Model line in a LUTS case:** *"As per institutional policy, PSA is done in elderly men with LUTS after explaining the pros and cons."*
+- **In an 80–84-year-old with a benign DRE, don't order PSA routinely.** Discuss it with the patient and family first (shared decision). The examiner will pounce otherwise. Autopsy studies find cancer in roughly 60% of men by 80, most of it insignificant; testing pushes the man towards a biopsy he does not need.
+- **When cancer is suspected clinically in the elderly** (hard prostate, hydronephrosis, bone pain), do the PSA and biopsy after discussion. Treatment will change management and you cannot treat what you have not proved.
+- **Estimate life expectancy:** ask about parents' and elder siblings' longevity, comorbidity (**Charlson Comorbidity Index**), frailty (**G8 / CGA**). Before 70 life expectancy is usually >10 years; after 70 it is a shared decision.
+
+### Repeat PSA
+- **Always repeat a raised PSA** before acting, unless the DRE is abnormal.
+- Repeat after **about 4 weeks** (consensus up to 4 weeks; the class also said 2–3 weeks and 4–6 weeks).
+- Don't give **empirical antibiotics** for a raised PSA unless there is **fever / clinical UTI**. That concept is given up. If the urine shows pus cells, send a **culture** and treat as per sensitivity, then repeat PSA. Chronic prostatitis rarely shows pus cells without prostatic massage.
+- A **median lobe with residual urine** can raise PSA slightly, even with a benign biopsy.
+- **Hard prostate with raised PSA:** don't repeat; go to MRI and biopsy.
+- If PSA falls to normal after antibiotics but a **hard nodule** persists: in the exam, do the **MRI**; if PI-RADS 3–5 with a palpable nodule, biopsy. A **firm** (not hard) "nodule" with PSA 2.8 may be watched with serial PSA; consider patient anxiety.
+- **PSA half-life is 2–3 days.** (Correct: the class also said 5–7 days; it is 2–3 days.) After radical prostatectomy wait about **5 half-lives** and in practice **6 weeks** for PSA to become undetectable.
+- **5-ARIs halve the PSA** (double the measured value).
+
+### Normal PSA but cancer
+- **PSA non-secretors** (about 5–10%), **neuroendocrine / small-cell** differentiation, **non-adenocarcinoma** histology (**sarcoma, lymphoma**), ductal carcinoma.
+- A **hard nodule must be investigated irrespective of PSA**.
+
+### PSA indices (whole exam can run on PSA: know one page of definitions)
+| Index | Point to remember |
+|---|---|
+| **PSA density** | PSA ÷ prostate volume (from TRUS or MRI; app calculators exist). **>0.15 ng/mL/cc** favours cancer (EAU uses 0.15–0.20). Used mainly to decide biopsy in **PI-RADS 3**. (Correct: a student quoted "<0.5"; the cut-off is 0.15.) |
+| **Free/total PSA** | Useful only in the **4–10 ng/mL grey zone** with a normal DRE. **Low f/t = cancer.** <10% high risk; >25% favours benign. Labs often print 0.1 (10%) as cut-off. (Correct: a student said ">25% favours cancer"; it is the reverse.) **No value when PSA is 60 or the gland is hard.** |
+| **PSA velocity** | Rise per year (>0.75 ng/mL/yr historically). Hardly used now. |
+| **PSA doubling time** | **Logarithmic** calculation, not simple subtraction. Strong prognostic marker: **<10 months** = aggressive / likely metastatic; slower rise suggests local recurrence. Used in BCR, nmCRPC and AS (PSA-DT <3 years is an AS trigger). |
+| **Age-specific PSA** | Slightly useful. |
+| **PHI (Prostate Health Index)** | (p2PSA / free PSA) × √total PSA. Percentile-type cut-off (about 35–40, lab-validated). Available in India. **Diagnostic only**, less specific than 4K. |
+| **4Kscore** | **Total PSA, free PSA, intact PSA and hK2** with clinical data. (Correct: the class said "pro-PSA, hK2, hK3".) Predicts high-grade cancer, avoids unnecessary biopsy, and **has prognostic value** (metastasis). Not available in India. |
+| **PCA3** | Urinary RNA biomarker after DRE; not available in India. |
+
+- **Free vs complexed PSA:** free PSA is unbound. Most complexed PSA is bound to **α1-antichymotrypsin**; smaller amounts to α2-macroglobulin and α1-protease inhibitor. (Correct: the class said "mainly α2-macroglobulin".) Free PSA forms: **proPSA, BPSA, intact PSA**. More free PSA → benign.
+- Today these indices are used loosely: MRI and sensitive assays have replaced most of them. **PSA density (in PI-RADS 3) and PSA doubling time** remain important.
+
+---
+
+## 5. Ultrasound and uroflowmetry
+
+### Ultrasound
+- Ask for **USG KUB with pre- and post-void volume** with the routine bloods, **even when PSA is high**. Justify it as an extension of the clinical examination that shows: residual urine, median lobe/IPP, bladder stone, upper tracts (hydronephrosis), large pelvic nodes, liver metastases, and the answer if the cancer turns out benign.
+- **Read it systematically:** solid organs (liver, nodes) → both kidneys → ureters → bladder → prostate. Comment only on relevant organs; if you mention the liver it is an abdominal scan, not KUB.
+- **Don't call normal kidneys "hydronephrotic".**
+- **IPP (intravesical prostatic protrusion), not "median lobe":** grade 1 <5 mm, grade 2 5–10 mm, grade 3 >10 mm. Significance: **medical therapy less likely to work** and **higher failure of trial without catheter**.
+- **Bladder filling:** optimum 150–300 mL for prostate size. An **overfilled bladder (>400–450 mL) underestimates** prostate size; an underfilled bladder can't assess the prostate or bladder wall.
+- **Don't call a scan suboptimal unless you can defend it.** If you can see the prostate, comment on it. Bladder wall thickness should not be judged in an empty bladder.
+- On TRUS most cancers are **hypoechoic**, but about **40% are isoechoic** and invisible. TRUS alone has low sensitivity and is not a screening test.
+
+### Uroflowmetry
+- Needs a **voided volume ≥150 mL**; below that it is invalid.
+- **Box/plateau shape** (Qave ≈ Qmax) = stricture; **bell shape** normal; prolonged flattened = BOO; **staccato** fluctuates without touching baseline; **intermittent** touches baseline.
+- Students rarely ask for it, but **uroflow is important**: if biopsy is benign you need it to decide medical therapy vs TURP; if cancer, it tells you whether to deobstruct (channel TURP) **before radiotherapy**.
+- **Urodynamics before RP** in a diabetic with LUTS is not routine and will not change management (standard answer). Assess MRI anatomy and diabetes control instead.
+
+---
+
+## 6. Multiparametric MRI and PI-RADS
+
+### Background
+- Prostate cancer is the commonest cancer in men in many countries (about 1 in 6–8 lifetime risk); now number 1 or 2 above 60 in India. Five-year survival for all stages has risen to nearly 99%, largely from earlier diagnosis.
+- **Clinically significant cancer (csPCa):** Gleason ≥7 (including 3+4), and/or volume **≥0.5 cc**, and/or extraprostatic extension. (Correct: one speaker said "volume less than 0.5 cc".)
+- **mpMRI:** sensitivity about 90% for csPCa (vs TRUS biopsy 40–50%), specificity about 70%; avoids about 30% of biopsies. **MRI finds csPCa and misses low-grade cancer; systematic TRUS biopsy finds low-grade cancer and misses some csPCa.**
+- **PI-RADS v2.1 (2019)** is current (v1 2012, v2 2015). It applies only to the **untreated gland**, not after therapy or for recurrence.
+- 3 T gives better signal-to-noise than 1.5 T. **Endorectal coil is no longer needed** (surface coils are sufficient). No consensus on bowel preparation or antispasmodics.
+
+### What "multiparametric" means
+- **T2-weighted** (anatomy, zones, EPE, SV) + **DWI with ADC map** + **DCE**. T2 is water-dependent: fluid is bright (bladder bright = T2).
+- **T1:** haemorrhage (post-biopsy), nodes, bones.
+- **DWI/ADC** is dominant in the **peripheral zone**; **T2** is dominant in the **transition zone**.
+- **DCE** only upgrades a **PZ** lesion scoring 3 on DWI to **4**; it has **no role in TZ**. Hence **biparametric MRI** (T2 + DWI) is increasingly used.
+- Read DWI: cancer is **bright on high b-value** (≥1400) and **dark on ADC**. ADC <600 markedly low; **<500 strongly favours csPCa**.
+
+### Zonal anatomy
+- **Peripheral zone:** about 70% of glandular tissue; **70–75% of cancers**.
+- **Transition zone:** about 5% of glandular tissue in the young (enlarges in BPH); **20–30% of cancers**. Anterior TZ cancers are often large at diagnosis.
+- **Central zone:** around the ejaculatory ducts; cancers uncommon (often invasion from PZ) but aggressive.
+- **Anterior fibromuscular stroma:** no glands; anterior cancers are missed by systematic TRUS biopsy.
+- **Prostatic "capsule":** not a true capsule; a band of fibromuscular tissue, incomplete anteriorly and at the apex; a thin dark rim on T2 and the landmark for EPE. The **pseudocapsule (surgical capsule)** is compressed tissue between TZ and PZ.
+
+### PI-RADS scoring on each sequence
+**PZ, T2:** 1 uniform hyperintense; 2 linear/wedge or diffuse mild hypointensity, indistinct margin; 3 heterogeneous or non-circumscribed moderate hypointensity; 4 circumscribed homogeneous moderate hypointensity **<1.5 cm**; 5 same as 4 but **≥1.5 cm or definite EPE**.
+
+**TZ, T2:** 1 homogeneous or round encapsulated nodule (typical BPH); 2 mostly encapsulated / non-encapsulated circumscribed nodule / mild homogeneous hypointensity between nodules; 3 heterogeneous with obscured margins; 4 **lenticular or non-circumscribed homogeneous moderately hypointense ("erased charcoal" / "smudgy fingerprint")**, <1.5 cm; 5 same, ≥1.5 cm or EPE. Other TZ cancer clues: spiculated margins, loss of the hyperintense capsule, invasion of the anterior fibromuscular stroma or urethral sphincter.
+
+**DWI:** 1 normal; 2 linear/wedge; 3 focal mild-moderate, **marked on only one of high-b or ADC**; 4 focal marked on **both**, <1.5 cm; 5 same, ≥1.5 cm or EPE.
+
+**DCE:** positive = **focal, early, and matching a T2/DWI lesion**.
+
+### Combining the sequences
+- **PZ:** DWI decides. DWI 1, 2, 4, 5 → that is the final score. **DWI 3 + DCE positive → 4.**
+- **TZ:** T2 decides. T2 1, 2, 4, 5 → final (v2.1: **T2 2 + DWI ≥4 → 3**). **T2 3 + DWI 5 → 4** (DWI is the tie-breaker). **DCE never upgrades a TZ lesion.**
+
+### Meaning of each category
+| PI-RADS | Likelihood of csPCa | Approximate csPCa rate (standard answer) |
+|---|---|---|
+| 1 | Very low (highly unlikely) | about 2–5% |
+| 2 | Low (unlikely) | about 2–5% |
+| 3 | Intermediate (equivocal) | about 10–20% |
+| 4 | High (likely) | about 40–60% |
+| 5 | Very high (highly likely) | about 70–90% |
+
+(Correct: the classes quoted 8/20/45/60/85–90% and 27–35/45/>65%; published csPCa rates are roughly as in the table. The faculty correction that PI-RADS 5 is "up to about 80%, not 90%" is close.) PI-RADS does **not** itself say who to biopsy; combine it with PSA density, DRE, family history and age.
+
+### Biopsy decision with MRI
+- PI-RADS **4–5 → biopsy** (targeted + systematic).
+- PI-RADS **3 → decide on PSA density** (EAU: biopsy if PSAD >0.15–0.20) and risk factors.
+- PI-RADS **1–2** with low PSAD, normal kinetics and no family history → **biopsy may be omitted**; repeat PSA (e.g. PSA 10.1 → 9.8 with PI-RADS 2: follow up).
+
+### EPE and SV invasion on MRI
+- **EPE signs:** capsular contact >1–1.5 cm, capsular bulge or irregularity, breach with direct extension, **NVB asymmetry/encasement**, **obliterated rectoprostatic angle**. Sensitivity for EPE only about 55%.
+- **SV invasion:** low T2 signal in the SV, restricted diffusion, enlarged ejaculatory duct, lost prostate–SV angle, direct extension. Sensitivity about 80%, **specificity about 99%**.
+
+### Pitfalls
+- **Post-biopsy haemorrhage** (bright on T1, masks T2): wait **at least 6 weeks** after biopsy before staging MRI.
+- **Prostatitis**, calcification, BPH stromal nodules, the normal central zone.
+
+### How to read and report an MRI in the exam
+- Order: T2 → find the lesion → DWI/ADC (± DCE) → **zone** → level (apex / mid / base) and sector → **size** → PI-RADS → **capsule/EPE, NVB** → **SV** → **rectal plane** → **bladder neck** → **nodes** → bones.
+- What you want from the report: **prostate volume** (for PSA density, and for RT/surgery planning), **index lesion with size and PI-RADS**, EPE, SV, NVB, rectum, bladder neck, median lobe, nodes.
+
+### Cases from the MRI lecture
+- PSA 8.4, PSAD 0.18; PZ 12 mm, ADC 550, DWI 3, DCE positive → **PI-RADS 4**. Targeted 3/4 cores positive vs systematic 1/12; Gleason 3+4.
+- PSAD 0.32; **anterior TZ 2.2 cm with EPE → PI-RADS 5**; 4+3; RP confirmed EPE.
+- PSA 12.1, 82 mL, PSAD 0.14, two negative TRUS biopsies; TZ "erased charcoal" lenticular 1.4 cm → **PI-RADS 4**. Targeted 2/4 positive, systematic 0/12. Classic indication for MRI after negative biopsies.
+- PSA 32.6, PSAD 0.48, stony hard; SV invasion, ADC 350 → PI-RADS 5; 6/6 cores positive; PSMA negative for metastases.
+
+---
+
+## 7. Prostate biopsy
+
+### MRI before biopsy: why
+1. **May avoid biopsy** (PI-RADS 1–2 with low risk).
+2. **Shows where to biopsy** (targeted cores to the index lesion → highest, most accurate Gleason).
+3. **Local staging** (EPE, SV, rectal plane, nodes) without post-biopsy haemorrhage artefact; after biopsy you must wait 6 weeks.
+- Evidence: **PROMIS, PRECISION, 4M, MRI-FIRST**. These trials enrolled men with PSA up to about 15 and mostly normal DRE, i.e. **suspected organ-confined disease**. Guidelines: MRI before biopsy in this group, and also before repeat biopsy after a negative one.
+
+### When MRI before biopsy is not needed
+- **PSA in hundreds with a hard nodular gland**: MRI will not avoid the biopsy, will not tell you where to biopsy, and local staging is irrelevant because you won't treat locally. **Limited biopsy (a few cores from each lobe) is enough to prove cancer and its type.** If PSA were 25 with a hard gland, do the MRI (may still be localised).
+- **Clinically fixed T4 gland where RP is out of the question** → biopsy first, then PSMA PET.
+- **Exam advice from the panel:** *"Don't fix any PSA level above which you skip MRI. Unless the DRE is hard, nodular and fixed and RP is completely out, always do MRI then biopsy. Defending MRI is easier than defending not doing it."* Lines of defence: MRI finds the index lesion for targeted biopsy, and DWI/ADC clarifies doubtful SV or rectal involvement. Some examiners say MRI is pointless when cancer is obvious clinically; if pushed, accept politely.
+- **When MRI is ordered with a hard nodule**, its purpose is **local staging and targeting**, not deciding whether to biopsy. Saying "I want the PI-RADS score" will be challenged.
+- A plain (non-contrast) MRI can give local staging; DCE adds only for PZ PI-RADS 3.
+
+### PSMA PET before biopsy?
+- Tata data (AUA 2018): with high PSA and unequivocal PSMA uptake in the prostate and metastases, every patient had cancer on biopsy, so PSMA "has the potential to obviate biopsy". **PRIMARY trial**: PSMA + MRI improves csPCa detection.
+- **But in the exam: no PSMA PET before histological proof.** Biopsy first, then PSMA as the metastatic work-up. Reasons: medicolegal; chronic prostatitis can be PSMA-avid; you need histology for neuroendocrine variants. In a very old frail patient, discuss whether biopsy will change treatment.
+- **Biopsy of a metastatic site** (supraclavicular node, pelvic node, bone) is acceptable when prostate biopsy is undesirable (catheter, UTI). Gleason score cannot be given from a metastasis, but it doesn't matter in metastatic disease. A **frozen section of a spinal decompression specimen** may say only "poorly differentiated carcinoma"; a **prostate biopsy** is better, and frozen section of the prostate core will confirm prostatic origin.
+
+### Preparation
+- **Urine culture sterile** (mandatory). **Coagulation profile**, blood sugar.
+- **Stop antiplatelets** (aspirin 5–7 days; clopidogrel/dual antiplatelets after **cardiology clearance**, because stopping DAPT soon after a stent is dangerous) and anticoagulants. (Correct: a student said "anticoagulants" for DAPT; antiplatelets are the bigger worry.)
+- Antibiotic prophylaxis (e.g. fluoroquinolone/aminoglycoside covering Gram-negatives ± metronidazole, as per institute), enema for TRUS.
+- **Contraindications to transrectal biopsy:** active UTI, uncorrected coagulopathy, antiplatelets that cannot be stopped, painful perianal conditions (fissure), absent rectum (APR).
+
+### Route
+| Transrectal (TRUS) | Transperineal (TP) |
+|---|---|
+| Widely available, done in OPD, local anaesthesia | Lower infection/sepsis risk; better for **anterior and apical** lesions |
+| Higher infection, rectal bleeding | Needs anaesthesia (or LA free-hand technique), higher retention risk |
+| Most Indian institutes (and Tata) do TRUS | Template/stepper systems cost about ₹1.5 crore; free-hand techniques exist |
+
+- Recent trials/meta-analyses show **infection rates may be similar** with good prophylaxis, so you need not always vouch for TP. EAU now prefers TP, and many UK centres have moved to TP.
+- **Exam line:** *"Although infection is marginally lower with TP, in our institute we do TRUS-guided systematic plus targeted biopsy."*
+- **Finger-guided biopsy:** only practical shortcut for a clearly metastatic, hard, fixed gland when you want to save cost. **Don't say it in the exam** unless asked; standard answer is TRUS-guided.
+
+### Types of biopsy
+- **Systematic:** 12-core (sextant × 2, lateral-directed).
+- **Targeted:** **at least 2–3 cores from each MRI lesion** + systematic. Guidance: **cognitive** (visual estimation), **software MRI–TRUS fusion**, or **in-bore MRI**. No proven superiority of fusion over cognitive.
+- **Saturation (>20 cores):** after a negative biopsy with persistent suspicion.
+- When MRI shows PI-RADS ≥3, **targeted + systematic** is standard. (Correct: the panel said fusion/targeted biopsy is "only for prior negative biopsy with rising PSA". Current EAU advice is targeted + systematic in biopsy-naïve men with a positive MRI, and targeted biopsy is especially useful after a negative biopsy. In a hard gland full of cancer a simple systematic biopsy is enough.)
+- **Specify the biopsy** in your answer: *"TRUS-guided 12-core systematic plus MRI-targeted (cognitive) biopsy."*
+
+### Timing
+- **MRI after biopsy:** wait ≥6 weeks.
+- **RP after biopsy:** **4–6 weeks** (world over; lets the periprostatic haematoma and inflammation settle and the planes heal). Some papers suggest operating within 2 weeks before fibrosis; the exam answer is 4–6 weeks.
+- **RP after TURP:** about **3 months**. Get an MRI first: if TURP left only a capsule, RP is very difficult (fibrosis, piecemeal removal, retained SV). If TURP was recent, do a cystoscopy on the table to see how close the ureteric orifices are to the wide bladder neck (risk of suturing them during bladder-neck reconstruction).
+
+### Atypia and PIN
+- **ASAP (atypical small acinar proliferation):** repeat biopsy within **3–6 months**; about 30–40% show cancer on rebiopsy. (Correct: a student said repeat at 1 year.)
+- **HGPIN:** repeat biopsy only if **multifocal (≥3 cores)**, within about 6 months; unifocal HGPIN needs no rebiopsy.
+
+---
+
+## 8. Pathology: Gleason, grade groups and the biopsy report
+
+### Gleason patterns
+- **Patterns 1 and 2 are not assigned on biopsy** (ISUP). Gleason **≤5 is not reported**; the lowest score reported is 6 (3+3).
+- **Pattern 3:** discrete, well-formed individual glands.
+- **Pattern 4:** **fused, poorly formed, cribriform and glomeruloid** glands. Cribriform pattern is adverse.
+- **Pattern 5:** **sheets, cords, single cells, comedonecrosis** (anaplastic).
+- (Correct: a student said "pattern 3 has glomeruloid features and pattern 5 has comedonecrosis only"; glomeruloid glands are pattern 4.)
+
+### Scoring
+- **Biopsy:** **most common + highest** pattern (e.g. 3+3 with any 5 → 3+5).
+- **Radical prostatectomy:** **primary + secondary**, with a **tertiary** pattern noted if higher.
+
+### ISUP grade groups
+| Grade group | Gleason |
+|---|---|
+| 1 | 3+3 = 6 |
+| 2 | 3+4 = 7 |
+| 3 | 4+3 = 7 |
+| 4 | 8 (4+4, 3+5, 5+3) |
+| 5 | 9–10 |
+
+- Grade groups **predict recurrence and aggressiveness**: GG5 is more likely to be systemic, to respond poorly, and to become castration-resistant early. It is not a death sentence.
+
+### What the biopsy report must give
+- Histological type (acinar adenocarcinoma; any **variant**: ductal, **neuroendocrine/small-cell**, intraductal, cribriform), Gleason and grade group, **% pattern 4**, **number of cores positive per site**, **% of each core involved**, PNI, LVI.
+- Number of cores and % involvement matter only in **low/favourable-intermediate** disease (to decide AS and risk group). **In Gleason 8–10 they are immaterial.**
+- With **Gleason 9–10 and a low PSA**, ask the pathologist to look for a **neuroendocrine** component. Pathologists usually report NE only if >10%.
+- **IHC** (PSA, PSAP, NKX3.1 positive; CK7/CK20 negative) helps prove prostatic origin; IHC can also screen for some mutations (e.g. BRCA-related loss) in some labs.
+
+### Perineural invasion (PNI)
+- The **neurovascular bundle is just outside the prostate, posterolateral**. PNI on biopsy means tumour has tracked along nerves and **may have escaped (EPE) on that side** → be cautious about **nerve sparing on that side**.
+- (Correct: a student said PNI means "aggressive or poorly differentiated tumour"; its practical significance is the likelihood of EPE.)
+
+### Lymphovascular invasion on biopsy
+- Carries little practical weight. It does **not** predict node status reliably; **nodes are assessed on MRI / PSMA PET** (and nomograms). Absence of LVI does not let you skip anything.
+
+### Case reports from class
+- 4+3, 65% volume on right, 5+3 (GG4) 50% on left → **highest grade decides: GG4, high risk**.
+- 3+4 on left, 3+3 on right, 4/6 sites positive, >50% cores → NCCN **unfavourable intermediate**.
+- Left base 3/4 cores 4+4, right negative, PSA 34, T3b on MRI → **high risk (NCCN very high: T3b)**.
+
+---
+
+## 9. TNM staging and risk stratification
+
+### Clinical T stage (by DRE)
+| T | Meaning |
+|---|---|
+| T1a | Incidental on TURP, **≤5%** of tissue |
+| T1b | Incidental on TURP, **>5%** |
+| T1c | Found on **needle biopsy** for raised PSA, not palpable |
+| T2a | ≤ half of one lobe |
+| T2b | > half of one lobe |
+| T2c | Both lobes |
+| T3a | Extraprostatic extension (uni/bilateral), microscopic bladder-neck invasion |
+| T3b | **Seminal vesicle** invasion |
+| T4 | Fixed or invades structures other than SV: external sphincter, rectum, bladder, levator, pelvic wall |
+
+- **T4 has no a/b subdivision in prostate cancer.** (Correct: a student described T4a and T4b.)
+- **TNM still uses DRE for cT staging**; MRI is more accurate and finds more T3 disease, but it does not formally define cT. Pathological T2 is not subdivided in AJCC 8.
+- **N1** = regional (true pelvic) nodes, irrespective of number or size. There is no N2/N3.
+- **M1a** = non-regional nodes (**common iliac and above**, retroperitoneal, supraclavicular); **M1b** = bone; **M1c** = visceral (± bone).
+- TURP does not sample the peripheral zone, so a benign TURP does not exclude later cancer.
+- Write the final stage with prefixes: e.g. **pT3a pN0 cM0** (pathologists write MX; you write cM0 once PSMA PET is negative).
+- Describe the stage fully: *"cT2c, localised, unfavourable intermediate-risk prostate cancer."*
+
+### Why stratify risk (asked)
+- Predicts **recurrence and prognosis**; decides **treatment** (AS vs radical vs multimodal); decides **which work-up** (low risk needs no metastatic work-up); helps **counselling**; selects patients for **trials**.
+
+### Rule for memorising
+- **Very low and low risk: ALL criteria must be present (AND).**
+- **Intermediate, high, locally advanced: ANY ONE criterion (OR).**
+- Say it short in the exam; don't read the whole table and fumble. E.g. *"Low risk is T1–T2a AND PSA <10 AND GG1."*
+
+### NCCN
+| Group | Criteria |
+|---|---|
+| Very low | T1c AND GG1 AND PSA <10 AND <3 positive cores AND ≤50% of any core AND PSA density <0.15 |
+| Low | T1–T2a AND GG1 AND PSA <10 (not very low) |
+| Intermediate | One or more: T2b–T2c, GG2–3, PSA 10–20 |
+| • Favourable | 1 intermediate risk factor AND GG1–2 AND <50% cores positive |
+| • Unfavourable | 2–3 intermediate risk factors, OR GG3, OR ≥50% cores positive |
+| High | T3a OR GG4–5 OR PSA >20 (one feature, not very high) |
+| Very high | T3b–T4, OR primary pattern 5, OR 2–3 high-risk features, OR >4 cores GG4–5 |
+
+(Correct: a student gave "PSA density <0.5" and "<34 involvement" for very low risk; it is PSAD <0.15 and <3 positive cores.)
+
+### EAU
+| Low | Intermediate | High (localised) | Locally advanced |
+|---|---|---|---|
+| PSA <10 AND ISUP 1 AND cT1–2a | PSA 10–20 OR ISUP 2–3 OR cT2b | PSA >20 OR ISUP 4–5 OR cT2c | Any PSA, any ISUP, **cT3–4 or cN+** |
+
+- **D'Amico** (low/intermediate/high) is the original three-tier system on PSA, Gleason and T stage.
+- **CAPRA** and **MSKCC/Briganti nomograms** predict node involvement (e.g. Briganti >5% → extended PLND).
+- **High-risk localised and locally advanced are counselled as one group**, but decide patient by patient: N+ or gross extraprostatic disease (rectum) changes management.
+
+### Who needs metastatic work-up
+- **Not low risk.** EAU: **intermediate risk with ISUP ≥3 (unfavourable) and all high risk** (cross-sectional imaging + bone scan, or PSMA PET). Favourable intermediate usually not. (Correct: the class said "metastatic work-up for all except low risk"; strictly it is unfavourable intermediate and above. Some institutes do PSMA even for 3+3; acknowledge it as institutional policy.)
+- If there is **any primary pattern 4**, always do metastatic work-up.
+
+---
+
+## 10. Staging investigations: PSMA PET, bone scan, CT, FDG PET
+
+### PSMA PET-CT is the answer
+- In India the cost of PSMA PET is now about the same as CT + bone scan, and all treatment decisions are based on it. **Say PSMA PET-CT** for staging; nobody will counter you.
+- **proPSMA trial:** PSMA PET accuracy **92% vs 65%** for CT + bone scan in high-risk disease, with fewer equivocal results and less radiation.
+- PSMA shows **prostate, nodes, bone, bone marrow and viscera** in one scan. **Bone scan shows only bone** (osteoblastic reaction), misses marrow and lytic lesions, and needs a separate CT for nodes and viscera.
+- Caveat: **most trials (CHAARTED, STAMPEDE, LATITUDE etc.) defined metastatic disease on conventional imaging**; PSMA has not been shown to change survival. We still apply trial definitions to PSMA findings in practice.
+- **Sensitivity/specificity of PSMA:** sensitivity about 85–90% and specificity >95% for nodal and bone metastases (published ranges vary). (Correct: a student said sensitivity 75%. The class also quoted bone scan sensitivity as 40–50%; bone scan sensitivity is roughly 70–80% overall and falls at low PSA.)
+- **PSMA sensitivity depends on PSA** (asked): roughly **<0.2 ng/mL: about 30–45%; 0.2–0.5: about 50%; 0.5–1: about 70%; >2: about 95%** (EAU table, standard answer). Below 0.5 PSMA is often equivocal.
+- **PSA non-secretors** with adenocarcinoma still get PSMA PET.
+- If the patient **already has CT + bone scan showing florid metastases**, no need to repeat with PSMA. A baseline PSMA is still useful because follow-up scans will be PSMA.
+- **Lung nodules that are not PSMA-avid** may still be metastases. Review the CT with a radiologist; a fall in size after 3 months of ADT confirms they were metastases.
+
+### If PSMA is not available
+- **CECT chest, abdomen and pelvis + bone scan** (or pelvic MRI for local staging + CT chest/abdomen + bone scan). Name the bone scan specifically: **Technetium-99m methylene diphosphonate (Tc-99m MDP) bone scan**. Alternatives: **sodium fluoride (NaF) PET**, which is more sensitive than MDP. **Whole-body MRI** (used in the UK) is highly sensitive for bone.
+- **Choline PET** is older and less sensitive than PSMA.
+
+### Why not FDG PET (asked often; answer in two lines)
+- **Prostate cancer is mostly slow-growing with low glucose metabolism, so FDG uptake in the primary and metastases is low and equivocal**, and inflammation takes up FDG too.
+- FDG PET is added **only for a neuroendocrine/small-cell component** (PSMA-negative disease), or Gleason 9–10 with low PSA and PSMA-negative lesions.
+- If a patient arrives with an FDG PET that shows florid metastases, you need not repeat with PSMA; if it doesn't match the PSA/biopsy, do PSMA.
+
+### Nodes on PSMA
+- **SUV** is the unit of tracer uptake. Judge a node by **size, shape and SUV together**: a round node >8 mm–1 cm is suspicious even with low SUV (e.g. 2.9); a subcentimetric node with low SUV is not convincing.
+- Even with a negative PSMA, nodes may be positive at surgery; use **nomograms (Briganti, MSKCC)** to decide PLND.
+
+### Role of MRI in metastatic disease
+- **MRI spine for suspected cord compression** (shows epidural component and spinal stability). Whole-body MRI for bone screening.
+
+### Baseline scan when treatment is anyway systemic
+- Even if the gland is obviously T4, a **baseline PSMA** is justified to **judge response** at 3–6 months and to classify **volume** (which changes treatment).
+
+---
+
+## 11. Localised disease: active surveillance and watchful waiting
+
+### Active surveillance (AS)
+- **Definition:** curative-intent strategy of **closely monitoring** low-risk cancer and **delaying radical treatment** until there is evidence of progression, **without losing the chance of cure**. It spares the side effects of surgery or radiation.
+- **Candidates:** life expectancy **>10 years**; **GG1** (very low and low risk) and **very selected GG2** (low % pattern 4, PSA <10, low volume). **Never GG3.** Age is not itself a criterion.
+- **Relative cautions** (as taught): African-American ancestry, **BRCA2** carriers, likely non-compliance. Unfavourable intermediate on AS only in an exceptional compliant patient who refuses all treatment; don't offer it in the exam.
+- **Protocol** (merged from classes): **PSA every 3–6 months**, **DRE yearly**, **MRI at 12–18(–24) months** and on any change, **confirmatory biopsy at 6–12 months**, then biopsy every 2–5 years or when triggered.
+- **Triggers to treat:** upgrade to GG≥2–3 or larger volume, **PSA-DT <3 years**, MRI progression, patient choice.
+- Protocols are now **MRI-based**: biopsy only when PSA or MRI changes. No PSMA needed.
+- **Refining selection:** genomic tests **Decipher, Oncotype DX GPS, Prolaris** add a score to NCCN groups; 4Kscore has prognostic value.
+- **AS counselling script:** your cancer is low-grade and unlikely to harm you in the near term; we will watch it closely with PSA, examination, MRI and biopsy; if it changes, we treat with the same chance of cure; this spares you incontinence and impotence for now.
+- **ProtecT (UK, 15-year results):** active monitoring vs RP vs RT (+ neoadjuvant ADT) in PSA-detected localised disease. **Prostate-cancer mortality equally low (about 3%) in all three; metastasis and progression more with active monitoring; RP and RT equivalent.** (Active monitoring in ProtecT was PSA-based, not modern MRI-based AS.) **PIVOT (US):** RP vs observation, no significant mortality difference overall; ProtecT is the stronger evidence.
+- In the West, AS is now used in **>40% of 3+3 cancers**, even with >2 positive cores. In India it is accepted with a pinch of salt because patients are not counselled for it.
+
+### Watchful waiting (WW)
+- **Palliative, patient-specific, deferred treatment**: no routine monitoring protocol and no end point; treat (usually with ADT) **only when symptoms appear**. Applicable to **all stages** in men with **life expectancy <10 years** (or <5 years) or significant comorbidity.
+- **90-year-old asymptomatic** with metastatic disease: WW or ADT alone. Don't offer AS to a 90-year-old.
+- **83-year-old, incidental 1% Gleason 3+3 on TURP (T1a):** watchful waiting.
+- **Move from AS to WW** when life expectancy falls below 10 years.
+- Know the **AS vs WW table** (AUA/EAU):
+
+| | Active surveillance | Watchful waiting |
+|---|---|---|
+| Intent | Curative (delayed) | Palliative |
+| Patients | Life expectancy >10 yr, low-risk | Life expectancy <10 yr, any stage, comorbid |
+| Follow-up | PSA, DRE, MRI, biopsy | Symptom-driven, no fixed protocol |
+| Treatment trigger | Progression on tests | Symptoms |
+| Treatment given | RP or RT | Usually ADT (palliative) |
+
+### Focal and ablative therapy
+- **HIFU, cryotherapy, focal laser ablation, IRE**: not standard; only in trials or expert centres for focal/hemi-gland treatment. **Whole-gland cryo/HIFU had poor results and many complications** and is not done now. Avoid offering these in the exam; know they exist. **Multiparametric ultrasound** is an emerging option where MRI is not possible.
+
+---
+
+## 12. Localised disease: counselling for surgery vs radiotherapy
+
+### Present both, unbiased
+- *"You are not a surgeon who operates; you are a physician who specialises in surgery and treats the patient as a whole."*
+- For localised intermediate/high risk, **present RP and RT (with ADT) as equally effective** in cancer control (ProtecT), explain the different side-effect profiles, and **let the patient choose**; ideally **refer to the radiation oncologist** too. Never say "my first choice is surgery" without the comparison.
+- **Don't open with "bad news"**; break it with empathy.
+
+### Factors in the choice
+- **Life expectancy** (family longevity, comorbidity, Charlson), **age**, **fitness for anaesthesia**, **urinary symptoms and gland size/median lobe**, previous TURP, previous pelvic surgery/RT, inflammatory bowel disease, sexual function, patient preference, institutional expertise.
+- **For surgery:** younger fit man (e.g. 61–64 with 15–25 years of life ahead); **significant LUTS/obstruction or a large median lobe** (RT worsens LUTS; RP cures them); full pathological staging and node status; PSA becomes undetectable, so follow-up is simple; **salvage RT is easy after RP, but salvage RP after RT is difficult** (fibrosis, rectal injury, no nerve sparing, poor R0); avoids RT side effects; avoids 10–15% local recurrence over 20+ years after RT.
+- **For radiotherapy:** avoids surgery and anaesthesia (cardiac/respiratory comorbidity, recent angioplasty on DAPT); **no immediate incontinence or erectile loss** (ED may come after 2–3 years); same oncological outcome.
+- **Exam answer (as framed by a faculty member):** *"I would opt for RP in this patient because (a) life expectancy is good, (b) he has obstructive symptoms, (c) his comorbidities are manageable for anaesthesia, and (d) we have good experience and outcomes in our institution. RT with ADT is an equal alternative; I will explain both and the patient will choose."*
+- **Alpha-blockers or ADT may relieve LUTS**, so LUTS alone does not force surgery (e.g. IPSS 20 can fall by 6–9 points on an alpha-blocker). If the patient has severe LUTS and chooses RT, deobstruct first (section 14).
+
+### Counselling for surgery: what to say
+- What is removed: **prostate with both seminal vesicles + extended pelvic lymph node dissection**.
+- **Catheter for 7–10 days**; continence returns over weeks; **pelvic floor (Kegel) exercises** taught before surgery.
+- Risks: **incontinence, erectile dysfunction**, bleeding, rectal injury, anastomotic leak, bladder neck contracture, lymphocele, DVT, hernia.
+- **State whether you will spare the nerves.** In GG5 / T3 disease, tell him directly: no nerve sparing, expect ED.
+- **High-risk disease:** possibility of **adjuvant/salvage RT and ADT** depending on final histology (multimodal treatment).
+- Use **numbers** (continence and potency rates; see section 13) and frame outcomes as **trifecta / pentafecta**.
+- **Trifecta:** **continence + potency + freedom from biochemical recurrence (cancer control).** **Pentafecta:** trifecta + **negative surgical margins + no complications**. (Correct: a student said trifecta = potency, continence and R0, and pentafecta adds "impotency and adjuvant therapy".) Whatever you fail to achieve in the trifecta/pentafecta is the list of complications.
+
+### Counselling for radiotherapy: what to say
+- Prostate stays in the body; PSA does not become zero immediately; long follow-up.
+- **ADT** with RT (neoadjuvant/concurrent/adjuvant; 4–6 months for unfavourable intermediate, 18–36 months for high risk) and its side effects.
+- If obstructed: **TURP/channel TURP first and wait for healing** (section 14).
+- **Acute toxicity** during RT (prostate oedema → worse LUTS, frequency, dysuria, diarrhoea, proctitis) and **late toxicity** (radiation cystitis, haematuria, proctitis, rectal bleeding, stricture, ED after 2–3 years, small risk of second malignancy). Know grade ≥3 GU and GI toxicity rates (low, a few %).
+- **Salvage RP after RT** is technically challenging, nerve sparing is not feasible, R0 is uncertain and rectal injury is more likely.
+
+### Multimodal treatment counselling (high risk / locally advanced)
+- Multimodality means **more therapies, more cost, and the side effects of each added together**. Say this explicitly. Ideally discuss in a **multidisciplinary tumour board**.
+
+### Neoadjuvant ADT before RP
+- **No improvement in cancer-specific or overall survival.** It lowers positive margins and shrinks the gland. Old ADT trials (15 years ago) and ADT + abiraterone studies showed better pathology but no proven long-term survival benefit; recent apalutamide trials (e.g. PROTEUS-type designs) target pathological response. **Not standard; not in guidelines.**
+- Practical: **degarelix** shrinks a large gland with less fibrosis than **LHRH agonists**, which make the field sticky.
+- **Never use ADT to "book" patients** for surgery months later. Giving an agonist and operating at 1 month means operating during/after the flare: not recommended. It was used during COVID to postpone surgery.
+- **Neoadjuvant chemotherapy (docetaxel) has no role** before RP.
+
+---
+
+## 13. Radical prostatectomy: approach, nerve sparing, continence
+
+### Approach
+- **Open, laparoscopic or robotic.** Robotic/minimally invasive: less blood loss, shorter stay, earlier recovery, better ergonomics and dexterity for the anastomosis and deep pelvis.
+- **Long-term oncological and functional outcomes (continence, potency) are similar** in experienced hands. The **Lancet Oncology RCT (open vs robotic, Brisbane)** found no significant functional difference. (Correct: the class called it a "meta-analysis"; it was a randomised trial.)
+- So in the exam: decide **RP vs RT first** with reasons; then if asked about approach, say robotic or open according to institutional expertise and patient choice. A straightforward open RP answer is perfectly acceptable. Know the steps of **open RP**.
+
+### Extended pelvic lymph node dissection (ePLND)
+- **Obturator, external iliac, internal iliac** nodes on both sides, ideally up to where the **ureter crosses the common iliac** (some go to the common iliac bifurcation). **Presacral nodes** matter more in bladder cancer. Send each side separately.
+- Count should be **≥10–14**; fewer means an inadequate dissection (or an inadequate pathologist).
+- Indication: risk of node involvement >5% on nomogram (Briganti / MSKCC); not in low risk.
+
+### Nerve sparing
+- **Pre-operative SHIM (IIEF-5)** score: documents potency; if he is not sexually active, nerve sparing is unnecessary (some literature says it also helps continence; the faculty doubts it).
+- **Avoid nerve sparing** (at least on that side) with **cT3/EPE on MRI**, **PNI on the ipsilateral biopsy**, **high-volume GG4–5**, palpable disease at the posterolateral margin. A small internal/TZ lesion even in high grade may allow nerve sparing on the other side. **Never at the cost of oncological outcome**; the decision is pre-operative (MRI, biopsy) and confirmed on the table.
+- **Techniques:** **intrafascial and interfascial** dissection are nerve-sparing; **extrafascial is not**. Use **cold scissors**, avoid thermal energy (even bipolar), control bleeders with **sutures/clips**. **NeuroSAFE:** intra-operative frozen section of the posterolateral margin, sparing progressively until margins are negative. **Hood technique** (anterior tissue preservation) aids continence/potency but raises positive margins if used in every patient.
+- **Outcome:** erections recover in roughly 60–80% after bilateral and noticeably fewer after unilateral nerve sparing in younger men by 1–2 years (standard answer; read the exact figures).
+- **Penile rehabilitation:** daily **tadalafil/sildenafil for all**, not only after nerve sparing. It keeps the cavernosal sinusoids healthy and prevents atrophy until further treatment; it does not by itself produce erections. Most will need combination therapy (PDE5i, vacuum device, intracavernosal injections, prosthesis).
+
+### Continence
+- **Most important factors:** **maximal urethral length** (preserve the intrapelvic membranous urethra; transect just at the prostate), **bladder neck sparing**. Then: **Rocco stitch** (posterior reconstruction; reduces anastomotic tension), **anterior suspension/reconstruction** (to puboprostatic ligament or periosteum), **nerve sparing** (some literature).
+- **Retzius-sparing RP:** puboprostatic ligaments and anterior attachments are left; dissection from posterior, medial to lateral. Faster continence, but **higher apical/anterior positive margins**: needs careful patient selection (early cancers).
+- **Pre-operative pelvic floor training**, weight reduction in obesity.
+- **Age matters:** the external sphincter is striated muscle that weakens with age. A 60-year-old has about **1–2%** risk of lasting incontinence; a 78-year-old about **10–12%** even in expert hands. Muscular men regain continence fastest.
+- **Measure** in pads/day. **One safety pad a day** (a few drops on coughing) is accepted as continent in most papers; continuous leak with one pad is not.
+- **Check how the patient does Kegel exercises**: at 6 weeks, DRE in Sims position while he squeezes; if the levator doesn't contract he is not doing them. **Biofeedback** is advanced physiotherapy; useful if available, but time spent teaching the patient pre-op, post-op and at 6 weeks almost equals it.
+
+### Pre-operative and peri-operative care (as asked)
+- Pre-op: SHIM, continence status, Kegel exercises, weight reduction, fitness, stop antiplatelets with cardiology advice.
+- Post-op: catheter 7–10 days (3 weeks in some institutes), PSA at 6 weeks, continence and erectile follow-up.
+
+### Special scenarios
+- **On DAPT after a recent angioplasty, unfit now:** start ADT and wait 3–4 months; reassess with the cardiologist; **don't give up on surgery** just because of the angioplasty. For obstruction on antiplatelets that cannot be stopped, **laser prostatectomy (green light/PVP, HoLEP, ThuLEP)** is safest (also with pacemakers), rather than TURP.
+- **After previous TURP:** wait ~3 months; MRI first; cystoscopy on the table to locate ureteric orifices.
+- **Stone plus prostate cancer (61-year-old, 3+3, left staghorn):** treat the **stone first (PCNL)**: the stone can damage the kidney or get infected during 7–10 days of catheterisation after RP, whereas low-risk cancer will not progress in a few weeks. Lower-pole stone with intermediate-risk cancer: treat in the 4–6-week gap after biopsy, or after RP; both are defensible. One later procedure does not affect continence if the sphincter and bladder neck are preserved.
+
+---
+
+## 14. Radiotherapy for localised and locally advanced disease
+
+### Types
+- **EBRT:** 3D-conformal → **IMRT** (intensity-modulated; beam shaped by multileaf collimators to the target) with **IGRT** (image guidance). Conventional dose **76–80 Gy in about 38–40 fractions**.
+- **Moderate hypofractionation:** **60 Gy in 20 fractions or 70 Gy in 28** (CHHiP, PROFIT). **SBRT / ultra-hypofractionation:** high dose in **5 fractions** (e.g. 36.25 Gy; PACE).
+- **Brachytherapy:** **LDR** = permanent **iodine-125 / palladium-103** seeds, for low (and favourable intermediate) risk. **HDR** = temporary **iridium-192** source through transperineal hollow catheters; often a **boost of about 15 Gy single fraction** with EBRT in high risk (day-care). (Correct: the class called LDR seeds "iridium seeds"; iridium-192 is the HDR source.)
+- **LDR is unsuitable after TURP** (no tissue to hold seeds; incontinence) and with large glands or high IPSS.
+- **Rectal spacer (hydrogel)** between prostate and rectum reduces rectal toxicity; on later imaging it can look like a fluid collection/abscess.
+- **Why toxicity despite conformal techniques:** **scatter radiation** to a small part of the bladder and rectum.
+- **Field:** prostate ± SV; pelvic nodes in high risk/N1 (decided in MDT).
+
+### ADT with radiotherapy
+- **Unfavourable intermediate:** 4–6 months. **High risk / locally advanced:** **18–36 months** (data moved from 3 years to 18–24 months).
+- **STAMPEDE (abiraterone arms, M0 high-risk / N1):** adding **abiraterone + prednisolone for 2 years** to ADT + RT clearly improves metastasis-free and overall survival. Before abiraterone, check BP, sugar, potassium, LFT, lipids; monitor LFT and electrolytes monthly.
+- **Neoadjuvant ADT before RT:** shrinks the target volume and is **synergistic (radiosensitising)**; **concurrent** ADT matters more than the neoadjuvant part. Also used to shrink a gland that indents the rectum before RT.
+- **Exam statement:** neoadjuvant ADT before RP — no survival gain, data still evolving; with RT — established, and add abiraterone for high risk.
+
+### The obstructed patient who chooses (or needs) radiotherapy (memorise this answer)
+> Start an **alpha-blocker** and **ADT**, assess with **uroflowmetry** (± PVR) after a few weeks. If still obstructed, do a **channel TURP / good TURP** (± cystoscopy to exclude stricture after previous TURP). **Wait at least about 8 weeks (2–3 months) for the TURP cavity to heal**, then **simulate and give radiotherapy**.
+
+- RT on a **raw TURP wound** → non-healing cavity, **bladder neck contracture**, stricture, dystrophic calcification. **TURP after RT** → high incontinence.
+- RT in a **catheterised** patient has more side effects.
+- If the patient cannot have TURP, keep him on alpha-blocker + ADT and reassess.
+
+---
+
+## 15. After radical prostatectomy: pathology report and follow-up
+
+### Reading the RP histopathology
+- Type, Gleason (primary + secondary ± tertiary), grade group, **tumour volume %**.
+- **Extraprostatic extension**: tumour in periprostatic fat (some fat is always present microscopically even on a "skeletonised" prostate). Focal vs non-focal; **side and site**. EPE is a prognostic marker. EPE with negative margins means you resected wide enough.
+- **Margins:** positive or not; **site**; **length** (**focal/limited <3 mm vs non-focal/extensive ≥3 mm**; the 2026 EAU guideline wording was raised as <1 mm vs >1 mm); **unifocal vs multifocal**; **Gleason at the margin**.
+- **Seminal vesicle and vas invasion** (prognostic).
+- **Bladder neck invasion**, PNI, LVI.
+- **Lymph nodes:** number removed (≥10–14), number positive, sent separately right/left.
+- **Neurovascular bundle involvement** means EPE (the nerves are outside the prostate). A biopsy core showing tumour around a neurovascular bundle predicts EPE even if the MRI doesn't.
+- **Surgical incisions into the prostate (capsular incision):** pathologist sees where the instrument cut into the gland, i.e. prostate left behind at that site.
+- **"Invasive"** in a prostate report has no special meaning. **yp** prefix = after neoadjuvant therapy.
+- Final line: e.g. **pT3a pN0** (pathologist's MX → your cM0 after a negative PSMA).
+
+### Follow-up after RP
+- **PSA at 6 weeks** (should be undetectable), then **3-monthly for the first year** (3–4-monthly in year 2), **6-monthly until 5 years**, then **yearly; lifelong** (guidelines). (Class versions: 3-monthly for 2 years, 6-monthly for 3 years, then yearly — also acceptable.)
+- **Functional follow-up** at every visit: **continence (pads/day) and erectile function**, not just PSA. Use a structured form.
+- Always do PSA in the **same lab**.
+
+---
+
+## 16. PSA persistence, biochemical recurrence and post-op radiotherapy
+
+### Definitions
+- **PSA persistence:** PSA **≥0.1 ng/mL at 4–8 weeks** after RP (never became undetectable). Means **residual local disease or occult metastases already present**. (Correct: one student added "benign residual tissue"; benign tissue gives a negligible PSA, well below 0.1.)
+- **BCR after RP:** PSA **>0.2 ng/mL confirmed on a second rising value** (EAU). (Correct: the faculty said AUA uses 0.4; the AUA definition is also ≥0.2 confirmed; 0.4 and rising is a threshold that best predicts later metastasis.) BCR is due to **microscopic local disease left behind or micrometastasis**; persistence may mean gross residual disease or established metastasis.
+- **BCR after RT:** **Phoenix (RTOG-ASTRO 2005) = nadir + 2 ng/mL**. The older **ASTRO 1997** definition = **three consecutive rises** (backdated to midway between nadir and first rise). (Correct: a student said two consecutive rises.)
+- **Use "biochemical recurrence" only after definitive treatment (RP or RT).** A PSA rise on ADT for metastatic disease is **progression / castration resistance**, not BCR.
+- **EAU BCR risk groups:** **high risk after RP = PSA-DT <1 year or pathological ISUP 4–5**; after RT = interval to failure <18 months or biopsy ISUP 4–5. (The class remembered "BCR within 12 months" and "PSA-DT 10 months".)
+- **PSA-DT <10 months** suggests systemic recurrence; a slow rise suggests local recurrence.
+
+### Adjuvant vs early salvage vs salvage RT
+- **Adjuvant RT:** given to everyone with adverse pathology **with undetectable PSA**, once continence is achieved. Problem: **over-treats about 35–40%** who would never recur, and adds **double toxicity** (66 Gy after nerve-sparing RP usually destroys the nerves → ED).
+- **Salvage RT (late):** at PSA 0.5–1 or higher; in the PSMA era (India from ~2015) many such patients turned out to be metastatic already. "Salvage" itself means too late.
+- **Early salvage RT:** at PSA **≥0.1–0.2** and rising, before 0.5. **RAVES, RADICALS-RT and GETUG-AFU 17**, and the **ARTISTIC meta-analysis**, showed **early salvage is non-inferior to adjuvant RT** and spares many men RT. Dose about **64–66 Gy** to the prostate bed.
+  - **RAVES:** trigger PSA ≥0.2. **RADICALS-RT:** PSA ≥0.1 or three consecutive rises. **GETUG-AFU 17:** PSA ≥0.2. **RADICALS-HD** looked at ADT duration with post-op RT.
+- **Adjuvant RT is still considered** for a small group: **pT3 with multifocal/extensive positive margins, SV invasion, GG4–5**, where disease is clearly left behind. Even then wait for continence (2–3 months); give ADT meanwhile if needed.
+- **Focal positive margin (<1–3 mm):** observe with PSA; the cut surface/cautery may have killed the tumour; early salvage if PSA rises. Extensive (>3 mm) margins carry a high BCR risk.
+
+### How a faculty member does it in practice (focal margin, SV+, N0)
+- PSA at 6 weeks; if <0.15, let continence recover, repeat at 12 weeks, then 3-monthly; **early salvage at about 0.1–0.15**, earlier if PSA-DT is short or the pathology is GG5. If going adjuvant: 6 months of ADT and RT at about 2–3 months once continent (the bladder must hold urine for planning and positioning).
+
+### Node-positive at RP (pN1) — EAU options
+1. **Observation** if **≤2 positive nodes (microscopic) and PSA <0.1** at 6 weeks.
+2. **Adjuvant ADT**.
+3. **Adjuvant RT + ADT**.
+
+### Which treatment at BCR
+- **PSMA PET negative or only prostate-bed disease → salvage RT** to the bed (± short ADT).
+- **Sizeable local recurrence → ADT to downsize, then RT.**
+- **Multiple nodes / metastases → systemic therapy (ADT ± ARPI)**; oligometastases may get metastasis-directed RT. Very elderly with nodes → ADT alone.
+- **PSMA at PSA <0.5 is often negative**, so early salvage decisions at 0.1–0.2 rest on the **pathology report (margins, GG, SV), PSA-DT and DRE**, not on imaging. Patients often demand a PET anyway; a positive scan helps target RT or shift to systemic therapy.
+- **EMBARK:** **high-risk BCR (PSA-DT ≤9 months)** after RP/RT, non-metastatic on conventional imaging: **enzalutamide + leuprolide** improved metastasis-free survival over leuprolide alone (enzalutamide monotherapy also better). Treatment was **paused at week 37 if PSA became undetectable** and restarted on rise. (A student described it as intermittent enzalutamide; that is partly right — there was a built-in treatment pause.)
+
+---
+
+## 17. Locally advanced and high-risk disease
+
+### Principles
+- High-risk localised and locally advanced disease (cT3–T4, cN1) needs **multimodal treatment**. Counsel what multimodal means: more treatments, more cost, combined side effects; discuss in an MDT.
+- **Conventional standard: ADT (neoadjuvant + concurrent + adjuvant, 18–36 months) + EBRT**, with **abiraterone for 2 years** (STAMPEDE) if fit. **RT + ADT beats either alone.**
+- **RP + ePLND** as part of multimodal treatment in **selected** patients: younger, fit, good life expectancy, **N0 (or limited nodes)**, low-volume disease that can be **completely removed on MRI** (rectal plane preserved), and especially with **obstructive symptoms or a large gland**. Explain at the outset the likely need for **adjuvant/salvage RT and ADT** (margins and nodes are often positive in 4+5; microscopic disease at the margins is common even when MRI shows a plane). 15 years ago RP was limited to T2; today T3 is operated often.
+- **Don't offer RP blanketly to every 4+5 / 5+4**. Check age, ECOG, life expectancy, comorbidity first.
+- **Rectal involvement (T4)**, gross nodes or a frozen pelvis → not for RP. T3b disease abutting the rectum with a preserved fat plane can still be operable.
+- **Why not RP (metastatic or unresectable case, asked):** R0 not achievable, risk of rectal injury, no survival benefit.
+- **Why not RT alone in the very old/node-positive:** RT does not change OS here, causes GU/GI toxicity, and optimal dose may not be deliverable; ADT ± abiraterone is the backbone.
+- **Life expectancy >5 years (high/very high risk):** ADT + EBRT (± brachy boost) ± docetaxel in selected patients; or EBRT + brachy + ADT; or RP + PLND (NCCN). **<5 years:** observation, ADT alone, or EBRT.
+- **Survival figures quoted in class (as taught; source not named clearly):** RT alone about 35% cancer-free at 5 years, RP alone about 65%, multimodal 80–90% — numbers to quote cautiously.
+- **SPCG-15** (Scandinavian phase 3, recruiting): **RP (± early salvage/salvage RT) vs RT + neoadjuvant/adjuvant ADT** in **locally advanced T3–T4 N0**. It will answer whether surgery improves survival; results about 2029–30. **No head-to-head RCT exists yet**, so both are offered.
+- **TNM still stages by DRE**; MRI more often finds T3 disease in D'Amico high-risk patients.
+
+### Practical scenarios
+- **Obstructed locally advanced patient not fit for RP:** ADT (+ abiraterone) → channel TURP if no response → wait 2–2.5 months → reassess → RT.
+- **Lung nodules not PSMA-avid in a locally advanced case:** start neoadjuvant ADT + abiraterone and reassess at 3 months; if the nodules shrink they were metastases (treat as metastatic).
+- **Hydronephrosis from locally advanced cancer:** see section 22.
+- **Right kidney poorly functioning (thinned cortex):** DTPA renogram before deciding on stenting; tell the patient he has two problems.
+- **Previous TURP 10 years ago, now enlarged hard gland:** TURP removes only the transition zone; the remaining prostate can later develop cancer.
+
+### Options in an 80+-year-old with locally advanced disease (multimodal not suitable)
+- ADT (orchiectomy) ± abiraterone; RT with ADT if fit; **intermittent ADT** (non-conventional, very elderly); **watchful waiting** (palliative, any stage, symptom-driven); ablative therapies only in focal disease and expert hands. Follow-up is lifelong.
+- Case: 84-year-old, PSA 60, GG 4+5, diffuse pelvic nodes encasing the right ureter → **bilateral orchiectomy + abiraterone**; hydronephrosis persisted so a **DJ stent** was placed for pain; later resolved and stent removed; **repeat PSMA PET** to check the nodes.
+
+---
+
+## 18. Metastatic hormone-sensitive disease (mHSPC): work-up and volume
+
+### Diagnosis
+- **Biopsy all patients** (proof of cancer and its type), usually a **limited biopsy** (a few cores from each lobe) or a metastatic site. No pre-biopsy MRI when PSA is in hundreds and the gland is clinically malignant.
+- **Biopsy first, then PSMA PET.**
+- **Fitness work-up** with staging: CBC, RFT, LFT, sugar, lipids, ECG, 2D-echo, testosterone, and in the elderly a **comprehensive geriatric assessment (CGA)** / G8 / mini-COG (mostly done by medical oncology).
+
+### Volume: CHAARTED (the one to use)
+- **High volume:** **≥4 bone metastases with ≥1 outside the vertebral column and pelvis (appendicular skeleton), and/or visceral metastases** (lung, liver).
+- **Low volume:** everything else.
+- **Nodes (even non-regional M1a) do not count towards volume**: three bone mets plus lots of distant nodes is still low volume. CHAARTED was defined on CT + bone scan; we apply it to PSMA PET by convention.
+
+### Risk: LATITUDE (know it, not used to decide volume)
+- **High risk = ≥2 of: Gleason ≥8, ≥3 bone lesions, measurable visceral metastases.** (Correct: the class said "Gleason more than 8"; it is ≥8.)
+- **STAMPEDE** took all metastatic patients without a volume definition.
+
+### Other definitions
+- **Oligometastatic** usually means ≤5 metastases (used in all cancers); guidelines avoid it in prostate cancer. Prefer "low volume".
+- **Synchronous (de novo)** metastatic vs **metachronous/oligorecurrent** after previous RP/RT.
+
+### Features that suggest neuroendocrine prostate cancer (NEPC)
+- **Visceral-only metastases**, **PSMA-negative** lesions, **low PSA for the disease burden**, Gleason 9–10, **rapid progression after an initial ADT response**. Ask the pathologist to recheck; add **FDG PET**; treat with **etoposide–platinum chemotherapy** if NE predominates.
+- **PSA non-secretors** do worse than high-PSA patients; PSA is a poor marker for following them.
+
+### Counselling
+- Explain the diagnosis, treatment plan and **prognosis**: metastatic prostate cancer is not like metastatic bladder cancer; most patients live **several years**, and we can predict better after seeing the PSA response at 3–7 months.
+
+---
+
+## 19. Androgen deprivation therapy (ADT)
+
+### The androgen axis
+- **Hypothalamus → GnRH (pulsatile) → pituitary LH and FSH → LH acts on Leydig cells → testosterone** (FSH on Sertoli cells) → testosterone acts on androgen receptors in prostate and metastases.
+- **95% of testosterone comes from the testes, about 5% from the adrenals** (and some intratumoral synthesis).
+- **Huggins (1941)** showed prostate cancer is androgen-dependent and disseminated disease regresses with castration (Nobel Prize 1966). ADT normalises PSA in about 90% and improves quality of life within days.
+- Every level of the axis can be blocked: **GnRH antagonist (pituitary receptor), GnRH agonist (receptor down-regulation), orchiectomy (testes), anti-androgens (androgen receptor), abiraterone (adrenal/intratumoral synthesis)**.
+
+### Castrate level
+- **Testosterone <50 ng/dL (1.7 nmol/L)**; ideally **<20 ng/dL** (deeper suppression linked to better outcomes, but no level-1 proof). (Correct: the class said "50 ng/mL"; the unit is ng/dL.)
+- **Testosterone is not a tumour marker.** Check it when **PSA fails to fall or rises** (to confirm castration before calling CRPC). Not needed routinely after bilateral total orchiectomy (it will be castrate unless a subcapsular orchiectomy left tissue).
+
+### Bilateral orchiectomy
+- **Fastest: castrate within about 6–12 hours (max 24 hours).** Cheapest, one-time cost, under local anaesthesia.
+- Downsides: **permanent** (no intermittent ADT possible), wound infection/haematoma, psychological impact.
+- **Subcapsular / epididymis-sparing orchiectomy** preserves contour; a haematoma within the tunica gives a "testis" feel. Rarely done now; risk of residual Leydig tissue. Patients wanting the look can have a **prosthesis**.
+- FSH rises after orchiectomy (no feedback); its cardiovascular effect is unknown because orchiectomy is rarely studied in the West.
+
+### GnRH (LHRH) agonists
+- **Continuous (non-pulsatile) stimulation → initial LH/FSH surge (flare) for about 1–3 weeks → pituitary receptor down-regulation (about 1 week) → testosterone falls to castrate level in 2–4 weeks.** Synthetic agonists are about 100× more potent and degrade slowly.
+- **Flare** can worsen bone pain, precipitate retention or turn impending cord compression into complete paralysis. **Avoid agonists alone when immediate castration is needed.**
+- **Flare cover: bicalutamide 50 mg daily, started on the day of injection (or up to a week before) and continued 2–4 weeks**, not lifelong. The faculty: "2 weeks prior" has no literature basis.
+- Drugs (mnemonic **LGBT**: Leuprolide, Goserelin, Buserelin, Triptorelin):
+  - **Leuprolide:** 7.5 mg monthly, **22.5 mg 3-monthly**, 30 mg 4-monthly, **45 mg 6-monthly** (also a 6-monthly SC form).
+  - **Triptorelin:** 3.75 mg monthly, **11.25 mg 3-monthly** (not 22.5).
+  - **Goserelin:** 3.6 mg monthly, **10.8 mg 3-monthly** (implant). (Correct: the class said goserelin has only one dose.)
+  - Buserelin also as nasal spray.
+  - Cost about ₹40–60,000 a year.
+- Long-term efficacy = orchiectomy.
+
+### GnRH antagonists
+- **Block the GnRH receptors on the pituitary** (no flare): LH falls about 84% in 24 hours. (Correct: one answer said they "block GnRH production in the hypothalamus".)
+- **Degarelix:** **240 mg loading (2 × 120 mg SC, abdominal wall) then 80 mg monthly SC.** Castrate in **about 96% by day 3** (CS21). (Correct: one speaker said "within 10 days".) Injection-site reactions in about 33–40%. Costliest: about ₹1.5 lakh in year 1, about ₹1 lakh/year after.
+- **Relugolix** (oral; HERO trial): **360 mg loading then 120 mg daily**; faster castration, faster recovery on stopping, fewer MACE than leuprolide in HERO. Available in India (cost quoted about ₹5–10,000/month).
+- **Cardiovascular risk:** agonists cause an FSH surge, postulated to cause plaque rupture. Pooled data (2014, >2000 men): **no difference in men without CVD; fewer cardiac events/deaths with antagonists in men with pre-existing CVD.** Not fully settled (PRONOUNCE inconclusive).
+- **Switching degarelix → agonist** (to save cost after a month): **no bicalutamide cover needed**, because LH/FSH are already suppressed.
+
+### Choosing the castration method
+| Situation | Choice |
+|---|---|
+| Impending/actual cord compression, large gland with severe LUTS/retention, need for immediate castration | **Orchiectomy or degarelix** (orchiectomy only if biopsy-proven; otherwise degarelix; bicalutamide 150 mg as a bridge if nothing affordable) |
+| Pre-existing cardiovascular disease | **Antagonist** preferred (or orchiectomy) |
+| Permanent castration intended, cost a concern | **Orchiectomy** acceptable |
+| Temporary ADT (with RT, intermittent) | **Agonist or antagonist** |
+| None of the above | Patient preference and affordability |
+
+- Unless there is a compelling indication, **offer all three options with pros and cons**. Remember ADT is just one of many expensive treatments over years; patients need money for the rest.
+- All methods share the **side effects of low testosterone** (section 23).
+
+### Other / old options
+- **Bicalutamide 150 mg monotherapy:** not recommended for M1 disease now. **Ketoconazole, Honvan (fosfestrol), oral oestrogens:** old; oral oestrogen causes **thromboembolism** (first-pass hepatic effect).
+- **Transdermal oestradiol patches (PATCH / STAMPEDE comparison, presented as recent in class):** oestrogen suppresses GnRH by negative feedback → castration, but keeps oestrogen levels up, so **avoids hot flushes, bone loss, metabolic changes and cognitive effects** that come from oestrogen loss (80% of male oestrogen comes from testosterone). Transdermal route avoids hepatic first pass, so **no excess thrombosis**. In **non-metastatic locally advanced** men, **metastasis-free survival and castration rates were similar** to LHRH agonists; **hot flushes about half as common (vs ~89%)**; main side effect **gynaecomastia**. Cheap; data for metastatic disease awaited.
+
+### Timing and duration
+- **Start ADT immediately** in metastatic disease, especially high volume/symptomatic (meta-analyses: better OS, fewer skeletal events; modest increase in side effects). Deferral possible only in a carefully selected low-volume, slowly recurring, short-life-expectancy patient.
+- **Continuous ADT is standard in M1 and lifelong** (continue ADT even after progression to CRPC).
+- **Intermittent ADT:** **SWOG 9346** (metastatic) **failed to prove non-inferiority** (median OS 5.8 vs 5.1 years, upper limit crossed 1.2) and showed no significant reduction in adverse events, although trials count patients with side effects rather than time spent with them. Erectile function and libido were preserved only for the first 3–9 months. The non-metastatic intermittent trial (mostly T3–T4 after RT) showed non-inferiority. So **intermittent ADT is only for patients on injections with a deep PSA response (e.g. <0.1–1 at 3–6 months) who are troubled by side effects**: drug holiday, restart at a PSA threshold (e.g. 10–20) or radiological progression. Not after orchiectomy; not in patients without side effects.
+  - Schedules: **fixed** (e.g. 6 months on) or **maximal response** (stop once PSA nadir is stable).
+- **Combined androgen blockade** (ADT + bicalutamide beyond flare cover): **obsolete**. Replaced by ARPIs.
+
+---
+
+## 20. Add-on therapy in mHSPC: ARPIs, docetaxel, triplet
+
+> **ADT alone is no longer enough.** Every fit patient gets **ADT + something**. Sadly many still get ADT alone.
+
+### Abiraterone acetate
+- **Inhibits CYP17 (17α-hydroxylase and 17,20-lyase)** → blocks testosterone synthesis in the **adrenals and the tumour** (the remaining 5% plus intratumoral production).
+- Blocking 17α-hydroxylase also cuts **cortisol**, so ACTH rises and **mineralocorticoids (aldosterone precursors) accumulate** → **hypertension, fluid retention/oedema, hypokalaemia**. Hence **prednisolone 5 mg daily** is given (replaces cortisol and suppresses ACTH). (Correct: one answer said prednisolone "suppresses the pituitary FSH/LH axis".)
+- **Dose: 1000 mg (4 × 250 mg) once daily on an empty stomach** (1 hour before or 2 hours after food) + prednisolone 5 mg. **Food increases absorption** several-fold, so a **low dose (250 mg) with a low-fat meal** has been tried when cost is a problem (phase 2 data). (Correct: a student said food decreases absorption.)
+- **Trials: LATITUDE (high-risk mHSPC), STAMPEDE**; benefit in both low and high volume.
+- **Side effects:** hypertension, oedema, hypokalaemia, **hyperglycaemia (from prednisolone)**, **LFT derangement** (hepatic metabolism), lipids, **cardiac events** (one class case developed LV dysfunction after a year and was switched to enzalutamide). (Correct: the lecturer said "hypoglycaemia"; it is hyperglycaemia.)
+- **Before starting:** BP, sugar, K, LFT, lipids, ECG/echo; **monitor LFT and electrolytes monthly**, home BP. Most people don't do this; you should.
+- Cost about ₹10,000/month (generics cheaper).
+
+### Androgen receptor inhibitors
+| Drug | Dose | Trials (mHSPC) | Key points |
+|---|---|---|---|
+| **Enzalutamide** | 160 mg (4 × 40 mg) daily, no food restriction; can start 80 → 120 → 160 | **ARCHES, ENZAMET** | **Crosses the blood–brain barrier:** fatigue, falls, cognitive impairment, **seizures**; avoid with epilepsy/cognitive problems/very elderly; **no steroid, no K/BP issue** → choose when abiraterone is unsuitable (diabetes, CHF, hypertension, cardiac disease); ₹15,000+/month |
+| **Apalutamide** | 240 mg daily | **TITAN** | **Skin rash**, hypothyroidism; less CNS penetration; about ₹25,000/month |
+| **Darolutamide** | **600 mg twice daily** with food | **ARANOTE** (doublet: improved rPFS; OS not significant), **ARASENS** (triplet) | **Does not cross the BBB; best tolerated**; most expensive (>₹1 lakh/month) |
+
+- **Enzalutamide mechanism:** blocks androgen binding to the AR, AR nuclear translocation and DNA binding. (Correct: a student called enzalutamide a CYP17 inhibitor.) Bicalutamide only blocks the receptor binding, with weak partial agonism.
+- **No head-to-head trials**; meta-analyses show **similar OS hazard ratios** across agents. Abiraterone did better on PSA end points, and PROMs favoured abiraterone over docetaxel.
+- **Sequencing:** use **abiraterone first** where possible; abiraterone works poorly after an AR inhibitor, so keep enzalutamide in reserve for CRPC. (Enzalutamide after abiraterone also works poorly: cross-resistance.)
+- **Choosing:** comorbidities (seizures/cognition → avoid enzalutamide; diabetes, hypertension, CHF, LFTs → avoid abiraterone), polypharmacy, fatigue, finances.
+
+### Docetaxel
+- **Microtubule inhibitor (taxane)**: stabilises microtubules and stops mitosis. **75 mg/m² every 3 weeks for 6 cycles** (GETUG-15 used 9). Metabolised by the liver; **renal impairment is not a contraindication**. Monitor **CBC (neutropenia)**; no routine steroid with docetaxel in mHSPC (premedication only). About ₹15,000/cycle.
+- **Trials: CHAARTED, STAMPEDE, GETUG-AFU 15.** In CHAARTED benefit only in **high volume**; meta-analyses confirm benefit mainly in high volume. **About 23% reduction in risk of death** (HR about 0.77), threefold more side effects, no QoL loss.
+- **Docetaxel is no longer used as the only add-on**, and **not at all for low volume**. Abiraterone beats docetaxel on tolerability, and docetaxel as a sole add-on has been replaced.
+
+### Triplet therapy (high volume, fit patients)
+- **ADT + docetaxel + abiraterone (PEACE-1)**: improved OS and rPFS over ADT + docetaxel (HR about 0.75 for OS in high volume). **PEACE-1 compared with ADT + docetaxel, not with ADT + abiraterone**, so it doesn't prove triplet beats an ARPI doublet. Rule: **if docetaxel is used in mHSPC, combine it with an ARPI**.
+- **ADT + docetaxel + darolutamide (ARASENS)**: OS benefit over ADT + docetaxel. (Correct: the lecturer named the darolutamide triplet trial "ARAMIS"; ARAMIS is the nmCRPC trial; the triplet is ARASENS. Also darolutamide is 600 mg **twice** daily in ARASENS, not once daily.)
+- **Enzalutamide** triplet data come from subgroups of ENZAMET/ARCHES who had docetaxel. No apalutamide triplet data.
+- Triplet adds **toxicity (60–70% grade ≥3 in some reports) and cost**. Assess fitness (ECOG 0–1, organ function, CGA).
+
+### Algorithm (CGA-based, medical oncology view)
+- **CGA negative (fit):** high or low volume → **ADT + docetaxel + ARPI** (or ADT + ARPI for low volume).
+- **CGA vulnerable:** **ADT + ARPI**, correct the deficits (nutrition, physiotherapy), reassess at 3 months; docetaxel can be added within 3 months if fit (as allowed in trials).
+- **CGA frail:** **ADT alone**.
+- Panel's exam answer for a 72-year-old, creatinine 1.57, CABG, hypertension, cord compression, high volume: **ADT (orchiectomy) + abiraterone**; docetaxel unlikely to be tolerated (raised creatinine is not itself a docetaxel contraindication). Survival quoted: **ADT alone about 30 months → ADT + docetaxel about 40 → triplet about 60 months** (as taught).
+- A short case example answer: *"High-volume mHSPC; I would assess fitness for triplet therapy; if fit, ADT (any of three options) + docetaxel + abiraterone; plus calcium/vitamin D, DEXA, dental check, alpha-blocker for LUTS, and discuss genetic testing."*
+
+---
+
+## 21. Local treatment, MDT, bone health, genetics, prognosis and follow-up in mHSPC
+
+### Radiotherapy to the prostate (low volume only)
+- Rationale: the primary seeds metastases; cytoreduction helps in other cancers; local symptom control.
+- **STAMPEDE arm H:** OS benefit **only in low volume** (3-year OS about 73% → 81%). **HORRAD:** no OS benefit (trend in low volume). **PEACE-1 (RT arm):** rPFS benefit in low volume, no OS benefit. Recent meta-analyses: **PFS improved, OS uncertain**; still given because it improves PFS and local symptoms.
+- **When:** after **3–6 months** of systemic therapy, once the PSA response shows the systemic disease is controlled (no point treating the primary if systemic disease has not responded). **Prostate only, not the nodes.**
+- **Dose:** STAMPEDE used **55 Gy in 20 daily fractions or 36 Gy in 6 weekly fractions**. (Correct: the lecturer quoted 72 Gy in 36 fractions.)
+- **No RT to the prostate in high volume.**
+- Check the **rectum is free** before RT; a gland fused to the rectum risks a rectal fistula.
+- If LUTS: **channel TURP** first, then RT.
+
+### Cytoreductive radical prostatectomy
+- **No level-1 evidence**; many case series with outcomes similar to RT. Consider for a **large gland, catheter dependence or severe voiding LUTS** in low-volume disease (surgery treats the primary and the LUTS). Every surgeon will tell you it equals RT; it isn't proven.
+
+### Metastasis-directed therapy (MDT)
+- Evidence mainly in **oligorecurrent** disease after previous RP/RT (and CRPC): **STOMP, ORIOLE** (phase 2; better ADT-free/progression-free survival). In **synchronous (de novo) oligometastatic mHSPC**, **EXTEND and similar phase 2 trials** and a **2026 systematic review (named "Wolverine" in class)** show better PFS/rPFS/castration-resistance-free survival but **no OS benefit**: **not standard**; phase 3 trials ongoing. (The class first said STOMP/ORIOLE were in CRPC; they were oligorecurrent HSPC.)
+- No MDT in high volume.
+
+### Bone health
+- **"ABC" of bone loss:** **A**ge, **B**one metastases, **C**ancer treatment–induced bone loss (ADT, plus steroids with abiraterone). Some list five: age, osteoporosis, disease, steroids, ADT.
+- **Calcium (about 1 g/day) and vitamin D (≥1000 IU/day; in practice 60,000 IU sachet weekly) for everyone on long-term ADT.** Weight-bearing exercise (3–4 times a week, 30–40 min), stop smoking, reduce alcohol.
+- **Baseline DEXA for everyone starting long-term ADT** (cheap, guideline-recommended); repeat at about 18 months (ADT bone loss becomes significant then). **Sclerotic metastases give falsely high BMD**. **FRAX** score for fracture risk.
+- **Treat osteoporosis (T-score ≤ −2.5, or high FRAX):** **zoledronic acid 5 mg IV once a year** (osteoporosis dose) **or denosumab 60 mg SC every 6 months**. (Correct: Vijay quoted "Z-score below −2.5"; it is the T-score. The class also quoted zoledronic acid "4 mg 6-monthly" and "5 mg every 3–6 months"; the osteoporosis regimen is 5 mg yearly, while 4 mg monthly is the metastatic CRPC dose.)
+- **No bone-modifying agent just because there are bone mets in mHSPC** (no benefit in CALGB 90202 / STAMPEDE zoledronate arms). In **CRPC with bone mets**: **zoledronic acid 4 mg every 3–4 weeks** (12-weekly is non-inferior) or **denosumab 120 mg SC every 4 weeks** to reduce **skeletal-related events**; duration unclear (about 2 years).
+- **SREs:** pathological fracture, spinal cord compression, need for surgery to bone, need for RT to bone.
+- **Before zoledronic acid:** **dental check-up** (osteonecrosis of the jaw; finish extractions/root canals and wait 2–4 weeks), **renal function** (full dose only if creatinine clearance >60 mL/min; avoid <30), **calcium** (hypocalcaemia). Give as a slow infusion (4 mg in 100 mL over ≥15 min).
+- **Commonest side effect of zoledronic acid: acute-phase reaction (fever, myalgia) after the first dose**: advise paracetamol. (Correct: a student said hypocalcaemia is commonest.) Denosumab is equally effective, SC, costlier, and causes hypocalcaemia (give calcium).
+- An Indian survey about 13 years ago showed most urologists did not follow bone-health guidelines.
+
+### Genetic testing
+- **Guidelines: all metastatic prostate cancer**, plus high-risk localised with family history, intraductal/ductal histology. In practice: discuss with patients who can afford PARP inhibitors later, and **insist with a strong family history or young age**.
+- **Germline mutations in about 12% (1 in 8) of metastatic patients**; germline + somatic DNA-repair mutations about 20–27%. **BRCA2** is the commonest.
+- Genes to test (actionable): **BRCA1, BRCA2, ATM** (± PALB2, CHEK2, CDK12) and mismatch-repair genes (**MSI-H/dMMR**, TMB). PTEN loss is prognostic. A small **HRR panel costs about ₹15–30,000**; full Foundation-type NGS about ₹3 lakh is unnecessary.
+- **Somatic vs germline:** test the **tumour tissue first** (finds both). If positive, do **germline testing on blood/buccal swab** to see whether family members are at risk. Variant allele frequency about 50% suggests germline; low VAF suggests somatic. **Baseline tissue is best** (biology changes by CRPC); otherwise biopsy a metastasis.
+- **Why test:** **PARP inhibitors** (olaparib, rucaparib, niraparib, talazoparib) in CRPC, best in **BRCA2**; **AMPLITUDE** (presented at ASCO 2025): **niraparib + abiraterone + ADT** improved outcomes in **HRR-mutated mHSPC**, the first reason to test at baseline. **Pembrolizumab** for MSI-H/dMMR. Cascade testing of relatives.
+
+### Prognosis
+- Depends on **volume** and **PSA response**. **SWOG 9346 (ADT alone): PSA at 7 months ≤0.2 → median OS about 75 months; 0.2–4 → 44 months; >4 → 13 months** (standard answer).
+- Median OS has risen: about 2 years with ADT alone (2005) → about 45 months (2016, better CRPC drugs) → about 5 years with docetaxel → **about 79 months with abiraterone**, and rising with ARPIs, Lu-PSMA, radium and PARP inhibitors.
+- **A 3-month PSA of 94 → 4 is good, not excellent.**
+
+### Follow-up in mHSPC
+- **Every 3 months:** PSA, clinical/urinary review, drug toxicity (abiraterone: LFT, K, sugar, BP; docetaxel: CBC, RFT).
+- **Imaging (PSMA PET) on PSA rise or symptoms**, and **about once a year even if PSA is low** (radiological progression with controlled PSA occurs, especially in 5+5, NE or non-secretors). Routine repeated imaging otherwise adds radiation without proven benefit.
+- **Time to CRPC** depends on depth of PSA response; roughly **1.5–3 years**.
+
+### Elderly
+- **90-year-old asymptomatic:** watchful waiting; symptomatic: ADT alone (2–4-year survival is common in low volume).
+
+---
+
+## 22. Acute presentations: cord compression, retention, haematuria, hydronephrosis, pain
+
+### Metastatic spinal cord compression (oncological emergency)
+- Patient on a stretcher with leg weakness: is it **true loss of power** (can't move toes) or **pain limiting movement**? **Duration** matters: power lost for hours to a day can recover; after 48–72 hours, or a week, it usually doesn't.
+- **Immediately:** **dexamethasone** (e.g. 10 mg IV stat then 4 mg 6-hourly; 8–16 mg/day) to reduce cord oedema; **urgent MRI whole spine**; **spine surgeon (neuro/ortho) referral** for decompression and stabilisation; **immediate castration**.
+- **Castration choice:** **orchiectomy** (castrate within hours; do it only with **histological proof**; a **prostate biopsy with frozen section** can be taken under the same anaesthesia as the spinal surgery) or **degarelix** (48–72 hours) if no biopsy yet. **Never an LHRH agonist alone** (flare). Bicalutamide 150 mg if nothing else is affordable.
+- **MRI decides surgery vs RT:** **spinal instability** (structural integrity lost) → **decompression and stabilisation**; **epidural soft-tissue mass with a stable spine → RT** (± surgery). If power plateaus after orchiectomy, decompression/stabilisation is still needed.
+- **Prognosis for limb recovery is guarded**; tell the family.
+- Back pain with spinal metastases but **no neurological signs and no cord compression on MRI**: no dexamethasone or spinal referral needed; any ADT method (even an agonist with cover) is acceptable. **Always state "no neurological deficit"** in such cases.
+- In such a patient also give bisphosphonate after dental check (osteoporosis on X-ray), calcium and vitamin D.
+
+### Retention / severe LUTS in metastatic disease
+- **Alpha-blocker** (may work less well in malignant glands but try it) + **immediate castration**.
+- **No role for 5-ARIs (dutasteride/finasteride)**: they block testosterone → DHT, and after castration there is no testosterone to convert.
+- **Trial without catheter about 3–4 weeks after starting ADT**; about 50% void after ADT alone.
+- **Channel TURP** if TWOC fails (in high volume, after chemotherapy cycles). **Don't do TURP routinely at the same sitting as orchiectomy**: give ADT a month to shrink the gland. **Exceptions:** **haematuria from the tumour**, a **complication** of obstruction (e.g. failed catheterisation, infection), or a patient unlikely to return (practical, not for the exam).
+- No fixed timeline for channel TURP; same indications as for BPH.
+
+### Haematuria from the prostate
+- ADT helps but slowly; the ladder: **clot evacuation + channel TURP with fulguration → haemostatic RT (works in 24–48 h) → prostatic artery embolisation**. Always evacuate clots if present.
+
+### Hydronephrosis / raised creatinine
+- Cause: tumour growing under the trigone or periureterically, or **nodal masses encasing the ureter**.
+- **Borderline creatinine:** start **orchiectomy or degarelix** and watch: the gland and nodes shrink over weeks.
+- If the kidney needs drainage (rising creatinine, infection, pain): **PCN** (preferred; retrograde DJ stenting is often impossible because tumour covers the orifice; antegrade stenting via PCN is easier). DJ stent where feasible (one class case: DJ stent for pain, later removed).
+- **CKD:** involve a nephrologist.
+- PCN tubes can be troublesome during chemotherapy.
+
+### Pain at metastatic sites
+- ADT and analgesics first. **Palliative RT** if analgesics fail: **8 Gy single fraction** (8–10 Gy; or 20 Gy/5, 15 Gy/5 for spine); benefit takes a few days. **Intent is pain relief, not survival** (unlike MDT). The "pelvic marrow" argument: avoid unnecessary wide-field RT that limits later chemotherapy.
+- **Radionuclides:** strontium-89 and samarium-153 were palliative and are largely abandoned. **Radium-223** (ALSYMPCA) improves OS in symptomatic bone-only CRPC. **Lu-177-PSMA / Ac-225-PSMA** are therapies, not just palliation (section 24).
+
+---
+
+## 23. Side effects of ADT and their management
+
+> ADT is "like a mutual fund": visible benefit, hidden risks, no guarantee; choose the right one for the patient, diversify, manage cost, and avoid unethical repeat injections.
+
+- About **40%** of prostate cancer patients receive ADT within 6 months of diagnosis. Testosterone acts on skin, liver, bone, brain, muscle, kidney and marrow, so side effects are wide. **ADT is not "free of side effects because it isn't chemotherapy".**
+- **The big three (everyone knows):** hot flushes (up to 80%), loss of libido, erectile dysfunction (up to 90%).
+- **What you see:** weight gain, gynaecomastia, loss of muscle mass and strength.
+- **What you don't see:** loss of bone density, **anaemia** (normochromic normocytic, about 90%), worse lipids, hypertension, CVD, diabetes.
+- **What the patient feels:** fatigue, lack of energy and initiative, depression, emotional lability, cognitive change, hot flushes, pain.
+
+| Side effect | Prevention / management |
+|---|---|
+| **Hot flushes** | Cool environment, loose clothing, fans, cold drinks; **megestrol acetate / cyproterone** (most effective), **venlafaxine/SSRIs, gabapentin/pregabalin**; transdermal oestradiol; intermittent ADT if disease allows. 15–20% complain in clinic; more if asked (89% in trials) |
+| **Flare** (agonists) | Antiandrogen cover 2–4 weeks (above) |
+| **Sexual dysfunction** | Counsel the patient **and partner**; PDE5i, vacuum device, intracavernosal injections; intermittent ADT; bicalutamide monotherapy preserves some function (not for M1); transdermal oestradiol; psychosexual therapy |
+| **Bone loss** | Calcium, vitamin D, exercise, DEXA/FRAX, bisphosphonate or denosumab if osteoporotic (section 21) |
+| **Anaemia** | Treat only if symptomatic/severe (Hb about 8): iron, B12, folate; erythropoiesis-stimulating agents if erythropoietin low |
+| **Gynaecomastia / mastodynia** | Commoner with antiandrogens; **prophylactic breast-bud RT**, **tamoxifen**, mastectomy or liposuction |
+| **Sarcopenic obesity** | Lean mass falls, fat rises with **BMI unchanged**; resistance exercise |
+| **Metabolic syndrome / diabetes / dyslipidaemia** | **Exercise is the main remedy**; statins, diabetes control; screen sugar and lipids |
+| **Cardiovascular** (about 16% higher CAD risk after about 4 months) | **ABCDE:** Awareness and Aspirin, Blood pressure, Cholesterol and Cigarettes, Diabetes and Diet, Exercise; antagonist in pre-existing CVD |
+| **Cognitive decline, depression, anxiety** | Recognise and refer; avoid enzalutamide in cognitive impairment |
+| **Fatigue** | Exercise |
+
+- **Treatment should be individualised** on duration and risk–benefit; involve the partner in counselling.
+
+---
+
+## 24. Castration-resistant disease (CRPC)
+
+### Definition (EAU)
+- **Castrate testosterone (<50 ng/dL / 1.7 nmol/L)** plus either:
+  - **Biochemical progression:** **three consecutive PSA rises at least 1 week apart, two of them ≥50% above the nadir, with PSA >2 ng/mL**; or
+  - **Radiological progression:** **≥2 new bone lesions** on bone scan, or soft-tissue progression by **RECIST** (≥20% increase in the sum of diameters, e.g. 10 → 12 mm).
+- **PCWG3** (trials): PSA rise **≥25% and ≥2 ng/mL above the nadir**, confirmed ≥3 weeks later; progression is dated from when the rise **started**. Chart PSA at every visit so you know the nadir.
+- (Correct: Vijay said "EAU: two consecutive rises of 0.2 ng/mL a month apart"; that is the BCR-after-RP definition, not CRPC. The class also said "three consecutive rises" as the "ASTRO" definition; ASTRO is a post-RT BCR definition.)
+- Clinical progression (symptoms) also counts. Usual time to CRPC about 1.5–3 years.
+- Don't call a PSA rise on ADT "biochemical recurrence"; call it **serological/biochemical progression**, then **confirm radiological progression** (PSMA PET), because treatment differs.
+- **First steps:** confirm castrate testosterone; **anti-androgen withdrawal** if on bicalutamide (some respond); stop thinking of combined androgen blockade; continue ADT lifelong.
+- **PSA response** to most CRPC drugs is about **40–50%**, but **radiological shrinkage only about 10%**: CRPC is a sad story; set realistic goals.
+
+### Non-metastatic CRPC (nmCRPC)
+- Rising PSA on ADT, no metastases on **conventional imaging**. If **PSA-DT ≤10 months**, add an AR inhibitor: **apalutamide (SPARTAN), enzalutamide (PROSPER), darolutamide (ARAMIS)**: all improve **metastasis-free survival and OS** (absolute OS gain about 7–8% at 4 years, median gain about 10 months as quoted). **PSA-DT >10 months:** observation is acceptable (spares side effects).
+- PSMA PET often finds metastases these trials could not see; most people treat visible metastases as metastatic disease (grey zone).
+- This category shrinks as more men receive an ARPI in the HSPC phase.
+
+### Metastatic CRPC (mCRPC): treatment by what was used before
+| Prior treatment | Options |
+|---|---|
+| **No docetaxel, no ARPI** (ADT only) | **Abiraterone or enzalutamide**, **docetaxel**, **radium-223** (symptomatic bone-only, no visceral), **sipuleucel-T** |
+| **Prior ARPI, no docetaxel** (commonest today) | **Docetaxel**; **PARP inhibitor** if BRCA/HRR mutated; **Lu-177-PSMA** (PSMAfore); **radium-223**. Switching abiraterone ↔ enzalutamide works poorly (cross-resistance; only retrospective data). If unfit for docetaxel, **capecitabine is not an alternative** (more toxic, no benefit) |
+| **Prior docetaxel, no ARPI** | **Abiraterone or enzalutamide** (COU-AA-301, AFFIRM), **cabazitaxel**, PARP inhibitor if mutated |
+| **Prior docetaxel and ARPI** | **Lu-177-PSMA-617 (VISION, TheraP)** if PSMA-avid on PSMA PET; **cabazitaxel (CARD**: rPFS 8.0 vs 3.7 months vs switching ARPI); **PARP inhibitor (PROfound: olaparib)**; **radium-223**; **pembrolizumab** if MSI-H/dMMR or TMB-high; docetaxel rechallenge; platinum for NE; palliative care |
+
+- **Docetaxel rechallenge:** medical oncologists put another drug between two chemotherapies so cells regain sensitivity; no firm guideline.
+- **Average OS gain in CRPC is small (about 2–4 months with each agent: abiraterone, docetaxel, enzalutamide)**, far smaller than adding the same drugs in HSPC (where ADT alone ~30 months → triplet ~60 months). So: **use intensive therapy early (HSPC) in fit patients; in CRPC, give these drugs only if the patient is fit enough to tolerate them.** Fitness falls as disease progresses.
+- **Radium-223** is an alpha emitter for bone metastases; it can suppress marrow and limit later chemotherapy; not with visceral metastases.
+- **Sipuleucel-T:** autologous dendritic-cell immunotherapy; OS benefit, no PSA response; not available in India.
+- **MSI-H** occurs in about 3–5% of prostate cancers. (Correct: the oncologist quoted 10–15%.)
+- **Neuroendocrine conversion:** biopsy a progressing lesion; **etoposide–platinum (or carboplatin–cabazitaxel)**.
+- **Lu-PSMA and visceral mets:** possible if lesions take up PSMA; visceral lesions often don't.
+
+### DNA repair and PARP inhibitors (the concept)
+- **Single-strand breaks** are repaired by base-excision repair (PARP), nucleotide-excision repair and mismatch repair (dMMR → sensitive to immunotherapy). **Double-strand breaks** (lethal) are repaired by **homologous recombination (BRCA1/2, ATM, PALB2, CHEK2, CDK12…)** or non-homologous end joining.
+- **PARP inhibition** stops single-strand repair → breaks become double-strand → cells lacking HR (BRCA-mutated) die = **synthetic lethality**.
+- Terms: **DDR** (DNA damage response), **HRR** (homologous recombination repair genes), **HRD** (homologous recombination deficiency).
+- **BRCA2 responders do best** (about 43% radiological response, 50% PSA response in TRITON2/TOPARP even after ARPI and taxane); ATM, CHEK2, CDK12 respond far less (about 10–30%).
+- Trials: **PROfound** (olaparib after ARPI), **TRITON2/3** (rucaparib), **PROpel** (olaparib + abiraterone first-line), **TALAPRO-2** (talazoparib + enzalutamide), **MAGNITUDE** (niraparib + abiraterone), **AMPLITUDE** (niraparib + abiraterone in HRR-mutated mHSPC). Combinations aim to avoid docetaxel; more approvals expected.
+- **Genomic testing in CRPC:** HRR panel (BRCA1/2, ATM etc.) + MMR genes; Indian labs do it for ₹20–30,000; companion diagnostic (Foundation) costs about ₹3 lakh.
+
+### General CRPC care
+- Discuss **goals of therapy** and patient expectations; start **bone-modifying agents** (zoledronic acid 4 mg 3–4-weekly or denosumab 120 mg 4-weekly) after dental check; **early palliative care** referral.
+- **PSA frequency in CRPC:** asymptomatic, small rise → recheck at 3 months; big jump (e.g. 3 → 13) → recheck in 1 month. **Same lab every time** (assays differ; some cheap analysers cannot read above 100).
+- **Case (72-year-old, high volume, orchiectomy + abiraterone):** nadir 0.346 at 6 months; abiraterone stopped after a year for LV dysfunction (switched to enzalutamide); PSA 3.11 at 2 years (doubling time <3 months) with liver disease progression → mCRPC exposed to ADT, abiraterone and enzalutamide → next is docetaxel if fit (unlikely), Lu-PSMA if avid, PARP if mutated, palliative care.
+
+---
+
+## 25. All the cases at a glance
+
+| Case | Key findings | Teaching / management |
+|---|---|---|
+| 71 M, PSA 254, GS 4+5, pelvic + retroperitoneal nodes, catheter | N1 M1a, no bone mets = **low volume** | Limited biopsy, no pre-biopsy MRI; PSMA PET; orchiectomy + abiraterone; RT to prostate at 3–6 months; DEXA, Ca/vit D; genetics discussion; alpha-blocker, TWOC at 3–4 weeks |
+| Same patient, many bone mets on PSMA | High volume | Triplet (ADT + docetaxel + abiraterone/darolutamide) if fit; no RT to prostate |
+| 64 M, PSA 13.3 → 10.1, f/t 0.16, 42 cc, IPP | PI-RADS 4 bilateral PZ apex; 4+3 right, >60% cores | EAU intermediate / NCCN unfavourable intermediate; PSMA: node SUV 2.9 judged by size; **counsel RP and RT equally**; RARP chosen: SHIM, Kegel, nerve sparing decided by MRI/PNI; follow-up and margins discussion; RAVES/RADICALS |
+| 74 M, PSA 31, hard nodular gland both lobes, mucosa free | Suspected locally advanced | Debate: MRI then biopsy (defensible) vs biopsy first; **no PSMA before biopsy**; 4+5, lung nodules not PSMA-avid → review with radiologist; high-risk locally advanced: ADT + abiraterone + RT, or selected RP; right HUN: castration then PCN/stent |
+| 72–75 M, post-TURP 10 yr, PSA 34, left hard nodule | MRI T3b (left SV), PI-RADS 5; 4+4 left | High risk (NCCN very high: T3b); MRI for local staging not to decide biopsy; fusion biopsy not indicated; RP (multimodal) vs RT + long ADT; obstructed → alpha-blocker, uroflow, channel TURP, wait 8 weeks before RT; SPCG-15 |
+| 68 M, back/hip pain, PSA 25, hard right nodule | PI-RADS 5 with NVB/SV; 4+4 + PNI; PSMA acetabulum/pubis | M1b low volume; ADT + ARPI (enzalutamide if diabetic); all three ADT options; palliative RT only if analgesics fail; DEXA |
+| 78 M, PSA 21, hard gland, WBC in urine | MRI T3c/bilateral SV, 4+3 / 5+3; PSMA subcentimetric pelvic/mesorectal nodes | **cT3b N1 very high risk**; life expectancy >5 yr: ADT + EBRT ± brachy boost (± abiraterone) or multimodal RP; <5 yr: observation/ADT/RT; at 78 favour ADT + RT; WW definition |
+| 84 M, firm gland, PSA 60, f/t 11.9%, right HUN | 5+4, diffuse pelvic nodes encasing ureter | Free PSA useless; PSA in 84-year-old only after shared decision; PSMA first (not MRI) given high suspicion of mets; orchiectomy + abiraterone; DJ stent; repeat PSMA |
+| 80 M, LUTS 1 month, benign DRE, PSA 14.8, PI-RADS 4 PZ | Pus cells in urine | **BPH first in differential**; PSA in 80-year-old needs life-expectancy discussion; USPSTF; culture/treat UTI before biopsy; 3+4 (or 4+3) left, unfavourable intermediate; PNI significance; LVI not useful; staging PSMA (or CT + bone scan) |
+| 77 M (from Dubai), PSA 13.3, hard nodular gland | MRI right PZ lesion; 4+3 (70% pattern 4), PNI | Primary pattern 4 → metastatic work-up; ASAP/HGPIN rules; TP vs TRUS; age 77 fit: RARP vs RT + 6 months ADT vs WW; uroflow 4.9 mL/s → treat obstruction first if RT |
+| 61 M, haematuria, PSA 8.7 rising, left staghorn | 3+3, single lesion on PSMA | Treat **stone (PCNL) first**; AS ideal for GG1 at 61 if criteria met; genomic tests (Decipher, Oncotype, Prolaris); patient wanted surgery → RP after PCNL |
+| 70 M, LUTS, diabetes 15 yr, hard grade 3 gland, PSA 29 | PI-RADS 4 anterior apex; 18 cores, 4/6 sites 3+3 | Broad differential (neuropathic bladder); unfavourable intermediate (T2c + >50% cores); PSMA for staging; stone handled in post-biopsy gap or later |
+| 52 M doctor, PSA 11.5 rising, small nodule, PI-RADS 3, 1 core 3+3 <5% | Low risk | **AS** with protocol and counselling; ProtecT |
+| 83 M, phimosis, TURP + circumcision, 1% 3+3 | T1a | Watchful waiting |
+| 62 M, retention, 110 g gland, PSA 8 | 6 cores/side few for size; low PSAD | Manage as BPH + AS; no LHRH; no capsule-only TURP |
+| 72 M, high-volume mHSPC, CABG, creatinine 1.57, cord compression | Lower-limb weakness, MRI cord compression | Dexa, MRI, spine surgeon, **orchiectomy** with prostate biopsy/frozen section; zoledronic acid after dental check; abiraterone (not triplet: unfit); later LV dysfunction → enzalutamide; PSA 0.346 → 3.11 at 2 years → mCRPC (section 24) |
+| 72 M, high volume (PSMA: bone, liver, nodes), creatinine 1.57 | — | Fitness/CGA; ADT + abiraterone or enzalutamide (± docetaxel if fit); creatinine not a docetaxel contraindication |
+| 67 M, PSA 47, hard nodular grade 3, MRI PI-RADS 4 + SV | 5+5, 10/12 cores; PSMA multiple bone mets | High-volume mHSPC; MRI justified only for local staging (PSA not in hundreds); systematic 12-core enough; triplet if fit; genetics if affordable |
+| 71 M, hard fixed gland, rectal mucosa fixed (T4), PSA 41 | 5+5; non-regional nodes only | Skip MRI; biopsy; baseline PSMA to judge response; low-volume M1a: ADT + abiraterone; RT to prostate only if rectum is free |
+| 68 M, high-risk 4+5, pT3b, non-focal margins ≥3 mm, pN0 (11 nodes) | ypT3b (prior agonist doses) | Adjuvant vs early salvage RT; PSA at 6 weeks; EAU pN1 options; BCR and PSA persistence definitions; EMBARK |
+
+---
+
+## 26. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| PSA half-life | **2–3 days** |
+| When to check PSA after RP | **6 weeks** (undetectable) |
+| PSA persistence | ≥0.1 ng/mL at 4–8 weeks after RP |
+| BCR after RP | >0.2 ng/mL, confirmed rising (EAU; AUA ≥0.2 confirmed) |
+| BCR after RT | **Phoenix: nadir + 2 ng/mL**; old ASTRO = 3 consecutive rises |
+| Castrate testosterone | **<50 ng/dL (1.7 nmol/L)**, ideally <20 |
+| PSA density cut-off | **0.15 ng/mL/cc** (use in PI-RADS 3) |
+| Free/total PSA | Useful in 4–10 grey zone; <10% high risk, >25% benign |
+| 4Kscore components | Total PSA, free PSA, intact PSA, hK2 |
+| PHI formula | (p2PSA / fPSA) × √tPSA |
+| Main protein binding PSA | α1-antichymotrypsin |
+| USPSTF | 55–69 grade C (shared decision); ≥70 grade D |
+| csPCa definition | GS ≥7 (3+4), volume ≥0.5 cc, or EPE |
+| PI-RADS version | **v2.1 (2019)** |
+| Dominant sequence PZ / TZ | **DWI** / **T2** |
+| DCE role | Upgrades PZ 3 → 4 only; none in TZ |
+| ADC strongly favouring cancer | <500 (markedly low <600) |
+| Wait after biopsy for MRI | ≥6 weeks |
+| Wait after biopsy for RP | 4–6 weeks |
+| Wait after TURP for RP | ~3 months (MRI first) |
+| Wait after TURP before RT | ~8 weeks (2–3 months) |
+| Trials for MRI before biopsy | PROMIS, PRECISION, 4M, MRI-FIRST |
+| PSMA vs conventional (proPSMA) | Accuracy 92% vs 65% |
+| Why not FDG PET | Low glucose metabolism; only for NE/small-cell |
+| Gleason pattern 4 | Fused, poorly formed, **cribriform, glomeruloid** |
+| Biopsy Gleason | Most common + highest |
+| Grade group 4 / 5 | GS 8 / GS 9–10 |
+| Significance of PNI | Possible EPE → caution with ipsilateral nerve sparing |
+| T1a / T1b / T1c | ≤5% TURP / >5% TURP / needle biopsy |
+| T3a / T3b | EPE (or microscopic bladder neck) / SV invasion |
+| M1a / M1b / M1c | Non-regional nodes / bone / visceral |
+| Risk group rule | Low & very low: all (AND); others: any (OR) |
+| NCCN unfavourable intermediate | 2–3 IRFs, or GG3, or ≥50% cores positive |
+| CHAARTED high volume | ≥4 bone mets with ≥1 outside spine/pelvis, or visceral |
+| LATITUDE high risk | ≥2 of: GS ≥8, ≥3 bone lesions, visceral mets |
+| AS candidates | GG1 (± selected GG2), life expectancy >10 yr; never GG3 |
+| AS trigger PSA-DT | <3 years |
+| ProtecT 15 yr | Equal (low) PC mortality; more mets with monitoring |
+| Trifecta | Continence + potency + no BCR |
+| Pentafecta | Trifecta + negative margins + no complications |
+| Main continence factors in RP | Maximal urethral length, bladder neck sparing |
+| Extended PLND count | ≥10–14 nodes; ±common iliac to ureteric crossing |
+| Hypofractionated RT | 60 Gy/20 or 70 Gy/28 (CHHiP, PROFIT) |
+| LDR seed isotopes | I-125, Pd-103 (HDR = Ir-192) |
+| ADT with RT | 4–6 months (UIR); 18–36 months (high risk) + abiraterone 2 yr (STAMPEDE) |
+| Early salvage RT trigger | PSA 0.1–0.2 (RAVES, RADICALS, GETUG-AFU 17) |
+| pN1 observation criteria | ≤2 nodes and PSA <0.1 |
+| EMBARK | Enzalutamide + leuprolide in high-risk BCR (PSA-DT ≤9 months) |
+| SPCG-15 | RP vs RT + ADT in locally advanced T3–4 N0 |
+| Orchiectomy castration time | 6–12 hours |
+| Degarelix dose | 240 mg loading, 80 mg monthly SC; castrate 96% by day 3 |
+| Relugolix dose | 360 mg loading, 120 mg daily (HERO) |
+| Flare cover | Bicalutamide 50 mg OD for 2–4 weeks |
+| Bicalutamide monotherapy dose | 150 mg (not for M1) |
+| Intermittent ADT M1 trial | SWOG 9346: non-inferiority not shown |
+| Abiraterone mechanism | CYP17 (17α-hydroxylase + 17,20-lyase) inhibitor |
+| Abiraterone dose | 1 g OD empty stomach + prednisolone 5 mg |
+| Enzalutamide / apalutamide / darolutamide | 160 mg OD / 240 mg OD / 600 mg BD |
+| Docetaxel dose | 75 mg/m² 3-weekly × 6 |
+| Triplet trials | PEACE-1 (abiraterone), ARASENS (darolutamide) |
+| RT to prostate in mHSPC | STAMPEDE arm H: low volume only (55 Gy/20 or 36 Gy/6) |
+| nmCRPC trials | SPARTAN (apalutamide), PROSPER (enzalutamide), ARAMIS (darolutamide) |
+| CRPC definition (EAU) | Castrate T + 3 rises ≥1 week apart, 2 ≥50% over nadir, PSA >2; or ≥2 new bone lesions / RECIST |
+| PCWG3 PSA progression | ≥25% and ≥2 ng/mL above nadir |
+| Lu-PSMA trials | VISION, TheraP (PSMAfore pre-taxane) |
+| Cabazitaxel trial | CARD |
+| PARP trials | PROfound, TRITON, PROpel, TALAPRO-2, MAGNITUDE, AMPLITUDE (mHSPC) |
+| Germline DNA-repair mutation rate (M1) | ~12% (1 in 8), BRCA2 commonest |
+| Zoledronic acid: osteoporosis vs CRPC | 5 mg yearly vs 4 mg every 3–4 weeks |
+| Denosumab: osteoporosis vs CRPC | 60 mg 6-monthly vs 120 mg 4-weekly |
+| Commonest zoledronate side effect | Acute-phase reaction (fever, myalgia) |
+| Strong family history | Father/brother with PCa <60 or dying of PCa |
+| SWOG 9346 7-month PSA | ≤0.2 → OS ~75 mo; 0.2–4 → 44; >4 → 13 |
+| Cord compression drugs | Dexamethasone; orchiectomy or degarelix, never agonist alone |
+| Palliative RT dose for bone pain | 8 Gy single fraction |
+
+---
+
+## 27. Exam technique
+
+- **History fast, investigations in one go, then stratify risk, then counsel, then treat, then follow up.** Don't get stuck in history and basics.
+- **Diagnosis from history:** "BOO, probably prostatic, benign or malignant". Don't say "BPH" (histological) or "BPO" on history alone.
+- **Say less, defend everything.** Every word opens a new line of questioning (e.g. saying "fusion biopsy" or "LFT" invites "indications?"). If the examiner disagrees, say "yes sir", step back and move on.
+- **Ask investigations in one sentence:** e.g. *"CBC, creatinine, urine routine/culture, PSA, USG KUB with PVR and uroflowmetry"* in a LUTS patient; *"biopsy for diagnosis plus PSMA PET for staging plus fitness work-up"* in suspected metastatic disease.
+- **Justify ultrasound** as an extension of clinical examination; **justify MRI** before biopsy (avoid biopsy, target, local staging), and skip it only in obvious T4/metastatic disease where RP is out.
+- **Biopsy first, PSMA after.** No PSMA PET before histological proof in the exam.
+- **Read a scan systematically** and comment on all relevant organs; describe a nodule with side and size; describe MRI with zone, level, size, PI-RADS, EPE, SV, NVB, rectum, nodes.
+- **Stratify out loud** (NCCN and EAU), remembering AND for low risk and OR for the rest. Then metastatic work-up if not low risk.
+- **Counsel RP and RT equally** for localised disease, with numbers (continence, potency, toxicities), trifecta/pentafecta, and patient choice. Mention the radiation oncologist and MDT.
+- **Multimodal counselling** = more treatments + more cost + combined side effects.
+- **Obstructed patient for RT:** alpha-blocker + ADT → uroflow → channel TURP → wait 8 weeks → RT. Memorise this sentence.
+- **Use precise terms:** "biochemical recurrence" only after definitive treatment; "castration resistance/progression" on ADT; "IPP" not "median lobe"; "voiding/storage" not "obstructive/irritative"; testosterone in ng/dL.
+- **Quote trials and references** (ProtecT, STAMPEDE, CHAARTED, LATITUDE, PEACE-1, ARASENS, RAVES/RADICALS, SPCG-15, EMBARK, proPSMA, PROMIS/PRECISION). Don't say "Campbell" as a reference when the examiner wants a paper.
+- **When uncertain, fall back on institutional practice:** *"In our institute we do…"*. It is a safe exit for TRUS vs TP, PSMA for low risk, open vs robotic.
+- **Elderly patients:** always estimate life expectancy (family longevity, comorbidity, G8/CGA) before advising PSA, biopsy or radical treatment; know AS vs WW clearly.
+- **Know whole-number doses** of ADT drugs, ARPIs, docetaxel, zoledronic acid and denosumab, and the cost range in India; affordability decides many choices.
+- **Attend and answer live**, and write down the model answers taught (e.g. the RP-vs-RT justification, the channel-TURP sentence, the MRI defence) and use them word for word.
