@@ -557,7 +557,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - IGCCCG **good risk: 3 × BEP (or 4 × EP if bleomycin is contraindicated)**; **intermediate risk: 4 × BEP** (or 4 × VIP).
 
 ### Post-chemotherapy residual mass in seminoma
-- Residual masses are common (60–80%); 50–60% resolve over 13–18 months; histology is necrosis in ~90%.
+- Residual masses are common (60–80%); 50–60% resolve over 13–18 months; histology is necrosis in ≈90%.
 - **Mass < 3 cm with normal markers:** surveillance.
 - **Mass > 3 cm:** **FDG-PET at ≥ 6 weeks** (6–8 weeks; earlier scans give false positives from inflammation) — negative → surveillance; positive → biopsy/resection or second-line chemotherapy. Some masses regress up to 12 weeks; repeat imaging.
 - **Surgery for seminoma residual masses is difficult** (dense desmoplastic reaction, high morbidity); teratoma is much less of a concern than in NSGCT. RT to the residual mass has no role.
@@ -722,7 +722,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
   - **Bench (ex vivo):** clamp, remove the testis and do micro-TESE on the specimen in an adjoining theatre (like a transplant bench surgery), on ice.
   - Sperm are used for ICSI; malignancy is not transmitted to the child through these sperm.
 - **After chemotherapy:** spermatogonia are most sensitive (Leydig cells relatively resistant), so counts fall to a nadir at about 14 months; recovery depends on the pre-chemotherapy semen quality — with normal pre-treatment counts 75–80% recover within 2 years (about 50% at 2 years, 80% at 5 years); 20–30% remain permanently infertile. Cisplatin effects are mostly reversible; cyclophosphamide damage is permanent.
-- **Pregnancy rates after treatment (Pratik Shah):** chemotherapy 15%, RT 30%, surveillance 70% (others report higher).
+- **Pregnancy rates after treatment:** **(standard answer)** chemotherapy 15%, RT 30%, surveillance 70% (others report higher).
 - **Counselling a couple who want a child 2–3 years after chemotherapy:** they can go ahead; the risk of malformation in the child is not significantly increased (many advise waiting 6–12 months after chemotherapy because of sperm DNA damage) **(standard answer)**; but the **son has a higher (about 4–6×) risk of testicular cancer** because of the paternal history. There is no reliable test to predict it (12p gain is a tumour marker, not a screening test); routine antenatal screening as usual.
 - **Loss of antegrade ejaculation after RPLND:** sympathomimetics (imipramine, pseudoephedrine) to convert retrograde to antegrade ejaculation **(standard answer)**; **post-ejaculatory urine collection** (alkalinised urine, centrifuged) to retrieve sperm; electroejaculation; or **testicular sperm extraction (TESA/TESE) with ICSI/IVF**.
 - **Erectile function is not affected by RPLND** (erection is parasympathetic, pelvic); after bilateral orchidectomy it depends on TRT.
@@ -731,13 +731,13 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 
 ## 22. Special situations: bilateral tumours, Leydig cell tumour, lymphoma, burnt-out primary, paediatric tumours
 
-### Bilateral tumours (synchronous ~ 1–2%)
+### Bilateral tumours (synchronous ≈ 1–2%)
 - Options to discuss: bilateral radical orchidectomy; radical orchidectomy on the larger side and **testis-sparing surgery** (frozen section) on the smaller side if criteria are met; right orchidectomy, await HPE, then decide the left.
 - Counsel about **fertility (sperm banking, onco-TESE)** and **lifelong testosterone replacement** — the two things forgotten when doing bilateral orchidectomy.
 
 ### Leydig cell tumour
 - Commonest sex cord-stromal tumour; may secrete testosterone (high testosterone, low/normal LH/FSH) or oestrogen (gynaecomastia, loss of libido, ED, infertility); precocious puberty in boys.
-- Mostly benign (~10% malignant: size > 5 cm, necrosis, infiltrative margins, LVI, mitoses, atypia) **(standard answer)**.
+- Mostly benign (≈10% malignant: size > 5 cm, necrosis, infiltrative margins, LVI, mitoses, atypia) **(standard answer)**.
 - Markers (AFP, hCG) are normal and not useful for follow-up; follow with testosterone and imaging.
 - Malignant Leydig/Sertoli tumours are **chemo- and radio-resistant**: surgery (orchidectomy ± RPLND) is the only treatment. If imaging shows enlarged nodes → RPLND; if imaging is clean → observe (no clear guidelines).
 - Small lesions: testis-sparing surgery with frozen section is acceptable.
@@ -786,14 +786,14 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 > **Provisional diagnosis & differentials:** left testicular tumour (GCT); tense tunica vaginalis hydrocele; chronic epididymo-orchitis; (TB orchitis — usually epididymal with sinuses).
 
 ### Work-up and what happened
-- **OPD tests:** CBC, creatinine, urine routine, **AFP, β-hCG, LDH**, high-frequency USG scrotum with Doppler; USG abdomen. Hb 12, creatinine 1.02, urine normal; AFP 1.24 (normal), β-hCG 6.5 (minimally raised; normal < 5), LDH 633 (raised; normal ~100–300).
+- **OPD tests:** CBC, creatinine, urine routine, **AFP, β-hCG, LDH**, high-frequency USG scrotum with Doppler; USG abdomen. Hb 12, creatinine 1.02, urine normal; AFP 1.24 (normal), β-hCG 6.5 (minimally raised; normal < 5), LDH 633 (raised; normal ≈100–300).
 - **USG:** left testis replaced by an 8.5 × 5.6 cm heterogeneous, moderately vascular solid mass with small cystic spaces and calcification; left epididymis not seen; right testis normal; grade 2–3 fatty liver, no nodes on USG.
   - Increased vascularity without pain/fever does not mean infection: chronic epididymo-orchitis does not produce a large solid mass replacing the testis.
 - **CT (outside, reviewed):** 8.2 × 6.8 cm heterogeneously enhancing left scrotal mass; **few small non-calcified left para-aortic nodes, largest 15 × 13 mm** → cN1.
 - **Sperm banking** counselled (married, no children — and even if he had two children, counsel and document).
 - **Left radical inguinal orchidectomy** (cord clamped at the deep ring first; Prolene marker on the stump).
 - **HPE:** mixed GCT — classical seminoma 70% + yolk sac tumour 30%; rete testis not involved, no LVI, tunica intact, cord margin free → **pT1**. Reviewed and confirmed. **Any non-seminoma element → treat as NSGCT** (even with a normal AFP).
-- **Staging:** repeat markers after 4 half-lives (~4 weeks); with para-aortic nodes ≤ 2 cm → **clinical stage IIA**. If markers normal (S0) → options: **surveillance with repeat CT at 6–8 weeks, or nerve-sparing RPLND**; if markers raised → **chemotherapy (3 × BEP)**. Cure rates with RPLND or chemotherapy are similar.
+- **Staging:** repeat markers after 4 half-lives (≈4 weeks); with para-aortic nodes ≤ 2 cm → **clinical stage IIA**. If markers normal (S0) → options: **surveillance with repeat CT at 6–8 weeks, or nerve-sparing RPLND**; if markers raised → **chemotherapy (3 × BEP)**. Cure rates with RPLND or chemotherapy are similar.
 - The patient was **lost to follow-up** and returned **after 1.5 years with severe left flank pain**.
   - Causes of left flank pain here: nodal mass obstructing the ureter (hydronephrosis), psoas infiltration, back pain from nodes.
   - Ask for **creatinine** and CT chest/abdomen/pelvis (and USG for hydronephrosis).
@@ -992,7 +992,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 - **Right high inguinal orchidectomy** after anaesthetic fitness. HPE: NSGCT — yolk sac 50%, embryonal carcinoma 40%, teratoma 10%; LVI present.
 - **Which risk classification?** Not the stage I factors (LVI/EC) — those are only for N0 disease. With nodes on CT and markers in the thousands, use **IGCCCG → intermediate risk (S2 AFP 1,000–10,000)**.
 - **Treatment: 4 × BEP** (intermediate risk) — always name the regimen and cycles. Markers just before chemotherapy are the ideal baseline for risk and response.
-- **After 4 cycles:** markers near-normal; CT: interaortocaval node 3.1 × 1.8 cm **and new paracaval and precaval nodes (~5 cm) extending along the common iliac arteries** → **progression with normal markers** → suspect teratoma (chemoresistant) / growing teratoma.
+- **After 4 cycles:** markers near-normal; CT: interaortocaval node 3.1 × 1.8 cm **and new paracaval and precaval nodes (≈5 cm) extending along the common iliac arteries** → **progression with normal markers** → suspect teratoma (chemoresistant) / growing teratoma.
 - **Plan:** **open, full bilateral template PC-RPLND**. Nerve sparing is difficult (bilateral disease); **never compromise oncological outcome for function** — sacrifice nerves harbouring tumour.
 
 ### Survivorship questions on this case
@@ -1192,7 +1192,7 @@ Compiled from the testicular tumour classes (stage I NSGCT and seminoma; stage I
 | Stage IIA seminoma? | RT 30 Gy para-aortic + ipsilateral iliac, or 3 × BEP / 4 × EP |
 | Residual seminoma mass > 3 cm? | PET at ≥ 6 weeks; PET positive → biopsy/treat; negative → observe |
 | Residual NSGCT mass > 1 cm, normal markers? | PC-RPLND (full bilateral template) |
-| Histology of PC-RPLND specimens? | Necrosis/fibrosis ~ 45%, teratoma ~ 40%, viable GCT ~ 15% |
+| Histology of PC-RPLND specimens? | Necrosis/fibrosis ≈ 45%, teratoma ≈ 40%, viable GCT ≈ 15% |
 | Growing teratoma syndrome? | Growing mass with normal/falling markers during chemotherapy; treat by surgery |
 | Nerves preserved in nerve-sparing RPLND? | Sympathetic postganglionic fibres (L1–L4) and the hypogastric plexus — for antegrade ejaculation |
 | Partial orchidectomy criteria? | Solitary testis or bilateral tumours, < 30% volume/< 2 cm, normal testosterone |

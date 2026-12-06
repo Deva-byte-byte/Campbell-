@@ -75,7 +75,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 - Age (fertility falls after 35, important for ART), menstrual regularity, previous pregnancies or miscarriages (recurrent pregnancy loss → genetic tests and sperm DNA fragmentation), gynaecological evaluation (ovulation, tubal patency, AMH) **(standard answer)**.
 
 ### Past medical history (Pratik Shah list) (standard answer)
-- Diabetes (ED, retrograde ejaculation); **mumps after puberty** (orchitis → atrophy); recurrent UTI, STD, epididymitis (obstruction); **febrile illness in the last 3 months** (temporary fall in spermatogenesis); **recurrent respiratory infections/sinusitis/bronchiectasis** (Kartagener, CF); chemotherapy (dose-dependent; DNA damage up to 2 years) and radiotherapy (> 12 Gy can cause permanent azoospermia; Leydig function usually preserved up to ~ 24 Gy); TB.
+- Diabetes (ED, retrograde ejaculation); **mumps after puberty** (orchitis → atrophy); recurrent UTI, STD, epididymitis (obstruction); **febrile illness in the last 3 months** (temporary fall in spermatogenesis); **recurrent respiratory infections/sinusitis/bronchiectasis** (Kartagener, CF); chemotherapy (dose-dependent; DNA damage up to 2 years) and radiotherapy (> 12 Gy can cause permanent azoospermia; Leydig function usually preserved up to ≈ 24 Gy); TB.
 - Puberty: age, normal development (delayed puberty — hypogonadotropic hypogonadism, Kallmann — anosmia).
 
 ### Surgical history (standard answer)
@@ -253,7 +253,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 | Leucocytospermia | > 1 million leucocytes/mL |
 | OAT | Combined oligo-astheno-teratozoospermia |
 
-### Limitations of semen analysis (Pratik Shah) (standard answer)
+### Limitations of semen analysis (standard answer)
 - Wide biological variation; stress of collection; men with abnormal parameters can still conceive and men with normal parameters may not (normal analysis does not test sperm function or DNA integrity).
 
 ---
@@ -269,7 +269,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 | Androgen excess | Low | Low | High | Leydig cell tumour, CAH, anabolic steroids |
 | Isolated FSH rise | High | Normal | Normal | Isolated germinal epithelial failure (Sertoli-cell-only pattern) |
 
-- Typical normal ranges (laboratory-dependent) **(standard answer)**: FSH ~ 1.5–12.4 IU/L; LH ~ 1.7–8.6 IU/L; total testosterone ~ 300–1,000 ng/dL (< 12 nmol/L ≈ 350 ng/dL is low per EAU); prolactin < 15–20 ng/mL.
+- Typical normal ranges (laboratory-dependent) **(standard answer)**: FSH ≈ 1.5–12.4 IU/L; LH ≈ 1.7–8.6 IU/L; total testosterone ≈ 300–1,000 ng/dL (< 12 nmol/L ≈ 350 ng/dL is low per EAU); prolactin < 15–20 ng/mL.
 - **FSH reflects spermatogenesis (Sertoli cell inhibin B feedback):** a normal FSH does not guarantee normal spermatogenesis (maturation arrest can have a normal FSH); **FSH > 2 × the upper limit suggests primary testicular failure** **(standard answer)**.
 - A **marginally raised FSH** is compatible with a varicocele benefiting from surgery; a **very high FSH** means an intrinsic testicular defect and varicocelectomy is unlikely to help.
 - **Why is FSH raised in a man with a varicocele and azoospermia?** Long-standing varicocele (heat, oxidative stress) can damage the germinal epithelium (Sertoli dysfunction, loss of inhibin) — a secondary testicular failure. Whether the testis failure is intrinsic or due to the varicocele is decided by **genetic testing** (non-invasive: karyotype and Y microdeletion — a positive result means an intrinsic problem) and by **biopsy histology**.
@@ -292,7 +292,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 | FSH | Normal | Raised (usually) |
 | Semen volume/fructose | Low/absent in CBAVD or EDO | Normal |
 | Histology | Normal spermatogenesis | Hypospermatogenesis, maturation arrest, Sertoli-cell-only |
-| Sperm retrieval | ~ 100% (PESA/TESA/MESA) | ~ 40–60% (micro-TESE) |
+| Sperm retrieval | ≈ 100% (PESA/TESA/MESA) | ≈ 40–60% (micro-TESE) |
 
 ### Algorithm (Pratik Shah, simplified) (standard answer)
 1. **Fructose negative, low volume, acidic:**
@@ -313,12 +313,12 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 | Test | When | Significance |
 |---|---|---|
 | **Karyotype** | NOA, severe oligozoospermia (< 5 million/mL), primary testicular failure, recurrent pregnancy loss | Klinefelter (47,XXY — commonest), translocations, Y chromosome abnormalities |
-| **Y chromosome microdeletion (AZF a, b, c)** | NOA and severe oligozoospermia (< 1–5 million/mL) | **Prognosis for sperm retrieval**: complete AZFa or AZFb deletion → retrieval almost never successful, avoid TESE; AZFc → sperm retrieval possible (~ 50–70%); sons will inherit the deletion |
+| **Y chromosome microdeletion (AZF a, b, c)** | NOA and severe oligozoospermia (< 1–5 million/mL) | **Prognosis for sperm retrieval**: complete AZFa or AZFb deletion → retrieval almost never successful, avoid TESE; AZFc → sperm retrieval possible (≈ 50–70%); sons will inherit the deletion |
 | **CFTR mutation** | **Absent vas (CBAVD)**, low-volume fructose-negative azoospermia | Test the female partner too before ICSI (risk of cystic fibrosis in the child); CUAVD → check the kidney (renal agenesis, Wolffian anomaly) |
 | Kallmann genes | Hypogonadotropic hypogonadism with anosmia | Counselling |
 
 - **Kartagener syndrome (primary ciliary dyskinesia)** is a different entity from CFTR/CBAVD: the semen shows **normal or near-normal counts with total asthenozoospermia — completely immotile sperm** (defective dynein arms in the axoneme), with recurrent sinus/chest infections, bronchiectasis and situs inversus. Live immotile sperm (vitality test) can be used for ICSI. **(Correct:** linking Kartagener with CFTR testing or with "absent sperm tails" is wrong — CFTR testing is for the absent vas; in Kartagener the tails are present but immotile, and the count is usually normal.**)**
-- **Klinefelter syndrome:** tall, eunuchoid, gynaecomastia, poor secondary sexual characters, low-normal testosterone, very high FSH/LH, and **very small, firm testes — typically < 4 mL (often 1–3 mL)**. A man with 12–14 mL testes and a testosterone of 400 ng/dL is unlikely to have it. **(Correct:** the class figure for Klinefelter testis size was unclear; the standard is < 4 mL.**)** Micro-TESE retrieves sperm in ~ 40–50%, better when done young **(standard answer)**.
+- **Klinefelter syndrome:** tall, eunuchoid, gynaecomastia, poor secondary sexual characters, low-normal testosterone, very high FSH/LH, and **very small, firm testes — typically < 4 mL (often 1–3 mL)**. A man with 12–14 mL testes and a testosterone of 400 ng/dL is unlikely to have it. **(Correct:** the class figure for Klinefelter testis size was unclear; the standard is < 4 mL.**)** Micro-TESE retrieves sperm in ≈ 40–50%, better when done young **(standard answer)**.
 
 ---
 
@@ -354,7 +354,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 ### Technical points (standard answer)
 - Fixative: **Bouin's solution** (or Zenker's, buffered glutaraldehyde) — **not formalin**, which distorts the tubular architecture.
 - At least 50 tubules should be examined; the report should be descriptive (normal, hypospermatogenesis, maturation arrest, germ cell aplasia, tubular sclerosis); Johnsen score may be used.
-- Retrieval procedures: **PESA, MESA** (epididymal — OA), **TESA, TESE, micro-TESE** (testicular; micro-TESE is the best for NOA, ~ 40–60% retrieval).
+- Retrieval procedures: **PESA, MESA** (epididymal — OA), **TESA, TESE, micro-TESE** (testicular; micro-TESE is the best for NOA, ≈ 40–60% retrieval).
 
 ---
 
@@ -364,7 +364,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 - **Oligozoospermia without varicocele, normal hormones:** **antioxidants** (vitamin E, C, CoQ10, zinc, selenium, L-carnitine), lifestyle changes; ART according to the count (IUI if total motile count > 5–10 million; ICSI if severe) **(standard answer)**.
 - **Isolated asthenozoospermia:** generally poor prognosis. Antioxidants can be tried. Exclude artefacts (lubricant, prolonged abstinence, delay in transport), infection and varicocele. **Total asthenozoospermia (0% motility)** suggests a **flagellar defect** (primary ciliary dyskinesia or other axonemal defects). These cases do not respond to antioxidants; use a vitality test and ICSI.
 - **Isolated teratozoospermia:** morphology is subjective — **repeat in another laboratory**; usually idiopathic (fever, varicocele, stress, infection can contribute); if persistent and severe, ICSI or donor.
-- **Do not operate a varicocele when only motility is reduced and counts are good** (Pratik Shah) — the evidence for benefit is weaker.
+- **Do not operate a varicocele when only motility is reduced and counts are good** **(standard answer)** — the evidence for benefit is weaker.
 - **Exogenous testosterone users:** stop; hCG ± FSH/clomiphene to recover spermatogenesis (may take 6–12 months) **(standard answer)**.
 - **Hypogonadotropic hypogonadism:** hCG followed by FSH (or pulsatile GnRH) — testosterone replacement must not be given to men wanting fertility **(standard answer)**.
 - **Retrograde ejaculation:** sympathomimetics (pseudoephedrine, imipramine); retrieval of sperm from alkalinised post-ejaculate urine for IUI/ICSI **(standard answer)**.
@@ -373,7 +373,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 
 ## 13. Varicocele: anatomy, why left-sided, how it damages the testis
 
-- **Definition:** abnormal dilatation and tortuosity of the **pampiniform plexus** veins due to reflux. Present in ~ 15% of men, ~ 35% of men with primary infertility and up to 80% with secondary infertility; ~ 90% left-sided, bilateral in up to 30–50% on Doppler **(standard answer)**.
+- **Definition:** abnormal dilatation and tortuosity of the **pampiniform plexus** veins due to reflux. Present in ≈ 15% of men, ≈ 35% of men with primary infertility and up to 80% with secondary infertility; ≈ 90% left-sided, bilateral in up to 30–50% on Doppler **(standard answer)**.
 
 ### Venous drainage of the testis
 - **Internal spermatic (testicular) veins** — the pampiniform plexus forms one to three veins at the deep ring; left drains into the **left renal vein at a right angle**, right into the IVC obliquely.
@@ -452,7 +452,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 - **No prophylactic varicocelectomy** for every adolescent varicocele.
 - **The two indications routinely followed:**
   1. **Testicular size discrepancy > 20%** (≈ 2 mL or **1.5 SD**), measured by **scrotal ultrasound** (best method), persisting on repeat measurement.
-  2. **Abnormal semen parameters** (in an adolescent able to give a sample — usually from ~ 14 years).
+  2. **Abnormal semen parameters** (in an adolescent able to give a sample — usually from ≈ 14 years).
 - Relative indications **(standard answer)**: symptomatic (pain), bilateral palpable varicocele, high peak retrograde flow (**> 38 cm/s**), a small solitary testis, large grade III with abnormal testosterone.
   - **(Correct:** Pratik's "peak systolic flow > 40 mL/sec" — the parameter is peak retrograde flow velocity > 38 cm/s, not a volume flow.**)**
 - **12–14-year-old:** if he can give a semen sample, get one — abnormal parameters → operate (it also provides medico-legal proof). If he cannot, a **very large (grade III/Sarteschi 4)** varicocele with marked pain or size discrepancy can be operated after counselling; grade II/III without these — wait until a sample can be obtained.
@@ -468,9 +468,9 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 |---|---|---|---|
 | **Retroperitoneal (Palomo — open; laparoscopic)** | Above the deep ring, high ligation of internal spermatic vein(s) | Few veins to ligate; artery can be spared (or included in Palomo's mass ligation) | Misses external spermatic, gubernacular and periarterial collaterals → **recurrence 11–30%**; hydrocele 7–10% if lymphatics are ligated |
 | **Inguinal (Ivanissevich)** | Inguinal canal after opening the external oblique | Access to the cord; external spermatic veins can be ligated | Muscle-cutting, more pain; recurrence higher without microscope |
-| **Subinguinal microsurgical (Goldstein/Marmar)** | Below the external ring | **Lowest recurrence (~ 1–2%) and hydrocele (< 1%)**; no muscle cutting; external spermatic, gubernacular and cremasteric collaterals can be tackled; testis can be delivered | More veins and smaller artery — needs microscope, Doppler, skill |
+| **Subinguinal microsurgical (Goldstein/Marmar)** | Below the external ring | **Lowest recurrence (≈ 1–2%) and hydrocele (< 1%)**; no muscle cutting; external spermatic, gubernacular and cremasteric collaterals can be tackled; testis can be delivered | More veins and smaller artery — needs microscope, Doppler, skill |
 | **Laparoscopic** | Retroperitoneal, transperitoneal | Bilateral through same ports; good for adolescents/bilateral | General anaesthesia, intraperitoneal risks; recurrence and hydrocele higher unless lymphatic-sparing |
-| **Percutaneous embolisation (antegrade/retrograde)** | Internal spermatic vein via femoral/jugular vein | Outpatient, minimally invasive; useful for recurrence | Radiation; technical failure ~ 10%; recurrence 4–27% |
+| **Percutaneous embolisation (antegrade/retrograde)** | Internal spermatic vein via femoral/jugular vein | Outpatient, minimally invasive; useful for recurrence | Radiation; technical failure ≈ 10%; recurrence 4–27% |
 
 - **Best approach (if facilities are available): microsurgical subinguinal** (Goldstein) — gold standard per EAU/AUA **(standard answer)**.
 - **Subinguinal vs inguinal:** both use the microscope; the subinguinal approach meets more veins and a smaller, more branched artery, but avoids opening the external oblique. In a patient with previous inguinal surgery the subinguinal route is preferred.
@@ -491,10 +491,10 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 7. With a retroperitoneal (open) approach shown in class: hook the vein on either side, cut it, and see **back-flow from the distal (scrotal) end — confirming reflux**, useful when operating grade II varicoceles to prove the diagnosis on the table.
 
 ### Identifying the artery (the practical question)
-1. **Visual identification** under the microscope — pulsation; the artery is often **behind/underneath the largest vein** (in ~ 50%) — but this is not a reliable manoeuvre alone.
+1. **Visual identification** under the microscope — pulsation; the artery is often **behind/underneath the largest vein** (in ≈ 50%) — but this is not a reliable manoeuvre alone.
 2. **Micro-Doppler** (intraoperative 9–20 MHz probe).
 3. **Topical papaverine** (vasodilator) — dilates the artery and makes pulsations visible. Not available in every pharmacy (mainly where cardiothoracic surgery is done).
-4. **Topical lignocaine (xylocaine)** — a practical alternative vasodilator; apply, wait ~ 2 minutes, and the artery and veins separate and can be told apart by colour and pulsation.
+4. **Topical lignocaine (xylocaine)** — a practical alternative vasodilator; apply, wait ≈ 2 minutes, and the artery and veins separate and can be told apart by colour and pulsation.
 5. **Keep the systolic and diastolic BP up** — after anaesthesia, low BP stops the artery pulsating.
 6. **Last resort: needle prick with a 31G needle** — first ligate the obvious large veins, then prick the doubtful remaining vessels: no bleeding = vein; pulsatile bleeding = artery (compress briefly and it stops).
    - Before pricking, pass **fine thread slings around each vessel on both sides** so that if bleeding/haematoma occurs the vessel can be found and controlled by pulling the threads; then tie and cut the veins.
@@ -507,12 +507,12 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 
 ## 19. Counselling, follow-up after surgery, recurrence
 
-- **Repeat the semen analysis 3 months after surgery** (spermatogenesis takes ~ 64–74 days plus epididymal transit of ~ 12 days) **(standard answer for the timing)**, then at 6 months.
+- **Repeat the semen analysis 3 months after surgery** (spermatogenesis takes ≈ 64–74 days plus epididymal transit of ≈ 12 days) **(standard answer for the timing)**, then at 6 months.
   - **Oligozoospermia:** first at 3 months; improvement continues to 6 months.
   - **Azoospermia:** at 3 and 6 months, and up to **1 year** — the effect may take 6–12 months. A couple with a biopsy showing sperm may not want to wait a year → **proceed with IVF/ICSI in parallel** (frozen sperm) and recheck the ejaculate after a year.
 - **Can it deteriorate after surgery?** Yes — if the testicular artery is ligated, oligozoospermia can become azoospermia (hence microsurgery).
-- Pregnancy rates after repair in properly selected men ~ 30–40% by 1 year **(standard answer)**.
-- **Recurrence (standard answer, Pratik Shah):** if counts improved and then fell again → re-operate (or embolise); if counts never improved → do not re-operate. Causes of failure after laparoscopic/high ligation: periarterial venous plexus (venae comitantes), parallel inguinal/retroperitoneal collaterals, dilated cremasteric veins.
+- Pregnancy rates after repair in properly selected men ≈ 30–40% by 1 year **(standard answer)**.
+- **Recurrence (standard answer):** if counts improved and then fell again → re-operate (or embolise); if counts never improved → do not re-operate. Causes of failure after laparoscopic/high ligation: periarterial venous plexus (venae comitantes), parallel inguinal/retroperitoneal collaterals, dilated cremasteric veins.
 - **Residual dilated veins on Doppler** may persist despite a successful repair — compare with the preoperative Doppler.
 - Pain: counsel that it may persist (neuropathic) even after technically correct surgery.
 
@@ -536,14 +536,14 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 >
 > **General & systemic examination:** normal; secondary sexual characters well developed; no gynaecomastia; abdomen soft, no mass; BP normal; DRE normal.
 >
-> **Local examination:** left hemiscrotum hangs lower; visible dilated tortuous veins along the left cord (bag of worms on inspection), decompressing on lying down; skin normal. On palpation, dilated tortuous veins along the left cord, impulse on Valsalva; can get above; testis separately palpable; no cough impulse; hernial orifices normal. **Testes: right ~ 14 mL, left ~ 12 mL (slightly smaller)**, normal consistency; epididymis not distended; **both vasa palpable**. Right: a few minimally dilated veins palpable at rest.
+> **Local examination:** left hemiscrotum hangs lower; visible dilated tortuous veins along the left cord (bag of worms on inspection), decompressing on lying down; skin normal. On palpation, dilated tortuous veins along the left cord, impulse on Valsalva; can get above; testis separately palpable; no cough impulse; hernial orifices normal. **Testes: right ≈ 14 mL, left ≈ 12 mL (slightly smaller)**, normal consistency; epididymis not distended; **both vasa palpable**. Right: a few minimally dilated veins palpable at rest.
 >
 > **Provisional diagnosis & differentials:** left grade III varicocele with right grade II varicocele, with primary infertility; (left indirect inguinal hernia; lymph varix; lipoma of the cord — excluded clinically).
 
 ### Work-up
 - **Urine routine/microscopy and culture, CBC, creatinine, random blood sugar; semen analysis (two samples); FSH, LH, testosterone ± prolactin, TSH; USG abdomen and pelvis; scrotal Doppler.**
-- **Doppler:** left varicocele, **Sarteschi grade 4** (veins dilated even supine, sustained reflux); right grade 1; left testis smaller (long axis ~ 4.1 cm — below the 4.5–4.6 cm threshold). The report did not state vein diameters or reflux duration properly.
-- **Hormones:** **FSH 16 IU/L (raised)**, LH raised, **testosterone ~ 400 ng/dL (normal)**.
+- **Doppler:** left varicocele, **Sarteschi grade 4** (veins dilated even supine, sustained reflux); right grade 1; left testis smaller (long axis ≈ 4.1 cm — below the 4.5–4.6 cm threshold). The report did not state vein diameters or reflux duration properly.
+- **Hormones:** **FSH 16 IU/L (raised)**, LH raised, **testosterone ≈ 400 ng/dL (normal)**.
 - **Semen:** normal volume, **fructose positive, azoospermia** (count not reported because there were no sperm; the report must state that the pellet was centrifuged and the WHO edition).
 - **Impression:** fructose-positive azoospermia with raised FSH → **testicular (non-obstructive) failure**, possibly secondary to the long-standing varicocele. Repeat the semen analysis.
 - **Is it intrinsic or due to the varicocele?** Non-invasive: **karyotype** and **Y chromosome microdeletion (AZF)** — positive means intrinsic. Klinefelter is unlikely: testes 12–14 mL and testosterone 400 (Klinefelter testes are < 4 mL with poor virilisation). CFTR is not indicated (vas present, fructose positive).
@@ -669,7 +669,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 |---|---|
 | Define infertility | No conception after 12 months of regular unprotected intercourse |
 | Fertile window for a 28-day cycle | Days 10–18 from the first day of menses |
-| Significant smoking/alcohol for fertility | > ~ 10 cigarettes/day or ~ 3 pegs/day for 3–12 months |
+| Significant smoking/alcohol for fertility | > ≈ 10 cigarettes/day or ≈ 3 pegs/day for 3–12 months |
 | WHO 6th lower reference limits | Volume 1.4 mL, 16 million/mL, total 39 million, total motility 42%, progressive 30%, vitality 54%, morphology 4% |
 | Abstinence before semen analysis | 2–7 days |
 | How many samples? | At least two |
@@ -699,7 +699,7 @@ Compiled from the andrology clinic class (a 34-year-old man with a large left va
 | Indications in infertility | Clinical varicocele, abnormal semen, normal/marginal FSH, normal female partner (testicular discrepancy supports) |
 | Contraindications | Subclinical, normal semen, turgid epididymis/abnormal vas, very high FSH, abnormal female partner |
 | Adolescent indications | > 20% volume difference on USG, abnormal semen (relative: pain, bilateral, peak retrograde flow > 38 cm/s) |
-| Lowest recurrence approach | Microsurgical subinguinal (~ 1–2%) |
+| Lowest recurrence approach | Microsurgical subinguinal (≈ 1–2%) |
 | Recurrence after retroperitoneal ligation | 11–30% (collaterals) |
 | Collaterals missed by high ligation | External spermatic (cremasteric), gubernacular, periarterial (venae comitantes) |
 | Palomo / Ivanissevich / Goldstein | Retroperitoneal / inguinal / subinguinal |
