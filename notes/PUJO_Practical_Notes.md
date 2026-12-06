@@ -5,7 +5,7 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 1. The case flow for a PUJO case
 2. The standard case sheet: history
 3. The standard case sheet: examination
-4. Definition, aetiology, pathogenesis and presentation
+4. Definition, aetiology and pathogenesis
 5. Ultrasound: what to ask for and how the AP diameter is measured
 6. Grading systems: SFU, APD, Onen, UTD
 7. Antenatal and postnatal hydronephrosis (the PUJO-relevant protocol)
@@ -180,7 +180,7 @@ Compiled from the class transcripts (the PUJ obstruction classes: the PUJO case 
 
 ---
 
-## 4. Definition, aetiology, pathogenesis and presentation
+## 4. Definition, aetiology and pathogenesis
 
 ### Definition
 - PUJ obstruction is a functionally significant impairment of urinary transport from the renal pelvis to the ureter which, if left untreated, results in impairment of renal function.

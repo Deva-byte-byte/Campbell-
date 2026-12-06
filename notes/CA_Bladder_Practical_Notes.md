@@ -202,7 +202,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Signs of CKD:** dry skin, brittle nails, pruritic excoriation.
 - Clubbing, icterus; head-to-toe and spine examination.
 
-### Performance status [Practicals Cases]
+### Performance status [case sheet]
 | ECOG | Meaning |
 |---|---|
 | 0 | Fully active, no restriction |
@@ -252,28 +252,28 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - External genitalia: penis, testes, scrotum.
 - **Percussion:**
   - General note of the abdomen: tympanic all over (a dull note means fluid).
-  - Upper borders of liver and spleen.
+  - Upper borders of liver and spleen; liver dullness normal. **[case sheet]**
   - **Free fluid (ascites)**.
   - Suprapubic dullness.
 - **Auscultation:** bowel sounds.
 
-### Local examination [Practicals Cases]
+### Local examination [case sheet]
 - **Penis:** no phimosis, external urethral meatus normal.
 - **Scrotum:** normal, no varicocele.
 - **Testes:** both normal and equal in size.
 - **Female:** see the CKD/stone chapter in the case-sheet book. Per speculum and per vaginal examination look for anterior vaginal wall involvement.
 
-### Digital rectal examination [both PDFs]
+### Digital rectal examination [case sheet]
 - Done in the **Sims (left lateral) position** with the patient's consent.
 - **Perianal sensation** and the **bulbocavernosus reflex**:
   - **How to elicit it:** squeeze the glans (or clitoris) between thumb and index finger and feel the external anal sphincter contract around the finger.
   - **With a Foley catheter in place:** give the catheter a gentle tug instead.
 - **Anal tone** normal.
-- **Prostate:** describe size, consistency (firm / hard), surface (smooth), median sulcus, mobility. Say "usual" if normal.
+- **Prostate:** describe size, consistency (firm / hard), surface (smooth), median sulcus, mobility. Say "usual" if normal. The notebook lists DRE grades I, II, III (compare with the cystoscopic grading) but leaves the definitions blank. **[case sheet]**
 - **Rectal mucosa** mobile over the prostate; rectum empty; **no blood on the glove**.
 - **Rectal involvement** (fixity).
 - **Any pelvic or obturator lymph node palpable**: mention this only if asked (case sheet).
-- **Bimanual examination:** done **under anaesthesia** at TURBT, not in the ward (Practicals Cases). See section 7.
+- **Bimanual examination:** done **under anaesthesia** at TURBT, not in the ward. See section 7. **[case sheet]**
 
 ### Back and spine
 - Normal; check for tenderness (bone metastasis).
@@ -318,6 +318,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### Differentials
 - **Elderly man, short history of painless total haematuria with clots = bladder tumour until proven otherwise.** That is the first clinical diagnosis.
+- **Painless gross haematuria: the differentials should be on the tip of your tongue.** **[case sheet]**
 - **Give a short, ranked differential (top 3–4), not the textbook list.** Example from class: UTI (because of burning), bladder malignancy (clots and age), bladder calculus, BOO (BPE) with secondary UTI/stone; upper-tract malignancy possible.
 - **Upper-tract tumours don't cause LUTS.** With LUTS + painless total haematuria + amorphous clots, keep UTUC/RCC remote, not primary.
 - **Two symptom groups (haematuria + burning/frequency): one disease or two?**
@@ -368,7 +369,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - Send culture if pus cells are >5/hpf.
 
 ### Urine cytology
-- **[Practicals Cases] How to collect:**
+- **How to collect:** **[case sheet]**
   - **Avoid the early-morning sample:** cells lying overnight degenerate. We are looking for malignant cells, not RBCs.
   - Better an **ambulatory sample**.
   - **Complete voided sample** (not mid-stream), **at least 25 mL**.
@@ -401,7 +402,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### PSA
 - **Not while the patient has haematuria, frequency and possible UTI:** PSA will be falsely high (prostatitis can push it up to ≈40, and it normalises with treatment).
-- In an elderly man with an enlarged, firm prostate, advise PSA (justify by age above 60–65). **[Practicals Cases]** Symptomatic: yes, in all. Asymptomatic: shared decision.
+- In an elderly man with an enlarged, firm prostate, advise PSA (justify by age above 60–65). Notebook: Symptomatic: yes, in all. Asymptomatic: shared decision. **[case sheet]**
 - **DRE first; PSA only if it would change management.** One examiner told a student who jumped to PSA in a LUTS + bladder tumour case: *"you are digging your grave."*
 - mpMRI prostate is not indicated unless PSA >4 or there is clinical suspicion.
 
@@ -411,7 +412,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - It narrows the differential and decides the next test: a stone has a different work-up; a renal mass needs triphasic CECT; a bladder mass needs CTU.
   - It gives **prostate size and PVR**, which CT reports leave out.
   - If it shows bilateral hydronephrosis with stones and raised creatinine, CT may not be needed (and contrast may be unsafe).
-  - **[Practicals Cases]** USG is the initial investigation in the emergency department.
+  - USG is the initial investigation in the emergency department. **[case sheet]**
 - **No rule that USG must precede CT.** If USG was done 2 months ago, go to CT; if 8–9 months ago, repeating it is justified. In haematuria you can go straight to CTU.
 - **Mass vs clot on USG:**
   - A **clot** moves with change of position and has **no colour Doppler flow**. A clot can also be non-mobile, so **vascularity is the deciding feature**.
@@ -420,17 +421,17 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **How to report USG:**
   - Say what region was scanned (abdomen/pelvis/KUB), comment on the solid organs, then the urinary tract.
   - Bladder lesion: size, number (solitary/multiple), broad-based/sessile vs papillary, wall, vascularity; clots; PVR; prostate volume; upper tracts (hydronephrosis).
-  - **[Practicals Cases]** Example: *"This is ultrasonography of the abdomen and pelvis/KUB showing a broad-based large mass projecting into the lumen of the bladder, arising from the [site] wall."*
+  - Example: *"This is ultrasonography of the abdomen and pelvis/KUB showing a broad-based large mass projecting into the lumen of the bladder, arising from the [site] wall."* **[case sheet]**
   - **Don't call laterality on an unlabelled film** unless liver or spleen is visible.
   - Say **"intravesical prostatic protrusion (IPP)"**, not "median lobe".
   - If measurements are on the image, quote them.
 - **USG missed lesions:** in one case USG showed one lesion and CT showed several.
 
 ### Uroflowmetry
-- **[Practicals Cases]** Done as part of evaluating LUTS (voiding and storage LUTS: initially in BOO, then as BOO progresses). **Not necessary in carcinoma bladder with predominantly storage LUTS.**
+- Done as part of evaluating LUTS (voiding and storage LUTS: initially in BOO, then as BOO progresses). **Not necessary in carcinoma bladder with predominantly storage LUTS.** **[case sheet]**
 - **Needs a voided volume ≥150 mL.** With 130 mL, say you would repeat it.
 - Qmax <15 mL/s with adequate volume = poor flow (BOO).
-- **[Practicals Cases]** Uroflow and PVR should be done in patients with LUTS.
+- Uroflow and PVR should be done in patients with LUTS. **[case sheet]**
 
 ---
 
@@ -438,7 +439,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### What to ask for
 - **Never say just "CT".** Say **"contrast-enhanced CT abdomen and pelvis with urography phases (CT urography)"**: non-contrast, arterial/corticomedullary, nephrographic/venous and **excretory/delayed** phases, ideally with a full bladder. **[case sheet]** *"Contrast-enhanced CT scan of abdomen and pelvis with delayed phase, with full bladder."*
-- **[Practicals Cases] Why CT urography in gross haematuria in an elderly male:**
+- **Why CT urography in gross haematuria in an elderly male:** **[case sheet]**
   - It **prevents delay**.
   - USG is operator-dependent and gives inadequate anatomical imaging.
   - **Better anatomical imaging, local staging, upper-tract involvement, hydronephrosis, lymph node status.**
@@ -466,13 +467,14 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **"USG reported, CT advised" is not a reason.** Give the indications.
 
 ### CT before TURBT, not after
-- **[Practicals Cases]** If biopsy is done first, CT has to be delayed by about 4 weeks; until then artefacts show false T3 disease.
+- **Why CT before cystoscopy with TURBT (notebook):** (1) staging: local and nodal status; (2) surgical planning; (3) CT after TURBT has artefacts for 3–4 weeks (false T3, reactive nodes); (4) upper-tract imaging, because UTUC is associated with bladder cancer. **[case sheet]**
+- If biopsy is done first, CT has to be delayed by about 4 weeks; until then artefacts show false T3 disease. **[case sheet]**
 - **Post-TURBT CT** shows wall thickening and perivesical stranding mimicking extravesical spread, and **reactive lymph nodes**. If CT must be done after TURBT, wait at least 3–4 weeks.
 - **Always say "imaging prior to TURBT"** for a tumour ≥3 cm.
 
 ### Upper tracts
-- **[Practicals Cases]** UTUC in carcinoma bladder 5–8%; prostatic urethral involvement 4–8%; incidental adenocarcinoma prostate in the cystoprostatectomy specimen 25–30%.
-- **[Practicals Cases]** Association: UTUC with carcinoma bladder (i.e. bladder tumour after UTUC) ≈25%; carcinoma bladder with UTUC (synchronous/metachronous UTUC after a bladder tumour) ≈8%.
+- UTUC in carcinoma bladder 5–8%; prostatic urethral involvement 4–8%; incidental adenocarcinoma prostate in the cystoprostatectomy specimen 25–30%. **[case sheet]**
+- Association: UTUC with carcinoma bladder (i.e. bladder tumour after UTUC) ≈25%; carcinoma bladder with UTUC (synchronous/metachronous UTUC after a bladder tumour) ≈8%. **[case sheet]**
 - Synchronous UTUC was quoted as 2–4% in another class. (Correct: about 1.8–2% overall, higher with trigonal tumours and CIS.)
 
 ### Contrast and renal function
@@ -481,8 +483,8 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - Modern group II gadolinium is low-risk even at eGFR <30 (contrast MRI was done safely with creatinine 6).
 
 ### How to read a CT film
-- **Always ask for all the films, look at them all, then describe. [Practicals Cases]**
-- **[Practicals Cases] Opening sentence:** *"This is a contrast-enhanced CT scan of the abdomen and pelvis with delayed images, with initial plain images, showing…"*
+- **Always ask for all the films, look at them all, then describe.** **[case sheet]**
+- **Opening sentence:** *"This is a contrast-enhanced CT scan of the abdomen and pelvis with delayed images, with initial plain images, showing…"* **[case sheet]**
   - the tumour; the rest of the bladder and prostate; upper tracts; lymph nodes; other visualised organs.
   - Then: chest X-ray (or CT chest), ALP, INR.
 - **Identify the phase correctly.** Contrast in the vessels = arterial phase; calling it a "plain film" was criticised.
@@ -517,11 +519,11 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ## 7. MRI and VI-RADS, PET-CT, bone scan
 
 ### MRI (multiparametric) and VI-RADS
-- **Main role: local staging**, i.e. telling **T1 from T2** (muscle invasion), and confirming tumour vs clot/post-TURBT change in doubtful cases. **[Practicals Cases]** *How to differentiate NMIBC from MIBC non-invasively: multiparametric MRI.*
+- **Main role: local staging**, i.e. telling **T1 from T2** (muscle invasion), and confirming tumour vs clot/post-TURBT change in doubtful cases. Notebook: *How to differentiate NMIBC from MIBC non-invasively: multiparametric MRI.* **[case sheet]**
 - **Don't justify MRI only by high creatinine or contrast allergy.** That answer was criticised.
-- **[Practicals Cases]** For T3 and T4 CT is better; for T2 MRI is better (to differentiate T1 from T2). Lymph node staging: CT is still better than MRI.
+- For T3 and T4 CT is better; for T2 MRI is better (to differentiate T1 from T2). Lymph node staging: CT is still better than MRI. **[case sheet]**
 - **On T2-weighted images the detrusor is a uniform hypointense (black) line.** Describe it as a line, not a "lesion".
-- **VI-RADS** (Vesical Imaging-Reporting and Data System), a 5-point score for muscle invasion **[Practicals Cases]**:
+- **VI-RADS** (Vesical Imaging-Reporting and Data System), a 5-point score for muscle invasion: **[case sheet]**
 
 | VI-RADS | Muscle invasion |
 |---|---|
@@ -536,12 +538,13 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Timing:** VI-RADS is designed for use **before TURBT**. After TURBT, MRI is less accurate (oedema, inflammation); intervals of 2–6 weeks were quoted, and "at least 6 weeks" in one class. **After BCG** MRI is also less accurate (BCG inflammation).
 - **Limits:** long scan time, machine availability, need for an expert radiologist.
 - **A broad-based tumour justifies going straight to MRI.** In one case CT suggested muscle invasion after TURBT and MRI showed only blood clot; no tumour was found.
-- **Model exam answer (one class):** *"MRI is a very good investigation, still evolving. It gives very good anatomical resolution and may help decide T1 vs T2. Contrast CT urography is still considered the best answer at present."* **[Practicals Cases]**: *"MRI has very good anatomical resolution and can differentiate T1 from T2, but CECT is still the best at present; in future the role of MRI may get established."*
+- **Model exam answer (one class):** *"MRI is a very good investigation, still evolving. It gives very good anatomical resolution and may help decide T1 vs T2. Contrast CT urography is still considered the best answer at present."* Notebook: *"MRI has very good anatomical resolution and can differentiate T1 from T2, but CECT is still the best at present; in future the role of MRI may get established."* **[case sheet]**
 - **Another class's line:** say CT urography first (most examiners and guidelines prefer it), and if asked say MRI is equal or better for local staging and is used when CT contrast is unsafe. If asked "best for local staging", say **MRI**. If you say MRI, expect VI-RADS questions.
 - **Neither can detect microscopic perivesical invasion.**
 - **MRI distinguishes prostatic stromal from urethral involvement.**
 
 ### PET-CT
+- The notebook leaves the **role of FDG PET-CT** as an open question to read up. **[case sheet]**
 - **No routine role in primary staging of bladder cancer.**
   - **FDG is excreted in urine**: bladder activity masks the tumour. You'd need to empty the bladder and take post-void images. Spatial resolution for wall layers is poor.
   - A student's "FDG PET is more specific for nodes and an alternative when creatinine is high" was not accepted.
@@ -551,9 +554,9 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **In diabetics** blood sugar should be controlled on the morning of the scan; no need to induce hypoglycaemia.
 
 ### Bone scan and chest
-- **Bone scan only if ALP is raised, there is bone pain, or CT shows a bony lesion. [Practicals Cases]** Bone metastasis is rarer in bladder cancer than in prostate cancer.
-- **Tc-99m MDP (methylene diphosphonate)** is the usual agent. **F-18 sodium fluoride (NaF) PET bone scan is superior to MDP [Practicals Cases]**: it shows micro-lesions and fractures MDP misses. Not always necessary.
-- **Chest:** CT/HRCT chest for MIBC staging; can be done after histology confirms MIBC. **[Practicals Cases]** Metastatic work-up: HRCT chest.
+- **Bone scan only if ALP is raised, there is bone pain, or CT shows a bony lesion.** Bone metastasis is rarer in bladder cancer than in prostate cancer. **[case sheet]**
+- **Tc-99m MDP (methylene diphosphonate)** is the usual agent. **F-18 sodium fluoride (NaF) PET bone scan is superior to MDP**: it shows micro-lesions and fractures MDP misses. Not always necessary. **[case sheet]**
+- **Chest:** CT/HRCT chest for MIBC staging; can be done after histology confirms MIBC. Notebook: Metastatic work-up: HRCT chest. **[case sheet]**
 - A pleural effusion with ?lymphangitis on HRCT needs a **pleural tap and cytology before radical surgery**. Low Hb, hypoproteinaemia and blood loss may explain a benign effusion.
 
 ---
@@ -566,7 +569,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### What to call it
 - **The correct answer for a bladder mass is "cystoscopy and transurethral resection of bladder tumour (complete or incomplete), with or without biopsies".** "Cystoscopy and biopsy" is the wrong answer; TURBT and biopsy are different things.
-- **Why TURBT even in obvious MIBC:** histology, grade, **variant histology** (chemoresistant: squamous, adenocarcinoma, sarcomatoid, micropapillary; chemosensitive: small cell), and depth. **[Practicals Cases]**
+- **Why TURBT even in obvious MIBC:** histology, grade, **variant histology** (chemoresistant: squamous, adenocarcinoma, sarcomatoid, micropapillary; chemosensitive: small cell), and depth. Notebook: **[case sheet]**
 - **Choices to state:** complete TURBT vs maximal/staging TURBT vs cold-cup biopsy only.
   - **Attempt complete/maximal TURBT** when the tumour is pedunculated or small-based, when T1 vs T2 is in doubt, and in **bladder-preservation candidates** (even T3).
   - **Large sessile tumour covering a whole wall:** maximal resection to confirm muscle invasion and variant.
@@ -578,7 +581,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ### Steps of TURBT (one-sentence version for the exam)
 > *"Under GA with complete muscle relaxation and IV antibiotic cover, in lithotomy: examination under anaesthesia/bimanual examination, urethrocystoscopy with tumour mapping, complete resection with bipolar (or laser) energy keeping the bladder moderately filled, tumour and deep muscle sent separately, bimanual examination again, and a single post-operative instillation if indicated."*
 
-- **[Practicals Cases] Cystoscopy + TURBT with deep muscle biopsy:**
+- **Cystoscopy + TURBT with deep muscle biopsy:** **[case sheet]**
   - Type of loop: **preferably thin, and bipolar**.
   - Continuous irrigation.
   - **Bipolar > monopolar.**
@@ -657,7 +660,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Pitfall:** early after BCG, everything looks abnormal (red, "green" on NBI), so enhanced imaging fails.
 
 ### Bimanual examination under anaesthesia
-- **[Practicals Cases]** Bimanual examination is done under anaesthesia.
+- Bimanual examination is done under anaesthesia. **[case sheet]**
 - **Purpose:** clinical staging, T3 vs T4 and fixity. Bulky tumours are palpable before resection, especially in thin patients.
   - A mass palpable before but not after TURBT suggests organ-confined disease.
   - **A residual palpable mass after apparently complete TURBT = cT3b (extravesical).**
@@ -753,7 +756,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 | M1b | Other distant metastases |
 
 - **cT3a can only be diagnosed pathologically.** Radiologically visible extravesical disease is cT3b. CT stranding is unreliable, especially after TURBT.
-- **Prostatic involvement [Practicals Cases]:**
+- **Prostatic involvement:** **[case sheet]**
   - **Prostatic stroma by direct transmural extension → T4a.**
   - **Prostatic urethra:** direct extension is treated the same as the bladder tumour; a **skip lesion is staged separately** (urethral TNM: Tis pu/pd, T1, T2 = stroma via the urethra). Prostatic urethral mucosal involvement alone is not T4a.
 - **Diverticular tumour:** no muscle layer, so **no T2**; beyond lamina propria = **T3**.
@@ -764,9 +767,9 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Node metastasis in T1 HG** about 5–7% (cystectomy series 5–15%, partly from understaging), lower than T2. This underlies the benefit of early cystectomy.
 
 ### Variant histology
-- **Why it matters:** it may change management. Get **expert uropathology review**. **[Practicals Cases] Why biopsy:** histology, grade, variant, and chemoresistance.
+- **Why it matters:** it may change management. Get **expert uropathology review**. **Notebook — Why biopsy:** histology, grade, variant, and chemoresistance. **[case sheet]**
 - **Variants:** micropapillary, nested, plasmacytoid, sarcomatoid (spindle cell), lymphoepithelioma-like, neuroendocrine/small cell; squamous and glandular differentiation.
-- **Chemosensitivity [Practicals Cases]:**
+- **Chemosensitivity:** **[case sheet]**
   - **Small cell/neuroendocrine: chemosensitive** → neoadjuvant **etoposide + cisplatin**, then consolidation (RC or RT).
   - **Chemoresistant:** squamous cell carcinoma (commonest variant), adenocarcinoma, sarcomatoid, micropapillary.
 - **Two variants change management entirely:** micropapillary (aggressive) and small cell.
@@ -788,10 +791,11 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 12. Re-TURBT (restaging TURBT)
 
-- **Three purposes [Practicals Cases]:**
+- **Three purposes:** **[case sheet]**
   - **Relook:** high-grade tumour.
   - **Restage:** muscle absent.
   - **Completion:** if partial resection.
+- **"In our institute we do re-TURBT for all patients with a high-grade lesion"** (notebook wording). **[case sheet]**
 - **Indications (combine what was taught; EAU standard):**
   - **Incomplete initial resection** (large tumour, bleeding, technical difficulty).
   - **No or inadequate muscle in the specimen** (except TaLG/G1 and primary CIS).
@@ -799,7 +803,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - Consider in **high-grade Ta**; multiple tumours (to look for CIS).
   - Not needed for TaLG with muscle present.
   - **Not needed when muscle invasion is already documented:** it won't change management; go to staging.
-- **Timing: 2–6 weeks after the first TURBT [Practicals Cases]**, not after 2 days; allow re-epithelialisation. (Classes also said 4 weeks and 4–6 weeks.) Under proper anaesthesia with relaxation, not local.
+- **Timing: 2–6 weeks after the first TURBT**, not after 2 days; allow re-epithelialisation. (Classes also said 4 weeks and 4–6 weeks.) Under proper anaesthesia with relaxation, not local. **[case sheet]**
 - **Steps:** inspect the whole bladder for missed/new lesions; **resect the previous scar** and its surroundings down to muscle; deep muscle biopsy from the base.
 - **Random biopsies:** no routine role now. Keep them for **positive cytology with a normal-looking bladder** and planning before a possible **partial cystectomy**. Previously taken from all walls plus prostatic urethra.
 - **Statistics (know the source, Herr):**
@@ -808,7 +812,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - (Correct: residual tumour after T1 TURBT is 17–67%; upstaging to MIBC about 4–25%, up to ≈50% when muscle is absent. Figures depend on whether muscle was in the first specimen.)
 - **Institutional data (Tata Memorial, unpublished):** outside T1 HG referrals had ≈15% residual at re-TURBT; their own good-quality TURBTs had 0%, so they stopped routine re-TURBT after their own good resections. **In the exam still say you will do re-TURBT.**
 - **Large low-grade intermediate-risk tumour with muscle present:** the guideline answer is **no re-TURBT**; give intravesical therapy. (One faculty does a check cystoscopy at 6–8 weeks for a 5 cm broad-based tumour; change your answer only if the examiner insists.)
-- **[Practicals Cases] "Stats to know":** re-TURBT figures and the association of urothelial malignancies (see section 6).
+- **"Stats to know":** re-TURBT figures and the association of urothelial malignancies (see section 6). **[case sheet]**
 - **Don't volunteer re-epithelialisation physiology** (it is in Sabiston); it invites questions you can't answer.
 
 ---
@@ -835,7 +839,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 - **Purpose:** predicts recurrence and progression; decides adjuvant intravesical therapy and the surveillance schedule. **Always say "I will risk-stratify the patient"** and place the patient in a category; don't just list factors.
 - **Easy approach:** define low and high risk; whatever falls between is intermediate.
-- **[Practicals Cases]** Re-TURBT or not; BCG or not → risk stratification → **low: MMC (single instillation); intermediate: BCG 1 year; high: BCG 3 years.** **"Remember: even a low-grade tumour can be intermediate or high risk."**
+- Re-TURBT or not; BCG or not → risk stratification → **low: MMC (single instillation); intermediate: BCG 1 year; high: BCG 3 years.** **"Remember: even a low-grade tumour can be intermediate or high risk."** **[case sheet]**
 - **Risk stratification applies to NMIBC.** Don't call an MIBC "very high risk".
 
 ### EAU 2021 risk groups
@@ -873,12 +877,12 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 - **Mechanism:** prevents **implantation of floating tumour cells** on raw areas and other mucosa. "Tumour seeding is the mechanism": the most important point.
 - **Benefit:**
-  - Relative recurrence reduction about **35–40%** (MMC). **[Practicals Cases]** Reduces recurrence (by 35–40%); **does not reduce progression.**
+  - Relative recurrence reduction about **35–40%** (MMC). Notebook: Reduces recurrence (by 35–40%); **does not reduce progression.** **[case sheet]**
   - Absolute reduction quoted as 9–12%. (Correct: Sylvester 2016 meta-analysis, 35% relative reduction; 5-year recurrence 58.8% vs 44.8%, about 14% absolute. Benefit is mainly in patients with ≤1 recurrence/year and EORTC recurrence score <5; no effect on progression or survival.)
-- **Timing:** classes said within 6 hours, acceptable up to 24 hours; one case got it 15 minutes after surgery. **[Practicals Cases]** within 24 hours. (Correct: EAU says within 24 hours, ideally within the first 2 hours.) It can't be given once histology is back.
+- **Timing:** classes said within 6 hours, acceptable up to 24 hours; one case got it 15 minutes after surgery. Notebook: within 24 hours. (Correct: EAU says within 24 hours, ideally within the first 2 hours.) It can't be given once histology is back. **[case sheet]**
 
 ### Who gets it
-- **[Practicals Cases]** If the tumour is **small, papillary and solitary**, not broad-based, no muscle invasion on CT or intra-op features (basically low grade on appearance) → **post-op MMC 40 mg within 24 h.**
+- If the tumour is **small, papillary and solitary**, not broad-based, no muscle invasion on CT or intra-op features (basically low grade on appearance) → **post-op MMC 40 mg within 24 h.** **[case sheet]**
 - **SI is for presumed low-risk and selected intermediate-risk tumours** (≤1 recurrence/year, EORTC recurrence score <5). It is clearly part of the protocol for low-risk NMIBC.
 - **Decide on the table whether the patient will need BCG anyway:** if so, SI is not needed (EAU and AUA give SI no role when BCG is planned).
 - **Answer "when not given" in two groups:**
@@ -903,14 +907,14 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Volume:**
   - The classes taught 40 mg in 40–50 mL (normal saline or distilled water), because MMC solubility is 1 mg/mL. One faculty said that 40 mg in 20 mL "won't get activated".
   - Another faculty said concentration can be doubled by reducing to 25 mL, which increases uptake.
-  - **[Practicals Cases]** 40 mg in 100 mL NS.
+  - 40 mg in 100 mL NS. **[case sheet]**
   - (Correct: the "activation" claim is wrong: MMC is a prodrug activated intracellularly. Higher concentration improves efficacy; the optimised protocol (Au et al. 2001) is 40 mg in 20 mL with fluid restriction, bladder emptying and urine alkalinisation. Standard SI is 40 mg in 20–50 mL; 100 mL dilutes it too much.)
-- **Alternatives:** **gemcitabine 2 g** (in 100 mL saline, 1 h; SWOG S0337), **epirubicin 50 mg** (50–80 mg), **doxorubicin 50 mg**; docetaxel **[Practicals Cases]**. Valrubicin was mentioned. (Correct: valrubicin 800 mg is approved for BCG-refractory CIS, not as SI.)
+- **Alternatives:** **gemcitabine 2 g** (in 100 mL saline, 1 h; SWOG S0337), **epirubicin 50 mg** (50–80 mg), **doxorubicin 50 mg**; docetaxel (notebook). Valrubicin was mentioned. (Correct: valrubicin 800 mg is approved for BCG-refractory CIS, not as SI.) **[case sheet]**
 - "Even distilled water is better than nothing" was said. (Correct: not guideline-supported.)
 - **Continuous bladder irrigation for 24 h** (e.g. when micro-perforation prevents SI) was said to equal SI in one paper. (Correct: the evidence is for continuous **saline** irrigation (Onishi 2017 RCT; Mukherjee 2018 meta-analysis), mainly in low-grade tumours; EAU notes it as a possible alternative. Treat it as a practical tip.)
 
 ### Technique
-- **[Practicals Cases]** Give **under gravity** with minimal force (**stop/clamp the irrigation port**), keep for **2 hours**, release.
+- Give **under gravity** with minimal force (**stop/clamp the irrigation port**), keep for **2 hours**, release. **[case sheet]**
 - The catheter is already in place. Stop irrigation through the 3-way catheter and **drain the bladder**.
 - Take the bulb off an Asepto syringe, attach the barrel to the catheter and **pour in under gravity** (MMC may also be pushed slowly).
 - **Clamp for 1–2 hours** (classes: 1 hour, 90 minutes, 2 hours), then unclamp and restart irrigation.
@@ -921,6 +925,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 15. BCG: indications, schedule, dose, technique and precautions
 
+- The notebook flags the **BCG protocol in detail** as a must-read. **[case sheet]**
 - **What it is:** Bacillus Calmette–Guérin, a **live attenuated Mycobacterium bovis**, given as local immunotherapy.
 - **Mechanism:** binds **fibronectin** on the urothelium → internalised → **Th1-mediated immune response** (T cells, interleukins/cytokines) → tumour cell killing.
 - **Benefit:**
@@ -1062,7 +1067,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 18. NMIBC follow-up and special NMIBC situations
 
-### Follow-up ("know it on the tip of your tongue" [Practicals Cases])
+### Follow-up ("know it on the tip of your tongue") [case sheet]
 - **Low risk:** cystoscopy at **3 months**; if normal, at **12 months**; then **yearly to 5 years**. No cytology needed.
 - **High risk:** **cystoscopy + cytology 3-monthly for 2 years, 6-monthly to 5 years, then yearly**; **CT urography of the upper tracts yearly**.
 - **Intermediate risk:** state the well-defined low- and high-risk schedules first, then say intermediate is **in between, tailored to the patient** (e.g. 3-monthly in year 1, then 6-monthly to 5 years). At least 5 years of surveillance.
@@ -1073,7 +1078,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Recurrence seen on USG during follow-up → cystoscopy + TURBT.**
 
 ### Tumour in a bladder diverticulum
-- **[Practicals Cases]** Trabeculation → saccules/cellules → diverticulum. In a diverticulum, mucosa herniates through the detrusor, so there is **no muscle**: its outer layer is only perivesical fat.
+- Trabeculation → saccules/cellules → diverticulum. In a diverticulum, mucosa herniates through the detrusor, so there is **no muscle**: its outer layer is only perivesical fat. **[case sheet]**
 - **So a diverticular tumour is treated as ≥pT3** once it passes the lamina propria; there is no T2.
 - **Before deciding, ask:**
   - narrow- or wide-mouthed (will a 26 Fr sheath enter?)
@@ -1081,7 +1086,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - perforation risk
   - **distance from the ureteric orifice** (most important)
   - size, number and grade of tumours; single or multiple diverticula.
-- **[Practicals Cases] Management:**
+- **Management:** **[case sheet]**
   - **Apparently low grade:** attempt TURBT with great care (factors: size of the diverticular mouth). "Visually low grade" is an absurd statement; you can't grade by sight.
   - **High grade:** **partial (diverticulectomy) or radical cystectomy with bilateral PLND.**
 - If it can't be removed endoscopically: diverticulectomy/partial cystectomy with LND. **High-grade, invasive or multiple diverticula with tumour: radical cystectomy** (now considered better).
@@ -1130,7 +1135,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### After TURBT shows MIBC
 1. **Clinical stage** (cT, from TURBT + CT/MRI), not pT.
-2. **Metastatic work-up:** CT chest (HRCT) + CECT abdomen/pelvis (CTU includes upper tracts). **[Practicals Cases]** Metastatic work-up: HRCT chest. Bone scan only for raised ALP or bone pain. FDG PET-CT only if equivocal.
+2. **Metastatic work-up:** CT chest (HRCT) + CECT abdomen/pelvis (CTU includes upper tracts). Notebook: Metastatic work-up: HRCT chest. Bone scan only for raised ALP or bone pain. FDG PET-CT only if equivocal. **[case sheet]**
 3. **Renal function and hydronephrosis:** assess function; drain if needed.
 4. **Fitness and cisplatin eligibility.**
 5. **Expert pathology review** if variant histology.
@@ -1152,7 +1157,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **"When would you go for upfront surgery without chemotherapy?" is really asking for the contraindications to cisplatin.**
 - **Cisplatin-ineligible** (and EV-pembrolizumab unaffordable or contraindicated).
 - **Pure variant histology** (pure squamous or adenocarcinoma). UC with divergent differentiation still gets NAC; small cell gets etoposide-cisplatin.
-- **Symptomatic patient with persistent haematuria/clot retention** where bleeding won't settle. **[Practicals Cases]** Persistent haematuria → haemostatic radiation is preferred (causes thrombosis in the microvasculature), **8–10 Gy**.
+- **Symptomatic patient with persistent haematuria/clot retention** where bleeding won't settle. Notebook: Persistent haematuria → haemostatic radiation is preferred (causes thrombosis in the microvasculature), **8–10 Gy**. **[case sheet]**
 - Patient who would not be fit for cystectomy for a long time after chemotherapy.
 - **Timing of cystectomy:** within **3 months of TURBT diagnosis** (a student said 6 months; wrong). Delay increases metastasis risk.
 
@@ -1162,11 +1167,11 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### Indication
 - **Cisplatin-based NAC for cT2–T4a N0 M0 in cisplatin-eligible patients** (EAU, AUA, CUA).
-- **[Practicals Cases]** For **T2–T4 disease → neoadjuvant**; for **N+ disease → peri-operative or downstaging chemotherapy**. In N+ disease call it **"preoperative / downstaging / induction" chemotherapy**, not neoadjuvant; people often mix this up.
+- For **T2–T4 disease → neoadjuvant**; for **N+ disease → peri-operative or downstaging chemotherapy**. In N+ disease call it **"preoperative / downstaging / induction" chemotherapy**, not neoadjuvant; people often mix this up. **[case sheet]**
 - A student said NAC was "not needed because CT chest/abdomen is normal". (Correct: NAC is for exactly that patient, cT2–T4a N0 M0.)
 - One class said NAC is for suspected cT3+ or node-positive disease. (Correct: it is for all cT2–T4a N0.)
 
-### Rationale (examiner question) [Practicals Cases]
+### Rationale (examiner question) [case sheet]
 1. **Better drug delivery** (intact vasculature before surgery).
 2. **Downgrading/downstaging** of bulk.
 3. **Targets micrometastases** in a timely manner, when the patient is fittest.
@@ -1178,25 +1183,25 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Wrong answer:** "it reduces tumour size and makes surgery less bloody".
 - **Cons:** not effective in all; side effects in 15–30%; delays surgery in non-responders; slight fall in QoL during NAC.
 
-### Benefit [Practicals Cases]
+### Benefit [case sheet]
 - **Survival advantage ≈5%** (ABC meta-analysis: 5% absolute OS at 5 years, HR 0.86, 14% relative reduction). DFS ≈9%.
 - **Pathological advantage: complete response 25–40%** (tumour completely gone).
 - Classes also quoted 8% and "16–20% reduction in death". (Correct: 5% absolute OS at 5 years; ≈8–9% has been quoted for 10-year OS in some analyses.)
 - **Trials:** **SWOG 8710** (neoadjuvant MVAC; established NAC); BA06 30894 (CMV); ABC meta-analysis; **VESPER** (ddMVAC vs GC).
 
 ### Regimens
-- **[Practicals Cases]** M-VAC or GC, 28 days × 3 cycles; **GC given in the Indian scenario (TMH)**; GC 4 cycles.
+- M-VAC or GC, 28 days × 3 cycles; **GC given in the Indian scenario (TMH)**; GC 4 cycles. **[case sheet]**
 - **Gemcitabine–cisplatin (GC):** real-world standard, usually **4 cycles**.
 - **ddMVAC** (methotrexate, vinblastine, doxorubicin, cisplatin, 2-weekly with G-CSF): preferred for very fit patients.
   - **VESPER:** ddMVAC improved 3-year PFS and OS and local control at RC vs GC; more GI toxicity/asthenia and neutropenia; didn't reduce the cystectomy rate (90% vs 91%). NCCN prefers ddMVAC; EAU/AUA give both category 1.
   - ddMVAC needs: young, PS 0–1, no uncontrolled comorbidity, normal blood counts and biochemistry, normal echo.
   - (Correct: VESPER used 6 cycles ddMVAC vs 4 GC. The overall 3-year PFS difference was not significant (64% vs 56%, p = 0.066); benefit was in the neoadjuvant subgroup (5-year OS ≈66% vs 57%).)
-- **Cycles:** usually 4 planned; the medical oncologist **reassesses (repeat CT) after 2 cycles [Practicals Cases]**. Node-positive: 2 cycles, restage, maximum 4 if responding. If 3 are given before surgery, some give the 4th after.
+- **Cycles:** usually 4 planned; the medical oncologist **reassesses (repeat CT) after 2 cycles**. Node-positive: 2 cycles, restage, maximum 4 if responding. If 3 are given before surgery, some give the 4th after. **[case sheet]**
 - **Carboplatin has no role as NAC:** no proven benefit. If cisplatin-unfit, go straight to RC (or EV-pembrolizumab, section 21).
 - **Cystectomy 6–10 weeks after the last NAC cycle** (don't delay beyond 3 months). (Correct: usually within 4–6 weeks of the last cycle when possible.)
 
 ### Cisplatin eligibility (Galsky criteria)
-- **[Practicals Cases]**
+- Notebook list: **[case sheet]**
   - Creatinine clearance **>60 mL/min/1.73 m²**
   - **ECOG 0–1**
   - Peripheral neuropathy **< grade 2**
@@ -1217,15 +1222,15 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
   - "Creatinine above 2". (Correct: no criterion uses creatinine; it is CrCl <60.)
   - "Hearing loss grade 3", "EF <45–50% / NYHA II", "CrCl <30 percent". (Correct: grade 2 hearing loss, NYHA III, CrCl <60 mL/min.)
 - **Don't label ineligible from one creatinine value.**
-  - Calculate CrCl: **Cockcroft–Gault** from serum creatinine, or a **24-hour urine creatinine clearance**. **[Practicals Cases]** *CrCl = UV/(P × t)* (U = urine creatinine, V = urine volume, P = plasma creatinine, t = collection time in minutes, i.e. 24 × 60); **× 0.85 in females** (Cockcroft–Gault).
+  - Calculate CrCl: **Cockcroft–Gault** from serum creatinine, or a **24-hour urine creatinine clearance**. Notebook: *CrCl = UV/(P × t)* (U = urine creatinine, V = urine volume, P = plasma creatinine, t = collection time in minutes, i.e. 24 × 60); **× 0.85 in females** (Cockcroft–Gault). **[case sheet]**
   - Cockcroft–Gault underestimates GFR in thin, cachectic, low-weight patients: calculated 40–50 can be 80–90 on **DTPA**. Get a DTPA GFR before labelling ineligible, or when borderline (50–60) without diabetes or hypertension (speaker's practice). DTPA has no other routine role.
   - **Exclude AKI and reversible causes** (NSAIDs, nephrotoxins; hydrate); **involve a nephrologist**.
-  - **Hydronephrosis:** **[Practicals Cases]** **GFR <60 → PCN insertion → monitor → if GFR >60, cisplatin-based chemo.** PCN of the obstructed kidney may bring creatinine down enough for cisplatin; "not a very wishful option, but done often".
+  - **Hydronephrosis:** Notebook: **GFR <60 → PCN insertion → monitor → if GFR >60, cisplatin-based chemo.** PCN of the obstructed kidney may bring creatinine down enough for cisplatin; "not a very wishful option, but done often". **[case sheet]**
 - **Borderline CrCl 40–60:** faculty said not an absolute contraindication; with the nephrologist's help use GC. Split-dose cisplatin was called "wrong" by one faculty and suggested by another. (Correct: split-dose cisplatin for CrCl 40–60 is used and was allowed in NIAGARA (CrCl ≥40); a recognised but less evidence-based compromise. EAU: CrCl 50–60 case by case.)
 - **Cisplatin needs fast hydration (≈1 L/h)**, so cardiac function must be good.
 - **Hearing loss** causes ototoxicity and vestibular toxicity (difficulty walking).
 - **Standard cisplatin dose in GC is 70 mg/m² on day 1** (75 was said in class).
-- **[Practicals Cases] If cisplatin-ineligible:** other chemo options, or surgery followed by adjuvant chemo.
+- **If cisplatin-ineligible:** other chemo options, or surgery followed by adjuvant chemo. **[case sheet]**
 
 ---
 
@@ -1262,7 +1267,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ## 22. Radical cystectomy and lymph node dissection
 
 ### The operation
-- **Name the full operation:** *"radical cystectomy with bilateral pelvic lymph node dissection and (type of) urinary diversion"*, never just "radical cystectomy". **[Practicals Cases]** Radical cystectomy with urinary diversion with bilateral PLND.
+- **Name the full operation:** *"radical cystectomy with bilateral pelvic lymph node dissection and (type of) urinary diversion"*, never just "radical cystectomy". Notebook: Radical cystectomy with urinary diversion with bilateral PLND. **[case sheet]**
 - **Male:** bladder, prostate, seminal vesicles, distal ureters (± urethrectomy).
 - **Female:** bladder, urethra, anterior vaginal wall, uterus/adnexa; **organ-sparing** in selected cases (not trigonal, not aggressive).
 - **Urethrectomy** is needed with prostatic stromal or urethral involvement; with a conduit the retained urethra must be addressed or monitored.
@@ -1316,7 +1321,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Ureterosigmoidostomy** (rectosigmoid).
 - Stomach or colon segments can also be used. Know named neobladders, segment lengths, principles (**detubularisation, spherical reconfiguration**), and the metabolic complications of each segment (jejunum, stomach, ileum, colon) with their monitoring.
 
-### Patient selection for an orthotopic neobladder [Practicals Cases]
+### Patient selection for an orthotopic neobladder [case sheet]
 | Oncological factors | Patient factors |
 |---|---|
 | **Male: prostatic urethra** free of tumour | **Serum creatinine <2** |
@@ -1336,7 +1341,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Why not a neobladder at 74 with rising creatinine:** more metabolic load (chronic retention, more reabsorption → metabolic acidosis → worsening renal function). Neobladder suits young, motivated patients willing to do CIC. Prostatic involvement also rules it out.
 - **In a simple T2 tumour,** decide on age, renal function and patient choice; you may say "institutional protocol / my expertise" for a conduit, but know the QoL data.
 
-### Quality of life: ONB vs ileal conduit [Practicals Cases]
+### Quality of life: ONB vs ileal conduit [case sheet]
 - **Near equal.** ONB slightly superior (better body image), except for **night-time incontinence**.
 - (Correct: EAU/AUA say there is no consistent evidence that any diversion gives better QoL; say "comparable, individualised". Night-time incontinence after ONB is about 20–30%.)
 
@@ -1358,7 +1363,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 24. Post-operative care and complications of cystectomy and diversion
 
-> **Ideal case sheet — case type: post-cystectomy patient [case sheet / class]**
+> **Ideal case sheet — case type: post-cystectomy patient [case sheet]**
 >
 > **Chief complaint:** *"[age]-year-old male, post radical cystectomy + bilateral PLND + [ileal conduit/neobladder] on [date] for [stage], now with [flank pain/fever/stoma problem/no complaints — follow-up]"*.
 >
@@ -1374,7 +1379,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 >
 > **Provisional diagnosis & differentials:** *"post-RC + [diversion] for p[T][N], [disease-free / with suspected recurrence / with a diversion complication: e.g. right uretero-ileal stricture]"*. Bloods: electrolytes, **bicarbonate (VBG)**, creatinine, **B12**.
 
-> **Case-sheet checkpoint for a post-cystectomy case [case sheet / class]:** date and type of surgery and diversion; final histopathology (pT, pN, nodes retrieved, margins, LVI, variant); NAC/adjuvant therapy given; current symptoms (flank pain, fever, stoma output, bowel function, weight loss, bone pain); examination: **stoma colour and health, parastomal hernia, incision/incisional hernia, lymph nodes, abdominal lump, urethra if retained**, pedal oedema; bloods: electrolytes, bicarbonate (VBG), creatinine, B12.
+> **Case-sheet checkpoint for a post-cystectomy case [case sheet]:** date and type of surgery and diversion; final histopathology (pT, pN, nodes retrieved, margins, LVI, variant); NAC/adjuvant therapy given; current symptoms (flank pain, fever, stoma output, bowel function, weight loss, bone pain); examination: **stoma colour and health, parastomal hernia, incision/incisional hernia, lymph nodes, abdominal lump, urethra if retained**, pedal oedema; bloods: electrolytes, bicarbonate (VBG), creatinine, B12.
 
 ### Post-op ward monitoring
 - Vitals (hypovolaemia: tachycardia, hypotension) and anaemia.
@@ -1436,7 +1441,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 ## 25. Adjuvant therapy and follow-up after cystectomy
 
 ### Adjuvant therapy
-- **Without NAC, pT3–4 and/or N+ → adjuvant cisplatin-based chemotherapy** (GC or ddMVAC), 3–4 cycles (4 usual). Modest benefit for local and distant recurrence; ABC adjuvant meta-analysis ≈5% (HR ≈0.82). **[Practicals Cases]** Benefit of adjuvant chemo: 5% survival advantage.
+- **Without NAC, pT3–4 and/or N+ → adjuvant cisplatin-based chemotherapy** (GC or ddMVAC), 3–4 cycles (4 usual). Modest benefit for local and distant recurrence; ABC adjuvant meta-analysis ≈5% (HR ≈0.82). Notebook: Benefit of adjuvant chemo: 5% survival advantage. **[case sheet]**
 - **No carboplatin** in the adjuvant setting (no proven benefit).
 - **Timing:** taught as within 4–6 weeks ("beyond 6–8 weeks no benefit"). (Correct: no definitive cut-off; EORTC 30994 allowed a start within 90 days.)
 - **pT0 / <pT2 N0 → no adjuvant therapy. pT2 N0 with negative margins → observe.** A student said pT2 needs adjuvant therapy. (Correct: no.)
@@ -1457,8 +1462,8 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Adjuvant radiotherapy:** **BART (Bladder Adjuvant RadioTherapy) trial, Tata.** Local pelvic recurrence is 12–20% with high-risk pathology (pT3–4, N+, positive margins), and these patients benefited from adjuvant pelvic RT. This is the only post-cystectomy role of RT.
 
 ### Follow-up after cystectomy
-- **Schedule taught (faculty-accepted):** 3-monthly for 2 years, 6-monthly to 5 years, then yearly to at least 10 years. **[Practicals Cases]** 3-monthly × 2 years, 6-monthly till 5 years, annually till 10 years (marked "??").
-- **[Practicals Cases] What to do at each visit:**
+- **Schedule taught (faculty-accepted):** 3-monthly for 2 years, 6-monthly to 5 years, then yearly to at least 10 years. Notebook: 3-monthly × 2 years, 6-monthly till 5 years, annually till 10 years (marked "??"). **[case sheet]**
+- **What to do at each visit:** **[case sheet]**
   - **Thorough examination:** conduit health, incision (hernia), lymph nodes, abdominal examination.
   - **Bloods:** serum electrolytes, LFT, RFT, **serum vitamin B12** and **VBG** (metabolic acidosis).
   - **CECT abdomen/pelvis.**
@@ -1474,15 +1479,15 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 26. Bladder preservation: trimodality therapy and radiotherapy
 
-> **"Know all the details. The best answer is trimodality therapy." [Practicals Cases]**
+> **"Know all the details. The best answer is trimodality therapy."** **[case sheet]**
 
 ### Evolution
 - Partial cystectomy (not well accepted) → TURBT + RT → TURBT + chemo → chemo or RT alone → **trimodality therapy (TMT)**, the most successful.
 - Radical RT was traditionally for patients unfit for or unwilling to have surgery; it evolved into TMT.
 - **TMT = maximal (visibly complete) TURBT + radiotherapy + concurrent radiosensitising chemotherapy.** All three together make standard TMT; anything less gives poorer outcomes.
-- **Tetramodality [Practicals Cases]:** all three + **partial cystectomy of the mapped tumour area with bilateral PLND**. Rationale: ≈10% local recurrence and ≈2% node positivity after TMT in large series.
+- **Tetramodality:** all three + **partial cystectomy of the mapped tumour area with bilateral PLND**. Rationale: ≈10% local recurrence and ≈2% node positivity after TMT in large series. **[case sheet]**
 
-### Patient selection [Practicals Cases]
+### Patient selection [case sheet]
 - **Solitary tumour, away from the orifices, only T2.**
 - **No hydronephrosis.**
 - **No CIS.**
@@ -1511,12 +1516,12 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 2. **5-FU + mitomycin C (BC2001):** for deranged renal clearance; needs more intensive monitoring; level 1 evidence. One faculty said 5-FU is very rarely or never given. (Correct: 5-FU + MMC is a standard radiosensitiser, BC2001, James NEJM 2012.)
 3. **Gemcitabine** (weekly concurrent): cisplatin-ineligible or borderline PS; haematological toxicity.
 4. **Carbogen (95% O2 + 5% CO2) + oral nicotinamide (BCON):** RCT-proven; not used in India (set-up).
-- **[Practicals Cases]** Sensitising chemo: mitomycin C, gemcitabine, cisplatin.
+- Sensitising chemo: mitomycin C, gemcitabine, cisplatin. **[case sheet]**
 - Choice depends on renal function, PS and set-up.
 
 ### Radiotherapy
 - **Dose: 64 Gy in 32 fractions, or 55 Gy in 20 fractions**, Monday–Friday over 4–6.5 weeks, with weekly concurrent chemo. Conformal, preferably **IMRT**.
-  - **[Practicals Cases]** gives "40 + 14 + 10" Gy. (Correct: use 64 Gy/32# or 55 Gy/20#; the student lecture's 60–66 Gy is in range.)
+  - The notebook gives "40 + 14 + 10" Gy. (Correct: use 64 Gy/32# or 55 Gy/20#; the student lecture's 60–66 Gy is in range.) **[case sheet]**
 - **Planning CT with an empty bladder;** contour bladder, rectum, femoral heads, bowel; margin around the mobile bladder.
 - **Daily IGRT** with cone-beam CT; if the bladder is fuller than planned and outside the field, no treatment that day.
 - **Plan-of-the-day:** concentric margins of 0.5, 1 and 1.5 cm with one plan each; each day the plan covering the bladder is chosen.
@@ -1563,7 +1568,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ### Intractable haematuria
 - **Scope the patient first:** endoscopic clot evacuation/TURBT usually stops the bleeding.
-- **Haemostatic radiotherapy:** single **8 Gy** fraction (also 5 or 8–10 Gy quoted) → thrombosis of tumour vessels. **[Practicals Cases]** haemostatic radiation preferred, 8–10 Gy.
+- **Haemostatic radiotherapy:** single **8 Gy** fraction (also 5 or 8–10 Gy quoted) → thrombosis of tumour vessels. Notebook: haemostatic radiation preferred, 8–10 Gy. **[case sheet]**
 - **Palliative RT for bulky nodes:** limited, usually 2–3 months' benefit (local opinion).
 
 ### Unfit, cisplatin-ineligible or 80-year-old MIBC
@@ -1573,7 +1578,7 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ## 28. Metastatic bladder cancer: systemic therapy
 
-> **Ideal case sheet — case type: metastatic/recurrent bladder cancer [case sheet / class]**
+> **Ideal case sheet — case type: metastatic/recurrent bladder cancer [case sheet]**
 >
 > **Chief complaint:** *"[age]-year-old male, treated for [stage] bladder cancer with [TURBT/RC/chemo] in [year], now with [symptom by site] × [duration]"*.
 >
@@ -2266,6 +2271,57 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 
 ---
 
+## 32. Notebook cases: MIBC long case and NMIBC case
+
+> These two cases come from the Practicals Cases notebook. Their teaching points are merged into the topic sections above; here they are kept as case write-ups so the flow of each case can be revised in one place. **[case sheet]**
+
+### Notebook case 1: Ca bladder long case (MIBC)
+
+> **Ideal case sheet — Notebook case 1: muscle-invasive carcinoma bladder in an elderly male [case sheet]**
+>
+> **Chief complaint:** elderly male (ask the **occupation**) with **haematuria and LUTS** × [duration not stated].
+>
+> **History of presenting illness:** haematuria: duration, continuous or intermittent, painless or painful, total/initial/terminal, clots (large globular = bladder; thread-like/earthworm = upper tract), tissue bits, transfusion, admission; associated colicky pain, flank pain, suprapubic pain, passage of stones; LUTS with the IPSS (LUTS → think of CIS).
+>
+> **Negative history:** no anticoagulants, instrumentation, trauma; no backache, bone pain, weight loss; no radiation exposure; no AUR.
+>
+> **Past / personal / family history:** similar complaints; HTN, DM, asthma, TB/TB contacts, allergies; surgical history; bowel and bladder habits, sleep, diet; alcohol, tobacco (chewing/smoking); family history of malignancy and similar complaints.
+>
+> **General & systemic examination:** conscious, oriented; height, weight, BMI; performance status (ECOG/KPS); pulse, BP, RR; pallor, clubbing, icterus, cyanosis, lymphadenopathy; head-to-toe and spine; per abdomen (well-lit room, consent, supine; inspection, palpation, percussion, auscultation); RS, CNS, CVS normal.
+>
+> **Local examination:** penis (no phimosis, meatus normal), scrotum, both testes; DRE in Sims position with consent: perineal sensation, bulbocavernosus reflex, anal tone, prostate (firm/smooth/mobile), rectal mucosa mobile, rectum empty, no blood on the glove; bimanual examination under anaesthesia.
+>
+> **Provisional diagnosis & differentials:** haematuria + LUTS in an elderly male: carcinoma bladder → BPH → carcinoma prostate → upper-tract carcinoma → bladder stones → UTI → RCC → GU TB ("don't forget"). Always say "enlarged prostate" (BPH and carcinoma prostate are histological diagnoses).
+
+- **Investigations:** urine routine and microscopy, culture, cytology; CBC (Hb), RFT (for contrast CT), serum PSA; **CT-IVU** (prevents delay; USG is operator-dependent with inadequate anatomy; better anatomy, local staging, upper tracts, hydronephrosis, nodes; if TURBT was done first CT is delayed 4 weeks because of false T3 artefact); USG as the first test in the emergency department; uroflowmetry for LUTS (not needed with predominantly storage LUTS); MRI/VI-RADS for T1 vs T2 (CT better for T3–T4 and nodes). **[case sheet]**
+- **Presenting the CT:** *"This is a contrast-enhanced CT scan of abdomen and pelvis with plain images, arterial phase and delayed phase"*, with findings of upper tracts, ureters, bladder, visible nodes, metastases → provisional diagnosis → metastatic work-up (HRCT chest) → **cystoscopy + TUR biopsy** (histology, grade, variant; chemoresistant SCC, adenocarcinoma, sarcomatoid, micropapillary; small cell chemosensitive) → bone scan if CT shows a bony lesion (Tc-99m MDP; NaF is superior) → TNM stage. Prostatic stroma = T4a; prostatic urethra: direct extension vs skip lesion. **[case sheet]**
+- **Management:** NAC (M-VAC/GC; cisplatin eligibility; rationale; ≈5% survival, 30–40% pCR; VESPER; repeat CT after 2 cycles; HN with GFR <60 → PCN first); upfront cystectomy for persistent haematuria (haemostatic RT 8–10 Gy preferred); bladder preservation by trimodality (or tetramodality) therapy in selected patients; otherwise **radical cystectomy + bilateral PLND + urinary diversion** (ONB selection criteria; ONB vs ileal conduit QoL); adjuvant chemotherapy (≈5% survival benefit). **[case sheet]**
+- **Follow-up of MIBC:** 3-monthly × 2 years, 6-monthly till 5 years, yearly till 10 years: examination (conduit health, incision hernia, nodes, abdomen), electrolytes, LFT, RFT, B12, VBG, CECT abdomen + pelvis, HRCT chest, conduit wash cytology, urethral wash cytology (the notebook's "Follow-up protocol" page is otherwise blank). **[case sheet]**
+
+### Notebook case 2: Ca bladder next case (NMIBC)
+
+> **Ideal case sheet — Notebook case 2: non-muscle-invasive carcinoma bladder [case sheet]**
+>
+> **Chief complaint:** adult male with **painless gross haematuria** × [duration not stated].
+>
+> **History of presenting illness:** symptoms insidious in onset; haematuria details as in the template.
+>
+> **Negative history:** as in the section 2 template.
+>
+> **Past / personal / family history:** as in the template (smoking in pack-years, occupation, TB before BCG).
+>
+> **General & systemic examination:** as in the template.
+>
+> **Local examination:** abdomen, external genitalia, DRE as in the template.
+>
+> **Provisional diagnosis & differentials:** carcinoma bladder; the differentials of painless gross haematuria should be on the tip of your tongue.
+
+- **Investigations:** urine R/M, culture, cytology; CBC, RFT; serum PSA; **CT-IVU** (contrast-enhanced CT abdomen and pelvis with delayed phase, full bladder); uroflowmetry for LUTS. Sterile pyuria: antibiotics taken, TB and other causes, inflammation; a bleeding growth gives both RBCs and WBCs. USG: *"…broad-based large mass projecting into the lumen of the bladder arising from the [site] wall"*. Why CT before TURBT: staging, surgical planning, post-TURBT artefact for 3–4 weeks, upper tracts. MRI can tell T1 from T2 but CECT is still the best at present. Chest X-ray, routine bloods, INR, HIV/HBsAg/HCV. **[case sheet]**
+- **Cystoscopy + TURBT with deep muscle biopsy:** thin bipolar loop, continuous irrigation, bipolar over monopolar, cut in bursts; under SA give an obturator block (lateral-wall tumours) or GA. Small, papillary, solitary, non-broad-based, non-invasive-looking tumour → **post-op MMC 40 mg within 24 hours** (40 mg in 100 mL NS by gravity, clamp irrigation, 2 hours; reduces recurrence by 35–40%, not progression; alternatives gemcitabine, docetaxel). **[case sheet]**
+- **Then:** re-TURBT or not, BCG or not → **risk stratification (low: MMC; intermediate: BCG 1 year; high: BCG 3 years; even a low-grade tumour can be intermediate or high risk)**; re-TURBT types (relook, restage, completion) at 2–6 weeks; follow-up on the tip of the tongue; diverticular tumour (low grade → attempt TURBT, consider the size of the diverticular mouth; high grade → partial/radical cystectomy + bilateral PLND); stats to know (re-TURBT figures, associated urothelial malignancies). **[case sheet]**
+
+---
+
 ## 33. All the cases at a glance
 
 | Case | Key findings | Decision and teaching point |
@@ -2420,4 +2476,4 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 - **Distractors (GU TB, BPH bleeding):** "don't say no, but don't agree"; restate your diagnosis with reasons.
 - **Act like a consultant:** offer options 1-2-3, justify, decide firmly. Don't be vague ("various investigations"). Answer a direct question directly ("Would MRI have been better?" "Yes, because…").
 - **If you don't know, say "I don't know";** don't guess.
-- **[Practicals Cases] "Answer like this: in our institute we do…"**, and know the "stats to know" (re-TURBT figures, association of urothelial malignancies, UTUC 5–8%, prostatic urethra 4–8%, incidental prostate cancer 25–30%).
+- **"Answer like this: in our institute we do…"**, and know the "stats to know" (re-TURBT figures, association of urothelial malignancies, UTUC 5–8%, prostatic urethra 4–8%, incidental prostate cancer 25–30%). **[case sheet]**
