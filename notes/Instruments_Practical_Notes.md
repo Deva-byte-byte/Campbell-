@@ -134,10 +134,10 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Methods compared
 | Method | Agent / conditions | Time | Use and remarks |
 |---|---|---|---|
-| **Autoclave** (moist heat under pressure) | 121 °C, 15 psi, 15–20 min, or 134 °C, 3–4 min (standard answer) | ~1 h cycle | Best method; all steel instruments, Alken set, autoclavable telescopes (marked "autoclavable" near the eyepiece; Hopkins II telescopes are autoclavable) |
-| **Hydrogen peroxide gas plasma** (Sterrad) | H₂O₂ vapour + plasma, 45–55 °C | ~45–75 min | Heat-sensitive items: flexible scopes, laser fibres, cameras, light cables; no cellulose/linen; scope must be dry |
+| **Autoclave** (moist heat under pressure) | 121 °C, 15 psi, 15–20 min, or 134 °C, 3–4 min (standard answer) | ≈1 h cycle | Best method; all steel instruments, Alken set, autoclavable telescopes (marked "autoclavable" near the eyepiece; Hopkins II telescopes are autoclavable) |
+| **Hydrogen peroxide gas plasma** (Sterrad) | H₂O₂ vapour + plasma, 45–55 °C | ≈45–75 min | Heat-sensitive items: flexible scopes, laser fibres, cameras, light cables; no cellulose/linen; scope must be dry |
 | **Ethylene oxide (ETO)** | Alkylating gas, 25–60 °C, 50% humidity, > 90% EO | Cycle > 14 h incl. aeration | Long lumens, plastics, disposables (factory sterilised); toxic, carcinogenic, flammable; long turnaround; not recommended for flexible scopes (standard answer) |
-| **Glutaraldehyde 2% (Cidex)** | Activated buffered alkaline glutaraldehyde; protein denaturation | HLD 20–30 min; sterilisation 10 h | Activated by adding buffer powder; discard if below ~1.5% (dip-stick); life 14 days (Cidex) or 28 days (Cidex-7) after activation |
+| **Glutaraldehyde 2% (Cidex)** | Activated buffered alkaline glutaraldehyde; protein denaturation | HLD 20–30 min; sterilisation 10 h | Activated by adding buffer powder; discard if below ≈1.5% (dip-stick); life 14 days (Cidex) or 28 days (Cidex-7) after activation |
 | **Ortho-phthalaldehyde (Cidex OPA)** | No activation needed | HLD 5 min at 20 °C (standard answer) | Reusable 14 days with test strips; low odour; good materials compatibility |
 | **Peracetic acid / sodium perborate** (powder reconstituted daily; brand quoted in class as "Paradex") | Peracetic acid | Disinfection 5 min, sterilisation 10 min | Made fresh daily, so consistent strength; can be used in long steel chambers, so flexible scopes and long instruments need not be bent (Cidex trays are short) |
 
@@ -167,10 +167,10 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > - **Viva points:** meaning of the three numbers on the base; why the 17 Fr is the "female cystoscope"; colour code; how to measure prostatic urethral length.
 
 ### Description (taught in class, with standard additions)
-- **Markings:** 1 cm graduations; the distal ~10 cm (which always stays inside) is unmarked, then ~12 cm of markings. Used to measure **prostatic urethral length** or **stricture length**: count the marks that emerge at the meatus while withdrawing the scope.
+- **Markings:** 1 cm graduations; the distal ≈10 cm (which always stays inside) is unmarked, then ≈12 cm of markings. Used to measure **prostatic urethral length** or **stricture length**: count the marks that emerge at the meatus while withdrawing the scope.
 - **The numbers on the base (17 / 5 / 0):**
   - **17** = sheath size (outer circumference, Fr).
-  - **5** = the largest accessory that can pass with the telescope in place (one 5 Fr catheter or instrument, with a single-channel bridge). A 19 Fr sheath takes one 6 Fr or two 5 Fr; 21 Fr one 7 Fr; 22/23 Fr one 9–10 Fr; 25 Fr one 12 Fr or two 8 Fr **(standard answer)**. With a simple bridge, accessories ~1 Fr larger than stated may pass **(standard answer)**.
+  - **5** = the largest accessory that can pass with the telescope in place (one 5 Fr catheter or instrument, with a single-channel bridge). A 19 Fr sheath takes one 6 Fr or two 5 Fr; 21 Fr one 7 Fr; 22/23 Fr one 9–10 Fr; 25 Fr one 12 Fr or two 8 Fr **(standard answer)**. With a simple bridge, accessories ≈1 Fr larger than stated may pass **(standard answer)**.
   - **0** = orientation mark; align the "0" on the bridge with the "0" on the sheath.
 - **Side channels:** there is effectively one common lumen; either tap can be inflow or outflow (they are interchangeable on a cystoscope sheath).
 - **Beak/tip:** the smooth raised mount on the upper side lifts the upper urethral wall and prevents abrasion when the 30° scope tip is raised; the lower lip is cut away so the telescope and accessories project out **(standard answer)**.
@@ -193,7 +193,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Groove | Groove for irrigation | No groove |
 | Length | Same as sheath | Projects beyond the sheath |
 
-- Obturator length ~26 cm, specific to its sheath; it smooths the tip for atraumatic meatal entry **(standard answer)**.
+- Obturator length ≈26 cm, specific to its sheath; it smooths the tip for atraumatic meatal entry **(standard answer)**.
 - **Types of obturator** (taught): blind/non-visual (cystoscope, VIU), **visual obturator (Schmidt)**, **hinged (Timberlake)**; also the Leusch obturator (rubber cuff covers the sheath edge) **(standard answer)** (section 11).
 - **Assembled vs disassembled:** on the instrument table say whether the obturator is locked in (assembled) or lying separately.
 
@@ -204,7 +204,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Cystoscope bridge**
 > - **Identify:** "This is a cystoscope (adapter) bridge with one / two working channels" or "a long bridge for the VIU sheath".
 > - **Parts:** distal **male end** with "0" mark and rotating toothed lock (knob, clockwise to lock), **straight limb** for the telescope with its own (female) rotating lock, **angled side limb(s)** for accessories with rubber caps.
-> - **Sizes / types:** no side channel (telescope only, diagnostic), one side channel, two side channels; short (standard ~4–6 cm) and **long bridge**; detachable vs integrated (bridge built onto the telescope); Albarran deflecting bridge.
+> - **Sizes / types:** no side channel (telescope only, diagnostic), one side channel, two side channels; short (standard ≈4–6 cm) and **long bridge**; detachable vs integrated (bridge built onto the telescope); Albarran deflecting bridge.
 > - **Uses:** passing ureteric catheters, wires, stents, forceps, laser fibres through a cystoscope sheath.
 > - **Assembly:** align "0" with the sheath "0", insert, rotate clockwise to lock; lock the telescope into the straight limb; open by anticlockwise rotation.
 > - **Sterilisation:** autoclave.
@@ -283,7 +283,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Flexible cystoscope**
 > - **Identify:** "fibre-optic / digital flexible cystoscope".
 > - **Parts:** control body with deflection lever, working/irrigation channel port, light cable (or integrated LED in digital), eyepiece or video connector, insertion tube with deflecting tip, leak-test port.
-> - **Sizes:** length ~37 cm; tip 11–13 Fr (digital ~16 Fr), shaft 15–17 Fr; channel ~6–7 Fr in modern scopes (Pratik Shah gives 3 Fr); deflection ~220° up, ~110° down (some 210°/210°).
+> - **Sizes:** length ≈37 cm; tip 11–13 Fr (digital ≈16 Fr), shaft 15–17 Fr; channel ≈6–7 Fr in modern scopes (Pratik Shah gives 3 Fr); deflection ≈220° up, ≈110° down (some 210°/210°).
 > - **Uses:** office diagnostic cystoscopy (haematuria, LUTS, fistula, bladder cancer surveillance, after conduit/neobladder), cytology washings, biopsy, fulguration, **DJ stent removal with a flexible grasper**, small stone and stricture work.
 > - **Assembly/use:** lubricated, passed under vision; retroflex in the bladder to see the bladder neck.
 > - **Sterilisation:** leak test, clean, high-level disinfection (OPA/peracetic acid) or plasma; venting-cap rules as for flexible URS.
@@ -297,7 +297,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Flexible grasper (alligator)**
 > - **Identify:** "flexible alligator grasping forceps".
 > - **Parts:** handle with ring/spring action, flexible shaft, jaws with **serrations** (alligator type).
-> - **Sizes:** ~5–6 Fr (class: "five or six French"); 3 Fr, 100 cm with double-action jaws for flexible ureteroscopes (standard answer).
+> - **Sizes:** ≈5–6 Fr (class: "five or six French"); 3 Fr, 100 cm with double-action jaws for flexible ureteroscopes (standard answer).
 > - **Uses:** mainly **DJ stent removal**; foreign bodies. Not the instrument of choice for stone retrieval.
 > - **Sterilisation:** ETO/plasma; usually supplied sterile.
 > - **Viva points:** serrated jaws give a firm grip on a stent.
@@ -319,7 +319,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Otis (Otis–Maurmeyer) urethrotome**
 > - **Identify:** "straight Otis urethrotome with its knife and graduated scale".
 > - **Parts:** distal conical screw cap (unscrews to take a filiform), **parallel-expanding dilating shaft** with a groove for the knife, proximal graduated disc/dial (**15–45 Fr**), proximal knob/screw that opens the blades, thumb rest, and a separate **triangular knife** on a long shaft (three interchangeable knife shapes; triangle commonest).
-> - **Sizes:** calibrates 15–45 Fr; working length ~11 inches; needs at least a 14 Fr lumen to enter (standard answer).
+> - **Sizes:** calibrates 15–45 Fr; working length ≈11 inches; needs at least a 14 Fr lumen to enter (standard answer).
 > - **Uses:** calibration and opening of fibrotic rings of the anterior urethra **before resectoscopy** (prevents sheath friction and post-TURP stricture/meatal stenosis); female urethral stenosis.
 > - **Assembly and use:** see below.
 > - **Sterilisation:** autoclave.
@@ -342,7 +342,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 5. Open the shaft to the chosen size (watch the dial move from 15 Fr), pull the knife back in one smooth stroke, **partially** close the shaft (complete closure traps mucosa between the arms) and withdraw **(standard answer)**.
 
 - **Curved Otis:** described and available (tip slightly curved to negotiate the bulb), but hardly used; logically unnecessary in a straight anterior urethra.
-- History (standard answer): Fessenden Otis calibrated the male urethra at ~32 Fr; Maurmeyer made the parallel-opening shaft.
+- History (standard answer): Fessenden Otis calibrated the male urethra at ≈32 Fr; Maurmeyer made the parallel-opening shaft.
 
 ---
 
@@ -351,7 +351,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Sachse optical urethrotome (VIU set)**
 > - **Identify:** "Sachse optical urethrotome: 21 Fr VIU sheath with blind obturator, passive working element, 0° telescope and cold knife (± half-moon sheath)".
 > - **Parts:** **sheath** 21 Fr (oval, straight-cut tip with sharp edges and **no beak**, graduated along its whole length, inflow tap, and an **angled side channel for a guide wire/5 Fr catheter** on the left side); **blind rounded obturator**; **passive (thumb-operated, Nesbit-type) working element**; **0° telescope**; **blades**; **half-moon sheath**; long bridge for cystoscopy through the sheath.
-> - **Sizes:** sheath 21 Fr, ~20 cm; side channel takes up to 5 Fr; half-moon sheath takes a 16 Fr (Storz) / 14 Fr (Wolf) catheter.
+> - **Sizes:** sheath 21 Fr, ≈20 cm; side channel takes up to 5 Fr; half-moon sheath takes a 16 Fr (Storz) / 14 Fr (Wolf) catheter.
 > - **Uses:** direct-vision internal urethrotomy (DVIU) for short, single, anterior (bulbar) strictures; bladder-neck stenosis (half-moon blade); access through a stricture for other procedures.
 > - **Assembly:** obturator in the sheath for meatal entry (always: the sharp tip injures the meatus); then working element with telescope and blade.
 > - **Sterilisation:** autoclave; plasma; peracetic acid for consecutive cases.
@@ -527,7 +527,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
   - **Stem:** single vs double.
   - **Energy:** monopolar vs bipolar.
   - **Shape:** standard loop; angled/bent loop (bent forward to reach the dome or anterior wall when the standard loop cannot).
-- **TURP chip:** boat-shaped, ~3 cm long, ~8 mm wide **(standard answer)**.
+- **TURP chip:** boat-shaped, ≈3 cm long, ≈8 mm wide **(standard answer)**.
 
 ### Single-stem vs double-stem loop
 - **Single stem (class preference):** more **stable**; less breakage; less water and current leakage at the stem holes; the HF connection is above and away from the loop.
@@ -567,7 +567,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | TURP syndrome | Dilutional hyponatraemia possible | Practically none (fluid overload still possible) |
 | Return electrode | Patient plate | In the instrument |
 | Cutting/coagulation | Standard | Plasma; cutting and coagulation together; less ooze, clearer field |
-| Resection time | Limited (~60 min), gland size limited | Larger glands, longer resection possible |
+| Resection time | Limited (≈60 min), gland size limited | Larger glands, longer resection possible |
 | Obturator jerk | Common | Reduced (not abolished) |
 
 - Class teaching that bipolar causes **more urethral stricture** than monopolar **(Correct: meta-analyses and EAU guidelines show no significant difference in urethral stricture or bladder-neck contracture rates between bipolar and monopolar TURP; only early series with some bipolar systems suggested more strictures)**.
@@ -588,25 +588,25 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Irrigation fluids
 | Fluid | Osmolality (mOsm/L) | Use / problem |
 |---|---|---|
-| **Glycine 1.5%** | ~200 | Standard monopolar fluid; glycine toxicity (visual disturbance/transient blindness, hyperammonaemia, encephalopathy) |
+| **Glycine 1.5%** | ≈200 | Standard monopolar fluid; glycine toxicity (visual disturbance/transient blindness, hyperammonaemia, encephalopathy) |
 | **Sterile water** | 0 | Cheap, best vision; haemolysis, severe hyponatraemia; historical for TURP |
-| Sorbitol 3% | ~165 | Hyperglycaemia, lactic acidosis (standard answer) |
-| Mannitol 5% | ~275 | Osmotic diuresis, volume expansion (standard answer) |
-| Sorbitol 2.7% + mannitol 0.54% (Cytal) | ~178 | Monopolar alternative (standard answer) |
-| 5% dextrose | ~250 | Historical; sticky, hyperglycaemia |
-| **Normal saline 0.9%** | ~308 | **Bipolar TURP, laser, VIU, URS, PCNL** |
+| Sorbitol 3% | ≈165 | Hyperglycaemia, lactic acidosis (standard answer) |
+| Mannitol 5% | ≈275 | Osmotic diuresis, volume expansion (standard answer) |
+| Sorbitol 2.7% + mannitol 0.54% (Cytal) | ≈178 | Monopolar alternative (standard answer) |
+| 5% dextrose | ≈250 | Historical; sticky, hyperglycaemia |
+| **Normal saline 0.9%** | ≈308 | **Bipolar TURP, laser, VIU, URS, PCNL** |
 
 - The other fluids are of historical importance; in practice: **glycine 1.5% (or water) for monopolar, saline for bipolar**.
 
 ### Numbers asked in class
 | Question | Answer |
 |---|---|
-| Height of the irrigation bag | **~60 cm** above the bladder |
-| Inflow for good vision | ~**300 mL/min** (not more) |
-| Fluid absorbed during TURP | ~**20 mL/min** (range 10–30) |
-| Sodium drop | ~**5–8 mmol/L per litre** of hypotonic fluid absorbed |
+| Height of the irrigation bag | **≈60 cm** above the bladder |
+| Inflow for good vision | ≈**300 mL/min** (not more) |
+| Fluid absorbed during TURP | ≈**20 mL/min** (range 10–30) |
+| Sodium drop | ≈**5–8 mmol/L per litre** of hypotonic fluid absorbed |
 | Resection time (monopolar) | **≤ 60 min** (can stretch to 90 min, but the last 30 min only for haemostasis) |
-| Gland size for monopolar | Up to ~70–80 g (EAU: M-TURP for 30–80 mL) |
+| Gland size for monopolar | Up to ≈70–80 g (EAU: M-TURP for 30–80 mL) |
 | Sodium level in TURP syndrome | < 125 mmol/L (severe symptoms usually < 120) |
 
 ### TURP syndrome
@@ -619,7 +619,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Prevention
 1. **Case selection:** gland size within monopolar range (large glands → bipolar/enucleation/open).
 2. **Fluid choice:** bipolar with saline where available; 1.5% glycine rather than water for monopolar.
-3. **Low pressure:** bag ~60 cm; continuous-flow (Iglesias) sheath or Reuter's suprapubic cannula.
+3. **Low pressure:** bag ≈60 cm; continuous-flow (Iglesias) sheath or Reuter's suprapubic cannula.
 4. **Limit resection time** to about 60 min.
 5. **When capsular sinuses are opened, finish quickly and stop**; don't keep resecting through open sinuses.
 
@@ -627,7 +627,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 - Stop/finish the procedure, coagulate, insert the catheter; inform the anaesthetist.
 - **Oxygen (100%)**; assisted ventilation for pulmonary oedema/respiratory distress.
 - **Send serum sodium/electrolytes** first; manage according to the level.
-- **Frusemide** (~1 mg/kg, as taught) for fluid overload.
+- **Frusemide** (≈1 mg/kg, as taught) for fluid overload.
 - **Hypertonic (3%) saline** for severe or symptomatic hyponatraemia (Na < 120 mmol/L, seizures, coma), raising Na by no more than about 8–10 mmol/L in 24 h to avoid osmotic demyelination **(standard answer; class mentioned only frusemide)**.
 - Blood transfusion for bleeding; ICU care.
 - TURP syndrome is now rarely seen because good alternatives (bipolar, lasers) exist.
@@ -655,7 +655,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Single immediate post-TURBT instillation (instrument-table points)
 - Give after a **complete, uneventful resection with no perforation and no active haematuria** (irrigation must be stopped for the dwell).
-- **Mitomycin C 40 mg in 40–50 mL**, within 24 h, ideally within 6 h; dwell ~1 h.
+- **Mitomycin C 40 mg in 40–50 mL**, within 24 h, ideally within 6 h; dwell ≈1 h.
 - Give it when you **will not need BCG** (single, small, papillary, low-grade-looking tumour); if BCG is likely, a single dose adds nothing.
 - Alternatives: gemcitabine, epirubicin; if none is available, continuous saline irrigation also reduces circulating tumour cells.
 - Class quoted the benefit as a "23% reduction" **(Correct: Sylvester's 2004 meta-analysis showed a 39% relative reduction in the odds of recurrence, about 12% absolute; the 2016 IPD meta-analysis showed a 35% relative reduction, with benefit limited to patients with ≤ 1 recurrence/year and EORTC score < 5)**.
@@ -721,7 +721,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Alligator stone-crushing forceps**
 > - **Identify:** "bladder-stone crushing (alligator) forceps" (don't mistake it for a biopsy forceps).
 > - **Parts:** **25 Fr** sheath (oblong, intermittent flow, blind obturator); working element with **alligator jaws: upper jaw fixed, lower jaw movable**; scissor handle; telescope under the shaft.
-> - **Uses:** small stones (~< 1.5 cm); take small bites at the **periphery**, not the whole stone in the centre (too hard; it breaks the instrument).
+> - **Uses:** small stones (≈< 1.5 cm); take small bites at the **periphery**, not the whole stone in the centre (too hard; it breaks the instrument).
 > - **Telescope:** 30° (to see the lower jaw).
 > - **Complications:** a fragment jammed between the jaws so the jaw will not close; mucosa trapped; forceps breakage.
 > - **Viva points:** stone crusher vs stone punch.
@@ -730,13 +730,13 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 - **Jaw jammed open with a fragment (an old problem):** the 25 Fr sheath will not let it out and pulling it out damages the urethra. Remove the telescope, pass the **lithoclast probe** blindly until it reaches the stone and break it, or push it out of the jaw; last resort, open.
 
 ### Hendrickson lithotrite (standard answer)
-- Blind entry like a curved sound; mechanical crushing under vision (70°/30° telescope); handles stones up to ~3 cm; jaws can jam with stone between them. The **modified** version has dismountable blades so a jammed instrument can be dismantled and removed piece by piece.
+- Blind entry like a curved sound; mechanical crushing under vision (70°/30° telescope); handles stones up to ≈3 cm; jaws can jam with stone between them. The **modified** version has dismountable blades so a jammed instrument can be dismantled and removed piece by piece.
 
 ### Patankar bridge (standard answer)
 - Double-barrel bridge on a 25 Fr cystoscope sheath: **upper channel for the telescope, lower for the lithoclast probe**. Keep the bladder minimally filled so the stone doesn't wander; evacuate fragments with an Ellik. In class: a special bridge/sheath for passing the lithoclast through a 25 Fr sheath was devised in a Mumbai unit and is still used in modified form.
 
 ### Choosing a route for bladder stones
-- **Transurethral** for single stones smaller than ~2–3 cm: laser (Ho:YAG/TFL) and evacuation, or pneumatic lithotripsy through a nephroscope/sheath. The instrument should not stay in the urethra for long.
+- **Transurethral** for single stones smaller than ≈2–3 cm: laser (Ho:YAG/TFL) and evacuation, or pneumatic lithotripsy through a nephroscope/sheath. The instrument should not stay in the urethra for long.
 - **Suprapubic percutaneous (PCCL)** for large or multiple stones and for **children** (spares the urethra): Amplatz sheath, nephroscope, pneumatic/laser.
 - **Open cystolithotomy** for very large stones or with other open surgery.
 - **Laser vs pneumatic:** pneumatic is faster for large hard stones; laser is slow for large calcium oxalate stones, but most bladder stones are infection or uric-acid stones that dust well even with laser. A practical combination: laser to make holes (roughen a large round stone) → lithoclast to break → evacuate → crusher for the remaining pieces. Stone density and energy source decide.
@@ -748,7 +748,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Semi-rigid ureteroscope**
 > - **Identify:** "semi-rigid ureteroscope, 4.5/6.5 Fr, Richard Wolf, fibre-optic, with angled (offset) eyepiece".
 > - **Parts:** tip (beaked/bevelled), tapering shaft, integrated light pillar, angled/offset eyepiece, working channel(s), irrigation ports.
-> - **Sizes:** **4.5/6.5** (slender), **6/7.5** (standard), 6.5/8.5, 8/9.8 Fr; length ~43 cm (short 33 cm for women/children); channels e.g. one 3–5 Fr or two (2.4 + 3.4 Fr); angle of view 5–12°. The scope in class: 4.5/6.5 Fr Wolf with two irrigation channels and one 3 Fr working channel.
+> - **Sizes:** **4.5/6.5** (slender), **6/7.5** (standard), 6.5/8.5, 8/9.8 Fr; length ≈43 cm (short 33 cm for women/children); channels e.g. one 3–5 Fr or two (2.4 + 3.4 Fr); angle of view 5–12°. The scope in class: 4.5/6.5 Fr Wolf with two irrigation channels and one 3 Fr working channel.
 > - **Uses:** diagnostic (unexplained haematuria, positive cytology, filling defect, UTUC surveillance, obstruction) and therapeutic (stone removal/lithotripsy, biopsy and ablation of tumour, stricture incision, retrograde endopyelotomy, retrieval of a migrated stent, dilation); before flexible nephroscopes it was also used antegrade through a PCNL tract.
 > - **Assembly:** light cable, camera, irrigation (± Pathfinder), safety wire.
 > - **Sterilisation:** autoclave, plasma, ETO.
@@ -779,10 +779,10 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Calibration and dilation
 - **Calibration** (not dilation) is the first step: enter with the smallest scope (4.5 Fr, then 6 Fr). If the 4.5 Fr goes in only with difficulty, **stent and come back** (passive dilation is better than active).
 - Serial ureteric (Teflon) dilators: **6, 8, 10, 12, 14, 16 Fr** (6–12 Fr commonly listed; 14 and 16 also exist).
-- If you do dilate, dilate 3–4 Fr above the scope (for a "6/7.5" scope, which is ~9–10 Fr further back, dilate to ~10 Fr).
+- If you do dilate, dilate 3–4 Fr above the scope (for a "6/7.5" scope, which is ≈9–10 Fr further back, dilate to ≈10 Fr).
 - With ultrathin scopes (4.5/6.5) dilation is almost never needed; faculty had not dilated a ureter for 15–20 years. **Balloon dilation** is not advised: you only tear the ureter, which heals by fibrosis.
-- **Passive dilation by a stent:** the lumen increases by about **1.4 Fr after 7 days**; come back after ~2 weeks.
-- **Never fight a tight ureter**: stent and return (tight in ~2–5% of cases; young men with thick ureteric muscle).
+- **Passive dilation by a stent:** the lumen increases by about **1.4 Fr after 7 days**; come back after ≈2 weeks.
+- **Never fight a tight ureter**: stent and return (tight in ≈2–5% of cases; young men with thick ureteric muscle).
 
 ### Upper ureteric stone without a flexible scope or ESWL (anti-migration manoeuvres)
 - Head-up (reverse Trendelenburg), low irrigation pressure, basket the stone before breaking, Stone Cone, BackStop; if it migrates, flexible URS. **Don't mention frusemide** in the exam (it dilates the system and the stone goes up; if given at all, it is at the end of the case).
@@ -826,7 +826,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Flexible ureteroscope**
 > - **Identify:** "digital (or fibre-optic) flexible ureteroscope, single-use or reusable, logic deflection, with integrated cable" (class picture: a digital single-use scope, probably Boston Scientific).
 > - **Parts:** handle with deflection lever, working-channel port (accessory straight, irrigation side arm), light/video cable, leak-test port with cap, insertion shaft, deflecting segment and tip.
-> - **Sizes:** tip/shaft **5.7–8.5 Fr** (most 7.5 Fr; some digital 9–9.5 Fr); length **65–70 cm** (≈ ureteric catheter length); **working channel 3.6 Fr**; deflection **270°** each way (primary); secondary deflection ~130°; field of view 80–90°.
+> - **Sizes:** tip/shaft **5.7–8.5 Fr** (most 7.5 Fr; some digital 9–9.5 Fr); length **65–70 cm** (≈ ureteric catheter length); **working channel 3.6 Fr**; deflection **270°** each way (primary); secondary deflection ≈130°; field of view 80–90°.
 > - **Uses:** RIRS for renal stones; diagnosis and treatment of UTUC (biopsy, ablation, surveillance); lateralising haematuria, cytology, strictures; repositioning stones in ECIRS; flexible nephroscopy.
 > - **Assembly and use:** cystoscopy, wire, rigid URS calibration, stiff wire, access sheath just below the PUJ, scope through the sheath.
 > - **Sterilisation:** **plasma** (venting cap ON), peracetic acid immersion (cap OFF), ETO; not autoclave.
@@ -835,7 +835,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Characteristics (taught)
 - **Optics:** fibre-optic (coherent image bundle + non-coherent light bundles) or **digital** (chip on tip).
-- **Deflection:** up to 270° primary active deflection; **secondary deflection** when the scope is pushed against the pelvic wall (~130°), useful in non-dilated systems (absent in a dilated pelvis); some older scopes had a second active deflecting segment (ACMI DUR-8) **(standard answer)**. Deflection weakens with use (270° → 220–230°), especially with long work in the lower pole.
+- **Deflection:** up to 270° primary active deflection; **secondary deflection** when the scope is pushed against the pelvic wall (≈130°), useful in non-dilated systems (absent in a dilated pelvis); some older scopes had a second active deflecting segment (ACMI DUR-8) **(standard answer)**. Deflection weakens with use (270° → 220–230°), especially with long work in the lower pole.
 - **Logic (intuitive, "American", positive) vs anti-logic (European, counter-positive):** lever down → tip down (logic) or lever down → tip up (anti-logic).
 - **Three movements:** **macro-rotation** (wrist), **micro-rotation** (left hand twisting the shaft), **in-and-out** movement.
 - **Laser fibre and deflection:** a 200 µm fibre reduces deflection less than a 365 µm one; use 200/272 µm fibres in flexible scopes; ball-tip fibres pass even in a deflected scope **(standard answer)**.
@@ -872,7 +872,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Which stones for RIRS
 - **Standard exam answer:** up to **2 cm, non-lower-pole** (pelvic, upper or middle calyx). A 2 cm lower-pole stone can be a real challenge.
 - **Volume matters more than diameter:** 2.5 × 2 × 1.5 cm may equal a "4 cm" stone. Ask the radiologist for **stone volume** and **HU measured in bone window**.
-- Hard stones (> 1000–1200 HU) dust slowly; one faculty limits RIRS to ~15 mm unless HU < 800, and to 12 mm if 1200–1400 HU. Choose a stone you can finish in **about 1 hour of laser time**; otherwise stage, or choose mini-PCNL.
+- Hard stones (> 1000–1200 HU) dust slowly; one faculty limits RIRS to ≈15 mm unless HU < 800, and to 12 mm if 1200–1400 HU. Choose a stone you can finish in **about 1 hour of laser time**; otherwise stage, or choose mini-PCNL.
 - **Lower-pole anatomy for a lower-pole stone:** **infundibulopelvic angle**, **infundibular length** and **infundibular width** (not just "simple or compound calyx"). Width > 5 mm is favourable. Class quoted a long infundibulum as > 1.5 cm **(Correct: the commonly used cut-off is infundibular length > 3 cm (Elbahnasy), with IPA < 30–45° and width < 5 mm unfavourable)**.
 - Reposition lower-pole stones to an upper/middle calyx (with a basket) before lasering.
 
@@ -925,7 +925,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Pressure and temperature in RIRS
 - Keep **intrarenal pressure low**: a student's "< 20 cm water" was not accepted as the answer; the point is to irrigate only enough for vision (pyelovenous backflow begins at about 30–35 mmHg **(standard answer)**).
-- **Gravity bottle ~80 cm** with intermittent boosts; no continuous high pressure.
+- **Gravity bottle ≈80 cm** with intermittent boosts; no continuous high pressure.
 - **Irrigation of about 30–35 mL/min** is needed to stop intrarenal temperature rising; zero or low irrigation lets the temperature rise fast. Balance flow (vision, temperature) against pressure (infection); "sub-optimal vision with low pressure" is no longer the advice.
 - **Drainage:** check the return through the access sheath; empty the bladder if the case goes beyond 60 min (an infant feeding tube beside the sheath is an option, but that is two tubes in the urethra).
 - **Frusemide:** if used, only at the end with the catheter in (a full bladder raises intrarenal pressure).
@@ -938,7 +938,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Stone basket**
 > - **Identify:** "1.7 Fr tipless nitinol basket (e.g. NGage / Zero Tip)" or "Segura flat basket" or "helical stainless steel basket with tip".
 > - **Parts:** tip (or tipless), basket of 3–4 or more wires (helical or flat), shaft, outer sheath, detachable handle with slider.
-> - **Sizes:** 1.5–3.2 Fr shaft; 90–120 cm long; open width up to ~2 cm.
+> - **Sizes:** 1.5–3.2 Fr shaft; 90–120 cm long; open width up to ≈2 cm.
 > - **Uses:** stone retrieval and repositioning ("passing the ball" to the nephroscope in ECIRS), holding a stone to prevent migration, biopsy of UTUC (Segura), snare for tumour.
 > - **Assembly:** through the scope channel; open beyond/around the stone, close, withdraw.
 > - **Sterilisation:** single use.
@@ -954,7 +954,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | **NGage** (1.7–2.2 Fr) | Can engage, reposition and **release** the stone (useful in flexible scopy) |
 | Laser basket | Central channel for a 200 µm fibre; a Wolf scope has basket and fibre together |
 | "Bare naked" basket | No sheath over the shaft: better irrigation, vision, deflection |
-- **Nitinol:** more flexible, smaller calibre (better irrigation and vision), less ureteric distension, little loss of deflection (~10°). **Steel:** better ureteric distension, less flexible.
+- **Nitinol:** more flexible, smaller calibre (better irrigation and vision), less ureteric distension, little loss of deflection (≈10°). **Steel:** better ureteric distension, less flexible.
 
 ### Basket stuck with a stone (taught)
 - **Old method:** dismantle the handle, cut the basket wires, remove the scope, go back alongside the basket, break the stone, then remove the basket and stone (or open).
@@ -987,7 +987,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 - **Contact and non-contact:** fragmentation is in contact (pin the stone against the wall and fire); dusting and pop-dusting are non-contact; HoLEP dissection works best slightly away from the tissue (beginners tend to touch it).
 
 ### Thulium lasers
-- **Tm:YAG (thulium laser):** **2013 nm**, continuous wave, high absorption in water, low in oxyhaemoglobin, optical penetration ~0.4 mm, coagulation depth < 1 mm. A **soft-tissue laser** (vaporesection, enucleation): brilliant cutting and coagulation, sometimes faster than HoLEP, but **charring** obscures planes, and it may end up a channel-making rather than an enucleating laser. **Not for stones** (a newer pulsed thulium format, e.g. RevoLix-type, can treat stones).
+- **Tm:YAG (thulium laser):** **2013 nm**, continuous wave, high absorption in water, low in oxyhaemoglobin, optical penetration ≈0.4 mm, coagulation depth < 1 mm. A **soft-tissue laser** (vaporesection, enucleation): brilliant cutting and coagulation, sometimes faster than HoLEP, but **charring** obscures planes, and it may end up a channel-making rather than an enucleating laser. **Not for stones** (a newer pulsed thulium format, e.g. RevoLix-type, can treat stones).
 - **Thulium fibre laser (TFL):** **1940 nm**; the gain medium is a thin (10–20 µm core) thulium-doped silica fibre 10–30 m long, pumped by electronically modulated diode lasers; **no flash lamp**, **air (fan) cooled**, compact, shock-resistant; fibres as small as 50 µm usable; very high frequencies (up to 2000 Hz) and very low pulse energies; more uniform beam with less lateral spread.
 - **Don't mix up Tm:YAG and TFL:** for stones the comparison is **holmium vs TFL**.
 
@@ -999,21 +999,21 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Technique | Settings (classical) | Fibre position |
 |---|---|---|
 | **Fragmentation** | High energy, low frequency | In contact; pin the stone against the urothelium and fire at one point until it breaks |
-| **Dusting** | Low energy (~0.2–0.5 J), high frequency | Paint across the stone ("painting", layer by layer) |
+| **Dusting** | Low energy (≈0.2–0.5 J), high frequency | Paint across the stone ("painting", layer by layer) |
 | **Chipping** | Moderate | Edge of the stone, held steady; small chips |
 | **Pop-dusting** | Low energy, high frequency | Near but not touching; fragments in a **small closed calyx** |
-| **Pop-fragmentation** | High energy (~1.2 J), medium frequency (~15 Hz) | As above, for hard (> 1000 HU) fragments |
+| **Pop-fragmentation** | High energy (≈1.2 J), medium frequency (≈15 Hz) | As above, for hard (> 1000 HU) fragments |
 - **Popcorning works only in a small calyx**, never in the renal pelvis or ureter; it needs a few minutes; don't overdo it.
 - **Ureter:** fragmentation only, lowest energy, **work from the centre of the stone outwards**; no dusting/popcorning; some advise avoiding TFL in the ureter (holmium is safer). **Kidney:** from the periphery to the centre.
 - **"Taste the stone":** start low (e.g. 0.4 J at 30–40 Hz with holmium; TFL starts around 1 J × 6 Hz ≈ 6 W, or 0.1–0.6 J); soft uric-acid stones (HU 350–400) break at low energy, so step down; hard calcium oxalate/phosphate stones need more energy, so step up. If nothing happens at low energy/high frequency, the stone is hard: raise the energy (e.g. 1.2 J × 15 Hz), then return to low energy/high frequency to dust the pieces.
-- **Power limits:** kidney **≤ 15–20 W** total (Traxer's latest advice; earlier 25 W; some now say 6–10 W: "you are baking the kidney"); frequency not above ~25 Hz in some recommendations; ureter **≤ 6–8 W**.
+- **Power limits:** kidney **≤ 15–20 W** total (Traxer's latest advice; earlier 25 W; some now say 6–10 W: "you are baking the kidney"); frequency not above ≈25 Hz in some recommendations; ureter **≤ 6–8 W**.
 - **Temperature depends more on frequency than on energy:** at high frequency many pulses hit only the fluid and heat it. TFL's water absorption is about 4 times holmium's.
 - **5 seconds on, 5 seconds off** (stop–start lasing) lets irrigation cool the system and the dust settle.
 - **Holmium settings for URS (Pratik Shah, standard answer):** start 0.8 J × 8 Hz with a 365 µm fibre, increase to 1.0 J × 10 Hz, hard stones 1.5 J × 15 Hz.
 - An urban pelvic case showed complete sloughing of the pelvicalyceal lining 24–48 h after high-power lasering: we cannot measure intrarenal temperature yet.
 
 ### Moses technology and vapour tunnel
-- **Moses:** instead of one pulse, **two pulses**: the first creates a vapour bubble; the second delivers the rest of the energy through the already-formed bubble (vapour channel), so less energy is absorbed by water, more reaches the stone, and **retropulsion is reduced**; works even ~1 mm from the stone. Read also the **vapour tunnel** concept.
+- **Moses:** instead of one pulse, **two pulses**: the first creates a vapour bubble; the second delivers the rest of the energy through the already-formed bubble (vapour channel), so less energy is absorbed by water, more reaches the stone, and **retropulsion is reduced**; works even ≈1 mm from the stone. Read also the **vapour tunnel** concept.
 - **Optical penetration depth (OPD):** the distance over which 2/3 of the laser energy is lost. TFL has a very **low OPD**, so it must be very near the stone (at 1 mm much less energy reaches it); less risk to a nearby wire/basket, but distance mode is hard for stones; in soft tissue distance mode works well. A higher OPD gives more fragmentation and needs you to stay slightly away for dusting, with a theoretical risk to surrounding structures.
 - **Depth of tissue penetration:** holmium 0.3–0.4 mm, TFL 0.1–0.2 mm. Firing on the renal mucosa makes only a tiny puncture; energy does not reach beyond the kidney unless the cortex is thinner than that. Seeing fat is an alarm sign.
 
@@ -1040,8 +1040,8 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 ### Other intracorporeal lithotripters (standard answer, with class points)
 | Device | Points |
 |---|---|
-| **Pneumatic (Swiss LithoClast)** | Compressed air 5–6 bar drives a projectile/hammer; a rubber bushing recoils it (older handles had a spring); ~12 cycles/s; probes 0.8, 1.0, 1.5, 2.0 mm; 42 cm (nephroscope) / 62 cm (URS) probes; foot pedal; fast for large hard bladder/renal stones; retropulsion in the ureter |
-| **Ultrasonic** (Mulvaney) | Piezoceramic crystal ~25 000 Hz; hollow probe with suction; irrigation ~30 mL/min at 60–80 cm H₂O |
+| **Pneumatic (Swiss LithoClast)** | Compressed air 5–6 bar drives a projectile/hammer; a rubber bushing recoils it (older handles had a spring); ≈12 cycles/s; probes 0.8, 1.0, 1.5, 2.0 mm; 42 cm (nephroscope) / 62 cm (URS) probes; foot pedal; fast for large hard bladder/renal stones; retropulsion in the ureter |
+| **Ultrasonic** (Mulvaney) | Piezoceramic crystal ≈25 000 Hz; hollow probe with suction; irrigation ≈30 mL/min at 60–80 cm H₂O |
 | **Combined (LithoClast Trilogy/Master)** | Ultrasound + pneumatic with suction |
 | Electrokinetic | Electromagnetic coil vibrates the probe; heavier hand-piece |
 | Electrohydraulic | Historical; high risk of injury |
@@ -1115,7 +1115,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Markings (taught)
 - Markings every **5 cm**: single mark at 5, double at 10, and so on; a bold mark at 25; then 30, 35 (two), 40 (three)… up to **50 cm**; the last **20 cm** is unmarked (Pratik Shah: markings every cm to 50 cm) **(standard answer)**.
-- **Why:** to know how far you are without fluoroscopy. The ureter is ~**25 cm** (a little less in many; "just remember 25 cm"). Once more than ~20–25 cm is inside you are probably in the PCS; when **urine starts dripping** from the catheter you are certainly in the collecting system. (A student's "patient will complain of pain" does not work under anaesthesia.)
+- **Why:** to know how far you are without fluoroscopy. The ureter is ≈**25 cm** (a little less in many; "just remember 25 cm"). Once more than ≈20–25 cm is inside you are probably in the PCS; when **urine starts dripping** from the catheter you are certainly in the collecting system. (A student's "patient will complain of pain" does not work under anaesthesia.)
 
 ### Tips and their uses
 | Tip | Use |
@@ -1157,7 +1157,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Description points (taught)
 - **Open at both ends**, with extra side holes along the body (and on the coils).
-- **Double J vs double pigtail:** coils of more than 360° are pigtails; coils of ~270° were "J". Nearly all stents are now double pigtail but the name "double J" has remained. Coils of more than 360° prevent **migration**: the upper coil stops it coming down and the lower coil stops it going up.
+- **Double J vs double pigtail:** coils of more than 360° are pigtails; coils of ≈270° were "J". Nearly all stents are now double pigtail but the name "double J" has remained. Coils of more than 360° prevent **migration**: the upper coil stops it coming down and the lower coil stops it going up.
 - In the stent picture the middle coil looked under-coiled: an example of the difference.
 - **Pusher (positioner):** **radiolucent** (red in the picture) while the stent is radio-opaque, so under fluoroscopy you can see where the stent ends and the pusher begins (if both were opaque you would not know when the distal end had entered the ureter). The pusher has markings too.
 - **Silicone stent pusher:** has a small **metal ring/screw** at the tip that marks the stent–pusher junction (silicone stents are poorly visible) and **screws onto the stent**, so the assembly stays together over the wire and can be pulled back to reposition.
@@ -1165,8 +1165,8 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Choosing the length
 - **Children:** age (years) + 10 cm.
-- **Adults:** height-based charts (Smith's textbook). Class rule: ~20 cm for a 5-ft patient, +1 cm for every inch above that; the class asked for this to be rechecked **(Correct: the commonly quoted Pilcher/Smith guide is height < 5'10" (178 cm) → 22 cm; 5'10"–6'4" → 24 cm; > 6'4" (193 cm) → 26 cm; direct measurement of ureteric length with a graduated catheter at RGP is more accurate)**.
-- **X-ray methods (older):** transverse process of L2 to the ischial tuberosity (class); xiphisternum to pubis on KUB, or **PUJ to VUJ on IVU** (Pratik Shah) **(standard answer)**. Of theoretical value now that conventional films are rare.
+- **Adults:** height-based charts (Smith's textbook). Class rule: ≈20 cm for a 5-ft patient, +1 cm for every inch above that; the class asked for this to be rechecked **(Correct: the commonly quoted Pilcher/Smith guide is height < 5'10" (178 cm) → 22 cm; 5'10"–6'4" → 24 cm; > 6'4" (193 cm) → 26 cm; direct measurement of ureteric length with a graduated catheter at RGP is more accurate)**.
+- **X-ray methods (older):** transverse process of L2 to the ischial tuberosity (class); xiphisternum to pubis on KUB, or **PUJ to VUJ on IVU** **(standard answer)**. Of theoretical value now that conventional films are rare.
 - **Look at the imaging before stenting:** a pelvic or horseshoe kidney needs a shorter stent, and the C-arm operator needs to know where to focus.
 
 ### Steps of DJ stenting (what to say)
@@ -1213,7 +1213,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Type | Features |
 |---|---|
 | **Magnetic stent** | Small metal piece at the distal end; removed with a magnet-tipped retriever passed blindly into the bladder; no cystoscopy |
-| **Biodegradable** (e.g. PLGA) | Degrade in 3 days to ~6 weeks; e.g. 3–7-day stents for post-operative oedema |
+| **Biodegradable** (e.g. PLGA) | Degrade in 3 days to ≈6 weeks; e.g. 3–7-day stents for post-operative oedema |
 | **Drug-eluting** | Class said mitomycin-eluting stents are used for nephron-sparing UTUC treatment **(Correct: the approved product is UGN-101 (Jelmyto), a mitomycin reverse-thermal hydrogel instilled through a ureteric catheter or nephrostomy; drug-eluting stents (ketorolac, triclosan, paclitaxel, heparin, etc.) target symptoms, biofilm or encrustation and remain largely investigational)** |
 | Tail stent | 7 Fr proximal tapering to a 3 Fr lumenless tail in the bladder: fewer irritative symptoms and less reflux (standard answer) |
 | Dual-durometer | Firm renal coil, soft bladder coil (standard answer) |
@@ -1255,8 +1255,8 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > - **Uses:** long-term drainage of **malignant extrinsic compression**; long benign strictures in patients unfit for reconstruction.
 > - **Assembly and use:** first a placement sheath (like a ureteric catheter with a thin sheath over it) over the wire (RGP can be done through it); the stent is pushed through, and when the sheath is withdrawn the coils form. Usually a regular stent is placed first to open the ureter, and the metal stent is inserted at the next change. A video of the placement is worth watching.
 > - **Sterilisation:** single use.
-> - **Complications:** intolerance (~10% need removal; one patient was so unhappy that it had to be replaced the next day), encrustation, obstruction, migration; expensive (~US$1500).
-> - **Viva points:** class quoted an in-vivo life of ~2 years (18–24 months) **(Correct: it is licensed for up to 12 months indwelling)**.
+> - **Complications:** intolerance (≈10% need removal; one patient was so unhappy that it had to be replaced the next day), encrustation, obstruction, migration; expensive (≈US$1500).
+> - **Viva points:** class quoted an in-vivo life of ≈2 years (18–24 months) **(Correct: it is licensed for up to 12 months indwelling)**.
 
 ### Other metallic and special stents (standard answer)
 | Stent | Features |
@@ -1290,7 +1290,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Puncture techniques
 - **Aim for the calyx (papilla), never "the stone".**
-- **Bull's-eye (fluoroscopy):** rotate the C-arm head towards you (~30°) until the target calyx is seen end-on as a dot; align the needle so it too looks like a dot; advance along that line. Easier, but the puncture is often **not aligned with the infundibulum**, so entering the pelvis from the calyx torques the kidney → theoretically more bleeding than triangulation.
+- **Bull's-eye (fluoroscopy):** rotate the C-arm head towards you (≈30°) until the target calyx is seen end-on as a dot; align the needle so it too looks like a dot; advance along that line. Easier, but the puncture is often **not aligned with the infundibulum**, so entering the pelvis from the calyx torques the kidney → theoretically more bleeding than triangulation.
 - **Triangulation:** C-arm at **0° gives the direction** (advance until the kidney moves with the needle), then **30° gives the depth/angle**; advance under alternating views. Better alignment.
 - **Gradual descent technique (as taught):** puncture away from the calyx, decide direction and depth by rotating the C-arm to and fro, and descend gradually towards the kidney.
 - **Ultrasound-guided:** probe on the back, moving laterally then downwards; the first fluid-filled cavity seen is the dilated posterior calyx; a puncture guide helps; confirm with contrast and wire. Advantages: no radiation, adjacent organs seen, no contrast needed (useful in an obstructed ureter, conduits, transplant/ectopic kidney, pregnancy) **(standard answer for the list)**. Some Japanese and Chinese surgeons do the whole procedure without fluoroscopy; it needs great experience (judging overshoot is hard); not for the exam.
@@ -1317,7 +1317,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 > **Instrument card — Alken telescopic metal dilators**
 > - **Identify:** "Alken coaxial telescopic metal dilator set with central guide rod".
-> - **Parts:** **central guide rod** (58 cm; ~7–8 Fr with a **9 Fr distal bead**; one beaded and one plain end); **coaxial metal tubes 9, 12, 15, 18, 21, 24, 27, 30 Fr** (**3 Fr increments**), ~20 cm long, each with an **internal ring at its distal end** so it stops against the previous one (all distal ends lie in one plane); sharp distal edges; threaded/roughened proximal grip; no length markings.
+> - **Parts:** **central guide rod** (58 cm; ≈7–8 Fr with a **9 Fr distal bead**; one beaded and one plain end); **coaxial metal tubes 9, 12, 15, 18, 21, 24, 27, 30 Fr** (**3 Fr increments**), ≈20 cm long, each with an **internal ring at its distal end** so it stops against the previous one (all distal ends lie in one plane); sharp distal edges; threaded/roughened proximal grip; no length markings.
 > - **Uses:** PCNL tract dilation, especially **scarred/previously operated kidneys**, perirenal fibrosis, or when wire access is precarious.
 > - **Assembly and use:** rod over the wire (the bead stops the first dilator overshooting because it fits snugly); then each dilator over the previous with rotating (screwing–unscrewing) movements; Amplatz sheath over the last; remove all the dilators **holding the rod** (if you hold the dilators everything falls apart).
 > - **Sterilisation:** **autoclave** (reusable); separate and clean each tube, flush with a syringe, dry with air/oxygen, pack.
@@ -1330,7 +1330,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Amplatz dilators and sheath**
 > - **Identify:** "Amplatz renal dilator set (PTFE) with Amplatz working sheath".
 > - **Parts:** 8 Fr radio-opaque PTFE guide catheter ("Cobra"/snake catheter) or a metal guide rod; three small fascial dilators (6, 8, 10 Fr); semirigid tapered dilators **12–30 Fr in 2 Fr increments**; matching Amplatz sheath (bevelled or straight end).
-> - **Sizes:** dilators ~30 cm (35–40 cm for obesity) with cm markings; sheaths ~17 cm (extra-long 20–30 cm); sheaths of almost every size are now available for mini-PCNL.
+> - **Sizes:** dilators ≈30 cm (35–40 cm for obesity) with cm markings; sheaths ≈17 cm (extra-long 20–30 cm); sheaths of almost every size are now available for mini-PCNL.
 > - **Uses:** sequential PCNL tract dilation; the working sheath for all percutaneous work; second-look through an established tract (a single dilator + sheath).
 > - **Assembly and use:** wire → fascial dilators → guide catheter → sequential dilators to the chosen size → sheath over the last dilator → remove the dilator.
 > - **Sterilisation:** single use (supplied sterile).
@@ -1338,11 +1338,11 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > - **Viva points:** Alken vs Amplatz vs balloon; bevelled sheath.
 
 - Class: some surgeons dilate in **a single step** with a large Amplatz dilator; it bleeds a lot and is not advised. The single Amplatz dilator is used routinely for **under-dilation** after regular dilation, and for a **relook through an established tract** (slide the sheath over it).
-- **Amplatz sheath advantages (standard answer):** keeps the tract, tamponade, low-pressure outflow, traps the stone, allows multiple passes, direct removal of fragments up to ~1 cm, nephrostomy placement. **Bevelled end:** can compress a bleeder without blocking vision; one side extends further into a non-dilated calyx; easy repositioning; but the eddy-current (vacuum) effect for fragment removal is harder, so straight-ended sheaths are made for mini-PCNL.
+- **Amplatz sheath advantages (standard answer):** keeps the tract, tamponade, low-pressure outflow, traps the stone, allows multiple passes, direct removal of fragments up to ≈1 cm, nephrostomy placement. **Bevelled end:** can compress a bleeder without blocking vision; one side extends further into a non-dilated calyx; easy repositioning; but the eddy-current (vacuum) effect for fragment removal is harder, so straight-ended sheaths are made for mini-PCNL.
 
 > **Instrument card — Balloon dilator**
 > - **Identify:** "high-pressure nephrostomy balloon dilator (e.g. 30 Fr NephroMax) with pre-loaded Amplatz sheath and inflation device".
-> - **Parts:** 7 Fr catheter with radio-opaque markers, balloon, bifid hub (wire channel and inflation channel), **30 Fr Amplatz sheath back-loaded** onto it, screw-type inflation syringe with manometer (max ~20–30 atm).
+> - **Parts:** 7 Fr catheter with radio-opaque markers, balloon, bifid hub (wire channel and inflation channel), **30 Fr Amplatz sheath back-loaded** onto it, screw-type inflation syringe with manometer (max ≈20–30 atm).
 > - **Uses:** single-step radial dilation; hypermobile kidney.
 > - **Assembly and use:** load the sheath first (the balloon goes through the sheath); pass the balloon over the wire so its tip lies just inside the calyx (not beyond); inflate (4–5 atm in a virgin kidney) until the **waist** (at the capsule or a scar) disappears; push the sheath over the inflated balloon; deflate and remove.
 > - **Sterilisation:** single use.
@@ -1369,7 +1369,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Wire kinking | Possible | Less | Less |
 
 ### Safety wire in PCNL
-- Through the same puncture, never a second puncture: after the first wire, pass an **Alken cannula (~9 Fr)** or a dual-lumen catheter over it, then a second wire; dilate over one (the working wire); the other stays outside the sheath as the **safety wire**.
+- Through the same puncture, never a second puncture: after the first wire, pass an **Alken cannula (≈9 Fr)** or a dual-lumen catheter over it, then a second wire; dilate over one (the working wire); the other stays outside the sheath as the **safety wire**.
 
 ### Making a second tract when the first sheath leaks contrast (taught)
 - **Pre-placed wires:** puncture all the calyces you may need at the start; dilate one, then the others if needed; pull out the unused wires.
@@ -1384,7 +1384,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 > **Instrument card — Rigid nephroscope**
 > - **Identify:** "24 Fr (26 Fr with sheath) rigid nephroscope with offset eyepiece and continuous-flow outer sheath, Karl Storz / Richard Wolf / Olympus".
 > - **Parts:** **telescope with offset (parallel) eyepiece** and straight instrument channel, light pillar, irrigation inlet (on the scope in Storz/Wolf; on the sheath or a bridge in Olympus); **outer sheath** with outflow; obturator.
-> - **Sizes:** standard **24–26 Fr** (Wolf "universal/Dresden" 20.8 Fr with sheath, 19.5 Fr without; 12 Fr channel; 9 Fr forceps; slender nephroscope 22/20 Fr); length ~20–22 cm; angle of view ~6–12°; channel ~12 Fr (4 mm).
+> - **Sizes:** standard **24–26 Fr** (Wolf "universal/Dresden" 20.8 Fr with sheath, 19.5 Fr without; 12 Fr channel; 9 Fr forceps; slender nephroscope 22/20 Fr); length ≈20–22 cm; angle of view ≈6–12°; channel ≈12 Fr (4 mm).
 > - **Uses:** PCNL, percutaneous biopsy/resection of selected UTUC, antegrade ureteroscopy of the upper ureter, endopyelotomy, PCCL for bladder stones, retrieval of a broken VIU blade.
 > - **Assembly and use:** through the Amplatz sheath; irrigation in, outflow via the sheath/Amplatz.
 > - **Sterilisation:** autoclave, ETO, plasma; 2% glutaraldehyde.
@@ -1403,12 +1403,12 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | **Maxi-PCNL** | ≥ 30 Fr | Very large staghorns; early PCNL used 30–34 Fr (even 40 Fr) tracts with 12–12.5 Fr scopes |
 | **Standard PCNL** | ≥ 24 Fr (24–30 Fr) | Call it "standard", not "normal" PCNL |
 | **Mini-PCNL** | 14/15–20 Fr (one class: 16–18 Fr; another: < 24 Fr) | 12 Fr mini nephroscope (Wolf); metallic sheaths 15, 16.5, 21 Fr |
-| **Super-mini (SMP)** | ~10–14 Fr | Mini-size, but with **suction** in the sheath |
-| **Ultra-mini (UMP)** | ~11–13 Fr (< 12–14 Fr) | 3.5 Fr telescope, 7.5 Fr scope, 11–13 Fr outer sheath with suction channel |
+| **Super-mini (SMP)** | ≈10–14 Fr | Mini-size, but with **suction** in the sheath |
+| **Ultra-mini (UMP)** | ≈11–13 Fr (< 12–14 Fr) | 3.5 Fr telescope, 7.5 Fr scope, 11–13 Fr outer sheath with suction channel |
 | **Micro-PCNL** | 4.85 Fr (through the needle; "all-seeing needle") | Dust only |
-| Micro-mini | ~6.5–7.5 Fr (to be confirmed) | |
+| Micro-mini | ≈6.5–7.5 Fr (to be confirmed) | |
 
-- **Choosing:** stone bulk and infundibular width. A large bulk needs a larger tract so big pieces can be removed; around **3 cm** is a reasonable cut-off between mini and standard (one faculty: staghorn or > 3.5 cm → standard). Mini-PCNL suits children, secondary tracts in staghorns and ~2 cm stones. A 15 mm impacted stone with high HU in a dilated system → mini-PCNL, not standard (a big sheath for a small stone is not justified).
+- **Choosing:** stone bulk and infundibular width. A large bulk needs a larger tract so big pieces can be removed; around **3 cm** is a reasonable cut-off between mini and standard (one faculty: staghorn or > 3.5 cm → standard). Mini-PCNL suits children, secondary tracts in staghorns and ≈2 cm stones. A 15 mm impacted stone with high HU in a dilated system → mini-PCNL, not standard (a big sheath for a small stone is not justified).
 - **Micro-PCNL:** a tiny tract, but low irrigation and poor vision, no fragment retrieval, no moving between calyces, no stent: only for a small stone (e.g. lower calyx) to be dusted and left to pass.
 - **Ultra-mini set:** for stones up to about 2 cm or secondary stones after the primary tract; the outer-sheath side channel is for **suction**.
 - **Flexible nephroscopy** at the end needs a tract of **at least 16 Fr** and enough space in the pelvis for the scope to bend.
@@ -1450,8 +1450,8 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 ### Nephrostomy, tubeless PCNL and tube removal
 - **Indications for a nephrostomy after PCNL:** planned relook (residual stone), significant pelvic/parenchymal injury or perforation, bleeding (for drainage), infection.
-- **A nephrostomy does not tamponade the tract:** a 24 Fr Amplatz sheath has an outer diameter of ~26–27 Fr, and a 20 Fr tube cannot tamponade a 27 Fr tract. Its role is drainage.
-- **Tubeless PCNL** (no nephrostomy; "totally tubeless" = no stent either): single tract, stone ~2–3 cm, complete clearance, no significant bleeding, no perforation, no infection or previous pyonephrosis, no relook planned.
+- **A nephrostomy does not tamponade the tract:** a 24 Fr Amplatz sheath has an outer diameter of ≈26–27 Fr, and a 20 Fr tube cannot tamponade a 27 Fr tract. Its role is drainage.
+- **Tubeless PCNL** (no nephrostomy; "totally tubeless" = no stent either): single tract, stone ≈2–3 cm, complete clearance, no significant bleeding, no perforation, no infection or previous pyonephrosis, no relook planned.
 - **Order of removal:** remove the nephrostomy first (or the Foley first and watch nephrostomy output; if > 500 mL keep the nephrostomy); the tract closes in **2–3 hours** if there is no distal obstruction, so remove the Foley once there is no soakage; DJ removed after 14–21 days. Keep the Foley until any leak stops, to avoid reflux up the stent.
 - **Nephrostomy falls out early:** reinsertion is difficult before the tract is established (the muscle planes close); easier after 72 h.
 
@@ -1496,7 +1496,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 
 - **Latex vs silicone (standard answer):** silicone is less irritant, encrusts less, has a larger lumen for the same size, is more rigid and suits long-term use; latex is cheaper and flexible, with an allergy risk; silicone-coated latex is common.
 - **The inner lumen of a 24 Fr two-way is larger than that of a 24 Fr three-way** (part of the cross-section goes to the irrigation channel).
-- **Three-way after TURP:** balloon inflated to ~**30–50 mL** depending on the prostate size (class answer), with traction for haemostasis.
+- **Three-way after TURP:** balloon inflated to ≈**30–50 mL** depending on the prostate size (class answer), with traction for haemostasis.
 - **Haematuria catheter (standard answer):** coil-reinforced (metal/nylon) shaft resists collapse under evacuation suction, large eyes, coudé open tip, 30 mL balloon.
 - **Guyon catheter introducer** (metal stylet for passing a Foley) **(standard answer)**.
 - History (standard answer): Frederic Foley described the self-retaining balloon catheter (1929/1937); the patent went to Raiche (Davol); Bard marketed it as the Foley catheter. Foley also described the Y-V pyeloplasty.
@@ -1515,7 +1515,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 |---|---|---|---|---|
 | Cystoscope sheath | Beak, two taps, 1 cm marks, glans-stop colour, "17/5/0" | 16–25 Fr | Cystoscopy, accessories | Autoclave |
 | Obturator | Beak-shaped tip with groove | Matches sheath | Blind insertion | Autoclave |
-| Bridge | Male end "0", straight limb, 0–2 side limbs | ~4–6 cm; long VIU bridge | Accessories via cystoscope | Autoclave |
+| Bridge | Male end "0", straight limb, 0–2 side limbs | ≈4–6 cm; long VIU bridge | Accessories via cystoscope | Autoclave |
 | Albarran bridge | Deflecting lever on channel | — | Difficult orifice (obsolete) | Autoclave |
 | Telescope | Light post colour, Bakelite eyepiece | 4 mm, 30 cm; 0/30/70/120° | Vision | Autoclave if marked; plasma/Cidex |
 | Flexible cystoscope | Deflecting tip, control body | 15–17 Fr, 37 cm | Office cystoscopy, stent removal | HLD/plasma |
@@ -1592,7 +1592,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Use of 120° telescope? | Anterior bladder neck (retroflexed) |
 | Can you pass the urethra with a 70° telescope? | No: enter with 0°/30°, then exchange |
 | Angle of view vs field of view? | Direction of view vs width of view cone |
-| Field of view, Hopkins I vs II? | ~90° vs ~120° |
+| Field of view, Hopkins I vs II? | ≈90° vs ≈120° |
 | Hopkins rod-lens principle? | Glass rods with air lenses: more light, wider field |
 | Why Bakelite eyepiece? | Insulates the operator's eye from current |
 | Who made the first functional cystoscope? | Nitze (1877/1879) |
@@ -1602,7 +1602,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Main use of flexible grasper? | DJ stent removal |
 | Otis range? | 15–45 Fr |
 | Is the Otis a dilator? | No: it calibrates and makes one shallow cut at 12 o'clock |
-| How far to open the Otis for a 24 Fr sheath? | ~27 Fr (3 Fr more; Pratik Shah ≥ 5 Fr more) |
+| How far to open the Otis for a 24 Fr sheath? | ≈27 Fr (3 Fr more; Pratik Shah ≥ 5 Fr more) |
 | Advantage of Otis before TURP? | Less friction → less stricture and meatal stenosis |
 | Size of Sachse sheath? | 21 Fr |
 | Working element in VIU? | Passive |
@@ -1612,7 +1612,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Why not VIU for penile urethral stricture? | Mobile urethra, lateral vessels, thin spongiosum |
 | Blade for bladder-neck stenosis? | Half-moon |
 | Half-moon sheath takes? | 16 Fr (Storz) / 14 Fr (Wolf) catheter |
-| VIU success for < 1 cm stricture? | ~70% |
+| VIU success for < 1 cm stricture? | ≈70% |
 | Bleeding after VIU, first step? | Assess ooze vs arterial; catheter + perineal compression |
 | Small arterial bleeder after VIU? | Bugbee electrode |
 | Who devised continuous flow resectoscope? | Iglesias |
@@ -1638,12 +1638,12 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Bipolar vs monopolar stricture rate? | No significant difference |
 | Plate under the shoulder: what will you do? | Stop; reposition near buttock/thigh |
 | Pacemaker and TURP? | Cardiology, asynchronous mode, bipolar preferred |
-| Glycine osmolality? | ~200 mOsm/L |
+| Glycine osmolality? | ≈200 mOsm/L |
 | Glycine toxicity signs? | Visual disturbance, hyperammonaemia, encephalopathy |
-| Bag height for TURP? | ~60 cm |
-| Fluid absorbed during TURP? | ~20 mL/min |
+| Bag height for TURP? | ≈60 cm |
+| Fluid absorbed during TURP? | ≈20 mL/min |
 | Na fall per litre absorbed? | 5–8 mmol/L |
-| Monopolar resection time limit? | ~60 min |
+| Monopolar resection time limit? | ≈60 min |
 | First sign of TURP syndrome? | Rise in BP, then reflex bradycardia |
 | Treatment of severe TURP syndrome? | O₂, frusemide, 3% saline (≤ 8–10 mmol/L rise/24 h), ICU |
 | Prevent obturator jerk? | GA + relaxant or obturator block, low fill, short cuts, bipolar/laser |
@@ -1662,12 +1662,12 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Jammed crusher jaw? | Lithoclast probe to break the fragment |
 | Patankar bridge? | Telescope above, lithoclast below on 25 Fr sheath |
 | Bladder stone in a child? | Suprapubic PCCL |
-| Semi-rigid URS length? | ~43 cm |
+| Semi-rigid URS length? | ≈43 cm |
 | Ultrathin URS size? | 4.5/6.5 Fr |
 | Fibre for semi-rigid URS? | 365 µm (200 µm in narrow ureter) |
 | Power limit in ureter? | 6–8 W |
 | Serial ureteric dilators? | 6–16 Fr (2 Fr steps) |
-| Passive dilation by stent? | ~1.4 Fr in 7 days |
+| Passive dilation by stent? | ≈1.4 Fr in 7 days |
 | Tight ureter? | Stent and come back |
 | Rail-roading vs tram-tracking? | Alongside wire vs over second wire |
 | Anti-migration without frusemide? | Head-up, low pressure, basket, Stone Cone |
@@ -1690,19 +1690,19 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | 6/7.5 URS passes: which sheath? | 9.5/11.5–10/12 |
 | 8/9.8 URS passes? | 12/14 |
 | Where does a conventional UAS tip sit? | Just below the PUJ |
-| FANS suction? | ~150 mmHg |
+| FANS suction? | ≈150 mmHg |
 | RIRS stone limit (exam)? | ≤ 2 cm non-lower-pole |
 | Lower-pole anatomy factors? | IPA, infundibular length (> 3 cm unfavourable), width (< 5 mm unfavourable) |
 | Air bubble in anterior calyx? | Stop irrigation, aspirate |
 | Pathfinder valves? | One-way on both sides of the bulb |
 | Best time for Pathfinder? | Instrument occupying channel |
-| Irrigation needed to limit temperature? | ~30–35 mL/min |
+| Irrigation needed to limit temperature? | ≈30–35 mL/min |
 | Basket stuck with stone? | 200 µm fibre alongside 1.7 Fr basket |
 | Stone Cone designer? | Dretler |
 | BackStop? | Thermosensitive gel; dissolve with cold saline |
 | LASER properties? | Coherent, collimated, monochromatic |
 | Ho:YAG wavelength? | 2100 nm |
-| Water absorption depth Ho:YAG? | ~0.4 mm |
+| Water absorption depth Ho:YAG? | ≈0.4 mm |
 | Tm:YAG wavelength? | 2013 nm (soft tissue) |
 | TFL wavelength? | 1940 nm |
 | TFL cooling? | Air |
@@ -1743,7 +1743,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Why RGP before stenting? | Avoid submucosal/extra-renal placement |
 | Stent duration after stone surgery? | 3–4 weeks |
 | After pyeloplasty? | 6–8 weeks |
-| Maximum PU stent duration? | ~3 months |
+| Maximum PU stent duration? | ≈3 months |
 | Stent symptoms treatment? | Tamsulosin ± anticholinergic |
 | Forgotten stent prevention? | Consent, discharge card, register, booked date, reminders |
 | Forgotten encrusted stent with renal stone? | Start from above: PCNL, then URS/cystolithotripsy, one anaesthesia |
@@ -1770,7 +1770,7 @@ Compiled from the instrument-table classes (lower tract: cystoscope, telescopes,
 | Balloon end point? | Waist disappears |
 | Syringe bung trick? | Plunger rubber blocks Amplatz sheath for second puncture |
 | Standard PCNL tract? | ≥ 24 Fr |
-| Mini-PCNL tract? | ~14–20 Fr |
+| Mini-PCNL tract? | ≈14–20 Fr |
 | Micro-PCNL? | 4.85 Fr all-seeing needle |
 | Minimum tract for flexible nephroscopy? | 16 Fr |
 | Why outer sheath on nephroscope? | Continuous flow, low pressure, sturdier |
