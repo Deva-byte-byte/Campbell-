@@ -2350,6 +2350,8 @@ The classes: about ten CA bladder classes with long and short cases of haematuri
 | 66 M, TURP + TURBT 2023, T1 LG given BCG, then right flank pain (pujo2) | Gross right HUN, failed retrograde stent, capacity 250 mL | Slide review; T1 LG = EAU intermediate unless ≥2 factors; **intramural stricture from TURBT coagulation** → PCN; TB after BCG needs bladder biopsy; **Lich–Gregoir reimplant after 1 tumour-free year**; no augmentation |
 | 6x M, haematuria 3–4 months, right VUJ mass with HUN (renal-mass class) | 55 × 26 mm enhancing mass, second lesion at the neck, creatinine 0.8 | TURBT still needed (variants, MDT) but **no re-TURBT delay**; NAC GC or ddMVAC, CT after 2 cycles; micropapillary → early RC; VI-RADS doesn't replace TURBT |
 | 66 M, RC + conduit, rectal injury repaired primarily without diversion | POD 15 pain, scrotal oedema, faeces per urethra POD 18; CRP 212, pelvic collection | **Laparotomy, washout, proximal ileostomy**; on-table: 2-layer repair, omental interposition, divert if large/irradiated/contaminated |
+| Notebook case 1: elderly male, haematuria + LUTS (MIBC) **[case sheet]** | CT-IVU, TUR biopsy, staging | NAC (cisplatin eligibility), RC + PLND + diversion or trimodality therapy; adjuvant; follow-up protocol |
+| Notebook case 2: painless gross haematuria (NMIBC) **[case sheet]** | CT before TURBT; TURBT with deep muscle | SI MMC if small papillary; risk stratification → MMC / BCG 1 yr / BCG 3 yr; re-TURBT types; diverticular tumour |
 
 ---
 

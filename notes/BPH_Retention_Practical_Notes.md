@@ -104,7 +104,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   2. AUR or CUR, with or without a per-urethral catheter (PUC).
   3. LUTS or no symptoms, with a raised PSA.
   4. Dysuria.
-- **History of present illness:** elaborate each complaint (duration, progression). LUTS in full, using the IPSS approach: hesitancy, slow intermittent stream, post-void dribbling; straining, sense of incomplete evacuation; frequency, urgency, nocturia, incontinence. Any medication, and any improvement or worsening on it. Any PSA value known.
+- **History of present illness:** elaborate each complaint (duration, progression). LUTS in full, using the IPSS approach: hesitancy, slow intermittent stream, post-void dribbling; straining, sense of incomplete evacuation; frequency, urgency, nocturia, incontinence. Any medication, and any improvement or worsening on it. Any PSA value known. Any previous prostate biopsy (the procedure, and post-biopsy symptoms such as fever).
 - **Retention history (important):**
   - AUR or CUR; painful or painless; number of episodes.
   - Intervention (SPC or PUC); stat output drained.

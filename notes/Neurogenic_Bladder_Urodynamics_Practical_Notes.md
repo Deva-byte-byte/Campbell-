@@ -113,9 +113,7 @@ Compiled from the class transcripts (the case-discussion classes that dealt with
   - **Cortical sensation** — point localisation, two-point discrimination.
 - **Motor examination (corticospinal):**
   1. **Bulk** — wasting (flabby) or hypertrophy (firm); proximal, distal or both. (a) Circumference: proximal 18 cm above the upper border of the patella; distal 10 cm below the tibial tuberosity. (b) Palpation — flabby / firm.
-  2. **Tone** (muscle tension at rest) — hypertonia: muscles prominent and firm, increased resistance to passive movement at the joints; hypotonia: pendulous, flabby, diminished resistance. Increased resistance is **spasticity** or **rigidity**:
-     - **Spasticity** (UMN, pyramidal — cortex / spinal cord): more in the antigravity than the gravity muscles; **clasp-knife** (high resistance at first, then giving way); velocity dependent.
-     - **Rigidity** (extrapyramidal): **cogwheel** (with tremor) or **lead-pipe**; increased in both gravity and antigravity muscles.
+  2. **Tone** (muscle tension at rest) — hypertonia: muscles prominent and firm, increased resistance to passive movement at the joints; hypotonia: pendulous, flabby, diminished resistance. Increased resistance is **spasticity** or **rigidity**. **Spasticity** (UMN, pyramidal — cortex / spinal cord): more in the antigravity than the gravity muscles; **clasp-knife** (high resistance at first, then giving way); velocity dependent. **Rigidity** (extrapyramidal): **cogwheel** (with tremor) or **lead-pipe**; increased in both gravity and antigravity muscles.
   3. **Power** — the force of voluntary contraction; test the hip (flexion, extension, adduction, abduction), knee (flexion, extension), ankle (dorsiflexion, plantar flexion, inversion, eversion) and toes (dorsiflexion, plantar flexion).
 
 | MRC grade | Power |
