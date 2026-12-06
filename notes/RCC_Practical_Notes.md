@@ -2634,3 +2634,169 @@ Compiled from the RCC case-discussion classes: localized disease and the small r
 - **PADUA score** was asked with the specimen: 6 variables; 6–7 low, 8–9 intermediate, ≥10 high.
 
 ---
+
+## 29. All the cases at a glance
+
+| # | Patient | Key findings | Stage / score | What was done / plan | Key lesson |
+|---|---|---|---|---|---|
+| 1 | 68M, L flank pain, 1 episode haematuria | 4.8 cm L lower pole anterior exophytic mass, central necrosis | cT1b, RENAL 7a | Robotic PN; papillary RCC grade 3 | RENAL score not for RN vs PN; margin discussion |
+| 2 | 45F, incidental | 3.9 × 5 cm R interpolar hilar mass; bariatric surgery, HTN | cT1b, RENAL 9ah | Open PN, consent for RN | 3D reconstruction; hilar = high complexity |
+| 3 | 78F, R flank pain, HTN, scars | 3 cm endophytic R lower/mid pole mass; PVR 314 ml | cT1a | Robotic radical (individualised) | Don't miss PVR; default for T1a is PN |
+| 4 | 63F, R flank pain + thyroid mass | ~4 cm R mass | cT1a | PN; positive margin | Frozen section optional; positive margin – local recurrence, not survival |
+| 5 | 60M, L flank pain + haematuria, HTN | L lower pole mass with calcification near PCS | RENAL 9a | Open PN | PSA in haematuria; complications of PN |
+| 6 | 62F, flank pain + vermiform clots | 3 cm endophytic L midpole mass | cT1a, RENAL 8–9x | PN (open), consent RN | USG vs CT; AS/ablation/SBRT options |
+| 7 | 70M, L flank pain | 2 cm exophytic L mass | cT1a | NSS vs ablation vs AS; "suggestive of oncocytoma" | Zero ischaemia; demand IHC |
+| 8 | 58F, L flank pain | Incidental R 3.6 cm posterior midpole mass | cT1a, RENAL 10p | Robotic PN, cold ischaemia; focal +ve margin | Mannitol, cold scissors, 3D planning |
+| 9 | 50F, R flank pain, EF 15% | 3.4 cm R upper pole mass → 4.2 cm at 3 months | cT1a, RENAL 7–8p | AS → thermal ablation | Patient factors defer surgery; no RN for T1 |
+| 10 | 74M, flank pain + haematuria, palpable kidney | 8.7 cm L mass, renal vein thrombus, retroaortic vein, solitary lung met | cT3a N0 M1 | Open RN (midline) + metastasectomy; adjuvant pembrolizumab | Collaterals; M1 NED → KEYNOTE-564 |
+| 11 | 57M, flank pain + haematuria | 9.4 cm L mass, 4 cm renal vein thrombus | cT3a, Mayo 0 | Open RN, midline, artery first, proximal vein control | Blute criteria; level III steps |
+| 12 | 60M, serpiginous clots, HTN, tachycardia | R mass with infrahepatic IVC thrombus | cT3b, Mayo II | RN + IVC thrombectomy | Clamp/unclamp order; de-airing; adjuvant |
+| 13 | 70M, weight loss, creatinine 1.9 | R mass, level III thrombus, complete IVC occlusion | cT3b, Mayo III | MDT surgery planned; patient refused | MRI for wall invasion; post-op PE |
+| 14 | Male, bilateral pain + haematuria | Bilateral 8 cm solid-cystic masses | Bilateral cT2a | Bilateral RN (patient choice) | DTPA absolute; staged options; transplant timing |
+| 15 | 50F, L abdominal pain | 12 × 11 cm L mass + lung nodule | cT2b M1, IMDC intermediate | IO combination, deferred CN | CARMENA/SURTIME; IMDC |
+| 16 | 39M, hip pain, limp | L iliac/acetabular metastasis, L renal mass, lung mets | M1 multiple | Systemic IO + TKI; bone care | IHC to confirm primary; IMDC bloods |
+| 17 | 32M, flank lump, anorexia | 17 cm L mass, bulky coeliac/SMA nodes | cT2b N1; pT3 N1 papillary type 2 | RN + en-bloc nodal excision; relapse on sunitinib | Young + nodes → biopsy, think HLRCC |
+| 18 | 68M, clot retention, 35 pack-years | 9.6 cm R mass, bilateral lung mets, DTPA GFR 25/26 | pT2a, M1 | Clot evacuation; palliative RN | Resuscitate; read lung bases; palliative vs CN |
+| 19 | 70M, 4 years after RN | R 11th rib metastasis 10.8 cm | M1 solitary | Chest wall resection (R0) ± adjuvant pembrolizumab | Late metastases; follow-up gaps |
+| 20 | 63F, worm-like clots, weight loss, Hb 7.6 | R locally advanced mass + L obstructing PUJ stone | ?cT4 N1 | L URS/DJ first, then R RN | Salvage contralateral kidney first; DTPA unreliable in obstruction |
+| 21 | 43M, flank pain, hypotension | 13 cm R AML with haemorrhage | — | Embolisation → PN; epithelioid AML | Wunderlich; AML has a plane |
+| 22 | 35F, flank pain | Multifocal fat-containing R masses | RENAL 9–10 | PN planned | Pregnancy plans; mTOR inhibitors |
+| 23 | Specimens | RN specimen; nephroureterectomy with stone | — | — | No bladder cuff = not a UTUC operation |
+
+---
+
+## 30. Rapid-fire viva questions
+
+| Question | Answer |
+|---|---|
+| Commonest presentation of RCC today? | Incidental mass on imaging; classic triad in only 10–15% (advanced disease) |
+| Components of the classic triad? | Flank pain, haematuria, palpable mass |
+| Name five paraneoplastic syndromes of RCC | Hypertension, anaemia, polycythaemia, hypercalcaemia, fever/cachexia, Stauffer syndrome, thrombocytosis |
+| What is Stauffer syndrome? | Non-metastatic hepatic dysfunction (raised ALP, transaminases, PT) due to IL-6; reversible after nephrectomy |
+| Why a non-reducing left varicocele? | Left renal vein obstruction (tumour thrombus) – the left gonadal vein drains into the left renal vein |
+| What makes a mass "ballotable"? | Retroperitoneal organ on a pedicle, not fixed; felt anteriorly on a bimanual push from behind |
+| CT phases of a renal mass protocol? | Non-contrast, arterial (20–25 s), corticomedullary (40–70 s), nephrographic (100–120 s), excretory (5–8 min) |
+| What enhancement defines a solid enhancing mass? | Increase of >15–20 HU after contrast |
+| HU of fat in AML? | Below −10 to −20 HU (typically −20 to −100) |
+| Calcification in a renal mass suggests? | RCC rather than AML |
+| Ball versus bean lesions? | Ball = expansile, deforms contour (RCC, AML, oncocytoma); bean = infiltrative, preserves reniform shape (UTUC, lymphoma, collecting duct/medullary) |
+| T1a / T1b / T2a / T2b cut-offs? | ≤4 / >4–7 / >7–10 / >10 cm |
+| What is T3a? | Renal vein or segmental branch involvement, PCS invasion, perirenal or sinus fat invasion |
+| T3b versus T3c? | IVC below the diaphragm / IVC above the diaphragm or IVC wall invasion |
+| Contiguous versus non-contiguous adrenal involvement? | Contiguous = T4; non-contiguous = M1 |
+| Components of the RENAL score? | Radius, Exophytic/endophytic, Nearness to collecting system, Anterior/posterior, Location to polar lines (+h hilar) |
+| RENAL complexity groups? | 4–6 low, 7–9 intermediate, 10–12 high |
+| Where are polar lines drawn? | At the lips of the hilum (where the medial cortex involutes) |
+| What does a low C-index mean? | Tumour more central, more complex |
+| What does the MAP score predict? | Adherent ("sticky") perinephric fat |
+| Is the RENAL score used to choose RN vs PN? | No – it describes complexity and predicts complications for planned PN |
+| Absolute indications for DTPA? | Solitary kidney tumour, bilateral tumours |
+| Does contrast CT measure split function? | No – it shows vascularity/excretion only; use DTPA/MAG3 |
+| CKD stage for GFR 51? | G3a (45–59) |
+| Role of FDG PET in primary RCC staging? | None (urinary excretion, low uptake); used for metastatic disease, recurrence, response |
+| Indications for MRI in RCC? | CKD, contrast allergy, pregnancy, thrombus level/wall invasion, indeterminate small or cystic lesions |
+| Best test for IVC wall invasion? | MRI |
+| Bosniak IIF management? | Surveillance CT/MRI at 6, 12 months, then yearly for 5 years |
+| Malignancy risk Bosniak III / IV? | ~50% / ~90% |
+| Indications for renal mass biopsy? | Before AS or ablation, metastatic before systemic therapy, suspected lymphoma/abscess/metastasis, indeterminate imaging |
+| Is tract seeding a real risk after renal biopsy? | Very rare (no seeding in a 5228-biopsy series; complications <1%) |
+| Growth rate of a small renal mass? | ~0.2–0.3 cm/year |
+| Metastatic risk of a mass under 3 cm? | <1% |
+| Active surveillance versus watchful waiting? | AS = curative-intent intervention on progression; WW = no intended intervention, comorbid patients |
+| Triggers to intervene on AS? | Growth >5 mm/year, size >3–4 cm, symptoms, patient choice |
+| Ablation options? | RFA, cryoablation, microwave ablation |
+| Contraindications to ablation? | >3–4 cm, hilar/central, near ureter/bowel, coagulopathy |
+| Gold-standard treatment for cT1a? | Partial nephrectomy |
+| Absolute indications for PN? | Solitary kidney, bilateral tumours, hereditary/multifocal RCC |
+| Target warm ischaemia time? | <25 min (definitely <30) |
+| Trifecta of PN? | WIT <25 min, negative margin, no complication > Clavien 2 |
+| Pentafecta? | Trifecta + >90% eGFR preserved + no CKD upstaging |
+| Methods of cold ischaemia? | Surface ice slush (most common, 10–15 min before incision), retrograde cold saline, intra-arterial cold perfusion |
+| Mannitol in PN – proven? | No; if used 12.5–25 g before clamping |
+| Why cold scissors for the tumour? | No thermal artefact for margin assessment |
+| Layers of renorrhaphy? | Inner: collecting system and vessels individually; outer: capsular/parenchymal over a bolster |
+| Drawback of barbed suture? | Cuts through parenchyma if pulled perpendicular |
+| What is Floseal? | Gelatin matrix + thrombin (tamponade); adjunct, not a substitute for sutures |
+| How is urine leak confirmed? | Drain fluid creatinine well above serum (>3×), persistent drain output, excretory CT |
+| Delayed haematuria after PN? | Pseudoaneurysm/AV fistula (usually 1–3 weeks) – angioembolisation |
+| Impact of a positive margin after PN? | Higher local recurrence, no proven effect on CSS/OS; focal low-grade – surveillance |
+| Is frozen section mandatory in PN? | No; optional if in doubt |
+| Why remove the specimen outside Gerota's fascia? | ~25% have microscopic perinephric fat involvement |
+| Which trial showed no benefit of LND in cN0 RCC? | EORTC 30881 |
+| Blute criteria for LND? | Grade 3/4, sarcomatoid, ≥10 cm, pT3/pT4, necrosis (≥2 → LND) |
+| Indications for ipsilateral adrenalectomy? | Radiological adrenal involvement, upper pole large/locally advanced tumour |
+| Mayo levels of tumour thrombus? | 0 renal vein; I IVC ≤2 cm; II infrahepatic; III retrohepatic below diaphragm; IV supradiaphragmatic/atrium |
+| Incision for renal vein thrombus? | Midline (proximal vein control first) |
+| Order of IVC clamping? | Infrarenal IVC → contralateral renal vein → suprarenal IVC (± Pringle) |
+| Why is a left-sided tumour with IVC thrombus harder? | IVC access from left; right renal vein has no collaterals (clamping congests right kidney) |
+| Post-op day-4 hypotension after IVC thrombectomy? | Pulmonary embolism until proved otherwise – echo, CTPA |
+| VHL gene and locus? | VHL tumour suppressor, 3p25 |
+| What does pVHL do? | Targets HIF-α for degradation; loss → HIF accumulation → VEGF/PDGF |
+| VHL type 2C? | Phaeochromocytoma only, no RCC |
+| What is belzutifan? | HIF-2α inhibitor; FDA-approved 2021 for VHL-associated tumours, later-line mRCC |
+| HLRCC gene and tumour? | FH (1q42); aggressive papillary type 2 / FH-deficient RCC; cutaneous/uterine leiomyomas |
+| BHD tumours? | Chromophobe, oncocytoma, hybrid; fibrofolliculomas, lung cysts, pneumothorax |
+| Indications for genetic testing? | Age ≤46, bilateral/multifocal, family history, syndromic features, specific histology |
+| IMDC criteria? | KPS <80, diagnosis-to-treatment <1 yr, low Hb, high calcium, high neutrophils, high platelets |
+| IMDC groups? | 0 favourable, 1–2 intermediate, 3–6 poor |
+| Result of CARMENA? | Sunitinib alone non-inferior to CN + sunitinib in intermediate/poor risk |
+| Result of SURTIME? | Deferred CN after TKI – OS signal, selects non-progressors (underpowered) |
+| Palliative versus cytoreductive nephrectomy? | Palliative = symptom control (bleeding, pain); cytoreductive = debulking >90% burden in good-PS patients |
+| First-line IO combinations for ccRCC? | Pembrolizumab + axitinib, nivolumab + cabozantinib, pembrolizumab + lenvatinib, nivolumab + ipilimumab (int/poor) |
+| Chemotherapy in RCC? | No role in ccRCC; gemcitabine–cisplatin for collecting duct/medullary |
+| Adjuvant therapy with OS benefit? | Pembrolizumab × 1 year (KEYNOTE-564) |
+| KEYNOTE-564 eligibility? | ccRCC: pT2 G4/sarcomatoid, pT3, pT4, N+, or M1 NED within 1 year |
+| Favourable features for metastasectomy? | Solitary, lung, <4 cm, disease-free interval >1 year, good PS |
+| Cell of origin of ccRCC and chromophobe? | ccRCC – proximal tubule; chromophobe/oncocytoma – intercalated cells of collecting duct |
+| IHC to confirm renal origin of a metastasis? | PAX8, CA-IX, CD10, RCC marker |
+| IHC to separate oncocytoma from chromophobe? | CK7, CD117, Hale's colloidal iron |
+| Leibovich risk groups? | 0–2 low, 3–5 intermediate, ≥6 high |
+| Lenk's triad? | Acute flank pain, flank mass, hypovolaemic shock (Wunderlich syndrome) |
+| Risk factors for AML bleeding? | >4 cm, aneurysm >5 mm, pregnancy, TSC, no access to care |
+| Medical treatment of AML in TSC? | mTOR inhibitor (everolimus – EXIST-2) |
+| Epithelioid AML? | Aggressive variant (metastasis, venous extension); HMB-45/Melan-A positive; strict follow-up |
+| First step for RCC + contralateral obstructing stone? | Drain/clear the contralateral kidney first (DJ/URS), then nephrectomy |
+
+---
+
+## 31. Exam technique
+
+- **Follow the sequence:** history, examination, summary, differentials, investigations, staging, risk group, counselling, treatment, HPE, follow-up. Examiners catch skipped steps.
+- **Summarise the case in your own chosen words before answering** (e.g. "elderly woman, right locally advanced renal mass, left obstructing PUJ calculus, normal creatinine, Hb 7.6").
+- **Differentials:**
+  - Give them from the commonest to the least common, and correlate them with the symptoms.
+  - With vague symptoms give all the anatomical differentials; with painless haematuria keep malignancy high.
+  - Say "suspicion of upper tract malignancy", not "malignant cause". Say "urine cytology", not "malignant cytology".
+- **Don't jump.**
+  - "After due counselling and consent, I would do nephron-sparing surgery – partial nephrectomy", then name the approach you actually do or have seen.
+  - Don't recite a menu of approaches. If you choose robotic surgery, be ready for questions on robotic surgery; if you do open, say open confidently.
+  - If the patient wants something you don't do, refer or involve a senior.
+- **Read CTs systematically,** in TNM order, then vascular anatomy, contralateral kidney and nephrometry.
+  - Always look at the lung bases, adrenals and liver.
+  - Use the words "tumour thrombus" and give the Mayo level.
+  - Call partial films "representative images".
+  - If you cannot see something, say so honestly.
+  - Take a moment and relax before reading.
+- **Avoid blanket statements and rigid rules.**
+  - "DTPA is not mandatory, individualised."
+  - "PET has no role in primary staging, but has a role in metastatic disease."
+  - "Biopsy only if it changes management."
+  - Don't make statements that open lines of questioning you cannot answer (e.g. "perirenal nerves", "feeling the consistency").
+- **Don't agree to everything.** For example, a DTPA scan in an obstructed kidney is unreliable. Think and correct yourself, but don't argue with the examiner.
+- **Give only what is asked** and you lead the viva; give too much and the examiner leads you. Balance this. Don't produce the CT before you are asked.
+- **Know the numbers:**
+  - TNM cut-offs and RENAL scoring.
+  - IMDC criteria.
+  - Benign rates (about 20% under 4 cm).
+  - SRM growth (0.2–0.3 cm/year).
+  - Metastatic risk (<1% under 3 cm).
+  - WIT under 25 minutes.
+  - Bosniak risks.
+  - Trial names (CARMENA, SURTIME, KEYNOTE-564, EORTC 30881, EXIST-2).
+  - Avoid loose figures you cannot defend.
+- **Answer like a clinician in practice.** Mention your institutional protocol where relevant (e.g. "CT chest per institutional protocol"), backed by a guideline.
+- **Counsel with empathy** in lay language: what the disease is, what you plan, why, the expected result, the risks (dialysis, conversion to radical).
+- **Speak loudly and confidently.** Practical exams test approach, not just theory. One examiner may interrupt with another question. Answer one at a time, think, and rectify if you are misled, without arguing.
+- **Don't miss incidental findings:** PVR on ultrasound, a stone the ultrasound reported, a side discrepancy in a report, hyponatraemia, pallor.
+
+---
