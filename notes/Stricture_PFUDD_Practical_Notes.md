@@ -227,7 +227,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **BPH pattern:** low, long curve with a delayed peak (gradual rise and slow fall).
 - **Intermittent pattern touching the baseline repeatedly:** abdominal straining or underactive/hypotonic detrusor or dysfunctional voiding — **this is not a stricture pattern**; ask for urodynamics.
 - **Read every flow curve under these heads:** voided volume, hesitancy (seconds before flow starts), Qmax, Qave, flow time/voiding time (time to void), shape (plateau, intermittent, interrupted), PVR. **[case sheet]**
-- Normal Qmax: >15 mL/s (men), >20 mL/s is normal; in women Qmax ~20–25 mL/s is normal.
+- Normal Qmax: >15 mL/s (men), >20 mL/s is normal; in women Qmax ≈20–25 mL/s is normal.
 - A normal Qmax with an intermittent curve can be produced by abdominal straining; one spike lifts the Qmax.
 - **Uroflowmetry is a test for follow-up, not for diagnosis**: one curve has many possible causes (hypotonic bladder, spasms, straining, unusual voiding conditions, over-hydration before the scan).
 
@@ -350,7 +350,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Ideal case:** first attempt, **short (<1 cm, at most 1.5–2 cm) bulbar stricture**, minimal spongiofibrosis, non-traumatic (or short post-traumatic), iatrogenic > inflammatory, non-infected.
 - **Exam answer agreed in class:** *"In selected cases (first episode, short bulbar stricture with minimal spongiofibrosis) I would offer one attempt at VIU; otherwise urethroplasty is my first choice."* One VIU is accepted by many examiners and opens a discussion; urethroplasty is the gold standard. A second VIU may be tried once; **never a third**.
 - **Know all the VIU success rates (first vs second attempt) and the contraindications.** **[case sheet]**
-- **Success:** wide range 15–75% (class quoted 50% first attempt; very poor after a repeat VIU within 3 months; overall long-term ~9–14% in some series). Depends on length, density and spongiofibrosis — **spongiofibrosis is the most important factor**.
+- **Success:** wide range 15–75% (class quoted 50% first attempt; very poor after a repeat VIU within 3 months; overall long-term ≈9–14% in some series). Depends on length, density and spongiofibrosis — **spongiofibrosis is the most important factor**.
 - **Prognostic factors (Pansadoro):** length >1 cm poor; degree of spongiofibrosis and % luminal narrowing; periurethral scarring; lumen <15 Fr; pre-operative infection; site (bulbar best); aetiology; re-VIU within 3 months poor.
 - **Not for penile urethra** (unopposed leverage on the penis; worse results, chordee) — VIU is done for short bulbar strictures.
 - **How to cut:** stabilise the penis, advance the blade into the stricture, cut at 12 o'clock with a wrist movement while withdrawing the blade into the sheath, full thickness until healthy tissue (bulbospongiosus fat) is seen. **End-point:** sheath passes easily, pin-point bleeding, adequate calibre.
@@ -365,7 +365,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Laser vs cold-knife VIU:** same results; laser useful in patients on anticoagulants/antiplatelets (haemostasis). Laser may produce heat and more fibrosis (opinion). Laser excision (Akil Das) did not keep its early >70% patency.
 
 ### Newer techniques
-- **Optilume (paclitaxel-coated balloon):** cut or dilate, then inflate the drug-coated balloon; paclitaxel is anti-fibrotic. **ROBUST I** (initial, Latin America), **ROBUST II** (US), **ROBUST III** (randomised vs standard endoscopic treatment: better patency, ~70–80% at 3 years in class figures) → FDA approval.
+- **Optilume (paclitaxel-coated balloon):** cut or dilate, then inflate the drug-coated balloon; paclitaxel is anti-fibrotic. **ROBUST I** (initial, Latin America), **ROBUST II** (US), **ROBUST III** (randomised vs standard endoscopic treatment: better patency, ≈70–80% at 3 years in class figures) → FDA approval.
 - **Endoscopic urethroplasty:** VIU followed by placing a BMG (or cultured buccal epithelium, "tissue-engineered") over the incised area, fixed on the catheter at the exact level of the cut.
 - **Tissue-engineered grafts / stem cells**, sigmoid colon substitution described.
 
@@ -403,7 +403,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 ## 11. Anastomotic urethroplasty (EPA) and buccal mucosal graft urethroplasty
 
 ### Excision and primary anastomosis (EPA)
-- **Indication:** short (1–2 cm, up to ~2.5 cm) bulbar stricture, especially traumatic (straddle) with dense spongiofibrosis; proximal bulbar strictures close to the membranous urethra.
+- **Indication:** short (1–2 cm, up to ≈2.5 cm) bulbar stricture, especially traumatic (straddle) with dense spongiofibrosis; proximal bulbar strictures close to the membranous urethra.
 - **Why EPA works in the bulbar urethra:** the bulbar urethra does not take part in erection (no shortening problem), is very vascular, can be mobilised from the penoscrotal junction to the bulbomembranous junction, and its natural curve can be straightened to gain length. Elasticity is greatest proximally.
 - **Steps:** midline perineal incision; divide bulbospongiosus in the midline; circumferential mobilisation of the bulbar urethra; locate the stricture with a catheter/bougie from below; excise all fibrous tissue back to healthy pink mucosa; **spatulate 1 cm** both ends (dorsal on one end, ventral on the other) to make an oblique, wide anastomosis and prevent circular contracture; tension-free interrupted anastomosis over a 14–16 Fr catheter.
 - If in doubt about the length on the table: open the urethra over the stricture until healthy mucosa; if EPA is not possible convert to BMG/augmented anastomosis.
@@ -422,7 +422,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Defatting** the graft; **meshing/fenestration** is not to gain length but to let sub-graft collections escape and help the graft conform to the bed.
 - **Donor-site complications:** pain, numbness, bleeding, infection, perioral tightness, reduced mouth opening, salivary duct injury.
 - **Lingual graft:** when BMG unavailable (tobacco stains, fibrosis); undersurface/lateral tongue (no taste buds there), avoid Wharton's duct; speech difficulty resolves by 3 months; donor site sutured.
-- **Labial graft:** thin, ideal for the fossa navicularis, limited size; lip eversion/drooping. **Posterior auricular skin:** hairless full-thickness, max ~5 × 2 cm.
+- **Labial graft:** thin, ideal for the fossa navicularis, limited size; lip eversion/drooping. **Posterior auricular skin:** hairless full-thickness, max ≈5 × 2 cm.
 
 ### Where to place the graft: dorsal vs ventral
 | | Ventral onlay | Dorsal onlay (Barbagli) / dorsolateral (Kulkarni) |
@@ -437,7 +437,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
   1. Dorsal access is technically difficult under the pubic arch.
   2. The sphincter is omega-shaped proximally; a dorsal cut risks damaging it.
   3. Proximally the corpora diverge so there is no dorsal bed to support a graft, whereas the thick bulbospongiosum supports a ventral graft.
-- **Quilting (dorsal):** 2–3 rows of 3-0/4-0 absorbable sutures ~5 mm apart: better fixation and prevents migration of the graft, less contracture, better vascularity, less sacculation, less bleeding and collection. **[case sheet]**
+- **Quilting (dorsal):** 2–3 rows of 3-0/4-0 absorbable sutures ≈5 mm apart: better fixation and prevents migration of the graft, less contracture, better vascularity, less sacculation, less bleeding and collection. **[case sheet]**
 - **Stretch the penis while placing the graft** — avoids sacculation and diverticulum, which reduces infection and post-operative dribbling. **[case sheet]**
 - **For a penile urethral stricture the best approach is a perineal incision with penile inversion** (except for fossa navicularis strictures and when an Asopa repair is planned). **[case sheet]**
 - **Pre-operative SPC:** institutional protocol — done for long strictures but not mandatory; advantage: maintains drainage if the PU catheter blocks or comes out accidentally. **[case sheet]**
@@ -470,7 +470,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Indications:** previous failed surgery, pan-anterior stricture, long obliterated segment, fistula and infection, prior radiotherapy, LS, complex stricture.
 - **Notebook indications for staged repair (penile urethral stricture):** (1) infected strictures, (2) strictures associated with BXO, (3) fistula, (4) associated local skin infection, (5) scarred/insufficient local skin, (6) urethral tumour. Know the various surgical repairs. **[case sheet]**
 - **Stage 1:** lay open the urethra, excise the scar, create a urethrostomy proximally; graft (BMG) the plate if needed (Bracka) or marsupialise (Johanson).
-- **Stage 2 (after ~6 months):** tubularise the neourethra over a catheter. Checklist before stage 2: calibration of the plate, tissue suppleness, no infection, sterile urine, uroflow.
+- **Stage 2 (after ≈6 months):** tubularise the neourethra over a catheter. Checklist before stage 2: calibration of the plate, tissue suppleness, no infection, sterile urine, uroflow.
 - **Principles:** decide the neourethra site, intervening (barrier) tissue, fine monofilament sutures, antibiotics, no drain, tension-free closure (dorsal relaxing incision left to heal by secondary intention).
 
 ### Panurethral stricture
@@ -705,7 +705,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Penile Doppler with papaverine:** normal vasculogenic response (PSV rose normally) — documents normal erectile vasculature.
 
 ### Plan
-- Counsel: distraction defect needs definitive repair — **anastomotic progressive perineal urethroplasty**; risks including ED (young man), success ~85–90%, need for follow-up.
+- Counsel: distraction defect needs definitive repair — **anastomotic progressive perineal urethroplasty**; risks including ED (young man), success ≈85–90%, need for follow-up.
 - Steps of progressive perineal urethroplasty as in Section 16 (midline perineal incision, bulbospongiosus split, bulbar mobilisation, catheter from below, sound from above through SPC, excise scar/callus, crural separation, inferior pubectomy, supracrural rerouting, 1 cm overlap, dorsal/ventral spatulation, anastomosis over a 14 Fr catheter).
 - If length still inadequate: abdominoperineal or transpubic approach; in a redo case, penile pedicled tubularised flap transposed into the perineum.
 - Scopy of the proximal urethra before suturing is a must.
@@ -746,7 +746,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - If the films do not define the problem: urethroscopy/office cystoscopy.
 
 ### Management discussion
-- Small first-episode stricture in a young man: **one attempt at VIU** is acceptable (first-attempt success ~50%) after explaining the recurrence risk; only for bulbar strictures.
+- Small first-episode stricture in a young man: **one attempt at VIU** is acceptable (first-attempt success ≈50%) after explaining the recurrence risk; only for bulbar strictures.
 - Otherwise urethroplasty by length/site (Section 10). Full list of options enumerated (Section 10). Newer options: Optilume, endoscopic BMG urethroplasty, stem cells, drugs (mitomycin C, colchicine, steroids).
 
 ### Lessons
@@ -782,7 +782,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Ask: symptoms, SPC changes, then the aim — assess **site, number and length** of the defect.
 - Bloods: CBC, urine routine/culture, creatinine, viral markers.
 - **RGU + MCU** (MCU filled by gravity through the SPC, clamp, void, see whether the bladder neck opens, posterior urethral dilatation, reflux); combine with an up-and-down gram.
-- Length estimation: inferior pubic ramus ~2 cm as a scale; radiographic calliper depends on magnification — use a centimetre marker.
+- Length estimation: inferior pubic ramus ≈2 cm as a scale; radiographic calliper depends on magnification — use a centimetre marker.
 - **List of imaging techniques** (asked in class): RGU, MCU, up-and-down gram, bougie-gram, self (auto) RGU, choke RGU, up-and-down scopy, urethroscopy, MRI, sono-elastography/sonourethrography.
 - **Autourethrography** benefits: patient relaxed, injects without force, external sphincter relaxes so the posterior urethra fills better, less radiation to the operator.
 - MRI only in complex PFUDD (contraindication-free): alignment, relation to rectum and symphysis, need for pubectomy, periurethral soft tissue.
@@ -857,7 +857,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 
 ### Management
 - ABC; parallel orthopaedic/general surgical consults; IV line, bloods, antibiotics; FAST.
-- **RGU first** → complete or partial rupture. Partial → one gentle attempt or realignment (endoscopic) in a stable patient; complete → SPC. Some report that in ~50% a catheter passes easily and later strictures are shorter and less dense — both views can be defended.
+- **RGU first** → complete or partial rupture. Partial → one gentle attempt or realignment (endoscopic) in a stable patient; complete → SPC. Some report that in ≈50% a catheter passes easily and later strictures are shorter and less dense — both views can be defended.
 - Immediate vs delayed primary realignment exist; the concept and success are theoretical topics.
 - If orthopaedics plan ORIF: the urologist can place a formal (tunnelled) SPC at that operation; if conservative: SPC, observe, delayed evaluation.
 - **Done:** SPC; orthopaedics advised conservative management; discharged on SPC.
@@ -865,7 +865,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Up-and-down cystoscopy:** blind end seen from below; from the SPC side nothing passed — gap estimated at more than 4–5 cm on X-ray (ramus width 2 cm as scale).
 - From above, three findings matter: normal bladder neck, distorted bladder neck, open bladder neck. Flexible scope preferred; a rigid instrument/bougie from above gives a crude idea of whether pubectomy is needed (whether it can be felt from below).
 - **MRI** now done in all PFUDD at that centre: periurethral tissue, need for pubectomy, alignment, rectum, associated bladder-neck injury. Gapometry index (Section 7). 3D CT/3D printing (Kulkarni group) where implants prevent MRI.
-- Plan: progressive perineal anastomotic urethroplasty; if the gap is ~2 cm a simple anastomotic repair suffices.
+- Plan: progressive perineal anastomotic urethroplasty; if the gap is ≈2 cm a simple anastomotic repair suffices.
 
 ### Viva points from this case
 - How to assess spongiofibrosis exactly → sonourethrography (depends on luminal narrowing).
@@ -958,7 +958,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - (1) SPC, treat infection, then BMG; (2) BMG directly; (3) VIU.
 - **There is no reason for an SPC here** — do not mix up retention/pyuria with infection; treat with antibiotics.
 - The distal stricture is usually denser (it forms first; the proximal one forms later from infection and dilatation).
-- **Exam answer:** urethroscopy with a small scope first; two strictures confirmed → **BMG urethroplasty** (excise/patch both, or one non-transecting repair + one BMG patch). One attempt at VIU is guideline-acceptable for a first, short stricture (VIU success 14–75%, long-term ~9%); dense narrowing implies more spongiofibrosis.
+- **Exam answer:** urethroscopy with a small scope first; two strictures confirmed → **BMG urethroplasty** (excise/patch both, or one non-transecting repair + one BMG patch). One attempt at VIU is guideline-acceptable for a first, short stricture (VIU success 14–75%, long-term ≈9%); dense narrowing implies more spongiofibrosis.
 - **Before BMG: examine the mouth** — this patient had a buccal infection on the morning of surgery; BMG had to be deferred and a VIU was done (patient consented for both). Always see the oral cavity yourself.
 
 ---
@@ -1040,7 +1040,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 | Timing of PFUDD repair | ≥3 months |
 | Steps of progressive perineal urethroplasty | Bulbar mobilisation → crural separation → inferior pubectomy → supracrural rerouting |
 | Gapometry–urethrometry index | Gap ÷ anterior urethral length; >0.35 favours abdominoperineal approach |
-| Catheter after urethroplasty | 14 Fr; 4 weeks (max 6); BMG ~3 weeks |
+| Catheter after urethroplasty | 14 Fr; 4 weeks (max 6); BMG ≈3 weeks |
 | Pericatheter study | Selective, not routine |
 | Success of urethroplasty | No further instrumentation, symptom free, Qmax >15, normal RGU, sterile urine |
 | UDS before or after urethroplasty | After |

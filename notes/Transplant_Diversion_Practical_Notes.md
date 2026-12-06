@@ -70,7 +70,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 ## 4. Drain and catheter management after transplant
 
 - Practice varies by unit (class: "institution to institution protocol").
-- **Urethral catheter:** most units remove at **day 5–7** (by then the ureterovesical anastomosis has epithelialised); class unit protocol: remove on day 7. Another unit removes when the urine output falls below ~3 L/day (polyuric phase settled). Early removal (day 4–5) can distend the bladder and cause a leak.
+- **Urethral catheter:** most units remove at **day 5–7** (by then the ureterovesical anastomosis has epithelialised); class unit protocol: remove on day 7. Another unit removes when the urine output falls below ≈3 L/day (polyuric phase settled). Early removal (day 4–5) can distend the bladder and cause a leak.
 - **Drain:** remove after the catheter is out, when there is no leak and output is low (class: **<50 mL/day**). If the drain output rises after catheter removal → suspect urine leak → check drain creatinine, recatheterise.
 - **Drain fluid creatinine:** equal to serum = lymph/serous; much higher than serum = urine. In the diversion class the rule was quoted as "drain creatinine more than 15–18% above serum = urine leak". **(Correct: urine creatinine is many times the serum value; a drain-to-serum creatinine ratio clearly above 1 (typically >2–3) suggests urine, while a ratio close to 1 suggests serum/lymph. A 15–18% rise is within error and should not be used alone.)**
 
@@ -90,7 +90,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 - **Urine leak:** tracer activity appearing and increasing **outside the kidney–ureter–bladder pathway**.
 - **Obstruction:** good perfusion and uptake with a rising excretory curve; diuretic study.
 - Class scan review: (1) graft in the pelvis, good drainage — normal; (2) good perfusion and cortical uptake but continuously rising curve — obstructive pattern; (3) good perfusion and function, tracer draining into bladder but plateau curve — **equivocal** pattern, possibly functional obstruction that may settle as the graft adapts.
-- Normal example: GFR ~55 mL/min with normal perfusion and curve = normally functioning graft.
+- Normal example: GFR ≈55 mL/min with normal perfusion and curve = normally functioning graft.
 
 ### CT/MR urography
 - Defines a leak and its site; MR urography avoids iodinated contrast (used in Case 1).
@@ -311,7 +311,7 @@ Compiled from the class transcripts (the ward-round and OSCE classes: a post-tra
 | ATN on renogram | Perfusion and uptake preserved, excretion poor |
 | Acute rejection on renogram | Reduced perfusion |
 | Leak on renogram | Tracer outside the kidney–ureter–bladder path |
-| Wait before transplant after high-risk cancer | ~3–5 years disease-free (most recurrences in first 2–3 years) |
+| Wait before transplant after high-risk cancer | ≈3–5 years disease-free (most recurrences in first 2–3 years) |
 | Types of continent diversion | Neobladder (Studer, Hautmann), Indiana, Mainz, Miami, Kock pouches |
 | Neobladder creatinine limit (class) | >2.5 mg/dL contraindicates |
 | First test for a suspected conduit leak | Loopogram (then CT with delayed phases) |

@@ -174,7 +174,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 ## 5. Clinical dye tests
 
 ### Single dye (methylene blue) three-swab test
-- Empty the bladder with a catheter; place **three swabs/tampons in the vagina** (upper/apex, middle, lower near the introitus); instil **methylene blue (with saline) through the catheter** (partial filling, ~100–200 mL); ask the patient to walk; remove the swabs in order.
+- Empty the bladder with a catheter; place **three swabs/tampons in the vagina** (upper/apex, middle, lower near the introitus); instil **methylene blue (with saline) through the catheter** (partial filling, ≈100–200 mL); ask the patient to walk; remove the swabs in order.
   - **Lower swab blue:** urethrovaginal fistula or leak around the catheter/per-urethral spill.
   - **Middle swab blue:** VVF.
   - **Upper swab wet but not blue (clear/yellow urine):** UVF.
@@ -272,7 +272,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 - **Latzko (high partial colpocleisis):** denude 2–3 cm of vaginal mucosa around the fistula, close the denuded area in layers without opening the bladder; easy, high success; shortens the vagina — for vault fistulas after hysterectomy.
 - **Raz repair:** catheter through the fistula for traction, inverted-U/J vaginal flap, layered closure without excising the tract: (1) bladder wall and fistula with 3-0/4-0 absorbable, (2) perivesical fascia perpendicular to the first, (3) interposition (peritoneal/Martius) flap, (4) advanced vaginal flap so that suture lines do not overlap.
 - **Webster:** tract isolated and excised; closure in 3–4 layers; no need for vaginal flap shortening.
-- **Practical technique described in class (vaginal):** a pointed instrument passed per urethra out through the abdominal wall to pull in a 16 Fr catheter as an SPC; tract dilated and a 12–14 Fr Foley passed through the fistula, balloon inflated (~10 mL) and pulled to bring the fistula into view; vaginal flaps 1.5–2 cm raised superiorly up to the peritoneum and inferiorly; tract excised; first layer vertical, second horizontal; peritoneum interposed between the layers; per-urethral catheter; **leak test with 200–250 mL methylene blue**, wait 1–1.5 minutes.
+- **Practical technique described in class (vaginal):** a pointed instrument passed per urethra out through the abdominal wall to pull in a 16 Fr catheter as an SPC; tract dilated and a 12–14 Fr Foley passed through the fistula, balloon inflated (≈10 mL) and pulled to bring the fistula into view; vaginal flaps 1.5–2 cm raised superiorly up to the peritoneum and inferiorly; tract excised; first layer vertical, second horizontal; peritoneum interposed between the layers; per-urethral catheter; **leak test with 200–250 mL methylene blue**, wait 1–1.5 minutes.
 - Set-up: lithotomy (or prone jack-knife/Trendelenburg for some), vagina in the sterile field, **pre-operative ureteric catheters** (help identification), urethral catheter; **pre-operative vaginal oestrogen** in postmenopausal women (vascularity, healing).
 
 ### Abdominal repairs
@@ -317,7 +317,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 5. Malignancy needing chemo-/radiotherapy → **repair first** (radiation makes later surgery very difficult; chemotherapy may delay surgery for months); reimplant early with a DJ stent and proceed with oncological treatment once healed.
 
 - **Why no waiting in UVF:** the kidney is at risk; the repair joins a normal ureter above the injury to a normal bladder — no surgery at the inflamed site; uncomplicated UVF can be repaired as soon as it is diagnosed (class experience: reimplantation with Boari flap on day 5–6 after hysterectomy without problems).
-- **Stent alone heals ~30%** (Hindi class) of injuries; a complete transection with a gap will heal by fibrosis (stricture) or keep leaking — needs repair. A fistula very close to the VUJ seldom heals on a stent.
+- **Stent alone heals ≈30%** (Hindi class) of injuries; a complete transection with a gap will heal by fibrosis (stricture) or keep leaking — needs repair. A fistula very close to the VUJ seldom heals on a stent.
 - **Neoureterocystostomy:** do not go to the injury site; dissect as distally as is healthy; reimplant into a mobile bladder with psoas hitch/Boari flap as needed.
 
 - Timing of repair — read UVF in detail. **[case sheet]**
@@ -520,7 +520,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 >
 > **Chief complaint:** 50-year-old woman with passage of urine per vaginum since 15 days after a hysterectomy for a large uterine fibroid.
 >
-> **History of presenting illness:** catheter removed 72 hours after surgery; leak began ~15 days later; catheterised (14 Fr) at a local nursing home for 7 days — **leak continued despite the catheter**; referred.
+> **History of presenting illness:** catheter removed 72 hours after surgery; leak began ≈15 days later; catheterised (14 Fr) at a local nursing home for 7 days — **leak continued despite the catheter**; referred.
 >
 > **Peri-operative history:** "very clean surgery"; ureters not seen in the field; bladder well separated; no haematuria, no urinary complaints after catheter removal, no suprapubic pain, collection or wound discharge; benign histopathology; oral feeds within 24 hours. (Complete peri-operative history = post-operative fever, pain, ileus/distension.)
 >
@@ -551,7 +551,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 >
 > **Provisional diagnosis & differentials:** UVF (continuous leak + normal voiding) after ureteric injury at gynaecological surgery; differentials: small VVF, SUI, overflow.
 
-- Teaching points: commonest sites of ureteric injury in laparoscopic gynaecological surgery (near the uterine artery, vaginal cuff, infundibulopelvic ligament); AAST ureteric grading I–V (% circumference, devascularisation); **DJ stent alone heals ~30%**; prevention (identify the ureter, pre-operative/lighted stents in difficult cases, cystoscopy at the end — injury cannot be fully prevented, aim for early recognition).
+- Teaching points: commonest sites of ureteric injury in laparoscopic gynaecological surgery (near the uterine artery, vaginal cuff, infundibulopelvic ligament); AAST ureteric grading I–V (% circumference, devascularisation); **DJ stent alone heals ≈30%**; prevention (identify the ureter, pre-operative/lighted stents in difficult cases, cystoscopy at the end — injury cannot be fully prevented, aim for early recognition).
 - Investigations: urine, creatinine, ultrasound, CT urography, cystoscopy + RGP.
 - Repair options: open/laparoscopic/robotic; reimplantation, psoas hitch, Boari flap (flap length/width), contralateral bladder mobilisation, nephropexy.
 
@@ -623,7 +623,7 @@ Compiled from the class transcripts (the fistula classes: an English/Hindi class
 | Three-swab test: middle swab blue | VVF |
 | Upper swab orange (pyridium) | UVF |
 | Lower swab wet | Urethrovaginal fistula / urethral leak |
-| % VVF with associated UVF | ~12% (up to 25% quoted in class) |
+| % VVF with associated UVF | ≈12% (up to 25% quoted in class) |
 | Investigation of choice | CT urography with delayed images (delayed CT cystography) |
 | Most important film in cystogram for VVF | Lateral |
 | Mature fistula at cystoscopy | Smooth margin, distinct ostium, no bullous oedema |

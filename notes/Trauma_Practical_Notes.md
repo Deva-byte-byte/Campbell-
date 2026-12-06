@@ -61,7 +61,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 
 ### Contrast-enhanced CT (investigation of choice in stable patients)
 - **Check creatinine** before contrast where possible (do not delay life-saving imaging).
-- **Phases:** arterial/early (vascular injury, active extravasation, pseudoaneurysm), **nephrographic (~80–100 s)** (parenchymal lacerations, enhancement) and **delayed excretory (~10 minutes)** — collecting system injury and urine extravasation are missed without the delayed phase.
+- **Phases:** arterial/early (vascular injury, active extravasation, pseudoaneurysm), **nephrographic (≈80–100 s)** (parenchymal lacerations, enhancement) and **delayed excretory (≈10 minutes)** — collecting system injury and urine extravasation are missed without the delayed phase.
 - **Ask for the delayed (urographic) images** when haematuria is present — in class the student was reminded that a CT for trauma must include the delayed film to check the integrity of the PCS.
 - CT tells: contralateral kidney, parenchymal lacerations, urinary extravasation, vascular injury, retroperitoneal haematoma size, associated solid organ and bowel injury.
 - **Venous injury on CT:** medial haematoma with normal arterial perfusion, normal parenchyma and contrast in the PCS.
@@ -138,12 +138,12 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 ### Complications
 - **Early:** persistent urinary extravasation/urinoma, delayed (secondary) bleeding, perinephric abscess, sepsis, AV fistula, pseudoaneurysm, urinary fistula.
 - **Late:** **hypertension** (renin-mediated — AV fistula, segmental artery stenosis/occlusion, **Page kidney** from subcapsular haematoma compression), loss of function, hydronephrosis/PUJ stricture, calculus formation, chronic pyelonephritis, arteriovenous fistula.
-- **Page kidney:** a subcapsular/perirenal haematoma compressing the parenchyma → ischaemia → renin hypertension. If a large haematoma persists and compresses the kidney, early (before it organises) open/laparoscopic **evacuation with generous capsulotomy**; a drain placed after ~6 weeks rarely helps because the haematoma is solid (class experience: drains removed only 10–20 mL).
+- **Page kidney:** a subcapsular/perirenal haematoma compressing the parenchyma → ischaemia → renin hypertension. If a large haematoma persists and compresses the kidney, early (before it organises) open/laparoscopic **evacuation with generous capsulotomy**; a drain placed after ≈6 weeks rarely helps because the haematoma is solid (class experience: drains removed only 10–20 mL).
 - **Post-trauma fluid on CT:** urinoma 0–20 HU; haematoma >30 HU; abscess has rim enhancement and higher attenuation.
 
 ### Follow-up
 - **Blood pressure monitoring long term** (added in class as an important follow-up point).
-- Functional renal scan at ~3 months after a significant injury.
+- Functional renal scan at ≈3 months after a significant injury.
 
 ---
 
@@ -204,7 +204,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 
 ### Investigations
 - Hb, CBC, creatinine 0.9, Na/K normal → contrast CT (patient stable).
-- **CT (systematic reading):** right kidney normal except a 10 mm lower calyceal calculus; **left upper pole not enhancing, mid and lower poles enhance**; three small branches of the renal artery supply the mid and lower poles but the upper polar branch is not well seen; mixed-density **subcapsular haematoma ~2 cm** thick displacing the pancreas and spleen; lacerations of the upper and mid pole extending into the collecting system; **delayed film: contrast extravasation from the upper calyx into the perinephric space**; ureter and lower calyx intact; wedge-shaped splenic laceration without perisplenic haematoma; fat stranding along Gerota's fascia; no free gas.
+- **CT (systematic reading):** right kidney normal except a 10 mm lower calyceal calculus; **left upper pole not enhancing, mid and lower poles enhance**; three small branches of the renal artery supply the mid and lower poles but the upper polar branch is not well seen; mixed-density **subcapsular haematoma ≈2 cm** thick displacing the pancreas and spleen; lacerations of the upper and mid pole extending into the collecting system; **delayed film: contrast extravasation from the upper calyx into the perinephric space**; ureter and lower calyx intact; wedge-shaped splenic laceration without perisplenic haematoma; fat stranding along Gerota's fascia; no free gas.
 - **Grade IV** (laceration into the collecting system with extravasation; upper pole devascularisation).
 
 ### Five options offered in class
@@ -216,7 +216,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - Surgery (upper pole partial nephrectomy) only if he becomes unstable or the collection keeps increasing — going in usually ends in nephrectomy.
 - **Class summary:** "in-hospital monitoring, hydration, analgesia, antibiotic cover; increasing urinoma → drain then stent; expanding haematoma → angiography and embolisation; open surgery very rarely."
 - **Repeat contrast CT at 48 hours**; if the medial collection increases suspect a hilar/pelvic injury.
-- Bed rest 3–5 days; avoid exertion/straining; resume work/sport at ~12 weeks.
+- Bed rest 3–5 days; avoid exertion/straining; resume work/sport at ≈12 weeks.
 - Functional scan at 3 months; long-term BP monitoring.
 
 ### If the subcapsular haematoma persists at 6 weeks compressing the kidney
@@ -249,8 +249,8 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 ### Principles of repair
 - Mobilise adequately, debride minimally (preserve adventitia), **spatulated, tension-free, watertight anastomosis over a stent**, retroperitonealise or wrap with omentum, drain.
 - **Recognised intra-operatively:** repair immediately.
-- **Recognised early (up to ~3 days, uncomplicated, stable patient):** early repair.
-- **Recognised late or patient unfit:** **attempt retrograde DJ stent** (succeeds in a good proportion of partial injuries; heals ~30% in the Hindi class figures); if not possible → **PCN** and delayed repair; modern practice favours early definitive repair once the patient is fit (see Fistula notes for the reasoning).
+- **Recognised early (up to ≈3 days, uncomplicated, stable patient):** early repair.
+- **Recognised late or patient unfit:** **attempt retrograde DJ stent** (succeeds in a good proportion of partial injuries; heals ≈30% in the Hindi class figures); if not possible → **PCN** and delayed repair; modern practice favours early definitive repair once the patient is fit (see Fistula notes for the reasoning).
 - **Repair options by level:**
   - Upper ureter: ureteroureterostomy, ureterocalycostomy, (autotransplant, ileal ureter for long defects).
   - Mid ureter: ureteroureterostomy, transureteroureterostomy, Boari flap.
@@ -279,7 +279,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 - In a distended bladder filled under anaesthesia, the rupture is almost always intraperitoneal (taught on the paediatric MCU case).
 
 ### Management
-- **Extraperitoneal:** urethral catheter drainage for ~2 weeks (large-bore catheter, ensure free drainage), antibiotics, then cystogram before catheter removal; **do not disturb the perivesical haematoma**.
+- **Extraperitoneal:** urethral catheter drainage for ≈2 weeks (large-bore catheter, ensure free drainage), antibiotics, then cystogram before catheter removal; **do not disturb the perivesical haematoma**.
 - **Intraperitoneal:** laparotomy, two-layer closure, inspect bowel, drain; catheter ± SPC. Conservative management of intraperitoneal rupture is reported only in very selected cases (small iatrogenic perforation, no peritonitis).
 - **Complications:** sepsis, clot retention, fistula (vesicovaginal, vesicocutaneous), urinoma, incontinence (bladder-neck injury).
 
@@ -369,7 +369,7 @@ Compiled from the class transcripts (the trauma cases discussed in the ward-roun
 | Approach to renal exploration | Transperitoneal, early vascular control medial to IMV before opening Gerota |
 | Indications for angioembolisation | Active extravasation, pseudoaneurysm, AVF, delayed bleed |
 | When stent a renal urine leak | Enlarging/symptomatic/infected urinoma, persisting >3 weeks, distal ureter not seen |
-| Bed rest after renal trauma | Until gross haematuria clears (3–5 days); return to sport ~12 weeks |
+| Bed rest after renal trauma | Until gross haematuria clears (3–5 days); return to sport ≈12 weeks |
 | Page kidney | Hypertension from subcapsular haematoma compressing parenchyma |
 | Urinoma vs haematoma on CT | Urinoma 0–20 HU, haematoma >30 HU |
 | AAST ureter grade IV | Complete transection <2 cm devascularisation |

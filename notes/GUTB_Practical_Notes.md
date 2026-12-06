@@ -302,7 +302,7 @@ Also consider GI and musculoskeletal causes. Notebook list for "only flank pain"
 - **No point** placing a PCN or DJ in a kidney that is **non-functioning, non-hydronephrotic, replaced by cysts, or has non-communicating calyces**. Say: "I find no salvageable tissue; decompression would be fruitless."
 - **Raised creatinine with an obstructed better kidney:** cystoscopy → **RGP** → assess the **tightness and length** of the stricture → **retrograde DJ**; if that fails, **PCN** (or antegrade stenting). Notebook: deranged RFT → diversion → cystoscopy if the bladder capacity is normal → RGP → DJ → if it fails → PCN. **[case sheet]** Wait for the creatinine to reach its **nadir**, then do DTPA.
 - **PCN is not routine in GU TB** (risk of a **TB fistula** or cutaneous sinus). Use it when it is needed for obstruction or renal failure.
-- **Kidney not obstructed:** **no hurry for a PCN or DJ**. Start AKT and **watch with serial USG**; stent only if the hydronephrosis increases. **Repeat cystoscopy after ~6 weeks** (acute phase over), when the orifice may be visible and stenting possible.
+- **Kidney not obstructed:** **no hurry for a PCN or DJ**. Start AKT and **watch with serial USG**; stent only if the hydronephrosis increases. **Repeat cystoscopy after ≈6 weeks** (acute phase over), when the orifice may be visible and stenting possible.
 - **Early ureteritis with a visible lumen = a window of opportunity: place the DJ first, then AKT.** Notebook: early ureteric disease (narrowed but draining well) → DJ stent first → start ATT → reassess with RGP after 6 weeks. **[case sheet]** AKT reduces oedema but can increase fibrosis, leading to complete obstruction and loss of the kidney.
 - Traditional teaching: stent the ureter before starting AKT, and/or add steroids, to prevent stricture. A patient already on steroids does not need extra.
 - **Small-capacity bladder: avoid stents.** Stent symptoms are severe, tolerance is poor, and maintenance is difficult. Decide on the basis of **kidney function, the degree of hydronephrosis and hydroureter, and bladder size**. Mild hydronephrosis with a reasonable bladder → wait and watch.
@@ -665,7 +665,7 @@ Came up in the notebook during the GU TB flank-pain case (cystic kidneys are a d
 |---|---|
 | Three things to add to any LUTS history? | IPSS, sexual history, quality of life |
 | Primary landing organs of haematogenous TB? | Kidney (cortex) and globus minor of the epididymis |
-| GeneXpert sensitivity? | ≈85–90%; gives rifampicin resistance; result in 24–48 h (**Correct:** ~2 h run time) |
+| GeneXpert sensitivity? | ≈85–90%; gives rifampicin resistance; result in 24–48 h (**Correct:** ≈2 h run time) |
 | GeneXpert on blood? | No: very few bacilli, large volume, low yield (positive only in disseminated disease) |
 | Time for a solid (LJ) culture? | 6–8 weeks |
 | Rapid cultures? | BACTEC, MGIT 960 (liquid media) |
