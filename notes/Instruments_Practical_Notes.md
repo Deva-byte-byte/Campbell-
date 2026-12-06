@@ -327,6 +327,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Circular/triangular | Also listed in class |
 
 - Use the straight blade when the urethra is supple and only needs to be a little bigger; the stronger blades when the stricture is rigid.
+- **Cutting edge of the VIU knife:** the **leading (front) edge** cuts, presented at 12 o'clock. The **hook knife** was used for **endopyelotomy**; the **serrated knife** is kept for very tough, fibrotic tissue.
 
 ### Procedure
 1. Lithotomy; urethroscopy to assess length and calibre (an AUG/MCU beforehand: short < 1–2 cm, single segment, anterior).
@@ -448,6 +449,15 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Risk | Loop outside can injure bladder/perforate | Safer |
 - **In practice speed depends on experience**: an experienced surgeon is as fast with either. Finger action may be less tiring and more precise at 6 o'clock and on the median lobe in large glands. For theory: active = faster; passive = slower and controlled.
 - VIU always uses a passive element.
+- **Classifying a working element (OSCE answer):** active vs passive; finger-operated vs thumb-operated; Baumrucker vs Nesbit type; single vs double stem; matched to the sheath size in use (e.g. 22 or 26 Fr).
+- **Uses listed in class for an active (Baumrucker) element:** VIU, TURP, bladder-neck incision, TURBT, ureteroscopic/endoscopic procedures. Note that the VIU card above (section 10) specifies a **passive** element for VIU.
+- **Telescope with a working element:** 0° for VIU; 30° for resection (TURP, TURBT).
+- **Complications to name by procedure:**
+  - **Current scatter:** urethral stricture.
+  - **VIU:** bleeding; extravasation of fluid if the cut is too deep.
+  - **TURP:** bleeding.
+  - **TURBT:** perforation if you go deep; **obturator jerk** when working on the lateral walls.
+  - **Bladder neck:** too much fulguration leads to **bladder-neck contracture**.
 
 ### Loops
 - **Material:** tungsten wire.
@@ -461,6 +471,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### Single-stem vs double-stem loop
 - **Single stem (class preference):** more **stable**; less breakage; less water and current leakage at the stem holes; the HF connection is above and away from the loop.
 - **Double-stem disadvantages:** the electrode attaches from behind, so the loop end bends and gets damaged; insertion is harder (two stems into two small holes that may not be parallel); the holes enlarge with use → water leaks into the electrical system and current spreads; the loop can come out during resection. "Nowadays hardly anyone uses double stem."
+- **Extra points (OSCE class):** a single stem is supported along its length, which is why it is stable. Being one stem, it is easier to insert, so the loop is rarely damaged at the entry point. A double stem wobbles and may not enter its holes. As the holes enlarge, water leaks out of the system, less irrigation reaches the field and **visibility suffers**.
 
 ### Current path in a loop
 - **Monopolar:** current goes from the active stem to the loop → tissue → patient's body → **patient (return) plate**.
@@ -1068,6 +1079,20 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Children:** age (years) + 10 cm.
 - **Adults:** height-based charts (Smith's textbook). Class rule: ≈20 cm for a 5-ft patient, +1 cm for every inch above that; the class asked for this to be rechecked **(Correct: the commonly quoted Pilcher/Smith guide is height < 5'10" (178 cm) → 22 cm; 5'10"–6'4" → 24 cm; > 6'4" (193 cm) → 26 cm; direct measurement of ureteric length with a graduated catheter at RGP is more accurate)**.
 - **X-ray methods (older):** transverse process of L2 to the ischial tuberosity (class). Of theoretical value now that conventional films are rare.
+- **Another version of the height rule (OSCE class):** ≈20 cm for 5 ft 2 in, +1 cm for each inch above that. Very approximate; the class could not recall the exact chart (not in Campbell; said to be in an endourology journal).
+- **Other ways to decide the length:**
+  - **Graduated ureteric catheter** during RGP: read the markings (invasive).
+  - **Measure on CT.**
+  - **IVP era:** measure the ureter on the film with a ruler. It was a real-size image, not a reconstruction.
+  - **During URS:** if the scope reaches the pelvis with part of it still outside, use a 24 cm stent; if it is fully inserted to reach the pelvis, use 26 cm. The same logic chooses a 35 vs 45 cm access sheath.
+- **Endopyelotomy stent:** tapered calibre written as tip/belly. A **6/12** stent has a 6 Fr tip and a 12 Fr belly (maximum diameter); **7/14** follows the same pattern.
+- **Other classifications given in class:**
+  - Coils: single, double, multi-coil.
+  - Ends: open vs closed.
+  - Material: polyurethane, silicone, metallic.
+  - Duration: short-duration vs long-lasting (6 months–1 year).
+  - Sizes 3–7 Fr; lengths 16–28 cm.
+- **Older insertion trick:** straighten the stent on the stiff end of a guide wire and pass it like a ureteric catheter. Now it is passed over a guide wire.
 - **Look at the imaging before stenting:** a pelvic or horseshoe kidney needs a shorter stent, and the C-arm operator needs to know where to focus.
 
 ### Steps of DJ stenting (what to say)
@@ -1095,6 +1120,16 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - Rare: extra-renal placement with subcapsular collection/haematoma, migration into the vascular system, uretero-arterial fistula, **neglected/forgotten stent**.
 - Intra-operative: false passage (wire not in the right position), bleeding.
 - **Preventing/treating symptoms:** correct size and coil, lower coil not crossing the midline; **tamsulosin and/or an anticholinergic** (combination).
+- **Complications by timing (OSCE answer):**
+  - **During insertion:**
+    - Stent outside the system, leading to a urinoma.
+    - Stent pushed too far up into the ureter, or the lower end not in the bladder.
+    - Difficult passage past stone fragments or a narrow lumen: the stent raises a **mucosal flap** and won't go in.
+    - Overzealous pushing sends the tip into the parenchyma or perforates the PCS.
+    - Bleeding.
+  - **Early post-operative:** colic, bleeding, infection, migration, expulsion.
+  - **Late:** encrustation, fragmentation (broken stent), forgotten stent.
+- **Stent pain and bladder spasm:** alpha-blockers, antimuscarinics, **beta-3 agonists**.
 
 ### Duration (as taught)
 - Stone surgery: **3–4 weeks** (14–21 days after PCNL).

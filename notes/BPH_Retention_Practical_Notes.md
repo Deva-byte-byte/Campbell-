@@ -331,6 +331,13 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 - **Age < 50 or > 80 years**
 - **Suspected neurogenic bladder:** CVA, **Parkinson's**, MS, spinal disease, **long-standing / uncontrolled diabetes**
 - **Not needed** in a man with **acute painful retention** and no neurological features.
+- **Which patients in retention need UDS (class question):**
+  - **Chronic retention with a large-capacity bladder** (is the detrusor still contracting?).
+  - **Diabetic cystopathy** (long-standing or uncontrolled diabetes).
+  - **Young men** (retention under ≈45–50 years).
+  - **Neurological disease** (Parkinson's, stroke, spinal disease).
+  - Persistent symptoms or retention **after previous prostate surgery**.
+- **Reading a UDS trace:** go in sequence, like an ECG: filling phase (sensation, capacity, compliance, detrusor overactivity, leak), then voiding phase (Pdet at Qmax, Qmax, contractility), then post-void residual; only then give the conclusion (e.g. "BOO, high-pressure low-flow, with good detrusor contraction, no detrusor overactivity and no leak during filling"). Jumping straight to pressures or flow makes you miss findings.
 
 ---
 
@@ -385,6 +392,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 ### PVR: interpret it properly
 - **A single PVR is unreliable** (patients may not void comfortably on demand), so **repeat** it.
 - **Always relate PVR to pre-void volume.** A PVR of **more than one-third of the pre-void volume is significant**. Ask for the pre-void volume if it isn't given (61 mL out of 250 is about 30%).
+  - Definitions vary between books (> 30% or > one-third of the pre-void volume; some radiology texts use lower cut-offs): know both. A PVR of 250 mL means little if the pre-void volume was 1000–1500 mL (an over-hydrated patient told to "drink a lot of water" before the scan or uroflow).
 - **Voided volume + PVR ≈ bladder volume** (for example 160 + 60 ≈ 250 mL).
 
 ---
@@ -647,6 +655,7 @@ The examiner wants a **sequence**: functional obstruction, then anatomical bladd
   - **Box / plateau:** stricture
   - **Interrupted / intermittent:** abdominal straining, a stone intermittently blocking, a hypocontractile detrusor, or neurogenic causes
 - **Don't over-read the curve.** You cannot diagnose a median lobe from an interrupted trace.
+- **Uroflow is best for follow-up, not diagnosis:** one curve has many causes (BOO, hypocontractile bladder, abdominal straining, spasms); see section 30 for a normal Qmax with an abnormal curve.
 - **A "normal" Qmax can still mean obstruction:** Qmax 16 mL/s but straining, a very prolonged void, intermittency and hesitancy still point to BOO.
 - **With a large bladder stone on USG, uroflow will not change the plan.** If you have already asked for it, defend it: non-invasive, a baseline for follow-up, and a flow that stays poor with a small prostate suggests real BOO.
 - **Uroflow is useful** when there is a small solitary stone with a small prostate and no IPP, and you must decide whether to treat the prostate too.

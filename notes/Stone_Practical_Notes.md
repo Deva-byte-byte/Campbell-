@@ -1028,6 +1028,9 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
   - S.T.O.N.E. score: Size, Tract length (<10 or >10 cm), Obstruction, Number of calyces involved, Essence (HU <950 or >950).
   - CROES nomogram.
   - Morphometric volume and unfavourable-calyx percentage.
+- **Definitions:** partial staghorn = pelvis plus one (or some) calyces; complete staghorn = pelvis plus all the calyces. A good sonologist can show a staghorn on ultrasound.
+- **"How complex is this stone?" Answer in layers:** unilateral or bilateral; stone size, shape, density (HU), composition and volume; partial or complete; the PCS (dilated or not, infundibular length and width, anomalies); then what the complexity means: the chance of complications, the number of tracts and modalities, staging (days or weeks apart, keeping the nephrostomy), the chance of residual stone, and how you counsel. **Guy's score:** grade I single stone in the mid/lower pole or pelvis; II single upper-pole stone or multiple stones; III partial staghorn or stones in a calyceal diverticulum; IV complete staghorn or any stone in a spina bifida/spinal injury patient. Higher grade, lower stone-free rate.
+- **Uroflowmetry is worth doing even with a staghorn and UTI** (non-invasive baseline of LUTS) if the patient has urinary symptoms.
 - **Treatment:**
   - **Functioning kidney:** PCNL (staged if needed), or ECIRS. Combined PCNL + RIRS. Open or laparoscopic anatrophic nephrolithotomy or pyelolithotomy is rare now.
   - **Non-functioning kidney:** nephrectomy.

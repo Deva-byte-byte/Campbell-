@@ -259,7 +259,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - **Position:** supine, pelvis rotated **45° oblique** (notebook: right lateral decubitus, oblique); dependent (lower) thigh flexed 90° at hip and knee, upper (overlying) leg straight. Painting and draping. **[case sheet]** In pelvic fracture, ask the orthopaedic team first and **move the table/C-arm, not the patient**.
 - **Penis under moderate traction**, parallel to the femur: straightens the penoscrotal angle and flattens mucosal folds **[case sheet]**. Too much stretch makes the penile urethra look narrow (pseudo-stricture); too little leaves an angle.
 - **Contrast:** water-soluble iodinated contrast (e.g. 60–76% diatrizoate/Urografin) diluted 1:1, about 20–30 mL, injected slowly (20 mL over 10–15 s) under fluoroscopy, non-pressurised. Notebook: adaptor with a syringe containing **25 mL of diluted 50% Urografin (half saline, half dye)**, injected slowly over 10–15 s, visualised under fluoroscopy. **[case sheet]**
-- **"Instil", not "inject":** low pressure, ≈1–2 mL/s, 10–15 mL at a time; stop on resistance or when contrast leaks beside the adaptor; avoid air bubbles (they mimic filling defects). Contrast: 76% sodium diatrizoate (ionic) or a non-ionic agent.
+- Say **"contrast"** in the exam, not "dye". **"Instil", not "inject":** low pressure, ≈1–2 mL/s, 10–15 mL at a time; stop on resistance or when contrast leaks beside the adaptor; avoid air bubbles (they mimic filling defects). Contrast: 76% sodium diatrizoate (ionic) or a non-ionic agent.
 - **Xylocaine jelly only at the meatus** — jelly pushed inside occupies the lumen and gives false results.
 - The **femur should not overlap the urethra**; look for narrowing at the **penoscrotal junction on both films**.
 - **Instilling devices:** syringe with soft IV-cannula hub or conical adaptor snugly in the meatus; 8–12 Fr Foley with 1–3 mL balloon inflated in the fossa navicularis (no jelly or the balloon slips); Brodney or Knutson clamp. **A feeding tube pushed inside can bypass a stricture and the RGU looks normal.**
@@ -305,6 +305,7 @@ Compiled from the class transcripts (stricture urethra and pelvic fracture ureth
 - Limitations: needs technical expertise, may underestimate fibrosis, can visualise only a distensible (stretchable, not rigid) urethra — the urethra must be filled with jelly, availability, cost. **[case sheet]**
 - Not routinely done; if it is done at your institute, mention it.
 - Class figures: **7–12 MHz probe**; the depth of spongiofibrosis it shows guides the choice of **graft vs flap**.
+- **Sonourethrogram vs RGU:** RGU (an X-ray study) gives the site and length; the sonourethrogram adds the amount of spongiofibrosis around the stricture. The proximal end may not be seen on RGU alone — it needs the MCU.
 
 ### MRI (PFUDD)
 - **Not routine; indicated in complex PFUDD.** Some centres now do it in all PFUDD.
