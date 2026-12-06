@@ -267,7 +267,7 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 | **Storage** | **Capacity** (cystometric capacity) | Adults 400–500 mL; children EBC by Koff |
 | | **Compliance** (ΔV/ΔP) | >20–40 mL/cm H₂O adult; pressure rise <10–15 cm H₂O over filling |
 | | **Stability** (detrusor overactivity — phasic/terminal, amplitude, leak) | No involuntary contractions |
-| | **Sensation** (first sensation, first desire, strong desire; increased/reduced/absent) | FS ~150–250, normal desire ~250–400 mL |
+| | **Sensation** (first sensation, first desire, strong desire; increased/reduced/absent) | FS ≈150–250, normal desire ≈250–400 mL |
 | **Voiding** | **Contractility** (pdet at Qmax, sustained? BCI) | Men pdetQmax 40–60 cm H₂O |
 | | **Flow** (Qmax, pattern, PVR; sphincter EMG) | Qmax >15 mL/s |
 
@@ -690,7 +690,7 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 | Pdet? | Pves − Pabd |
 | Compliance formula and poor value? | ΔV/ΔP; <10–20 mL/cm H₂O (adults) |
 | Fallacies in compliance? | Fast filling, VUR (pop-off), diverticulum |
-| DLPP and its significance? | Lowest pdet causing leak without contraction/straining; >40 cm H₂O → ~90% upper-tract damage (McGuire) |
+| DLPP and its significance? | Lowest pdet causing leak without contraction/straining; >40 cm H₂O → ≈90% upper-tract damage (McGuire) |
 | Safe storage pressure? | <40 always; aim <30 at expected capacity; <10–15 until first desire; >20 hostile |
 | Augmentation criterion? | Cannot hold <75% EBC at <30 cm H₂O despite CIC + antimuscarinic |
 | Koff formula? | (Age in years + 2) × 30 mL, for ≥2 years |
@@ -711,13 +711,13 @@ Compiled from the case-discussion classes that dealt with the bladder: the 10-ye
 | Antibiotics with CIC? | No routine prophylaxis; treat symptomatic UTI only |
 | Oxybutynin paediatric dose? | 0.1–0.2 mg/kg/dose 2–3 times a day |
 | Antimuscarinic preferred in children (class)? | Oxybutynin or tolterodine; solifenacin/mirabegron now licensed but second line |
-| Botulinum dose in NDO? | 200 U (adults); ~10 U/kg in children |
+| Botulinum dose in NDO? | 200 U (adults); ≈10 U/kg in children |
 | Role of bethanechol in underactive bladder? | None |
 | Why underactive detrusor in high-grade VUR? | Refluxed urine returns → bladder never completes its cycle; chronic stretch remodelling |
 | Can compliance be assessed with high-grade VUR? | No |
 | Spinning-top urethra? | Dysfunctional voiding / BBD |
 | Hinman syndrome? | Non-neurogenic neurogenic bladder — learned sphincter discoordination with upper-tract damage |
-| Skin markers of occult dysraphism? | Dimple, tuft, lipoma, sinus, haemangioma; ~90% have one |
+| Skin markers of occult dysraphism? | Dimple, tuft, lipoma, sinus, haemangioma; ≈90% have one |
 | Absent gluteal folds, flat buttocks? | Sacral agenesis (maternal diabetes) |
 | Bulbocavernosus reflex segments? | S2–4; first to return after spinal shock |
 | DESD occurs with lesions where? | Between the pons and the sacral cord |
