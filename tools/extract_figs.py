@@ -5,7 +5,7 @@ import sys, os, re, pymupdf
 src, a, b, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 os.makedirs(out, exist_ok=True)
 doc = pymupdf.open(src)
-cap_re = re.compile(r'^\s*(?:Figs?\.|Flowchart)\s*(\d+)\.(\d+)\s*([A-Z](?![a-z])(?:\s*(?:and|&|,)\s*[A-Z](?![a-z]))*)?')
+cap_re = re.compile(r'^\s*(?:Figs?\.|Flowchart)\s*(\d+)([A-C])?\.(\d+)\s*([A-Z](?![a-z])(?:\s*(?:and|&|,)\s*[A-Z](?![a-z]))*)?')
 rows = []
 seen = []
 for pno in range(a - 1, b):
@@ -69,9 +69,9 @@ for pno in range(a - 1, b):
             below = [r for r in shapes if r.y0 >= cap.y1 - 8 and r.y0 < cap.y1 + 40 and ok(r)]
             for r in below: region |= r
         region = (region + (-6, -6, 6, 6)) & pg.rect
-        suf = re.sub(r'\W+', '', m.group(3) or '')
+        suf = re.sub(r'\W+', '', m.group(4) or '')
         pre = "flow" if "Flowchart" in m.group(0) else "fig"
-        fn = f"{pre}_{int(m.group(1)):02d}_{int(m.group(2)):02d}{suf}.jpg"
+        fn = f"{pre}_{int(m.group(1)):02d}{m.group(2) or ''}_{int(m.group(3)):02d}{suf}.jpg"
         if os.path.exists(os.path.join(out, fn)):
             continue  # later mention of same figure (in-text reference)
         def iou(r1, r2):
