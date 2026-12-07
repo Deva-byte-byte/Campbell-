@@ -1,13 +1,23 @@
 #!/usr/bin/env bash
-# Usage: tools/build.sh <chapter-dir> "<Book title>"  -> <chapter-dir>/<dir>.pdf and .html
+# Usage: tools/build.sh <section-dir> "<Title>"
+#   Optional: <section-dir>/figs/figs.tsv (from extract_figs.py) -> figures appended to each chapter.
 set -euo pipefail
-DIR="$1"; TITLE="$2"; HERE="$(cd "$(dirname "$0")" && pwd)"
-NAME="$(basename "$DIR")"
-OUT_HTML="$DIR/$NAME.html"; OUT_PDF="$DIR/$NAME.pdf"
-pandoc $(ls "$DIR"/ch[0-9]*.md | sort) -f gfm -t html5 --standalone --toc --toc-depth=1 \
-  --metadata title="$TITLE" --css "$HERE/style.css" --embed-resources \
-  -V title-prefix="" -o "$OUT_HTML" 2>/dev/null || \
-pandoc $(ls "$DIR"/ch[0-9]*.md | sort) -f gfm -t html5 --standalone --toc --toc-depth=1 \
-  --metadata title="$TITLE" -H <(echo "<style>"; cat "$HERE/style.css"; echo "</style>") -o "$OUT_HTML"
+DIR="$(cd "$1" && pwd)"; TITLE="$2"; HERE="$(cd "$(dirname "$0")" && pwd)"
+NAME="$(basename "$DIR")"; OUT_HTML="$DIR/$NAME.html"; OUT_PDF="$DIR/$NAME.pdf"
+TMP="$(mktemp -d)"
+for f in $(ls "$DIR"/ch[0-9]*.md | sort); do
+  base=$(basename "$f" .md); n=$((10#${base#ch}))
+  cat "$f" > "$TMP/$base.md"
+  if [ -f "$DIR/figs/figs.tsv" ]; then
+    figs=$(awk -F'\t' -v n="$n" '{split($1,a,"_"); if (a[2]+0==n) print $1}' "$DIR/figs/figs.tsv" | sort)
+    if [ -n "$figs" ]; then
+      printf '\n\n## Figures (from the book)\n\n' >> "$TMP/$base.md"
+      for g in $figs; do printf '<div class="fig"><img src="%s/figs/%s"></div>\n\n' "$DIR" "$g" >> "$TMP/$base.md"; done
+    fi
+  fi
+done
+pandoc $(ls "$TMP"/ch*.md | sort) -f gfm -t html5 --standalone --toc --toc-depth=1 \
+  --metadata title="$TITLE" --css "$HERE/style.css" --embed-resources -o "$OUT_HTML"
 node "$HERE/to_pdf.js" "$OUT_HTML" "$OUT_PDF"
+rm -rf "$TMP"
 echo "built $OUT_PDF"
