@@ -7,6 +7,7 @@ os.makedirs(out, exist_ok=True)
 doc = pymupdf.open(src)
 cap_re = re.compile(r'^\s*(?:Figs?\.|Flowchart)\s*(\d+)\.(\d+)\s*([A-Z](?![a-z])(?:\s*(?:and|&|,)\s*[A-Z](?![a-z]))*)?')
 rows = []
+seen = []
 for pno in range(a - 1, b):
     pg = doc[pno]
     W, H = pg.rect.width, pg.rect.height
@@ -26,7 +27,7 @@ for pno in range(a - 1, b):
             m = cap_re.match(t)
             if not m: continue
             rest = t[m.end():].lstrip()
-            if rest[:1] in (')', ',', ';') or re.match(r'(shows|showing|depicts|and\b|is\b)', rest): continue
+            if rest[:1] in (')', ',', ';', '.') or re.match(r'(shows|showing|depicts|and\b|is\b)', rest): continue
             r = pymupdf.Rect(ln["bbox"]); txt = [t]
             for ln2 in lines[i+1:]:
                 t2 = "".join(sp["text"] for sp in ln2["spans"])
@@ -73,6 +74,10 @@ for pno in range(a - 1, b):
         fn = f"{pre}_{int(m.group(1)):02d}_{int(m.group(2)):02d}{suf}.jpg"
         if os.path.exists(os.path.join(out, fn)):
             continue  # later mention of same figure (in-text reference)
+        def iou(r1, r2):
+            i = (r1 & r2).get_area(); return i / max(1, r1.get_area() + r2.get_area() - i)
+        if any(sp == pno and iou(sr, region) > 0.85 for sp, sr in seen): continue  # same crop already saved
+        seen.append((pno, pymupdf.Rect(region)))
         pg.get_pixmap(clip=region, dpi=150).save(os.path.join(out, fn), jpg_quality=82)
         rows.append((fn, pno + 1, caption))
 with open(os.path.join(out, "figs.tsv"), "w") as f:
