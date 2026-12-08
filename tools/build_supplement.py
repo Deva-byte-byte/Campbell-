@@ -64,6 +64,27 @@ for _ in range(2):
         acc += c
 
 html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+
+
+def actual_starts(pdf):
+    txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True).stdout.split('\f')
+    found = {}
+    for i, pg in enumerate(txt, 1):
+        for line in pg.splitlines()[:4]:
+            m = re.match(r'\s*Chapter (\d+):', line)
+            if m and i > fp:
+                found.setdefault(int(m.group(1)), i)
+    return [found.get(n, sp) for (n, _, _), sp in zip(chapters, start)]
+
+
+# standalone page counts can differ from the combined layout: read the real start pages and rebuild
+for _ in range(2):
+    real = actual_starts(PDF)
+    if real == start:
+        break
+    start = real
+    html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+counts = [b - a for a, b in zip(start, start[1:] + [pages(PDF) + 1])]
 print('supplement: %d pages (front %d + chapters %d)' % (pages(PDF), fp, sum(counts)))
 for (n, t, _), sp, c in zip(chapters, start, counts):
     print('%2d  p.%-5d %4d pp  %s' % (n, sp, c, t))
