@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Build the printable Pratik Shah supplement with a title page and a contents table.
+
+usage: python3 tools/build_supplement.py [chunk.md ...]
+  With chunk files: joins them (in the order given) into notes/Pratik_Shah_Supplement.md first.
+  Then builds notes/Pratik_Shah_Supplement.pdf. Each "## Chapter N: ..." block starts a new page.
+"""
+import os, re, sys, subprocess, tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NOTES = os.path.join(ROOT, 'notes')
+MD = os.path.join(NOTES, 'Pratik_Shah_Supplement.md')
+PDF = os.path.join(NOTES, 'Pratik_Shah_Supplement.pdf')
+
+# reuse the helpers without running build_book's main code
+src = open(os.path.join(ROOT, 'tools', 'build_book.py')).read().split('\nchapters = []')[0]
+ns = {'__file__': os.path.join(ROOT, 'tools', 'build_book.py')}
+exec(src, ns)
+md_to_html_body, html_to_pdf, pages = ns['md_to_html_body'], ns['html_to_pdf'], ns['pages']
+
+if len(sys.argv) > 1:
+    parts = [open(p).read().strip() for p in sys.argv[1:]]
+    open(MD, 'w').write('\n\n'.join(parts) + '\n')
+
+text = open(MD).read()
+blocks = re.split(r'(?m)^(?=## Chapter \d+)', text)
+blocks = [b for b in blocks if b.startswith('## Chapter')]
+chapters = []
+for b in blocks:
+    head = b.split('\n', 1)[0][3:].strip()
+    m = re.match(r'Chapter (\d+):\s*(.*)', head)
+    chapters.append((int(m.group(1)), m.group(2).strip(), md_to_html_body(b)))
+
+tmp = tempfile.mkdtemp()
+counts = []
+for n, t, body in chapters:
+    p = os.path.join(tmp, 'c%02d.pdf' % n)
+    html_to_pdf(body, p)
+    counts.append(pages(p))
+
+
+def front(start):
+    rows = '\n'.join('<tr><td>Chapter %d</td><td>%s</td><td>%d</td></tr>' % (n, t, sp)
+                     for (n, t, _), sp in zip(chapters, start))
+    return ("<div class='title'><h1>Dr Pratik Shah's Notes – Supplement</h1>"
+            "<p>MCh / DNB Urology practical exam</p>"
+            "<p>Only the points that are NOT already in the Urology Practical Exam Notes "
+            "(read the Urology book chapter first, then this chapter)</p>"
+            "<p>Spellings corrected · (Correct: …) = the current correct answer where the book is wrong or outdated"
+            " · (Urology notes: …) = where the Urology book gives a different figure</p>"
+            "<p>Chapters and numbering follow Dr Pratik Shah's book</p></div>"
+            "<div class='toc'><h2 style='page-break-before:avoid'>Contents</h2><table><thead><tr><th>No.</th>"
+            "<th>Chapter</th><th>Page</th></tr></thead><tbody>%s</tbody></table></div>" % rows)
+
+
+start = [0] * len(chapters)
+for _ in range(2):
+    fpdf = os.path.join(tmp, 'front.pdf')
+    html_to_pdf(front(start), fpdf)
+    fp = pages(fpdf)
+    acc, start = fp + 1, []
+    for c in counts:
+        start.append(acc)
+        acc += c
+
+html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+print('supplement: %d pages (front %d + chapters %d)' % (pages(PDF), fp, sum(counts)))
+for (n, t, _), sp, c in zip(chapters, start, counts):
+    print('%2d  p.%-5d %4d pp  %s' % (n, sp, c, t))
