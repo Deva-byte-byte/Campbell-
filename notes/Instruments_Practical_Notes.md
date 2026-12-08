@@ -1672,7 +1672,7 @@ Compiled from the class transcripts and the handwritten notebooks (Practicals Ca
 | Serial ureteric dilators? | 6–16 Fr (2 Fr steps) |
 | Passive dilation by stent? | ≈1.4 Fr in 7 days |
 | Tight ureter? | Stent and come back |
-| Rail-roading vs tram-tracking? | Alongside wire vs over second wire |
+| Rail-roading vs tram-tracking? | Alongside wire vs over second wire **(Correct: railroading = passing a device over the wire; tram-tracking = passing a device alongside a second, safety wire)** |
 | Anti-migration without frusemide? | Head-up, low pressure, basket, Stone Cone |
 | Basket for UTUC biopsy? | Segura flat basket |
 | Pull or push the biopsy? | Push towards the kidney |
