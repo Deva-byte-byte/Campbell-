@@ -48,7 +48,7 @@ def front(start):
             "(read the Urology book chapter first, then this chapter)</p>"
             "<p>Spellings corrected · (Correct: …) = the current correct answer where the book is wrong or outdated"
             " · (Urology notes: …) = where the Urology book gives a different figure</p>"
-            "<p>Chapters and numbering follow Dr Pratik Shah's book</p></div>"
+            "<p>Chapters and numbering follow Dr Pratik Shah's book; \"Book pp.\" under each chapter title = page numbers in his printed book</p></div>"
             "<div class='toc'><h2 style='page-break-before:avoid'>Contents</h2><table><thead><tr><th>No.</th>"
             "<th>Chapter</th><th>Page</th></tr></thead><tbody>%s</tbody></table></div>" % rows)
 
