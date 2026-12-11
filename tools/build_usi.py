@@ -24,6 +24,7 @@ a{color:#1a4f8b;text-decoration:none}
 h1{font-size:15pt;color:#fff;background:#1f3b63;padding:6px 9px;margin:0 0 8px;page-break-before:always}
 h2{font-size:11.5pt;color:#1f3b63;border-bottom:2px solid #1f3b63;padding-bottom:3px;margin:0 0 5px;page-break-before:always;page-break-after:avoid}
 h1 + h2{page-break-before:avoid}
+h1,h2,h3,h4{page-break-inside:avoid;break-inside:avoid}
 h3{font-size:9.8pt;color:#1f3b63;margin:9px 0 3px;page-break-after:avoid}
 h4{font-size:9pt;color:#333;margin:7px 0 2px;page-break-after:avoid}
 p{margin:3px 0}
