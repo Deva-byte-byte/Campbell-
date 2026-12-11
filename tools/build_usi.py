@@ -31,8 +31,9 @@ th{background:#1f3b63;color:#fff;text-align:left}
 th,td{border:1px solid #9aa9bd;padding:2px 4px;vertical-align:top}
 tr:nth-child(even) td{background:#f1f4f9}
 img{max-width:100%;max-height:150mm;display:block;margin:6px auto 2px;page-break-inside:avoid}
-p:has(> img){page-break-after:avoid;margin:0}
-p:has(> img) + p{text-align:center;font-size:7.6pt;color:#1a4f8b;margin-bottom:8px}
+figure{margin:6px 0 9px;page-break-inside:avoid;break-inside:avoid}
+figcaption{text-align:center;font-size:7.4pt;color:#1a4f8b;font-style:italic}
+figure img{max-height:140mm}
 .warn{color:#c0392b;font-weight:bold}
 em:first-child:last-child{color:#555}
 .title{text-align:center;margin-top:45mm}
@@ -59,6 +60,11 @@ subprocess.run(['python3', os.path.join(ROOT, 'tools', 'md2html.py'), f.name, tm
 body = re.search(r'<body>(.*)</body>', open(tmp_html).read(), re.S).group(1)
 for p in (f.name, tmp_html, css_file):
     os.remove(p)
+
+# keep each figure with its caption
+body = re.sub(r'<p>(<img [^>]*>)</p>\s*<p><em>(.*?)</em></p>',
+              r'<figure>\1<figcaption>\2</figcaption></figure>', body, flags=re.S)
+body = re.sub(r'<p>(<img [^>]*>)</p>', r'<figure>\1</figure>', body)
 
 # red book-error notes
 body = re.sub(r'(\[⚠ Book:[^\]]*\])', r'<span class="warn">\1</span>', body)
