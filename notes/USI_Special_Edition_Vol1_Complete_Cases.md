@@ -1112,6 +1112,223 @@
 ![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-113-043.jpg)
 *Fig 12.6: Individualised decision making for metastatic RCC patients*
 
+# Renal Cysts (ADPKD; cysts in donor kidneys) – Bosniak is in RCC Ch 10
+
+## Ch 5 — Recipient with Adult Polycystic Kidney Disease (ADPKD) (book pp. 703–708)
+
+*Already covered (not repeated here): Urology book – GUTB (Notebook: ADPKD USG criteria); PS supplement – Ch 6 (native nephrectomy indications, shrinkage after transplant, timing, ICA screening, donor evaluation).*
+
+**Case:** 45 y man, ADPKD + CKD, not on dialysis, progressive decline → planned pre-emptive transplant. Fever, R flank pain, mild haematuria; USG + MRI inconclusive → **PET-CT clinched cyst infection** (Figs 5.1, 5.2). Antibiotics failed (persistent fever + pain) → pre-transplant R nephrectomy (Fig 5.3).
+
+### Background
+
+- **Most common hereditary kidney disease;** cause of 10% of ESRD.
+- **Systemic:** kidneys, liver, pancreas, spleen, epididymis, seminal vesicles.
+- **>70% develop ESRD;** total functioning kidney volume = strongest predictor.
+- **Known diagnosis + family history + slow progression → pre-emptive transplant is the ideal choice.** Excellent patient + graft survival.
+
+### Problems expected in this recipient
+
+- **Symptomatic cyst infection** → antibiotics first; failed → pre-transplant nephrectomy.
+- Inadequately treated infection may remain a source of post-transplant infection; timely decision avoids life-threatening septicaemia.
+- **Ronsin et al:** post-transplant cyst infection 1.6 events per 100 patient-years. **[⚠ Book: printed "per 100 years" — should be per 100 patient-years]**
+- Post-transplant cyst infection uncommon in those successfully treated pre-transplant (Ronsin, Charles et al).
+- **Cyst infection hard to diagnose** (non-specific) → PET-CT helps.
+- **No role for routine/elective pre-transplant nephrectomy** — only for recurrent infection not responding to medical management or life-threatening infection.
+
+### Recipient evaluation (in addition to routine work-up)
+
+- **History:** past UTI/cyst infection; stones or stone surgery; intracerebral bleed from aneurysm in patient or relatives.
+- **Examination:** kidney size → space for graft in iliac fossa; infection or previous scars; **genital exam for epididymal cysts** (note it — does not preclude transplantation).
+- **USG diagnostic criteria** (at-risk, 50% risk): as in the Urology notes; extra detail:
+  - PKD1 patients aged ≥30 y → sensitivity 100%. Younger → higher false negatives: PKD2 23%, PKD1 5%.
+  - Unknown/negative family history → criteria may not apply → mutation analysis.
+- **CT/MRI:** superior to USG for extrarenal cysts and complications — stones, haemorrhage, infection, malignancy.
+- **F-18 FDG PET-CT:** localises cyst infection and malignancy.
+
+### Intracranial aneurysm (ICA)
+
+- **ICA rupture** = one of the most serious ADPKD complications; natural history poorly known.
+- **Screen asymptomatic patients with personal or family history of ICA;** unknown history → counsel; screen if anxious. **MRA = screening of choice.** (PS: also screen all <60 y as part of pre-transplant evaluation.)
+- Follow general ADPKD ICA screening recommendations to decide who benefits from pre-transplant screening.
+
+### Live related donor evaluation
+
+- **Each offspring 50% risk** → hard to find healthy related donor → imaging ± molecular genetic testing (Fig 5.4).
+- **USG:** excellent NPV in donors >40 y. **Age 30–39 y → USG false-negative 0.7% → MRI preferred.**
+- **<30 y donor:** even if USG + MRI normal → molecular genetic testing (linkage analysis with polymorphic PKD1/PKD2 markers, or mutational screening) if family members available.
+- **Confirmed ADPKD** → donation contraindicated. **Mutation analysis inconclusive** → donation may be deferred.
+- **MRI (at-risk, 16–40 y): >10 cysts = diagnostic; <5 cysts = disease exclusion.**
+- **Fig 5.4 — imaging + genetic testing in donor evaluation** (PS has a different age table: >40 y ≤1 cyst; 30–40 y no cyst on USG + CT/MRI; <30 y also normal genetic test):
+  1. **<40 y → MRI:** >5 cysts (uni/bilateral) → reject; <5 cysts → genetic testing → positive → reject; negative → accept. **[⚠ Book: Fig 5.4 says ">5 cysts → reject"; text says >10 cysts diagnostic, <5 excludes]**
+  2. **40–60 y → USG:** >2 cysts in each kidney → reject; <2 cysts in each kidney → CT/MRI → cyst >1 cm or ≥2 cysts in each kidney → reject; else accept. **[⚠ Book: Fig 5.4 says ">2"; text criterion is ≥2 cysts in each kidney]**
+  3. **>60 y → USG:** ≥4 cysts in any kidney → reject; <4 cysts in each kidney → CT/MRI → cyst >1 cm or ≥4 cysts in each kidney → reject; else accept. **[⚠ Book: printed "<60 years" — should be >60 years]**
+- **Summary:** young (<30 y) LRD with normal/equivocal imaging → genetic testing (detects mutation carriers without disease features).
+
+### Pre-transplant native nephrectomy — extra points
+
+- **Indications** as in PS (USI also lists recurrent bleeding; possibility of malignancy — Figs 5.5, 5.6).
+- **Native kidneys shrink after transplant:** 28 ADPKD recipients → size ↓ 40% → nephrectomy not recommended in asymptomatic patients with space.
+- **Difficult operation:** transfusion; R side — IVC proximity with short renal vein, duodenum; large cysts covering hilum; L side — spleen, pancreas injury (esp. with pancreatic cysts). Complications can jeopardise later transplant.
+
+### Timing and approach
+
+- **Recent data:** no significant difference in complications/outcome between pre-transplant (a few weeks before) and simultaneous nephrectomy; staging may be safer for a smooth transplant. Joint decision (surgeon, nephrologist, anaesthetist).
+- **Bilateral nephrectomy → staged approach preferred;** anephric patient hard to maintain on dialysis; **protect vascular access** — BP drop or limb pressure from positioning can close AV fistula.
+- **Approach:** traditionally open; laparoscopic/robotic reported with excellent results and less morbidity — experienced centres only.
+
+### Alternative to nephrectomy
+
+- **Transcatheter unilateral renal arterial embolisation** — emerging alternative; meta-analysis: kidney volume ↓ 46–54% at 12 months. (PS book: "not used now", corrected there to accepted.)
+
+### Figures (from the book)
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-788-340.jpg)
+*Fig 5.1: Clinical image of ADPKD showing flank fullness in lying-down position*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-788-341.jpg)
+*Fig 5.2: PET-CT scan showing infected cyst*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-789-342.jpg)
+*Fig 5.3: Gross specimen of native pre-transplant ADPKD nephrectomy*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-789-343.jpg)
+*Fig 5.4: Role of imaging and genetic testing in donor evaluation*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-790-344.jpg)
+*Fig 5.5: CECT abdomen showing solid components in cysts suspicious of renal mass in both kidneys*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-790-345.jpg)
+*Fig 5.6: ADPKD kidney showing renal malignancy on FDG PET scan*
+
+## Ch 15 — Donor with Kidney Issues (Low GFR, Cysts, AML, Calculus Disease) (book pp. 794–801)
+
+*Already covered (not repeated here): Urology book – Nuclear Medicine (DTPA for donor total/split GFR; leave the better kidney with the donor).*
+
+**Case 1:** 68 y F, BMI 27.4, total GFR 75.2 (DTPA: L 40.2 ml/min, split 53.5%; R 35.0 ml/min, split 46.5%); donated right kidney (lower GFR, 35) to matched husband by laparoscopic right donor nephrectomy (Figs 15.1–15.4). 1 y later retained left kidney GFR 55 (from 40).
+
+### Context
+- Living donor pool far below need → long waits on HD/CAPD, during which ≈7% die (sepsis, pulmonary oedema); waiting lists ↑ 10% annually → **marginal donors** (low GFR, calculi, cysts, small AML) being considered.
+
+### Living donor with low GFR
+- GFR ↓ with age; greater ↓ with DM, HTN, dyslipidaemia.
+- **Marginally low GFR** (<80 ml/min/1.73 m² **[⚠ Book: printed "1.72 m²" — should be 1.73 m²]**) needs further evaluation; counsel re CKD progression, esp. elderly; lifelong GFR monitoring.
+- **Young donors (18–40 y):** GFR >90 ml/min/1.73 m² preferred.
+- **Standard was GFR >80; now down to 70** ml/min/1.73 m² accepted if BMI <35 and no comorbidities.
+- **JIPMER (India) study:** 316 young potential donors (18–40 y), 81 months (2011–2018) → 22% had GFR <70 → not accepted.
+- **Concern:** marginal ↑ death rate vs age-matched non-donors → thorough counselling even if altruistic.
+- **Large series 40,130 living donors**, followed over 50 y: 39 developed ESRD (mean age 62.4 y; mean donation→ESRD interval 27.1 ± 9.8 y); most deterioration in smokers; only 2 had renal cancer in contralateral kidney.
+
+### Q&A points
+- **Conventional donor age limit:** 18–65 y. **Upper BMI limit:** <35 without comorbidity.
+- **Other risk factors for donor renal deterioration:** HTN, DM, obesity, dyslipidaemia, age >65.
+- **Preferable minimum GFR:** ≥80 ml/min/1.73 m² (attributed to KDIGO 2017) **[⚠ Book: KDIGO 2017 actually uses GFR ≥90 = acceptable, <60 = should not donate, 60–89 = individualised]**.
+- **Minimum split GFR:** no clear cut-off; donor must retain enough for normal health/lifespan. **Most Indian centres accept split GFR >35 ml/min** (Urology notes: individual kidney ≥40 ml/min taken as normal).
+- **Extra work-up at 68 y, BMI 27.4:** ACC/AHA 2014 perioperative guideline — unable to perform **4 METs** in daily activity → further cardiac evaluation.
+- **Probability of CKD/ESRD:** GFR ↓ ≈1 ml/min/1.73 m²/y → ≈14 y to progress to CKD.
+- **Donor nephrectomy mortality:** 0.03% (3.1/10,000).
+- **GFR decrement:** immediately after donation 25–40% ↓ eGFR, with hyperfiltration of remaining kidney.
+- **Retained kidney at 1 y:** compensatory hypertrophy — remaining kidney volume ↑ mean 22.4 ± 23.2% in healthy donors (index case: 40 → 55).
+- **Lap vs open at 68 y:** laparoscopy as safe/effective as open + shorter stay, earlier return to work.
+
+### Simple renal cyst (SRC) in donor
+**Case 2:** Mrs M, 74 y, donor for son; 2 FTNDs, hysterectomy (benign), midline suprapubic scar, grade 1 cystocele; 150 cm, 62 kg, BMI 27.6; normal BP; Hb 12.1; creatinine 0.6; urea 23; urinalysis normal; 24-h protein 48.2 mg. CT: 3.1 cm cyst in sinus fat of left kidney (hilar, Fig 15.5); bilateral single arteries; DTPA GFR L 43, R 40.2.
+
+| Population | SRC prevalence |
+|---|---|
+| 1948 potential donors (CT) | 39% aged 18–49; 63% aged 50–75 |
+| Chinese | 10.7% overall (2.38% 2nd decade → 35.29% 7th decade) |
+| Korean | 5.43% of 10,261 followed 10 y |
+| Middle East | 4.2% of 8551 (0.6% 3rd decade → 33% >80 y) |
+| Turkey | 7.7% |
+| Japan | 9.9% |
+| India | Not known |
+
+- **Natural history / function:**
+  - Serum creatinine significantly ↑ in individuals with cysts.
+  - Donor kidneys with cysts → more glomerulosclerosis; may affect recipient long-term function.
+  - Cysts in younger individuals and multiloculated cysts grow faster.
+  - ↑ HTN risk with cyst >1 cm, >2 cysts, or bilateral cysts.
+  - **Growing SRC** = max diameter ↑ 5%/y or number ↑ on follow-up → 10× renal dysfunction, ↑ HTN + haematuria.
+  - 71,468 donors: each 10-unit ↓ in 6-month post-donation eGFR → 28% ↑ ESRD risk.
+  - 454 donors: no eGFR difference with vs without cyst over median 7.8 y, even with retained cyst >1 cm or multiple.
+- **Q&A:**
+  - SRC not a CI; accept if all else favourable. Location, number, laterality, size all matter → individualise.
+  - **Which kidney:** if function comparable → donate kidney with the cyst (here large + hilar).
+  - **Treatment:** usually intraoperative bench surgery (deroofing, Fig 15.6). Small, non-problematic cysts left. Hilar cysts may compromise vessel length or cause obstruction → treat.
+  - **Follow-up:** donors with cyst >1 cm, >2 cysts, or growing SRC → close follow-up (risk of ↓ function + HTN).
+
+### Donor with kidney stones
+- CT angiography ↑ detection of small asymptomatic stones; select donors acceptable with calculated risk after recurrence risk assessment.
+- **Amsterdam Forum — stone formers NOT to donate:**
+  1. Recurrent stones
+  2. Metabolic abnormality
+  3. Stones associated with UTI
+  4. Multiple calculi
+  5. Stone size >1.5 cm
+  6. Nephrocalcinosis on CT
+
+**Case 3:** 45 y mother, donor for son with CKD; CT angio: 3 mm left renal calculus **[⚠ Book: case says left calculus but Fig. 15.7 caption says "small right renal calculi"]**; no other family donor.
+- **History:** stone symptoms, gravelluria, prior stone investigations/treatment, metabolic disease, recurrent UTI, IBD.
+- **Evaluation:** urine R/E; serum Ca, uric acid, PTH; stone analysis if available; CT mandatory (size, number, location, density); 24-h urine on random diet: Ca, uric acid, oxalate, citrate, Na, Mg, creatinine (most guidelines).
+- **Accept?** Yes — asymptomatic, unilateral, small.
+- **Which kidney:** always the stone-bearing kidney ("primum non nocere").
+- **Incidence:** ≈5% of donors have asymptomatic stones on CT.
+- **Management:** remove pre-transplant or ex vivo, or transplant stone-bearing kidney ("donor-gifted stone") — depends on size, location, density. ESWL/RIRS safe pre-transplant; ex vivo URS / ex vivo pyelolithotomy safe, render kidney stone-free without compromising function.
+- Not all need intervention — expectant management has a role. Index case: all tests incl. 24-h urine normal → transplanted; recipient well at 1 y.
+- **Stones <4 mm** → transplant safely; spontaneous passage up to 60%.
+- **Kim et al:** 11 recipients of stone-bearing grafts → 10/11 stable function, USG negative, no sequelae; 1 symptomatic stone with hyperoxaluria (recipient-driven).
+- **Ganpule et al:** pre-transplant ESWL 5, RIRS 1 (complete clearance); ex vivo URS 1, ex vivo pyelolithotomy 1; 3 stone-bearing kidneys transplanted with DJ stent → no complications at 36 months.
+- **Algorithm (Fig 15.8):** donor with stone fitting Amsterdam criteria → CT angiography (size, location, HU):
+  1. <4 mm → DJ stenting of graft + follow-up → USG every 3 months, ensure clearance.
+  2. 4–15 mm calculi in kidney:
+     - Favourable anatomy, <1200 HU → pre-transplant ESWL (preferred if stone-bearing unit to be left with donor) → USG before transplant to ensure clearance.
+     - Unfavourable anatomy, >1200 HU → pre-transplant RIRS.
+     - Renal pelvic calculi / upper calyx calculi >1200 HU → ex vivo intervention (preferred if unit to be engrafted).
+
+### Living donor kidney with angiomyolipoma (AML)
+- Benign mesenchymal tumour; mostly sporadic, solitary, small, unilateral; middle-aged women; incidental on CT angio → dilemma.
+- **First LD transplant after ex vivo AML excision:** 1993 (Bissada).
+
+**Case 4:** Healthy M donor; 3 mm exophytic hypodense lesion, lower pole left kidney on CT angio, suggestive of AML; no other donor.
+- Small solitary AMLs have been donated; most excised ex vivo then transplanted (systematic review: Garcia Anton).
+- **Zahran et al** (2925 LD transplants): 6 donor kidneys with small AML; median volume 0.96 (0.5–2) cm³ **[⚠ Book: printed "cm²" — volume should be cm³]**. 2 exophytic → ex vivo excision; 4 endophytic → transplanted without excision. Median FU 82 months: no AML growth/new AML in grafts; all donors alive, normal function, no new AML in remaining kidney.
+- **Index donor:** accept as marginal donor; harvest the AML-bearing kidney; superficial + small → ex vivo excision.
+
+### Summary
+- GFR cut-off 80 ml/min/1.73 m²; down to 70 accepted if BMI <35 and no comorbidity.
+- Team must inform marginal donor of long-term risk of declining function.
+- Unilateral small (<2 cm) SRC not a CI.
+- Small unilateral stones = marginal donors → detailed assessment; follow Amsterdam Forum criteria.
+- Small solitary incidental AML not a CI after counselling; donate AML-bearing kidney, leave normal kidney.
+- **Genetic evaluation** to exclude hereditary conditions — tuberous sclerosis complex, pulmonary LAM.
+
+### Figures (from the book)
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-894-411.jpg)
+*Fig 15.1: Isotope renal scan (Tc99m DTPA) of the index patient*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-895-412.jpg)
+*Fig 15.2: CT renal angiogram of the index patient*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-895-413.jpg)
+*Fig 15.3: Ports position for right donor nephrectomy*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-896-414.jpg)
+*Fig 15.4: Hilar dissection in right laparoscopic donor nephrectomy*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-896-415.jpg)
+*Fig 15.5: CT scan showing 3.1 cm hilar cyst*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-897-416.jpg)
+*Fig 15.6: Bench surgery of cyst deroofing*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-897-417.jpg)
+*Fig 15.7: CT images of donor showing small right renal calculi*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-898-418.jpg)
+*Fig 15.8: Algorithm for managing stones in living donor kidneys*
+
 # Carcinoma Bladder
 
 ## Ch 6 — Non-Muscle Invasive Bladder Cancer (book pp. 58–73)
@@ -1566,6 +1783,154 @@
 
 ![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-080-019.jpg)
 *Fig 8.1: Mechanism of action of enfortumab vedotin*
+
+# Upper Tract TCC (Urothelial Carcinoma)
+
+## Ch 9 — Upper Tract Urothelial Cancer (book pp. 94–104)
+
+*Already covered (not repeated here): Urology book – UTUC and Haematuria (§5–13), RCC (§6); PS supplement – Ch 12.*
+
+**Case:** 62 y diabetic woman, 2 episodes of gross painless haematuria in 3 weeks; creatinine 1.1 mg/dl; ECOG 0. CTU: 4 × 3.3 cm homogeneously enhancing soft-tissue lesion in mid + lower pole R kidney extending into the renal pelvis on delayed images; no RP nodes.
+
+### Imaging (extra points)
+- **IVU filling defect DDx (extra):** radiolucent stone (e.g. matrix), overlying bowel gas.
+- **UC density on CTU averages 46 HU (range 10–70 HU).** (PS: average 40–45 HU.)
+- **MRU in renal impairment:** group II gadolinium agents (gadobenate dimeglumine, gadobutrol, gadoterate meglumine).
+  - Head-to-head: MRU sensitivity 82.8–86.2%, specificity 83.1–83.3% vs CTU 96.6% / 87–91.5% → CTU is the imaging of choice.
+- **CTU appearances:** papillary (single/multiple filling defects, mm to broad-based); flat (concentric/eccentric pyelocaliceal or ureteric wall thickening); invasive (infiltrative, ↑ attenuation, periureteral/renal sinus fat stranding).
+- **Oncocalyx:** calyx absent in the excretory phase because it is completely filled by tumour. **Phantom calyx:** tumour in the infundibular neck → calyceal amputation, dilated non-opacified calyx.
+- **RGP:** indications – poorly functioning kidney, contrast allergy, no good CT/MR urography. **Goblet / champagne-glass sign** = ureter focally dilated below an intraluminal mass (Fig 9.1).
+
+#### Intrarenal TCC vs central RCC (Table 9.1)
+
+| Feature | Intrarenal TCC | Central RCC |
+|---|---|---|
+| Tumour centre | Collecting system | Renal parenchyma |
+| PCS filling defect | Present | Absent |
+| Enhancement | Homogeneous, less than RCC | Heterogeneous |
+| Renal shape | Preserved | May be distorted |
+| Continuity mass–collecting system | Present | Absent |
+| Extension toward PUJ | Present | Absent |
+| Necrosis/cystic change | Less likely | More likely |
+| Calcification (unenhanced) | Less likely | More likely |
+| Renal vein invasion | Very rare | More common |
+| LN involvement | More common | Less common |
+
+### Risk factors and Lynch syndrome (extra points)
+- **Smoking RR 2.5–7.0.**
+- **Lynch syndrome cancers:** CRC, endometrium, ovary, stomach, small bowel, urinary tract, biliary tract, brain (usually GBM), skin (sebaceous adenoma/carcinoma, keratoacanthoma), pancreas. **Amsterdam criteria** identify likely families; high risk → germline DNA sequencing + family counselling.
+
+### Presentation / epidemiology (extra)
+- **5-y OS ≈70%; invasive <40%** (worse than bladder UC after RC).
+- **UTUC after primary NMIBC ≈2.6%** (higher if multifocal/high-risk).
+
+### Cytology and diagnostic ureteroscopy (extra points)
+- **Voided cytology sensitivity by grade:** G1 ≈20%, **G2 45%**, G3 75%.
+- **Negative voided cytology but imaging suspicion → URS biopsy + selective upper-tract washings.**
+- An experienced cytopathologist can read during haematuria; **acetic acid lyses RBCs**; fresh voided sample, any time of day.
+- **URS raises diagnostic accuracy from 75%** (excretory/retrograde urography) **to 85–90%**.
+- **Technique (extra):** smallest flexible (preferably digital) scope; systematic upper → lower pole examination; strictures/difficult access → gentle dilatation e.g. temporary stent; **avoid access sheaths**; concomitant bladder/urethral tumour → treat in the same sitting.
+- **Biopsy only needed if cytology is not HG and kidney sparing is possible;** no role if size/location precludes kidney sparing. **Remove sample + device + scope as one unit.**
+- **Case update:** cytology shows HG malignant cells → complete staging with CT chest.
+
+### Risk stratification and RNU (extra points)
+- This case (high risk): R RNU + bladder cuff + regional LND + intravesical MMC 2–10 days post-op.
+- **Renal function after RNU:** median eGFR decline up to **32%** → CKD, may preclude adjuvant CT.
+  - Predictors: older age, DM, HTN, male, obesity, smoking, larger tumour, post-op AKI.
+  - Hyperfiltration → glomerular damage, proteinuria, sclerosis; check BP, eGFR, proteinuria soon after surgery and at 3–6 months.
+- **RNU principles (avoid seeding):** early ureteric clipping; en-bloc kidney + ureter + cuff; closed system; no morcellation, endobag; no entry into the urinary tract except at cuff excision after the ureter is clipped and the bladder drained.
+- **Approaches:** open (loin ± Pfannenstiel/lower midline for cuff, or single midline – preferred for bulky RP nodes); laparoscopic (transperitoneal or retroperitoneal); robotic; combined (lap nephrectomy + lower midline/Gibson for distal ureter + cuff).
+- **Stump recurrence 30–75%** if the distal ureter/cuff is incompletely removed. **Only traditional extravesical or transvesical intramural ureter + cuff excision is recommended.**
+
+#### Management of the distal ureter (Table 9.3)
+
+| Technique | Steps |
+|---|---|
+| Open extravesical | Free distal ureter to the intramural part; ligate/divide ipsilateral lateral bladder pedicle; clamp bladder wall and excise cuff en bloc with full intramural ureter; stay clear of the contralateral orifice |
+| Open transvesical | Anterior cystotomy; intravesical dissection of the ureter with a traditional 1 cm mucosal cuff; close in 2 layers (mucosa; detrusor + adventitia), interrupted/running absorbable |
+| Transvesical ligation and detachment | Cystoscopy, fill bladder; two 5 mm intravesical trocars; Endoloop around the orifice, ureteric catheter up the ureter; Collins knife incises the cuff to the extravesical space; free ureter, cinch Endoloop as the catheter is withdrawn |
+| Intussusception (stripping) | After nephrectomy divide the ureter, secure a ureteric catheter to the distal end; lithotomy; intussuscept the ureter into the bladder by retrograde traction; resect the orifice with a resectoscope |
+| Total laparoscopic | **[⚠ Book: row left blank]** |
+
+- **LND:** template-based complete LND ↑ CSS in MI disease and ↓ local recurrence; LND appears unnecessary in TaT1, but pre-op staging is inaccurate → template LND for all RNU for high-risk non-metastatic UTUC. Templates = **Kondo & Tanabe** (Fig 9.2); inferior boundary for renal pelvis tumours = IMA.
+
+### Kidney-sparing management (extra options)
+- **Ureteroscopic:** basket/forceps debulking if large; laser or **Bugbee** to ablate small tumours or the base.
+- **Percutaneous:** access location key (calyceal, renal pelvis); less used now (better flexible scopes).
+- **Ureterectomy:** segmental + primary re-anastomosis (small LG and focal HG mid-ureter); distal ureterectomy + cuff + ureteroneocystostomy (LG distal ureter not completely resectable endoscopically; ± LND ± periop CT for HR distal ureter); **total ureterectomy + ileal interposition** (upper ureter).
+- **Renal autotransplantation with pyelocystostomy.**
+
+### Perioperative systemic / intravesical therapy (extra points)
+- **Adjuvant CT** (strong, EAU 2023): concern is renal decline; **fractionated cisplatin usable down to GFR 45 ml/min**.
+- **NAC (strong, AUA):** cisplatin-based for high-risk UTUC before RNU/ureterectomy, esp. if expected post-op eGFR <60 ml/min/1.73 m² or comorbidity precluding post-op platinum; meta-analysis ↑ OS and CSS.
+  - **RNU ↓ GFR by 24%.** Proportion cisplatin-eligible pre- vs post-op: GFR cut-off 60 → **49% vs 19%**; cut-off 45 → **80% vs 55%**.
+  - Cons: needs biopsy confirmation; delays RNU; toxicity may delay further; overtreatment of non-MI disease.
+- **Adjuvant nivolumab:** can be discussed if unfit/declining adjuvant platinum, for >pT3 and/or pN+ after RNU alone or >ypT2 and/or ypN+ after NAC + RNU. **Meta-analysis: adjuvant platinum CT superior to ICIs after radical surgery.**
+- **UGN-101 (Jelmyto, formerly MitoGel, UroGen):** first FDA-approved treatment for low-risk UTUC; reverse thermosensitive hydrogel + MMC – liquid at room temperature, gel at body temperature, conforms to the PCS, dissolves with urine → sustained release.
+
+### Histopathology report
+- Gross: site, size, focality. Micro: histological type, grade, configuration, extension, margins, LN status.
+
+### Recurrence and survival after RNU
+
+| Stage (non-metastatic) | 5-y CSS |
+|---|---|
+| T1 LG N0 | 93.4% |
+| T1 HG N0 | 86.2% |
+| T2 N0 | 77.5% |
+| T3 N0 | 63% |
+| T4 N0 / T any N1–3 | 38.8% |
+
+### Follow-up (EAU 2023, Fig 9.3)
+- **After RNU, low risk:** cystoscopy at 3 mo; if negative, again 9 mo later, then yearly for 5 y.
+- **After RNU, high risk:** cystoscopy + cytology at 3 mo; if negative, **every 3 mo for 2 y, then 6-monthly to 5 y, then yearly**; CTU + chest CT 6-monthly for 2 y, then yearly. (Urology notes: cystoscopy + cytology 6-monthly for 2 y, then yearly.)
+- **After kidney-sparing, low risk:** cystoscopy + CTU at 3 and 6 mo, then yearly for 5 y. **High risk:** URS + in-situ urinary cytology at 3 and 6 mo.
+- **Case update (6 years later):** weight loss, anorexia, loin pain; CT – local recurrence in the renal bed (Fig 9.4) → restage with CT chest; symptomatic → treat; resectable on imaging → resect; otherwise biopsy → discuss chemotherapy.
+
+### UTUC vs bladder UC — "disparate twins" (Table 9.4)
+
+| | UTUC | Bladder UC |
+|---|---|---|
+| Embryology | Mesoderm-derived epithelium | Endoderm-derived epithelium |
+| M:F | 2:1 | 3–4:1 |
+| Risk factors | Unique: Lynch, aristolochic acid | No such association |
+| Invasive at presentation | 60% | 15–20% |
+| Cytology | Less sensitive | More sensitive |
+| Staging | Poorer biopsy samples; no pT3 subclassification | TURBT good sampling; T3 subclassified |
+| Local chemo/IO | Antegrade/retrograde BCG or MMC sparsely used, no clear guidelines | Intravesical CT/IO standard |
+| LND | High risk: with RNU/ureterectomy (strong, AUA 2023); low risk: may be done (conditional, AUA 2023) | Therapeutic benefit well established |
+| Neoadjuvant | Limited prospective studies | Guideline-recommended (T2–4N0M0) |
+
+### Important trials (extra detail)
+- **POUT** (phase III open-label RCT): n = 261, non-metastatic UTUC (June 2012–Nov 2017); after en-bloc RNU + LND, pT2–T4 N0M0 or pTany N1–3 M0 randomised to adjuvant CT (4 × 3-weekly) vs surveillance.
+  - Gemcitabine 1000 mg/m² D1, D8 + cisplatin 70 mg/m² (eGFR >50 **[⚠ Book: printed "eGFR >50 mg/dl" — wrong unit]**) or carboplatin (eGFR 30–<50) D1.
+  - Follow-up 3-monthly to 12 mo, 6-monthly to 36 mo, then annually (cystoscopy + CT abdomen/pelvis).
+  - **3-y DFS 71% vs 46%**; median FU 30.3 mo; HR 0.45, p = 0.0001. Grade 3 AEs 44% in the CT arm, managed conservatively; no treatment-related deaths.
+- **OLYMPUS** (single-arm phase III): primary LG UTUC → 6 once-weekly UGN-101 (MMC 4 mg/ml gel) retrograde instillations; CR assessed 4–6 weeks after the last; complete responders → monthly maintenance up to 12 mo.
+  - Inclusion: ≥18 y; biopsy-proven new/recurrent LG non-invasive UTUC above the PUJ; ≥1 papillary tumour 0.5–1.5 cm (partial resection allowed for >1.5 cm); wash cytology negative for HG.
+  - Exclusion: BCG for UC within 6 mo; untreated UC elsewhere; CIS history; invasive UC within 5 y; HG UC within 2 y.
+  - Results (n = 71): **CR 42 (59.2%)**; no response 12 (16.9%); partial 8 (11.3%); HG emergence 6 (8.5%); indeterminate 3 (4.2%).
+- **ODMIT-C** (prospective randomised, non-blinded): n = 284, no prior/concurrent bladder cancer, NU for suspected UTUC → single MMC 40 mg in 40 ml saline before catheter removal vs standard care; per-protocol recurrence 17/105 vs 31/115, p = 0.03.
+
+### Figures (from the book)
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-086-020.jpg)
+*Fig 9.1: Champagne glass sign on RGP*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-087-021.jpg)
+*Fig 9.2A: The inferior mesenteric artery marks the inferior boundary of the template (tumours of renal pelvis)*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-087-022.jpg)
+*Fig 9.2B: Template is extended to the level of bifurcation of aorta (tumours of upper/middle ureter)*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-087-023.jpg)
+*Fig 9.2C: Lymph node dissection templates for UTUC – extended template for distal ureteric tumours includes ipsilateral common, external and internal iliac, obturator and presacral nodes*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-088-024.jpg)
+*Fig 9.3: Follow-up protocol of UTUC*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-088-025.jpg)
+*Fig 9.4: Follow-up CT showing residual lesion*
 
 # Testicular Germ Cell Tumours
 
@@ -3250,7 +3615,7 @@
 ![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-976-477.jpg)
 *Flowchart 3.1: Management algorithm for staghorn calculus*
 
-# Fistula and Gynaecological Injuries
+# VVF, Fistula and Gynaecological Injuries
 
 ## Ch 18 — Post-Hysterectomy Vesicovaginal Fistula (book pp. 537–540)
 
@@ -3521,3 +3886,207 @@
 
 ![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-1179-560.jpg)
 *Fig 3.2: Right hydroureteronephrosis following surgery, indicating right ureteric injury*
+
+# Genitourinary Tuberculosis
+
+## Ch 2 — 25 Years Old Female with Small Capacity Bladder due to GUTB (book pp. 1011–1016)
+
+*Already covered (not repeated here): Urology book – Genitourinary Tuberculosis (spread, sterile pyuria, differentials, GeneXpert/culture/histology, CT/MR urography, DTPA, cystoscopy, pipe-stem/corkscrew ureter, thimble bladder, HRZE doses, MDR basics, surgery by site); PS supplement – Ch 27.*
+
+**Case:** 35 y female labourer **[⚠ Book: chapter title says "25 Years Old" but case states 35-year-old]** — anorexia + bilateral dull flank pain × 3 mo; intermittent fever + ↑ frequency × 2 mo (day 8–10, night 8–9), urgency, dysuria, occasional urge incontinence; repeated OTC fluoroquinolones/cephalosporins with temporary relief; 8 kg weight loss in 3 mo. Labs: anaemia, altered RFT, raised TLC. USG: bilateral HDN + hydroureter, small-capacity bladder (70 ml). Urine: sterile pyuria, acidic pH. MCUG: small bladder + bilateral VUR. IVP: bilateral mild–moderate HDUN with good renal function **[⚠ Book: case reports altered RFT yet IVP "good renal function"]**. Urinary PCR for TB positive.
+
+### Overview and aetiology (extra points)
+- **GUTB = 10–40% of extrapulmonary TB** (PS: 40% of extrapulmonary TB).
+- **Lag of 12–24 months** from primary infection to clinical presentation; can stay **dormant up to 40 years** (Urology notes: usually 10–15 years after pulmonary TB; reactivation 10–20 years, maximum 46 years).
+- **MTB-complex species that can cause it:** *M. bovis*, *M. africanum*, ***M. pinnipedii***, *M. microti*, ***M. caprae***, and the **BCG vaccine bacillus**.
+- Spread rarely **sexual** (besides haematogenous/lymphatic).
+- **Reactivation more common with:** diabetes, advancing age, **low BMI, concurrent cancer**, immunosuppression, **kidney failure**.
+
+### Initial evaluation (extra points)
+- **Voiding diary 48–72 h.**
+- **Concomitant positive aerobic urine culture in up to 30% of GUTB.** Culture positive → treat it; culture negative → think GUTB/CIS → early-morning urine ZN + cytology.
+
+### Urine sample for TB
+- **Glass bottle**, sterile or boiled ≥20 min.
+- Entire first-morning voided sample; **transport within 4 h**; refrigerate if delayed. 3 samples in total.
+- **Rejected:** <40 ml, sample from a catheter bag, 24-h pooled sample.
+- **Diagnostic yield only up to 40%.**
+
+### Other diagnostic tests (extra points)
+- **Smear microscopy + GeneXpert:** sensitivity 63–94%.
+- **GeneXpert MTB/RIF:** real-time quantitative PCR; WHO-recommended investigation of choice.
+- **WGS / NGS:** reliable but take ≈2 weeks, not readily available, not cost-effective **[⚠ Book: learning objectives call WGS/NGS the route "for a faster diagnosis", body text calls them time-consuming (2 weeks)]**.
+
+### Staging the damage (extra points)
+- **Renal TB stages (this classification):**
+  1. Non-destructive — parenchymal involvement.
+  2. Small destructive — TB papillitis.
+  3. Destructive — cavernous kidney TB (e.g. lower-polar destruction with non-excretion; "ghost/phantom" calyx).
+  4. Widespread destructive — polycavernous kidney TB (necrotic kidney; putty kidney on KUB X-ray).
+- **Ureter:** PUJ obstruction, VUJ obstruction, lower ureteric obstruction, or VUR. Extra pattern: **sawtooth ureter** = mucosal irregularity, dilatation, stricture.
+- **Bladder TB stages:** (1) tubercle-infiltrative; (2) erosive-ulcerous; (3) interstitial cystitis/painful bladder syndrome; (4) contracted bladder up to full obliteration — thimble bladder.
+- Rare sites: prostate, scrotum, penis, vulva, vagina, cervix, uterus, ovary, fallopian tubes.
+
+### Approach — bilateral HDN + thimble bladder + compromised renal function
+- Medical + surgical in tandem (control infection, preserve renal function).
+- Medical: definitive ATT; symptomatic (anticholinergics, anti-inflammatories, analgesics); supportive (multivitamins, appetite enhancers).
+- Surgical: immediate, and delayed (definitive surgery after medical therapy).
+
+### Anti-tubercular therapy (extra points)
+- HIV or **renal abscess** → longer treatment.
+- **MDR-TB:** fluoroquinolones, bedaquiline, delamanid **[⚠ Book: printed "delaminid" — should be delamanid]**, aminoglycosides; up to 18–24 months.
+- **Regimens (Table 2.1; WHO 2010 / RNTCP DOTS-Plus 2010):**
+
+| Category | Induction | Maintenance | Notes |
+|---|---|---|---|
+| New patient | 2 mo HRZE | 4 mo HR | Daily optimal; thrice-weekly acceptable if DOT |
+| Relapse/defaulter | 2 mo HRZES + 1 mo HRZE | 5 mo HRE | Low likelihood of resistance; change category once DST available |
+| Rifampicin-resistant/MDR | 6–9 mo Km, Lvx, Eto, Cs, Z, E | 18 mo Lvx, Eto, Cs, E | Start empirically; DST for at least H + R; change once results available |
+
+- H isoniazid, R rifampicin, Z pyrazinamide, E ethambutol, S streptomycin, Km kanamycin, Lvx levofloxacin, Eto ethionamide, Cs cycloserine.
+- **(Correct: categories, the streptomycin retreatment regimen and kanamycin-based MDR regimens are outdated — NTEP/WHO now use DST-guided treatment and all-oral bedaquiline-based MDR regimens, e.g. 6-month BPaLM; see PS Ch 27.)**
+- **First-line doses (Table 2.2), mg/kg [range]:**
+
+| Drug | Daily | Thrice weekly |
+|---|---|---|
+| Isoniazid | 5 [4–6] | 10 [8–12] |
+| Rifampicin | 10 [8–12] | 10 [8–12] |
+| Pyrazinamide | 25 [20–30] | 35 [30–40] |
+| Ethambutol | 15 [15–20] | 30 [25–35] |
+| Streptomycin | 15 [12–18] | 15 [12–18] |
+
+- **Second-line adult doses (Table 2.3), mg/day:**
+
+| Drug | Dose |
+|---|---|
+| Kanamycin | 750 |
+| Levofloxacin | 750 |
+| Ethionamide **[⚠ Book: printed "Ethilonamide" — should be Ethionamide]** | 750 |
+| Ethambutol | 1000 |
+| Pyrazinamide | 1500 |
+| Cycloserine | 750 |
+| PAS | 12000 |
+
+- Dose modification for hepatotoxicity and deranged renal function.
+
+### Surgical treatment — 3 categories
+1. **Initial** — functional preservation: diversion, internal (JJ stent) or external (PCN).
+2. **Definitive** — restore function/anatomy.
+3. **Ablative** — complete loss of function: nephrectomy/nephroureterectomy.
+
+### Algorithm (Flowchart 2.1, see figure)
+- Early diagnosis, isolated HDN → PCN/JJ stent + regular follow-up + ATT (aim: preserve renal function).
+- Late diagnosis: non-functioning kidney → nephrectomy; PUJO → pyeloplasty or ureterocalycostomy; isolated VUJ obstruction/lower stricture → reimplant or Boari flap if bladder capacity normal; long stricture + normal bladder → ileal ureter; small bladder → bowel augmentation (depending on GFR); small scarred bladder → cystectomy + ileal conduit or continent diversion (depending on GFR).
+
+### Index case outcome
+- Standard ATT (AKT-4) with USG + creatinine monitoring for worsening HDN. At 2 months: anaemia improved, weight gain, stable renal function, but LUTS persisted. MCUG: thimble bladder + bilateral grade II VUR → augmentation cystoplasty with AKT continued → symptoms improved.
+
+### Figures (from the book)
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-1169-555.jpg)
+*Fig 2.3: Left PUJ and VUJ obstruction with a small capacity bladder*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-1169-556.jpg)
+*Fig 2.4: Right ureteric stricture with thimble bladder*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-1170-557.jpg)
+*Fig 2.5: Right nephrostogram showing ileal replacement*
+
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-1170-558.jpg)
+*Flowchart 2.1: Summary — how to approach GUTB*
+
+## Ch 15 — Surgical Reconstruction in Thimble Bladder (book pp. 425–431)
+
+*Already covered (not repeated here): Urology book – GUTB (choice of procedure, GeneXpert/culture, ATT regimen, no augmentation in CKD, long-term augmentation complications), Transplant and Diversion (metabolic types by segment, B12, perforation causes, malignancy in augments); PS supplement – Ch 27 (thimble 0–50 mL, capacity under anaesthesia = conscious, ileal segment 20–40 cm sparing 15 cm, caecocystoplasty/ileocaecocystoplasty indications, sigmoid complications, neobladder advantages).*
+
+### Case
+- 32 y man; 6 months severe storage LUTS (every 10–15 min, urge incontinence), low-grade fever; pulmonary TB on ATT 10 y ago. Creatinine 3.2; bilateral moderate HDUN, very small bladder; VCUG: L grade IV, R grade I VUR.
+- **Initial management: bilateral USG-guided PCN + start ATT**; work-up: urine AFB + culture, GeneXpert, CT urogram (if creatinine normal), VCUG. Creatinine normalised at 6 weeks → **augmentation ileocystoplasty**.
+
+### Concepts (extra)
+- No clear volume cut-off; **symptoms, not volume, dictate management.**
+- **Conscious capacity < capacity under anaesthesia** (inflammatory conditions) → may improve → don't rush to surgery; equal → "fixed" bladder → surgery if low.
+- **Voiding diary** = one of the most reliable tools for conscious capacity. **ICS has not defined the inflammatory contracted bladder**; no guideline capacity.
+- **Pathogenesis:** inflammation disrupts the apical urothelial layer (initiating event) → mural fibrosis → loss of viscoelasticity/compliance → small capacity.
+- **Bladder involved in ≈1/3 of GUTB.**
+- **Non-TB causes:** radiation, neurogenic bladder, post-intravesical BCG or mitomycin, prior cyclophosphamide, severe interstitial cystitis, schistosomiasis. **Rule of thumb: TB-contracted bladder → upper tracts likely involved.**
+
+### Pre-operative principles (extra)
+- **GFR = most important pre-op test; GFR <40 mL/min undesirable for augmentation** (Urology notes: no augmentation if creatinine >2/CKD).
+- **Inflammatory bowel disease = contraindication.** Segment choice = surgeon's preference (experience, mobility, mesentery).
+- Watch for hourglass contracture, mucus, stones, **haematuria–dysuria syndrome** (gastric).
+- **ATT with reduced GFR:** ≈50% dose reduction of ethambutol and pyrazinamide (Urology notes: E and Z thrice weekly, after dialysis).
+
+### Aims
+- Capacity ↑; **low-pressure reservoir (<30 cmH₂O)**; natural voiding; prevent incontinence and infection.
+- **Very small bladder → hourglass contracture → prevent by a stellate incision** on the bladder for a wide anastomosis.
+
+### Augmentation ileocystoplasty
+- **History:** von Mikulicz (late 19th century) first augmentation; **Jurasz (Prof. Antoni) first used ileocystoplasty for thimble bladder.**
+- **Steps (extra):** short ureters → extra **isoperistaltic ileal tail**; irrigate, open on antimesenteric border, reconfigure; anastomose to the bivalved bladder starting posteriorly, **single layer, absorbable, mucosa inverted**; **never non-absorbable sutures** in any cystoplasty (stone nidus); SPC through native bladder; pelvic drain via separate stab.
+- **Early complications:** PE, MI, progressive azotaemia, urinary/intestinal fistula, sepsis, anastomotic contracture, **ischaemic fibrosis of the patch**, wound dehiscence.
+- **Late:** small-bowel obstruction, ureteric stricture, **osteitis pubis**, spontaneous perforation, malignant metaplasia.
+
+### Caecocystoplasty
+- **Couvelaire, 1950.** Advantages: ICV protection, easy mobility, rich blood supply; **generates adequate voiding pressure → may void normally**.
+- **Complications:** loss of ICV → diarrhoea; bacterial backflow into ileum → impaired fat and B12 metabolism → megaloblastic anaemia; **no significant electrolyte imbalance**; enuresis, external fistula, incisional hernia, BOO, adhesive obstruction, anastomotic contraction.
+
+### Ileocaecocystoplasty (extra)
+- **Antireflux ureteroileal anastomosis** into the ileal limb protects upper tracts.
+- Steps: open the segment on the antimesenteric border **through the ICV**; ileo-ascending colon anastomosis; ileal and caecal parts of equal length → folded into a **cup**; one-layer absorbable anastomosis to the bivalved bladder; close mesenteric window; SPC. Complications as caecocystoplasty.
+
+### Colocystoplasty (sigmoid)
+- Reserved for more severely contracted bladders. **First sigmoid augmentation: Lemoine, 1912.** **[⚠ Book: printed "Leomone ... 1912" in text but reference list gives "Leomine G, 1913" — usually cited as Lemoine 1912]**
+- **Strong unit contractions → must detubularise and reconfigure.** Mobilise 15–20 cm sigmoid; colocolostomy.
+
+### Gastrocystoplasty (option when GFR is low)
+- **Indications:** impaired renal function, metabolic acidosis, insufficient small/large bowel. Major advantage: **↓ mucus**.
+- **Antral (Leong & Ong, 1972):** entire antrum + rim of body on the **left gastroepiploic artery**; Billroth I gastroduodenostomy.
+- **Wedge of body (mid greater curvature):** more acid-producing cells; right or left gastroepiploic pedicle; 10–20 cm along greater curvature; incision stops short of the lesser curvature (spares vagal branches for gastric emptying).
+- **Advantages vs bowel:** fewer contractions, less mucus, no urinary electrolyte absorption, fewer pre-malignant changes; easy ureteric reimplantation → suits **TB contracted bladder with ureteric disease + renal impairment**.
+- **Wedge drawbacks:** more parietal cells → more acidic urine; loss of parietal mass → gastrin not suppressed → **severe metabolic alkalosis, harmful aciduria, hypergastrinaemia**. **[⚠ Book: printed "more acidic (>3.0 pH)" — unclear; more acidic urine means lower pH]**
+- Hence antral may be better (detubularised version dampens antral peristalsis). A body-of-stomach modification acts as a barrier to urinary salt absorption and secretes acid.
+- **Complications:** **haematuria–dysuria syndrome**; reliable continence essential (skin exposed to gastric acid); post-prandial acid hypersecretion usually from inadvertently included antrum.
+
+### Orthotopic neobladder (extra)
+- Authors' view: thimble bladder is "best managed by orthotopic neobladder". **Advanced prostatic TB → nerve-sparing cystoprostatectomy + anastomosis to membranous urethra.**
+
+### Jejunum
+- Largest small-bowel diameter, longest mesentery; used only when nothing else is acceptable: extensive radiation of ileum, severe ileal adhesions + absent large bowel, absent colon + distal small-bowel inflammatory disease.
+- **Jejunal syndrome:** hyperkalaemia, hyponatraemia, hypochloraemia, azotaemia, metabolic acidosis → lethargy, nausea, vomiting, dehydration, weakness, fever, hypovolaemia; may die. **Treat: normal saline; hyperkalaemia → judicious hydrochlorothiazide.**
+
+### Complications of augmentation and management
+
+| Complication | Key features | Management |
+|---|---|---|
+| Hyperchloraemic metabolic acidosis (ileum/colon) | Fatigue, weakness, anorexia, polydipsia; bone demineralisation → osteoporosis | ABG; oral bicarbonate; severe: block chloride transport with **chlorpromazine + nicotinic acid** |
+| Hyponatraemic hypochloraemic hyperkalaemic acidosis | Jejunal segment | As jejunal syndrome |
+| Hypokalaemic hypochloraemic alkalosis | Gastrocystoplasty during acute GI illness with dehydration | — |
+| Mucus | Plugs → UTI, stones | Daily saline bladder irrigation |
+| Recurrent UTI / bacteriuria | Common, esp. with CIC | Treat if symptomatic (incontinence, suprapubic pain, haematuria, foul urine, marked mucus) or urea-splitting organism |
+| Hepatic encephalopathy | Urinary ammonium reabsorbed → portal → liver; liver dysfunction → encephalopathy/coma; urea-splitting UTI → hyperammonaemia even with normal liver | — |
+
+### Delayed spontaneous perforation (extra)
+- Ill: pain, distension, fever, sepsis; nausea, ↓ urine output, **shoulder-tip pain**. **Neurogenic patients present late** (severe sepsis, death); **post-gastrocystoplasty perforations present early** (acid irritation). Contrast cystography diagnostic in most.
+- Aetiology unknown: traumatic catheterisation (not sole cause — occurs in non-catheterisers, multiple sites), adhesion shearing, transmural infection, **chronic ischaemia** (necrosis, congestion, haemosiderin) from chronic overdistension + high outlet resistance; failure of regular CIC aggravates.
+- Usually within the bowel segment; no segment clearly riskier; **PHIS database: risk doubled with bladder outlet procedures.**
+- **Treatment:** immediate surgical repair standard; **conservative** (catheter, antibiotics, serial abdominal exams) can succeed if no deterioration, no severe peritonitis, no extensive extravasation.
+
+### Tumour formation
+- **Filmer & Spencer: 14 adenocarcinomas in augmented bladders — 9 after ileocystoplasty, 5 after colocystoplasty.** TCC, hyperplasia, dysplasia near the anastomosis.
+- Counsel about ↑ risk; **yearly cystoscopic surveillance**.
+
+### Further scenarios
+- **Ileal conduit for low GFR with native bladder left in situ:** risk of **pyocystis** → **ileovesicostomy** as fall-back (avoids cystectomy of a diseased bladder). **Female: vaginocystostomy (Spence procedure).**
+- **Large bladder stone after augmentation, bilateral HDUN, creatinine 2.4:** drain with a larger urethral catheter + culture-specific antibiotics; remove stone later when stable (open cystolithotomy or percutaneous); endoscopic fragmentation of a large stone → time + sepsis risk.
+- **Discharge advice after augmentation:** regular CIC, low-dose antibiotic prophylaxis, regular follow-up.
+- **Post-sigmoid cystoplasty with fatigue, weakness, anorexia, polydipsia + suprapubic lump:**
+  1. USG: lump = bladder; HDUN.
+  2. Indwelling catheter; CBC, creatinine, electrolytes, ABG.
+  3. Diagnosis: hyperchloraemic metabolic acidosis.
+  4. IV sodium bicarbonate.
+  5. Discharge: teach CIC, oral sodium bicarbonate, renal biochemistry at 6 months.
+
+### Figures (from the book)
+![](/tmp/claude-0/s/080835290156/scratchpad/usi/img/f-462-238.jpg)
+*Fig 15.1: Vesicoureteric reflux, left grade IV and right grade I*
