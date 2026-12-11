@@ -121,7 +121,7 @@ def find_pages(pdf):
         key = norm(text)[:40]
         pg = None
         for i in range(start, len(txt)):
-            if key and key in norm(txt[i])[:400] and i >= idx_end:
+            if key and key in norm(txt[i])[:400] and i >= idx_end - 2 and 'Master Index' not in txt[i] and i > 0:
                 pg = i + 1
                 start = i
                 break
@@ -152,3 +152,5 @@ for _ in range(3):
     pages = new
 n = int(re.search(r'Pages:\s+(\d+)', subprocess.run(['pdfinfo', PDF], capture_output=True, text=True).stdout).group(1))
 print('USI trimmed: %d pages; %d sections/chapters; unresolved page numbers: %d' % (n, len(heads), pages.count(None)))
+for (tag, text, hid), pg in zip(heads, pages):
+    if pg is None: print('  unresolved:', tag, text)
