@@ -121,14 +121,14 @@ def render(pages, out):
 
 def find_pages(pdf):
     txt = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True).stdout.split('\f')
-    norm = lambda s: re.sub(r'\W+', '', s).lower()
+    norm = lambda s: re.sub(r'\W+', '', re.sub(r'index\s*›', '', s)).lower()
     found, start = [], 0
     # skip the front matter: first page that contains the first heading after the index
     for tag, text, hid in heads:
         key = norm(text)[:40]
         pg = None
         for i in range(start, len(txt)):
-            if key and key in norm(txt[i])[:400] and i >= idx_end - 2 and 'Master Index' not in txt[i] and i > 0:
+            if key and key in (norm(txt[i]) if os.environ.get('USI_COMPACT') else norm(txt[i])[:400]) and i >= idx_end - 2 and 'Master Index' not in txt[i] and i > 0:
                 pg = i + 1
                 start = i
                 break
