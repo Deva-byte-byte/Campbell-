@@ -9,8 +9,11 @@ import os, re, sys, subprocess, tempfile, glob, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
-MD = os.path.join(NOTES, 'USI_Clinical_Urology_Trimmed.md')
-PDF = os.path.join(NOTES, 'USI_Clinical_Urology_Trimmed.pdf')
+# optional overrides (used for the Special Edition volumes):
+#   USI_OUT=<basename>  USI_TITLE=<html for the title block>  USI_COMPACT=1 (chapters do not start new pages)
+OUT = os.environ.get('USI_OUT', 'USI_Clinical_Urology_Trimmed')
+MD = os.path.join(NOTES, OUT + '.md')
+PDF = os.path.join(NOTES, OUT + '.pdf')
 CHROME = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') + ['/opt/pw-browsers/chromium'])[0]
 
 CSS = """
@@ -45,6 +48,8 @@ em:first-child:last-child{color:#555}
 .index table td:last-child{text-align:right;width:12mm}
 .back{float:right;font-size:7pt;font-weight:normal}
 """
+if os.environ.get('USI_COMPACT'):
+    CSS += "h2{page-break-before:auto;margin-top:12px} h1 + h2{margin-top:0}"
 
 if len(sys.argv) > 1:
     parts = [open(p).read().strip() for p in sys.argv[1:]]
@@ -92,11 +97,13 @@ def front(pages):
             rows.append('</tbody></table><div class="sec"><a href="#%s">%s</a></div><table><tbody>' % (hid, t))
         else:
             rows.append('<tr><td><a href="#%s">%s</a></td><td><a href="#%s">%s</a></td></tr>' % (hid, t, hid, pg or ''))
-    return ("<div class='title'><h1>USI's Clinical Urology</h1><p><b>Condensed Notes – trimmed</b></p>"
+    title = os.environ.get('USI_TITLE') or (
+            "<div class='title'><h1>USI's Clinical Urology</h1><p><b>Condensed Notes – trimmed</b></p>"
             "<p>Only the points that are NOT already in the Urology Practical Exam Notes or the Pratik Shah Supplement. "
             "All figures are kept.</p><p>Under each chapter title: what was removed because it is already covered, and where.</p>"
             "<p><span class='warn'>[⚠ Book: …]</span> = error in the original textbook · (Urology notes: …) / (PS: …) = "
-            "the other books give a different figure · (Correct: …) = current correct answer</p></div>"
+            "the other books give a different figure · (Correct: …) = current correct answer</p></div>")
+    return (title +
             "<div class='index' id='index'><h1 style='background:none;color:#1f3b63'>Master Index</h1>"
             "<p style='font-size:7.5pt'>Tap a section or chapter to jump to it; “index ›” on every chapter returns here.</p>"
             "<table><tbody>%s</tbody></table></div>" % ''.join(rows))
