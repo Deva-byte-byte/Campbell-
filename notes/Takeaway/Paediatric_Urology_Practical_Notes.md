@@ -92,7 +92,7 @@
 
 - **Systemic:** CVS (associated anomalies), RS, CNS (neurogenic bladder) — NAD.
 - **Abdomen:** shape, umbilicus, fullness, quadrant movement, scars, sinus, **flabbiness / muscle tone of the abdominal wall (prune belly)**; tenderness, mass, palpable kidney (hydronephrosis, MCDK), hepatosplenomegaly, **palpable bladder / suprapubic fullness**, renal angle tenderness, faecal loading; hernial orifices.
-- **Stomas:** vesicostomy — size, site (midline, [x] cm from umbilicus / symphysis), draining clear urine or not, surrounding skin (puckered, scarred, excoriated, dry, wrinkled, scratch marks); ureterostomy — size, unilateral / bilateral, mid-axillary line, [x] cm from the subcostal margin or pelvic bone, skin as above.
+- **Stomas:** vesicostomy — size, site (midline, distance in cm from umbilicus / symphysis), draining clear urine or not, surrounding skin (puckered, scarred, excoriated, dry, wrinkled, scratch marks); ureterostomy — size, unilateral / bilateral, mid-axillary line, distance in cm from the subcostal margin or pelvic bone, skin as above.
 - **Back and spine:** scars, deformity, tenderness; occult dysraphism — **swelling, dimple, tuft of hair, lipoma, sinus**; **coccyx palpable (sacral agenesis)**; **absent gluteal folds / flat buttocks = sacral agenesis**; gluteal cleft symmetric or not.
 - **Lower limbs / neuro:** gait, wasting, foot deformity (high arch, club foot), limb-length asymmetry; motor, sensory, reflexes; perianal sensation, anal tone.
 - **Male genitalia:** penis midline; prepuce — circumcised (ritual / surgical), **phimosis, ballooning**, hygiene; meatus (hypospadias, epispadias, **meatal stenosis** — post-circumcision scarring is obvious clinically); scrotum, testes.

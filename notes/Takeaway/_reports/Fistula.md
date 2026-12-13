@@ -1,0 +1,8 @@
+# Fistula – Takeaway report
+
+- Words: 6472 → 5803 (10.3% cut).
+- Cases removed: 9 (model Case 1 turned into a generic template; Cases 2–9).
+- Lessons added: 13 (9 bullets in "Lessons from the cases"; new subsection "Anuria after hysterectomy" in section 10; recto-urethral fistula section 13 expanded from Case 9; duplex stent/stricture warning in section 11; drain-creatinine **(Correct: …)** note moved into section 5).
+- Topic-section edits: "(Case 4)" and "(Case 9)" cross-references removed.
+- Case lesson check: 1 (CT misread → confirm at cystoscopy, find both orifices, bilateral stents; indurated 2-month fistula → repair) — present; 2 (CT urography may be normal in vesicouterine fistula → HSG/cystoscopy; wire through fistula at repair) — present; 3 (suspected complete transection may still be stented; leak after removal → reimplant) — present; 4 (anuria differentials, PCN vs re-exploration, duplex common sheath, stent across both anastomoses, drain creatinine Correct note, conservative leak care, no early endoscopic manipulation) — present; 5 (combined UVF + small VVF on CT; not complete transection → stent; stress cystogram) — present; 6 (leak despite catheter without flank pain → large VVF vs UVF; ask for delayed films; URS trick) — present; 7 (long-standing UVF, reimplant options) — present; 8 (history/exam/investigation scheme) — already in sections 2–6; 9 (RUF presentation, CT, laparotomy + loop ileostomy, rectal injury repair) — present.
+- Audit (numbers + capitalised terms outside case sections): 304 tokens, 2 misses — "Case" (cross-reference) and "Concise" (edition line). PASS.

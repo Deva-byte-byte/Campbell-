@@ -883,7 +883,6 @@ Where something taught was wrong or outdated, the correct version follows as **(
 
 ---
 
-
 ## 26. Lessons from the cases
 
 ### History and examination
@@ -895,7 +894,7 @@ Where something taught was wrong or outdated, the correct version follows as **(
 - Clarify a side discrepancy between the complaint and the imaging; the incidental mass may be on the side opposite to the symptoms.
 - Recheck an implausible BP reading. Tachycardia with haematuria = early sign of significant active bleeding → admit.
 - Mass near the pancreatic head: ask jaundice and pancreatic symptoms. Large locally advanced mass: ask leg swelling and look for abdominal wall collaterals and cachexia.
-- PUJO typically gives intermittent pain after a fluid load; unlikely as a new diagnosis in an older patient. ADPKD usually presents in the 4th–5th decade (hypertension with haematuria in a young adult; family history supports it). RCC is commonest in the 4th–6th decades, not the first diagnosis in a 20-year-old.
+- PUJO typically gives intermittent pain after a fluid load; unlikely as a new diagnosis in an older patient. ADPKD usually presents in the 4th–5th decade (hypertension with haematuria in a young adult; family history supports it). RCC is commonest in the 4th–6th decades, not the first diagnosis in someone in their twenties.
 - Frame flank pain as **obstructive** (stone, stricture, PUJO, compression from inside or outside) vs **non-obstructive** (cystic disease, benign and malignant tumours) – shows organised thinking. Say "urolithiasis", not "renal stone".
 - BOO can cause unilateral hydronephrosis ("pop-up" mechanism: one kidney takes the brunt). A large simple cyst presents mainly with dull pain; a parapelvic cyst and a mesenteric cyst (also ballotable) are further differentials.
 - A small (≈2–3 cm) AML rarely causes pain (needs bleeding, large size or compression): don't blame a small AML for the symptoms.
