@@ -8,7 +8,7 @@ import os, re, subprocess, tempfile, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
-EDITION = 'Takeaway' if os.environ.get('BOOK_TAKEAWAY') == '1' else ('Concise' if os.environ.get('BOOK_CONCISE') == '1' else '')
+EDITION = 'Clean' if os.environ.get('BOOK_CLEAN') == '1' else 'Takeaway' if os.environ.get('BOOK_TAKEAWAY') == '1' else ('Concise' if os.environ.get('BOOK_CONCISE') == '1' else '')
 CONCISE = bool(EDITION)
 SRC = os.path.join(NOTES, EDITION) if CONCISE else NOTES
 TOOLS = os.path.join(ROOT, 'tools')
@@ -87,17 +87,21 @@ for i, title, body in chapters:
 def front(start_pages):
     rows = '\n'.join('<tr><td>%s</td><td>%s</td><td>%d</td></tr>' % (
         ('Chapter %d' % i) if i else '', t, sp) for (i, t, _), sp in zip(chapters, start_pages))
-    head = ("<div class='title'><h1>Urology Practical Exam Notes – Takeaway Edition</h1>"
+    head = ("<div class='title'><h1>Urology Practical Exam Notes – Clean Edition</h1>"
+            "<p>The correct facts and management for each condition</p>") if EDITION == 'Clean' else \
+           ("<div class='title'><h1>Urology Practical Exam Notes – Takeaway Edition</h1>"
             "<p>General learning points for answering any case; individual case details removed</p>") if EDITION == 'Takeaway' else \
            ("<div class='title'><h1>Urology Practical Exam Notes – Concise Edition</h1>"
             "<p>Every point of the full book in bullets and tables; repetition removed</p>") if CONCISE else \
            "<div class='title'><h1>Urology Practical Exam Notes</h1>"
-    return (head +
-            "<p>MCh / DNB Urology – clinical and viva preparation</p>"
+    legend = "" if EDITION == 'Clean' else (
             "<p>Compiled from the class case discussions and the handwritten notebooks "
             "(Practicals Cases; urology case sheets)</p>"
             + ("<p>" if CONCISE else "<p>[case sheet] = point from the handwritten notebooks · ") + "(Correct: …) = the current correct answer "
-            "where a class or notebook point was wrong or outdated</p>"
+            "where a class or notebook point was wrong or outdated</p>")
+    return (head +
+            "<p>MCh / DNB Urology – clinical and viva preparation</p>"
+            + legend +
             "<p>Chapters follow the order of Dr Pratik Shah's notes</p></div>"
             "<div class='toc'><h2 style='page-break-before:avoid'>Contents</h2><table><thead><tr><th>No.</th>"
             "<th>Chapter</th><th>Page</th></tr></thead><tbody>%s</tbody></table></div>" % rows)
