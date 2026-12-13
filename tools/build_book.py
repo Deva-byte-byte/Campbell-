@@ -8,8 +8,9 @@ import os, re, subprocess, tempfile, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
-CONCISE = os.environ.get('BOOK_CONCISE') == '1'
-SRC = os.path.join(NOTES, 'Concise') if CONCISE else NOTES
+EDITION = 'Takeaway' if os.environ.get('BOOK_TAKEAWAY') == '1' else ('Concise' if os.environ.get('BOOK_CONCISE') == '1' else '')
+CONCISE = bool(EDITION)
+SRC = os.path.join(NOTES, EDITION) if CONCISE else NOTES
 TOOLS = os.path.join(ROOT, 'tools')
 
 ORDER = [
@@ -86,7 +87,9 @@ for i, title, body in chapters:
 def front(start_pages):
     rows = '\n'.join('<tr><td>%s</td><td>%s</td><td>%d</td></tr>' % (
         ('Chapter %d' % i) if i else '', t, sp) for (i, t, _), sp in zip(chapters, start_pages))
-    head = ("<div class='title'><h1>Urology Practical Exam Notes – Concise Edition</h1>"
+    head = ("<div class='title'><h1>Urology Practical Exam Notes – Takeaway Edition</h1>"
+            "<p>General learning points for answering any case; individual case details removed</p>") if EDITION == 'Takeaway' else \
+           ("<div class='title'><h1>Urology Practical Exam Notes – Concise Edition</h1>"
             "<p>Every point of the full book in bullets and tables; repetition removed</p>") if CONCISE else \
            "<div class='title'><h1>Urology Practical Exam Notes</h1>"
     return (head +
@@ -113,7 +116,7 @@ for _ in range(2):
         acc += c
 
 body = front(start) + ''.join(b for _, _, b in chapters)
-out_pdf = os.path.join(NOTES, 'Urology_Practical_Book_Concise.pdf' if CONCISE else 'Urology_Practical_Book.pdf')
+out_pdf = os.path.join(NOTES, 'Urology_Practical_Book_%s.pdf' % EDITION if CONCISE else 'Urology_Practical_Book.pdf')
 html_to_pdf(body, out_pdf)
 total = pages(out_pdf)
 print('book: %d pages (front %d + chapters %d)' % (total, fp, sum(counts)))
