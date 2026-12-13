@@ -740,7 +740,7 @@
 - Lesson: a good MCU without reflux and a later GA MCU with grade IV and rupture means infection, a pathological bladder and technique; keep rapport with one sonologist.
 
 **Case 10 — Prune belly syndrome with haematuria**
-- Intermittent painless total haematuria without clots; no fever or instrumentation apart from **laparoscopic bilateral first-stage Fowler–Stephens orchidopexy (2022–23)** and second stage; multiple USGs since 2018. **Wrinkled, lax, distended abdomen**, central umbilicus; circumcised; post-orchidopexy scrotum.
+- Intermittent painless total haematuria without clots; no fever or instrumentation apart from **laparoscopic bilateral first-stage Fowler–Stephens orchidopexy (2022–23)** and second stage; multiple USGs since 2018. **Wrinkled, lax, distended abdomen**, central umbilicus; no visible swelling or pulsation; circumcised; post-orchidopexy scrotum.
 - USG 2018: bilateral dilated tortuous ureters; 2 × 1.8 cm midline superficial cystic lesion above the bladder (urachal?), not seen in 2021. **DMSA 2019:** left 58.1% (reduced upper-pole uptake), right 40.9%.
 - Delayed CT: grossly dilated tortuous ureters (left more), dilated PCS; lax wall even on voiding film; **linear enhancing tubular structure from the left lateral bladder wall towards the inguinal canal**.
 - Cystoscopy: elevated "growth"; removed with a nephroscope via suprapubic puncture; **histology: vascularised granulation tissue, mild chronic inflammation, no granuloma or malignancy → suture granuloma / foreign body** from orchidopexy (lax wall and pushed-down bladder made it vulnerable at laparoscopy).
