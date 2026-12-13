@@ -248,3 +248,128 @@
 - **Isolated asthenozoospermia:** generally poor prognosis; antioxidants can be tried; exclude artefacts (lubricant, prolonged abstinence, transport delay), infection, varicocele. **Total asthenozoospermia (0%)** = flagellar defect (PCD or other axonemal) – no response to antioxidants; vitality test and ICSI.
 - **Isolated teratozoospermia:** repeat in another lab; commonest cause idiopathic (fever, varicocele, stress, infection contribute); persistent and severe → ICSI or donor.
 
+---
+
+## 11. Varicocele: anatomy, laterality, damage
+
+- **Definition:** abnormal dilatation and tortuosity of the **pampiniform plexus** veins due to reflux.
+
+### Venous drainage of the testis
+- **Internal spermatic (testicular) veins:** plexus forms 1–3 veins at the deep ring; left into the **left renal vein at a right angle**, right obliquely into the IVC.
+- **External spermatic (cremasteric) veins** → inferior epigastric vein.
+- **Vasal (deferential) veins** → internal iliac (usually preserved).
+- **Gubernacular veins** → scrotal/external pudendal veins.
+- **Periarterial network (venae comitantes)** around the testicular artery.
+- These collaterals explain recurrence after high (retroperitoneal) ligation of the single internal spermatic vein.
+
+### Why left-sided
+1. Longer left vein entering the left renal vein at 90° – higher hydrostatic column/pressure; right enters the low-pressure IVC obliquely.
+2. Absent or incompetent valves.
+3. Left renal vein compression between SMA and aorta (nutcracker).
+4. Left testis hangs lower; **loaded sigmoid colon** may compress the vein.
+5. Left adrenal vein enters the renal vein opposite the gonadal vein – reflux of vasoactive adrenal metabolites (catecholamines) proposed.
+6. In adolescence testicular arterial inflow rises without proportional venous capacity.
+- In summary: reflux or compression of left-sided drainage.
+
+### Mechanisms of damage
+1. **Raised scrotal temperature** – loss of countercurrent heat exchange (testes normally 2–4 °C below core); reduced steroidogenic enzymes (17α-hydroxylase, 17,20-lyase); germ cell apoptosis.
+2. **Raised venous pressure**, hypoxia, stasis.
+3. **Oxidative stress (ROS)**, sperm DNA fragmentation.
+4. **Reflux of renal/adrenal metabolites** (catecholamines, prostaglandins).
+5. Hormonal: Leydig dysfunction (lower testosterone), Sertoli dysfunction.
+6. **Progressive and time-dependent** – volume falls and all semen parameters can worsen.
+
+- **Ultrasound criteria:** veins **>3 mm, blood-filled, reflux on Valsalva**. **Subclinical varicocele: never operate** (no fertility benefit).
+
+---
+
+## 12. Indications for varicocelectomy in adults
+
+### Infertility – all of
+1. **Clinical (palpable) varicocele**, not subclinical (grade II or above in azoospermia).
+2. **Abnormal semen** – more than one parameter; **oligoasthenozoospermia gives the best results**.
+3. **Normal or marginally raised FSH** (normal hormones; normal LH) – very high FSH = intrinsic defect.
+4. **Testicular discrepancy** (smaller testis on the varicocele side) supports benefit; normal testicular volume in azoospermia.
+5. **Documented infertility with a normal (or correctable) female partner.**
+6. **NOA with a clinical varicocele** – repair improves ART outcome.
+
+### Other indications (notebook: symptomatic patient and infertility)
+- **Pain** (dull dragging, affecting daily activity, chronic orchialgia, not relieved by scrotal support/analgesics) – pain relief not guaranteed (some is neuropathic).
+- **Hypogonadism / falling testosterone with ED** – repair can raise testosterone (newer, now accepted).
+- **Testicular hypotrophy** (>20% volume difference).
+- **Occupational** – military/police recruitment.
+- Cosmetic (large visible varicocele).
+
+### What repair achieves
+- Oligozoospermia can normalise; azoospermia can become oligozoospermia; retrieval chances rise even in azoospermia. **Natural pregnancy not necessarily achieved** – in azoospermia the aim is better ART outcomes.
+
+### Do not operate
+- Subclinical varicocele; **normal semen** (in an infertile man the varicocele may be incidental – look elsewhere; except for pain/hypotrophy); **turgid epididymis or abnormal/absent vas** (obstruction); very high FSH with tiny testes; abnormal female partner (unless treated); isolated low motility with good count.
+- **Bilateral:** both clinical (same grade) with deranged parameters → **both sides at the same sitting**, no interval needed – good microsurgical technique spares the artery (concern about an initial fall in count or artery injury does not apply). Never operate bilateral subclinical varicoceles.
+
+### Patient questions
+- **"Will I need surgery sooner or later?"** With a large grade III varicocele causing pain, infertility and a smaller testis – yes; waiting allows time-dependent damage (pain during sex or at night, falling volume, hypogonadism).
+- **"Will it cause impotence?"** Not directly in the near future; young men (even Klinefelter with testosterone 200–250 ng/dL) usually have good erections. Long-standing varicocele may lower testosterone and contribute to ED after 45–50 years; repair preserves testicular size and function.
+
+---
+
+## 13. Adolescent and paediatric varicocele
+
+- **No prophylactic varicocelectomy** for every adolescent varicocele.
+- **Two routine (absolute) indications:** (1) **testicular size discrepancy >20%** (≈2 mL or **1.5 SD**) on **scrotal ultrasound** (best method), persistent on repeat; (2) **abnormal semen** (if a sample can be given – usually from ≈14 years). Others (e.g. pain) are relative.
+- **12–14 years:** if he can give a sample, get one – abnormal → operate (also medico-legal proof). If not, a **very large (grade III/Sarteschi 4)** varicocele with marked pain or size discrepancy may be operated after counselling; grade II/III without these – wait for a sample.
+- **Any young patient:** semen analysis for medico-legal purposes; if abnormal, advise that surgery can improve fertility.
+- **7–8 years:** rare; serial USG every 3–6 months (same centre), examination, symptoms; operate only for hypotrophy or pain. Both testes are small in young children – differences hard to judge.
+- **<10 years:** USG abdomen and pelvis to exclude abdominal, renal or retroperitoneal mass → if negative, pure varicocele (asymptomatic, normal testis) → 3–6-monthly follow-up (examination, symptoms, USG Doppler).
+- **15-year-old incidental varicocele:** reassure, explain, follow; decide on **testicular size**, not semen. **(Correct:** the station quoted a size difference "more than 10%"; the accepted threshold is >20% (or >2 mL), persistent on serial ultrasound.**)**
+
+---
+
+## 14. Approaches to varicocelectomy
+
+| Approach | Level | Advantages | Disadvantages / recurrence |
+|---|---|---|---|
+| **Retroperitoneal (Palomo – open; laparoscopic)** | Above the deep ring (supra-inguinal), high ligation of internal spermatic vein(s) | Few veins; artery can be spared (or included in Palomo's mass ligation) | Misses external spermatic, gubernacular, periarterial (and vasal) collaterals → **recurrence 11–30%**; hydrocele 7–10% if lymphatics ligated |
+| **Inguinal (Ivanissevich)** | Inguinal canal after opening external oblique | Access to cord; external spermatic veins can be ligated | Muscle-cutting, more pain; recurrence higher without microscope |
+| **Subinguinal microsurgical (Goldstein/Marmar)** | Below the external ring | **Lowest recurrence (≈1–2%) and hydrocele (<1%)**; no muscle cutting; external spermatic, gubernacular, cremasteric collaterals tackled; testis can be delivered | More veins, smaller artery – needs microscope, Doppler, skill |
+| **Laparoscopic** | Retroperitoneal, transperitoneal | Bilateral through the same ports; adolescents/bilateral | GA, intraperitoneal risks; more recurrence and hydrocele unless lymphatic-sparing |
+| **Percutaneous embolisation (antegrade/retrograde)** | Internal spermatic vein via femoral/jugular vein | Outpatient, minimally invasive; useful for recurrence | Radiation; technical failure ≈10%; recurrence 4–27% |
+
+- Routes: supra-inguinal (retroperitoneal), inguinal, subinguinal, scrotal. Notebook list: open retroperitoneal (Palomo); laparoscopic retroperitoneal (both high recurrence); open inguinal; microscopic inguinal/subinguinal; interventional radiology (embolisation). Read the details of all the operations and of infertility.
+- **Best (with facilities): microsurgical subinguinal (Goldstein).**
+- **Subinguinal vs inguinal:** both microscopic; subinguinal meets more veins and a smaller, more branched artery but avoids opening the external oblique; preferred after previous inguinal surgery. Notebook: subinguinal recurs less because external spermatic, gubernacular and cremasteric veins can be tackled; inguinal cannot. **(Correct:** with the microscope the external spermatic (cremasteric) veins can also be ligated through the inguinal approach, and recurrence is similarly low; the subinguinal approach mainly avoids opening the external oblique, at the cost of more veins and a smaller, more branched artery.**)**
+- **Goldstein's original description:** subinguinal ligation of all pampiniform veins at the superficial ring and the cremasteric veins, and – after delivering the testis – the gubernacular and scrotal veins entering at the lower pole (testis delivery debated).
+- **Mass ligation without a microscope** (e.g. one side only) – not recommended; most surgeons prefer the operating microscope over loupes.
+- **Commonest complication of non-microsurgical repair: hydrocele.**
+
+---
+
+## 15. Microsurgical subinguinal varicocelectomy
+
+### Steps
+1. 2–3 cm transverse incision over the external ring; divide Camper's and Scarpa's fascia.
+2. Deliver the cord with a Babcock over a Penrose drain or tongue depressor (optionally deliver the testis for gubernacular and external spermatic veins).
+3. Open external and internal spermatic fasciae under the microscope (× 10–25).
+4. **Identify and preserve:** **testicular artery** (one or more), **vas with vasal artery and vein**, **cremasteric artery**, **lymphatics** (prevent hydrocele).
+5. **Ligate and divide all internal and external spermatic veins with a gap between ties** – tie **and cut**, not tie only (recanalisation/revascularisation causes recurrence).
+6. At the end only the vas with its vessels, testicular artery(ies), cremasteric artery and lymphatics remain.
+7. In the open retroperitoneal approach shown in class: hook the vein, cut it and see **back-flow from the distal (scrotal) end – confirms reflux**, useful in grade II to prove the diagnosis on table.
+
+### Identifying the artery (tackle all veins; spare as many lymphatics and arteries as possible)
+1. **Visual** – pulsation; often **behind/underneath the largest vein** (≈50%) – unreliable alone.
+2. **Micro-Doppler** (intra-operative 9–20 MHz probe).
+3. **Topical papaverine** – dilates the artery, shows pulsation; not in every pharmacy (mainly where cardiothoracic surgery is done).
+4. **Topical lignocaine (xylocaine)** – practical alternative; wait ≈2 min; artery and veins separate and are told apart by colour and pulsation.
+5. **Keep systolic and diastolic BP up** – post-anaesthesia hypotension stops pulsation.
+6. **Last resort – 31G needle prick** (notebook: "the radical way", not preferred): ligate obvious large veins first, then prick doubtful vessels – no bleeding = vein; pulsatile bleeding = artery (brief compression stops it). First pass **fine thread slings around each vessel on both sides** so a bleeding vessel can be found and controlled; then tie and cut the veins.
+- There may be **more than one artery**.
+
+---
+
+## 16. Follow-up and recurrence
+
+- **Semen at 3 months, then 6 months** (spermatogenesis ≈52–84 days). Oligozoospermia: first at 3 months, improvement continues to 6. Azoospermia: 3 and 6 months and up to **1 year** (effect may take 6–12 months) – a couple with sperm on biopsy may not wait → **IVF/ICSI in parallel** with frozen sperm, recheck ejaculate after a year.
+- **Can it worsen?** Yes – testicular artery ligation can turn oligozoospermia into azoospermia (hence microsurgery).
+- **Residual dilated veins on Doppler** may persist after a successful repair – compare with the pre-op Doppler.
+- Pain may persist (neuropathic) despite correct surgery.
+

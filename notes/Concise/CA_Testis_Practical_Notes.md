@@ -158,7 +158,7 @@
 2. Epididymo-orchitis (acute/chronic; e.g. after TURP).
 3. Torsion (acute), varicocele.
 4. Testicular tumour.
-5. TB, haematocele (with trauma), gumma, pyocele (rare).
+5. Tuberculosis (TB), haematocele (with trauma), gumma, pyocele (rare).
 
 - **Give two or three differentials, commonest first, and justify why each is less likely** — or the examiner rates you as an MBBS student.
 - **32–35-year-old, painless firm testicular swelling, transillumination negative, testis not separately felt:** first diagnosis **testicular tumour (GCT)**; key differential **tense tunica vaginalis hydrocele** (or chronic epididymo-orchitis). Lymphoma unlikely at this age; TB usually has epididymal involvement and sinuses.
@@ -482,6 +482,8 @@
 
 ## 17. Advanced NSGCT and chemotherapy
 
+First-line chemotherapy by IGCCCG:
+
 | Risk | Regimen | Cure (approx.) |
 |---|---|---|
 | Good | **3 × BEP** (or 4 × EP if bleomycin contraindicated) | 90–95% |
@@ -553,6 +555,8 @@
 ## 20. Follow-up and survivorship
 
 - **Most relapses occur in the first 2 years** — most intense follow-up then; continue to **5 years** (longer for late relapse/late toxicity).
+
+Typical schedule (EAU-based, simplified):
 
 | Year | Clinical exam + markers | Imaging |
 |---|---|---|
@@ -744,7 +748,7 @@
 - Differentials (commonest first): tense tunica vaginalis hydrocele; chronic epididymo-orchitis; testicular tumour (GCT; **lymphoma at this age**); old haematocele/gumma.
 - **LDH 478, β-hCG 4.78, AFP 1.28 (both normal).** **USG:** left testis 8 × 4 × 6 cm with a **5.3 × 4.8 × 4.4 cm** heterogeneous, partly ill-defined mass, reduced central and increased peripheral flow; right normal.
 - **CT:** chest normal; **left para-aortic node 2.1 × 1.9 cm** near the left renal artery origin indenting the left renal vein; left testis 7.9 × 7 × 5.8 cm with a non-enhancing area; varicocele; prominent testicular artery → cN2 (clinical stage II).
-- High inguinal orchidectomy → **DLBCL, non-GCB phenotype (Hans algorithm)** — the twist: older age, bulky nodes, normal AFP/hCG. R-CHOP ± CNS prophylaxis/contralateral testis RT with haematology.
+- High inguinal orchidectomy → **non-Hodgkin lymphoma, diffuse large B-cell type (DLBCL), non-GCB phenotype (Hans algorithm)** — the twist: older age, bulky nodes, normal AFP/hCG. R-CHOP ± CNS prophylaxis/contralateral testis RT with haematology.
 
 ### Case 5 — 28M unmarried labourer (BMI 38.5), outside orchidectomy, rising markers, growing mass after EP
 - Left swelling 6 months, left high inguinal orchidectomy elsewhere; ask size before and after, **whether the abdominal lump or testicular swelling came first**, **whether the swelling comes and goes with straining/position** (the two most-missed questions), surgical and HPE details; **UDT/orchidopexy**; **was semen analysis/sperm banking done?**

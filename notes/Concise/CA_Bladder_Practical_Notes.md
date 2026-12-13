@@ -194,7 +194,7 @@
 | 3 | Atypical urothelial cells (AUC) |
 | 4 | Suspicious for HGUC (SHGUC) |
 | 5 | High-grade urothelial carcinoma (HGUC) |
-| 6 | Low-grade urothelial neoplasm |
+| 6 | Low-grade urothelial neoplasm (LGUN) |
 | 7 | Other malignancies (primary and secondary) |
 
 - **Criteria:** N/C ratio, hyperchromasia, irregular coarse/clumped chromatin, irregular nuclear membrane. **AUC** = N/C >0.5 plus one other feature. **SHGUC/HGUC** = N/C ≥0.7 with moderate–severe hyperchromasia plus ≥1 other feature; **HGUC needs ≥5–10 such cells**, fewer = SHGUC. (Correct: a student applied N/C 0.5 to all categories; the 0.7 threshold applies to SHGUC and HGUC.)
@@ -791,7 +791,7 @@
   - **Hydronephrosis: GFR <60 → PCN → monitor → if GFR >60, cisplatin-based chemo** ("not a very wishful option, but done often").
 - **Borderline CrCl 40–60:** faculty — not an absolute contraindication; with the nephrologist use GC. Split-dose cisplatin called "wrong" by one faculty and suggested by another. (Correct: split-dose cisplatin for CrCl 40–60 is used and was allowed in NIAGARA (CrCl ≥40); recognised but less evidence-based compromise; EAU: CrCl 50–60 case by case.)
 - **Cisplatin needs fast hydration (≈1 L/h)**, so cardiac function must be good. **Hearing loss** matters because of ototoxicity and vestibular toxicity (difficulty walking).
-- **If cisplatin-ineligible:** other chemo options, or surgery followed by adjuvant therapy.
+- **If cisplatin-ineligible:** other chemo options, or surgery followed by adjuvant chemo.
 
 ---
 
@@ -841,7 +841,7 @@
 
 - **Many centres dissect to the ureteric crossing + presacral** (≈80–85% of the bladder's nodal drainage). **Model answer:** *"My institutional protocol is a bilateral LND up to the ureteric crossing (external iliac, internal iliac, obturator and presacral nodes); if nodes are enlarged, up to the aortic bifurcation."* Extent can be decided on intra-operative findings.
 - **Evidence:** **SWOG S1011 RCT** and **LEA trial** — standard bilateral LND is enough; routine extended LND gives no DFS/OS benefit and more morbidity, but better staging. One class taught equal OS but ≈15% better RFS with extended/super-extended, and called extended the template "most commonly recommended". (Correct: outdated; LEA (2019) and SWOG S1011 (2024/25) showed no significant benefit; standard bilateral LND is adequate.)
-- **Node count:** no consensus; ≥≈16 acceptable; <10 risks understaging.
+- **Node count:** no consensus; ≈16 or more acceptable; <10 risks understaging.
 
 ### ERAS (enhanced recovery after surgery)
 - Fast-track protocol with pre-op, anaesthetic and post-op components; read the EAU/European Urology papers on ERAS in RC.
@@ -869,7 +869,7 @@
 - **Contraindications to continent/orthotopic diversion:**
   - **Bladder neck/urethral involvement; diffuse CIS (prostatic urethra); positive urethral margin.** **Prostatic stromal involvement alone is no longer an absolute contraindication; a positive apical/urethral margin is.**
   - **Impaired renal function:** creatinine >2 mg/dL / GFR <35–40 as taught; class also quoted creatinine **>2.5** (reabsorption → metabolic acidosis → cardiac and other complications). (Correct: EAU uses eGFR <≈50–60 mL/min or creatinine >≈1.7 mg/dL (150 µmol/L).)
-  - Severe hepatic dysfunction; **prior pelvic radiotherapy**; **IBD**, Crohn's, short bowel, ileal diverticular disease; incompetent external sphincter.
+  - Severe hepatic dysfunction; **prior pelvic radiotherapy**; **inflammatory bowel disease (IBD)**, Crohn's, short bowel, ileal diverticular disease; incompetent external sphincter.
   - **Unwilling/unable to do CIC, poor manual dexterity**, cognitive impairment; poor motivation; old, frail. **No fixed age limit.**
 - **Why not a neobladder at 74 with rising creatinine:** more metabolic load (chronic retention, more reabsorption → metabolic acidosis → worsening renal function). Neobladder suits young, motivated patients willing to do CIC. Prostatic involvement also rules it out.
 - **Simple T2 tumour:** decide on age, renal function and patient choice; you may say "institutional protocol / my expertise" for a conduit, but know the QoL data.
