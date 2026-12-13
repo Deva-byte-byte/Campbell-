@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urology practical notes</title>
+<meta name="claude:search" content="An interactive reader for a urology practical-exam book in 21 chapters, with every chapter and section labelled by its page number in the printed PDF. Readers jump by chapter, section or page number, search the whole book, fold sections and highlight text. A clean study-notes reader, like an e-book with a page-numbered contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f2);--mut:light-dark(#5b5f6b,#a3a6b8);--acc:light-dark(#1d2bd8,#8f9bff);--line:light-dark(#dcdee6,#2a2c40);--side:light-dark(#f3f4f8,#141626);--hl:light-dark(#ffe46b,#6b5a00);--find:light-dark(#b9f0d6,#11563a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px max(16px,2vw);border-bottom:1px solid var(--line);background:var(--bg)}
+header h1{font:600 20px/1.1 Spectral,Georgia,serif;margin:0 auto 0 0;white-space:nowrap}
+#menuBtn{display:none}
+.ctl{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 12px;font-size:16px}
+#q{width:min(280px,60vw)}
+#pg{width:96px}
+.btn{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--side);padding:0 14px;font-weight:600}
+.btn.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:0}
+nav{overflow-y:auto;background:var(--side);border-right:1px solid var(--line);padding:8px 0}
+nav a{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:6px;padding:9px 16px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3;min-height:44px;align-items:center}
+nav a:hover{background:var(--bg)}
+nav a.cur{background:var(--acc);color:#fff}
+nav a .n{color:inherit;opacity:.6;font-weight:600}
+nav a .p{font-size:13px;opacity:.75;white-space:nowrap}
+#view{overflow-y:auto;scroll-padding-top:16px}
+#doc{max-width:860px;margin:0 auto;padding:24px max(16px,4vw) 80px}
+#doc>.head h2{font:600 clamp(30px,4vw,44px)/1.08 Spectral,Georgia,serif;margin:0 0 6px;border:0}
+#doc>.head .range{color:var(--mut);margin:0 0 14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px;padding:0;list-style:none}
+.toc a{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink);text-decoration:none;font-size:14px;min-height:36px}
+.toc a b{color:var(--acc);font-weight:700;white-space:nowrap}
+.sec{border-top:1px solid var(--line);padding-top:6px;margin-top:10px}
+.sec>h2{font:600 22px/1.25 Spectral,Georgia,serif;margin:8px 0;cursor:pointer;display:flex;gap:10px;align-items:baseline;border:0;padding:0}
+.sec>h2::before{content:"▾";color:var(--mut);font-size:15px;transition:transform .15s}
+.sec.shut>h2::before{transform:rotate(-90deg)}
+.sec.shut>.body{display:none}
+.pgb{margin-left:auto;font:700 13px/1 Inter,sans-serif;color:var(--acc);white-space:nowrap;border:1px solid var(--acc);border-radius:6px;padding:4px 7px}
+.body h3{font-size:17px;margin:16px 0 4px}
+.body h4{font-size:16px;margin:12px 0 2px}
+.body p{margin:6px 0}
+.body ul,.body ol{padding-left:22px;margin:4px 0}
+.body li{margin:3px 0}
+.body hr{display:none}
+.body blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid var(--acc);background:var(--side);border-radius:0 8px 8px 0}
+.tw{overflow-x:auto;margin:10px 0}
+.body table{border-collapse:collapse;width:100%;font-size:15px}
+.body th,.body td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.body th{background:var(--side)}
+mark.hl{background:var(--hl);color:inherit;border-radius:2px;cursor:pointer}
+mark.fd{background:var(--find);color:inherit}
+#panel{position:fixed;inset:var(--hh,64px) 0 0 auto;width:min(440px,100%);background:var(--bg);border-left:1px solid var(--line);box-shadow:-8px 0 24px rgb(0 0 0/.12);overflow-y:auto;padding:16px;display:none;z-index:5}
+#panel.open{display:block}
+#panel h3{margin:0 0 10px;font:600 20px Spectral,Georgia,serif;display:flex;justify-content:space-between;align-items:center}
+.res{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:10px 4px}
+.res:hover{background:var(--side)}
+.res .w{font-size:13px;color:var(--mut)}
+.res .w b{color:var(--acc)}
+.res .s{font-size:15px}
+#hlBtn{position:fixed;display:none;z-index:9;height:40px;padding:0 14px;border-radius:8px;border:0;background:var(--acc);color:#fff;font-weight:700;box-shadow:0 4px 14px rgb(0 0 0/.25)}
+#load{padding:40px;color:var(--mut)}
+@media(max-width:860px){
+ #menuBtn{display:inline-block}
+ main{grid-template-columns:minmax(0,1fr)}
+ nav{position:fixed;inset:var(--hh,64px) auto 0 0;width:min(320px,88vw);z-index:6;display:none;box-shadow:8px 0 24px rgb(0 0 0/.15)}
+ nav.open{display:block}
+ header h1{font-size:18px}
+}
+@media(max-width:600px){.body table{font-size:13px}#q{width:100%;order:5;flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+ <button id="menuBtn" class="btn" aria-label="Chapters">Chapters</button>
+ <h1>Urology practical notes</h1>
+ <input id="q" class="ctl" type="search" placeholder="Search the book" aria-label="Search the book">
+ <input id="pg" class="ctl" type="number" min="1" placeholder="Page" aria-label="Go to page">
+ <button id="hlList" class="btn">Highlights</button>
+</header>
+<main>
+ <nav id="nav" aria-label="Chapters"></nav>
+ <div id="view"><div id="doc"><p id="load">Loading the book…</p></div></div>
+</main>
+</div>
+<aside id="panel" aria-live="polite"></aside>
+<button id="hlBtn">Highlight</button>
+<script>
+{
+const $=s=>document.querySelector(s);
+const nav=$('#nav'),doc=$('#doc'),view=$('#view'),panel=$('#panel'),hlBtn=$('#hlBtn');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let CH=[],cur=null,index=null;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let HL=store.get('uro-hl',[]);
+const hdr=document.querySelector('header');const hro=new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px'));hro.observe(hdr);
+
+async function boot(){
+  const r=await fetch('chapters.json');
+  const rd=r.body.getReader();let got=0,parts=[];
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;doc.innerHTML='<p id="load">Loading the book… '+(got/1048576).toFixed(1)+' MB</p>'}
+  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  CH=JSON.parse(new TextDecoder().decode(buf));
+  $('#pg').max=CH[CH.length-1].end;
+  nav.innerHTML=CH.map(c=>`<a href="#${c.id}" data-id="${c.id}"><span class="n">${c.n||''}</span><span>${esc(c.title)}</span><span class="p">p. ${c.page}–${c.end}</span></a>`).join('');
+  window.addEventListener('hashchange',route);
+  route();
+}
+function route(){
+  const h=location.hash.slice(1);
+  const c=CH.find(c=>c.id===h)||CH.find(c=>c.id===store.get('uro-last',''))||CH[0];
+  if(!cur||cur.id!==c.id)render(c);
+  nav.classList.remove('open');
+}
+function render(c,then){
+  cur=c;store.set('uro-last',c.id);
+  for(const a of nav.children)a.classList.toggle('cur',a.dataset.id===c.id);
+  const d=document.createElement('div');d.innerHTML=c.html;
+  // group into sections by h2
+  const out=document.createElement('div');let sec=null,body=null,pre=document.createElement('div');pre.className='body';
+  for(const n of [...d.childNodes]){
+    if(n.nodeName==='H2'){
+      const meta=c.secs.find(s=>s.id===n.id)||{p:c.page};
+      sec=document.createElement('section');sec.className='sec';sec.id=n.id;sec.dataset.p=meta.p;
+      n.removeAttribute('id');n.insertAdjacentHTML('beforeend',`<span class="pgb">p. ${meta.p}</span>`);
+      body=document.createElement('div');body.className='body';sec.append(n,body);out.append(sec);
+    }else (body||pre).append(n);
+  }
+  for(const t of out.querySelectorAll('table')){const w=document.createElement('div');w.className='tw';t.replaceWith(w);w.append(t)}
+  doc.innerHTML=`<div class="head"><h2>${c.n?'Chapter '+c.n+': ':''}${esc(c.title)}</h2><p class="range">Pages ${c.page}–${c.end}</p></div>
+  <div class="tools"><button class="btn" id="fold">Collapse all</button><button class="btn" id="unfold">Expand all</button></div>
+  <ul class="toc">${c.secs.map(s=>`<li><a href="#${c.id}" data-s="${s.id}"><b>p. ${s.p}</b>${esc(s.t)}</a></li>`).join('')}</ul>`;
+  if(pre.childNodes.length)doc.append(pre);
+  doc.append(out);
+  applyHL();
+  view.scrollTop=0;
+  if(then)then();
+}
+function gotoSec(id){const s=document.getElementById(id);if(!s)return;s.classList.remove('shut');s.scrollIntoView({block:'start'})}
+doc.addEventListener('click',e=>{
+  const a=e.target.closest('.toc a');if(a){e.preventDefault();gotoSec(a.dataset.s);return}
+  const h=e.target.closest('.sec>h2');if(h&&!getSelection().toString()){h.parentElement.classList.toggle('shut');return}
+  if(e.target.id==='fold')doc.querySelectorAll('.sec').forEach(s=>s.classList.add('shut'));
+  if(e.target.id==='unfold')doc.querySelectorAll('.sec').forEach(s=>s.classList.remove('shut'));
+  const m=e.target.closest('mark.hl');if(m&&!getSelection().toString())removeHL(m);
+});
+$('#menuBtn').onclick=()=>nav.classList.toggle('open');
+
+// go to page
+function gotoPage(p){
+  const c=CH.find(c=>p>=c.page&&p<=c.end);if(!c)return;
+  const s=[...c.secs].reverse().find(s=>s.p<=p);
+  const go=()=>{if(s)gotoSec(s.id)};
+  if(cur.id!==c.id){history.replaceState(null,'','#'+c.id);render(c,go)}else go();
+}
+$('#pg').addEventListener('keydown',e=>{if(e.key==='Enter'){const p=+e.target.value;if(p)gotoPage(p)}});
+$('#pg').addEventListener('change',e=>{const p=+e.target.value;if(p)gotoPage(p)});
+
+// search
+function buildIndex(){
+  index=[];
+  for(const c of CH){
+    const d=document.createElement('div');d.innerHTML=c.html;let s={id:'',t:c.title,p:c.page,txt:''};
+    const push=()=>{if(s.txt.trim())index.push({c,...s})};
+    for(const n of d.children){
+      if(n.nodeName==='H2'){push();const m=c.secs.find(x=>x.id===n.id)||{};s={id:n.id,t:m.t||n.textContent,p:m.p||c.page,txt:''}}
+      else s.txt+=' '+n.textContent;
+    }
+    push();
+  }
+}
+let qT;
+$('#q').addEventListener('input',e=>{clearTimeout(qT);qT=setTimeout(()=>search(e.target.value.trim()),200)});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';panel.classList.remove('open')}});
+function search(q){
+  if(q.length<2){panel.classList.remove('open');return}
+  if(!index)buildIndex();
+  const ql=q.toLowerCase(),res=[];
+  for(const s of index){
+    const tl=s.txt.toLowerCase();let i=tl.indexOf(ql),k=0;
+    while(i>-1&&k<3){res.push({s,i});k++;i=tl.indexOf(ql,i+ql.length)}
+    if(res.length>300)break;
+  }
+  panel.innerHTML=`<h3>${res.length>=300?'300+':res.length} result${res.length===1?'':'s'}<button class="btn" id="pclose">Close</button></h3>`+res.map((r,j)=>{
+    const a=Math.max(0,r.i-70),t=r.s.txt;
+    const snip=esc(t.slice(a,r.i))+'<mark class="fd">'+esc(t.slice(r.i,r.i+q.length))+'</mark>'+esc(t.slice(r.i+q.length,r.i+q.length+90));
+    return `<button class="res" data-j="${j}"><div class="w"><b>p. ${r.s.p}</b> · ${esc(r.s.c.title)} · ${esc(r.s.t)}</div><div class="s">…${snip}…</div></button>`}).join('');
+  panel.classList.add('open');
+  panel.onclick=e=>{
+    if(e.target.id==='pclose'){panel.classList.remove('open');return}
+    const b=e.target.closest('.res');if(!b)return;const r=res[+b.dataset.j];
+    const go=()=>{gotoSec(r.s.id);findMark(r.s.id,q)};
+    if(cur.id!==r.s.c.id){history.replaceState(null,'','#'+r.s.c.id);render(r.s.c,go)}else go();
+    if(innerWidth<860)panel.classList.remove('open');
+  };
+}
+function findMark(secId,q){
+  doc.querySelectorAll('mark.fd').forEach(m=>m.replaceWith(...m.childNodes));
+  const root=document.getElementById(secId)||doc;const ql=q.toLowerCase();
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n,first=null;
+  const hits=[];while(n=w.nextNode()){if(n.data.toLowerCase().includes(ql))hits.push(n)}
+  for(const n of hits){let t=n;for(;;){const i=t.data.toLowerCase().indexOf(ql);if(i<0)break;const r=t.splitText(i);t=r.splitText(q.length);const m=document.createElement('mark');m.className='fd';r.replaceWith(m);m.append(r);first=first||m}}
+  if(first)first.scrollIntoView({block:'center'});
+}
+
+// highlights
+function selRange(){const s=getSelection();if(!s.rangeCount||s.isCollapsed)return null;const r=s.getRangeAt(0);if(!doc.contains(r.commonAncestorContainer))return null;return r}
+document.addEventListener('selectionchange',()=>{
+  const r=selRange();if(!r){hlBtn.style.display='none';return}
+  const b=r.getBoundingClientRect();hlBtn.style.display='block';
+  hlBtn.style.top=Math.max(70,b.top-48)+'px';hlBtn.style.left=Math.min(innerWidth-120,Math.max(8,b.left))+'px';
+});
+hlBtn.addEventListener('mousedown',e=>e.preventDefault());
+hlBtn.onclick=()=>{
+  const r=selRange();if(!r)return;
+  const w=document.createTreeWalker(r.commonAncestorContainer.nodeType===3?r.commonAncestorContainer.parentNode:r.commonAncestorContainer,NodeFilter.SHOW_TEXT);
+  const nodes=[];let n;while(n=w.nextNode())if(r.intersectsNode(n))nodes.push(n);
+  for(let t of nodes){
+    let a=t===r.startContainer?r.startOffset:0,z=t===r.endContainer?r.endOffset:t.length;if(z<=a||!t.data.slice(a,z).trim())continue;
+    if(z<t.length)t.splitText(z);if(a>0)t=t.splitText(a);
+    const sec=t.parentElement.closest('.sec');
+    const m=document.createElement('mark');m.className='hl';t.replaceWith(m);m.append(t);
+    HL.push({ch:cur.id,sec:sec?sec.id:'',t:t.data,at:Date.now()});
+  }
+  store.set('uro-hl',HL);getSelection().removeAllRanges();hlBtn.style.display='none';
+};
+function applyHL(){
+  for(const h of HL.filter(h=>h.ch===cur.id)){
+    const root=(h.sec&&document.getElementById(h.sec))||doc;
+    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+    while(n=w.nextNode()){if(n.parentElement.closest('mark.hl'))continue;const i=n.data.indexOf(h.t);if(i>-1){let t=n;if(i+h.t.length<t.length)t.splitText(i+h.t.length);if(i>0)t=t.splitText(i);const m=document.createElement('mark');m.className='hl';t.replaceWith(m);m.append(t);break}}
+  }
+}
+function removeHL(m){
+  const sec=m.closest('.sec'),t=m.textContent;
+  const k=HL.findIndex(h=>h.ch===cur.id&&h.t===t&&h.sec===(sec?sec.id:''));if(k>-1)HL.splice(k,1);
+  store.set('uro-hl',HL);m.replaceWith(...m.childNodes);
+}
+$('#hlList').onclick=()=>{
+  const items=[...HL].sort((a,b)=>b.at-a.at);
+  panel.innerHTML=`<h3>Highlights (${items.length})<button class="btn" id="pclose">Close</button></h3>`+(items.length?items.map((h,j)=>{
+    const c=CH.find(c=>c.id===h.ch),s=c&&c.secs.find(s=>s.id===h.sec);
+    return `<button class="res" data-j="${j}"><div class="w"><b>p. ${s?s.p:c?c.page:''}</b> · ${esc(c?c.title:'')}${s?' · '+esc(s.t):''}</div><div class="s">${esc(h.t)}</div></button>`}).join(''):'<p>Select any text and press Highlight. Tap a highlight to remove it. Highlights stay in this browser.</p>');
+  panel.classList.add('open');
+  panel.onclick=e=>{
+    if(e.target.id==='pclose'){panel.classList.remove('open');return}
+    const b=e.target.closest('.res');if(!b)return;const h=items[+b.dataset.j],c=CH.find(c=>c.id===h.ch);if(!c)return;
+    const go=()=>{gotoSec(h.sec);const m=[...doc.querySelectorAll('mark.hl')].find(m=>m.textContent===h.t);if(m)m.scrollIntoView({block:'center'})};
+    if(cur.id!==c.id){history.replaceState(null,'','#'+c.id);render(c,go)}else go();
+    if(innerWidth<860)panel.classList.remove('open');
+  };
+};
+boot().catch(()=>{doc.innerHTML='<p id="load">The book could not be loaded. Reload the page to try again.</p>'});
+}
+</script>
+</body>
+</html>
