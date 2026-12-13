@@ -259,7 +259,7 @@
 | Higher infection, rectal bleeding | Needs SA/GA (or LA free-hand), higher AUR risk, longer learning curve |
 | Most Indian institutes (and Tata) do TRUS | Template/stepper systems ≈₹1.5 crore; template vs free-hand vs cognitive fusion |
 
-- Recent trials/meta-analyses: **infection may be similar** with good prophylaxis, so you need not always vouch for TP; EAU now prefers TP, many UK centres moved to TP. After TP biopsy, several studies show **difficult apical dissection at RP**.
+- Recent trials/meta-analyses: **infection may be similar** with good prophylaxis, so TP is not mandatory; EAU now prefers TP, many UK centres moved to TP. After TP biopsy, several studies show **difficult apical dissection at RP**.
 - **Practice:** infection is marginally lower with TP, but many institutes do TRUS-guided systematic plus targeted biopsy.
 - **Finger-guided biopsy:** only for a clearly metastatic, hard, fixed gland to save cost; standard is TRUS-guided. PSA >100 → TRUS biopsy with **limited cores** (no need of 12), finger-guided also possible; biopsy only confirms and documents cancer (and looks for NE component).
 
@@ -373,7 +373,7 @@
 | **FDG PET** | Very limited |
 | **PSMA PET-CT** | One-stop staging: prostate, nodes, SV, bone, marrow, viscera; restaging at BCR |
 
-### PSMA PET-CT is the answer
+### PSMA PET-CT: investigation of choice
 - In India PSMA now costs about the same as CT + bone scan and decisions are based on it: **Ga-68 PSMA PET-CT is the staging investigation of choice**.
 - **proPSMA:** accuracy **92% vs 65%** for CT + bone scan in high risk; fewer equivocal results, less radiation.
 - Bone scan shows only bone (osteoblastic reaction), misses marrow and lytic lesions, needs CT for nodes/viscera. **Bone scan vs PSMA: sensitivity 73% vs 96%, specificity 84% vs 98%.**
@@ -396,7 +396,7 @@
 - **False negatives:** **purely lytic metastases without an osteoblastic rim (RCC, myeloma)**, **early marrow-only deposits**; the metastasis type (lytic vs blastic) depends on the primary.
 - **Bone pain with PSA >100** → expect extensive osteoblastic metastases on the bone scan.
 
-### Why not FDG PET (answer in two lines)
+### Why not FDG PET
 1. **Mostly slow-growing cancer with low glucose metabolism** → low, equivocal uptake; inflammation also takes up FDG.
 2. **FDG is excreted in urine**; the **prostatic urethra carries FDG-laden urine** under the bladder, and PET's limited resolution can't separate it from a prostatic lesion. Before PSMA it was used and sometimes showed the focus; now not routine.
 - Add FDG **only for a considerable neuroendocrine/small-cell component**, PSMA-negative disease, or Gleason 9–10 with low PSA and PSMA-negative lesions; also for an unknown primary. FDG PET with florid metastases → no need to repeat with PSMA; if it doesn't match PSA/biopsy, do PSMA.
@@ -455,7 +455,7 @@
 ## 12. Localised disease: counselling for surgery vs radiotherapy
 
 ### Principles
-- *"You are not a surgeon who operates; you are a physician who specialises in surgery and treats the patient as a whole."*
+- Treat the patient as a whole, not only the prostate.
 - Localised intermediate/high risk: **present RP and RT (with ADT) as equally effective** (ProtecT), explain side-effect profiles, **let the patient choose**; ideally **refer to the radiation oncologist** (and MDT). Neither is presented as the first choice without comparison.
 - **Break the diagnosis with empathy**, not by opening with "bad news".
 
@@ -781,7 +781,7 @@
 - **CGA vulnerable:** **ADT + ARPI**, correct deficits (nutrition, physiotherapy), reassess at 3 months; docetaxel can be added within 3 months if fit (as in trials).
 - **CGA frail:** **ADT alone**.
 - **Approximate median survival:** ADT alone ≈30 months → ADT + docetaxel ≈40 → triplet ≈60 months.
-- **Short-case answer:** *"High-volume mHSPC; I would assess fitness for triplet therapy; if fit, ADT (any of three options) + docetaxel + abiraterone; plus calcium/vitamin D, DEXA, dental check, alpha-blocker for LUTS, and discuss genetic testing."*
+- **Short-case plan (high-volume mHSPC):** assess fitness for triplet therapy; if fit, ADT (any of three options) + docetaxel + abiraterone; plus calcium/vitamin D, DEXA, dental check, alpha-blocker for LUTS, and genetic testing discussed.
 
 ---
 
@@ -841,7 +841,7 @@
 - **Castration:** **orchiectomy** (hours; only with **histology** — **prostate biopsy with frozen section** under the same anaesthesia as spinal surgery) or **degarelix** (48–72 hours) if no biopsy yet. **Never an agonist alone.** Bicalutamide 150 mg if nothing else is affordable.
 - **MRI decides:** **spinal instability → decompression + stabilisation**; **epidural soft-tissue mass with stable spine → RT** (± surgery). If power plateaus after orchiectomy, decompression/stabilisation still needed.
 - **Prognosis for limb recovery guarded**; tell the family.
-- Back pain with spinal metastases but **no deficit and no compression on MRI**: no dexamethasone or spinal referral; any ADT (even agonist with cover). **Always volunteer "no neurological deficit".** Also bisphosphonate after dental check (osteoporosis on X-ray), calcium, vitamin D.
+- Back pain with spinal metastases but **no deficit and no compression on MRI**: no dexamethasone or spinal referral; any ADT (even agonist with cover). **Always record "no neurological deficit".** Also bisphosphonate after dental check (osteoporosis on X-ray), calcium, vitamin D.
 
 ### Retention/severe LUTS in metastatic disease
 - **Alpha-blocker** (may work less well but try) + **immediate castration**.
@@ -970,7 +970,7 @@
 ### The RP specimen (OSCE station)
 - **Describe fully without waiting:** roughly **triangular/conical specimen, apex downwards** (apex to one side in lateral view), **paired tubular structures at the base (SVs ± vasa)**, separately labelled **fibrofatty tissue with nodes** → **RP with bilateral ePLND**.
 - **Indication:** clinically **localised (and selected locally advanced) cancer, life expectancy >10 years**, intermediate and high risk (any NCCN subgroup); low risk usually AS; ePLND not needed in low risk.
-- Expected follow-on answers: ePLND boundaries/templates and no frozen section (section 13), ProtecT, AS protocol, pN1 options and post-op RT timing (section 16).
+- Related topics: ePLND boundaries/templates and no frozen section (section 13), ProtecT, AS protocol, pN1 options and post-op RT timing (section 16).
 - **Testosterone therapy after cured prostate cancer**: no proven link between TRT and developing prostate cancer.
 
 ### Large benign gland
