@@ -413,7 +413,7 @@
 - **Diagnosis Ga-68 PSMA** (positron emitter); **therapy Lu-177 PSMA** (beta emitter; high local dose after binding and internalisation → cell death). **Post-treatment Lu-177 scan** confirms uptake in all lesions.
 - **Indication:** mainly **PSMA-avid mCRPC** (VISION, TheraP; PSMAfore before taxane).
 - Response is seen in skeletal, nodal (supraclavicular, mediastinal) and pelvic disease over successive cycles; extensive skeletal disease responds slowly → **counsel for at least 4 cycles** before judging.
-- **Actinium-225 (Ac-225) PSMA** (alpha emitter), available in India: **one cycle ≈ four Lu-177 cycles** (approximate); more xerostomia; PSA can fall dramatically after one cycle. PSA reflects disease burden.
+- **Actinium-225 (Ac-225) PSMA** (alpha emitter), available in India: **more potent per cycle than Lu-177** (short-range, high-energy alpha particles); more xerostomia; PSA can fall dramatically after one cycle. PSA reflects disease burden.
 
 ### Renal function without contrast (side question)
 - Raised creatinine, no contrast CT: **Tc-99m EC (ethylenedicysteine) or MAG3 renogram** (tubular agents; better than DTPA at creatinine 5–6) for **obstruction and urine leak**; **DMSA** for **pyelonephritis, abscess, scars**. Contrast CT shows vascularity/enhancement, not function; split function needs a renogram (e.g. **DTPA renogram** for a poorly functioning kidney before deciding on stenting).
@@ -626,7 +626,6 @@
 - **Why not RP in metastatic/unresectable disease:** R0 not achievable, rectal injury risk, no survival benefit.
 - **Why not RT alone in the very old/node-positive:** doesn't change OS here, GU/GI toxicity, optimal dose may not be deliverable; ADT ± abiraterone is the backbone.
 - **Life expectancy >5 years (high/very high risk):** ADT + EBRT (± brachy boost) ± docetaxel in selected patients; or EBRT + brachy + ADT; or RP + PLND (NCCN). **<5 years:** observation, ADT alone or EBRT.
-- **Approximate figures (not validated):** RT alone ≈35% cancer-free at 5 years, RP alone ≈65%, multimodal 80–90%.
 - **SPCG-15** (Scandinavian phase 3, recruiting): **RP (± early salvage/salvage RT) vs RT + neoadjuvant/adjuvant ADT** in **T3–T4 N0**; results ≈2029–30. **No head-to-head RCT yet**, so both are offered.
 
 ### Practical scenarios
