@@ -185,7 +185,7 @@
 
 ## 6. Diagnostic criteria
 
-- **Diagnosis needs 1 major + 2 minor criteria** (2 major and 4 minor criteria in all).
+- **Diagnosis: any 1 major criterion confirms GUTB; without one, ≥2 minor criteria make it probable** (2 major and 4 minor criteria in all).
 
 | Major | Minor |
 |---|---|
