@@ -9,8 +9,9 @@ import os, re, sys, subprocess, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
-MD = os.path.join(NOTES, 'Pratik_Shah_Supplement.md')
-PDF = os.path.join(NOTES, 'Pratik_Shah_Supplement.pdf')
+CLEAN = os.environ.get('PS_CLEAN') == '1'
+MD = os.path.join(NOTES, 'Pratik_Shah_Clean.md' if CLEAN else 'Pratik_Shah_Supplement.md')
+PDF = os.path.join(NOTES, 'Pratik_Shah_Clean.pdf' if CLEAN else 'Pratik_Shah_Supplement.pdf')
 
 # reuse the helpers without running build_book's main code
 src = open(os.path.join(ROOT, 'tools', 'build_book.py')).read().split('\nchapters = []')[0]
@@ -42,6 +43,13 @@ for n, t, body in chapters:
 def front(start):
     rows = '\n'.join('<tr><td>Chapter %d</td><td>%s</td><td>%d</td></tr>' % (n, t, sp)
                      for (n, t, _), sp in zip(chapters, start))
+    head = ("<div class='title'><h1>Dr Pratik Shah's Notes – Clean Supplement</h1>"
+            "<p>MCh / DNB Urology practical exam</p>"
+            "<p>Concise: every point kept in bullets and tables, repetition removed, only the correct facts</p>"
+            "<p>The Pratik Shah points that are not in the Clean book. Under each chapter title: the matching Clean book pages and Dr Pratik Shah's own book pages</p></div>") if CLEAN else None
+    if head:
+        return (head + "<div class='toc'><h2 style='page-break-before:avoid'>Contents</h2><table><thead><tr><th>No.</th>"
+                "<th>Chapter</th><th>Page</th></tr></thead><tbody>%s</tbody></table></div>" % rows)
     return ("<div class='title'><h1>Dr Pratik Shah's Notes – Supplement</h1>"
             "<p>MCh / DNB Urology practical exam</p>"
             "<p>Only the points that are NOT already in the Urology Practical Exam Notes "
