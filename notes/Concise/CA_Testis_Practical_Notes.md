@@ -482,7 +482,7 @@
 
 ## 17. Advanced NSGCT and chemotherapy
 
-First-line chemotherapy by IGCCCG:
+- **First-line chemotherapy by IGCCCG:**
 
 | Risk | Regimen | Cure (approx.) |
 |---|---|---|
@@ -556,7 +556,7 @@ First-line chemotherapy by IGCCCG:
 
 - **Most relapses occur in the first 2 years** — most intense follow-up then; continue to **5 years** (longer for late relapse/late toxicity).
 
-Typical schedule (EAU-based, simplified):
+- **Typical schedule (EAU-based, simplified):**
 
 | Year | Clinical exam + markers | Imaging |
 |---|---|---|
