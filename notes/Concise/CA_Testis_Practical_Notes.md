@@ -609,3 +609,78 @@
 - **Secondaries:** prostate, lung, melanoma, kidney, colon — late stage, bilateral.
 
 ---
+
+## 23. Torsion testis: history, diagnosis and imaging
+
+### History and examination (14-year-old with acute scrotal pain as the model)
+- **Exact time of onset** (the clock starts here — 6-hour viability window); sudden, severe, constant pain, often during sleep, exercise or play, radiating to the groin/lower abdomen; nausea and vomiting (typical in torsion, uncommon in epididymo-orchitis); swelling and redness since the pain began.
+- **Negatives:** no fever, dysuria, frequency, discharge, recent mumps/parotitis, UTI, instrumentation (epididymo-orchitis/orchitis); no direct trauma (testicular rupture, haematocele); no swelling with coughing/straining, no constipation (obstructed inguinal hernia); no previous scrotal swelling (tumour presenting with haemorrhage).
+- **General:** in pain, tachycardia; afebrile or low-grade fever; abdomen soft; look for an inguinal hernia and an **empty hemiscrotum** (torsion of an undescended testis).
+- **Bedside first steps:** analgesia, explain to the parents; examine the **normal side first**, then the affected side gently.
+- **Local:** swollen red hemiscrotum; **high-riding testis with horizontal lie**, exquisitely tender; **cremasteric reflex absent**; **Prehn's sign negative** (elevation does not relieve pain).
+- **Differentials (commonest first at this age):** testicular torsion; torsion of the appendix testis (blue-dot sign, upper-pole pain); acute epididymo-orchitis; obstructed inguinal hernia; trauma; idiopathic scrotal oedema, Henoch–Schönlein purpura (younger children).
+
+### Key facts
+- **Bimodal age:** neonatal (**extravaginal** — whole tunica and cord twist above the tunica, usually prenatal) and peripubertal (**intravaginal** — **bell-clapper deformity**: high investment of the tunica vaginalis so the testis hangs free).
+- **Degree of twist:** class range 90° to 720°. **(Correct:** complete ischaemia generally needs ≥360°; twists of 180° may give partial ischaemia; up to 1,080° and beyond are described. The degree and duration together decide salvage.**)**
+- **TLC 13,400** is non-specific (stress leucocytosis); a raised count does not mean infection.
+- **CBC, creatinine, urine** are still sent — to detect superinfection of a long-standing torsion, and as pre-anaesthetic work-up.
+- **Cremasteric reflex** is absent in ≈30% of normal people (absence alone is not diagnostic); most active at 3–7 years.
+- **Salvage is high if untwisted within 6 hours** (best <6 hours); explore on clinical grounds without waiting for Doppler.
+- **Consent:** scrotal exploration ± orchidectomy and fixation of the opposite testis.
+- **Elderly man with recurrent scrotal pain:** Doppler showed flow, treated as orchitis, at surgery torsion with superinfection — in the elderly or doubtful case MRI helps; in the young, explore.
+- Say: *"This is a surgical emergency; I would not delay exploration for imaging"* — and mention fixing the opposite side.
+
+### Torsion vs epididymo-orchitis vs torsion of appendix testis
+| Feature | Torsion | Epididymo-orchitis | Torsion of appendix testis |
+|---|---|---|---|
+| Age | Neonate, 12–18 years | Sexually active adults, older men | 7–12 years |
+| Onset | Sudden, often in sleep or after exercise | Gradual over 1–2 days | Sudden or subacute |
+| Nausea/vomiting | Common | Uncommon | Uncommon |
+| Fever, LUTS, discharge | Absent | Present | Absent |
+| Position of testis | High, horizontal lie | Normal | Normal |
+| Cremasteric reflex | Absent | Present | Present |
+| Prehn's sign | Negative (no relief) | Positive (relief on elevation) | Not useful |
+| Local sign | Whole testis tender | Epididymis tender, thickened | Blue-dot sign, upper-pole tenderness |
+| Doppler | Absent/reduced flow, whirlpool sign | Increased flow | Normal testis flow, avascular nodule |
+| Treatment | Emergency exploration | Antibiotics, analgesia, support | Analgesia (excise if doubt) |
+
+### Imaging
+- **Clinical diagnosis — do not delay surgery for imaging.** Book the OT, consent and call the anaesthetist **at the same time** as the Doppler; admission, Doppler and OT preparation run in parallel.
+- **Doppler:** absent or reduced intratesticular flow vs the normal side (class report: diminished flow, minimal fluid, heterogeneous patchy parenchyma, bulky epididymis); **whirlpool sign of the twisted cord** (most specific); heterogeneous echotexture suggests a late non-viable testis. Reduced (not absent) flow occurs in partial torsion — still explore.
+- Doppler is useful in **doubtful cases** and for **medico-legal documentation**; a normal Doppler does not exclude intermittent/partial torsion.
+- **MRI** in equivocal cases when time allows (rarely practical); scintigraphy is historical.
+- **Negative exploration is acceptable** (up to 30–40% accepted); a missed torsion is not. Epididymitis and no torsion at exploration → close, **no orchidopexy**.
+
+---
+
+## 24. Scrotal exploration, viability, detorsion and orchidopexy
+
+### Manual detorsion (bridge, not a substitute for surgery)
+- Under analgesia rotate the testis **outwards — medial to lateral, "opening a book"** — viewed from the foot end, **right testis anticlockwise, left clockwise**. **(Correct:** "right clockwise, left anticlockwise" is the reverse; most torsions twist medially, so detorsion is lateral. About one-third twist laterally, so if pain worsens, rotate the other way.**)**
+- Do it **while theatre is being prepared**, only early, **before oedema**; often too painful — a single gentle attempt only if tolerated; success low (one surgeon's salvage ≈3%). Detorsion under anaesthesia without fixing at the same time is pointless.
+- Success = sudden pain relief, testis descends with a vertical lie, Doppler flow returns. **Fix anyway on the same admission** — the anomaly persists, retorsion can occur, residual twist is common.
+
+### Exploration
+- **Midline scrotal raphe** or transverse hemiscrotal incision; deliver the testis, open the tunica vaginalis; note **degree and direction of twist**, colour (dark bluish), haemorrhagic fluid, bell-clapper anomaly.
+- **Dusky testis with no visible twist:** an intravaginal torsion that has already untwisted (too late), or an **extravaginal torsion** — look outside the tunica vaginalis.
+- **Detort**, wrap in **warm saline swabs**, **100% oxygen** by the anaesthetist, reassess at **10–15 minutes**; papaverine/lignocaine to the cord discussed (not standard).
+- **How long to wait:** no fixed time; no change in 7–10 minutes → recovery unlikely; maximum ≈25–30 minutes with all measures (warm packs, 100% O₂, papaverine).
+- **Viability:** return of colour, bleeding from a small incision in the tunica albuginea. **Frozen section for viability is wrong** — viability is a clinical/bleeding judgement.
+- **Non-viable (black, no bleeding) → orchidectomy** (risk of antisperm antibodies and sympathetic damage to the other testis, infection, chronic pain); counsel beforehand. **Photograph a black testis, show the relatives, send for histopathology** (medico-legal).
+- **Always fix the contralateral testis** at the same sitting (anomaly usually bilateral; protect the solitary testis). Exception: chronic torsion with an infected testis — delay fixing the other side.
+- **Late presentation (>24–48 h):** still explore — orchidectomy and contralateral fixation. Counsel: fertility usually preserved with one normal testis; a salvaged testis may atrophy (review at 3–6 months); prosthesis can be offered later.
+
+### Orchidopexy: the suture debate
+- **Three-point fixation** (medial, lateral, lower pole) to the dartos/septum, **not four** — posteriorly lie the vessels and epididymis. Care with the **lower-pole stitch** (vas, epididymal tail) — not too low; one surgeon uses two lateral stitches instead. Why three: two stitches stop rotation on one axis, the third on the other.
+- Alternative: **Jaboulay eversion/plication of the tunica** to create adhesions.
+- Class debate: **Prolene 4-0, three-point** vs non-absorbable causes sinuses/granulomas and **Vicryl three-point is enough** because adhesions form within ≈90 days. **(Correct:** there is no consensus on the suture material; most texts prefer fine non-absorbable suture with three-point fixation because retorsion has been reported after absorbable sutures; a dartos pouch is an accepted alternative.**)**
+
+### Epididymo-orchitis (specimen station and ward)
+- **Case sheet:** adult with painful unilateral scrotal swelling × 2 weeks with fever, not responding to antibiotics; gradual onset; fever with chills; dysuria, frequency, discharge; pus discharge if an abscess burst. Negatives: no sudden onset/vomiting (torsion), no previous painless swelling (tumour), no cough, weight loss, night sweats, haematuria, sterile pyuria (TB), no recent mumps. Febrile, tachycardic, look for sepsis; DRE for prostatitis. Local: red, oedematous, warm hemiscrotum; tender enlarged epididymis and testis; fluctuation if abscess; reactive hydrocele; thickened tender cord; **Prehn's sign positive**.
+- Differentials: acute epididymo-orchitis with abscess; missed torsion (infarcted testis); tumour with necrosis; TB epididymo-orchitis.
+- Investigations: CBC, urine routine and culture, urethral swab/NAAT in young men, blood sugar; Doppler (increased flow, abscess, testicular infarction).
+- **Scrotal orchidectomy is acceptable** for a destroyed/abscessed testis because malignancy is not suspected. Specimen: testis and epididymis with cord stump, enlarged, oedematous, necrosis/pus, thickened tunica — contrast with the tumour specimen (long cord, inguinal approach, solid cut surface).
+- **Post-TURP epididymo-orchitis:** mainly **haematogenous**, not reflux along the vas (routine vasectomy with prostatectomy abandoned). **CRP <6 mg/L normal**; repeat at 48 h to judge response. Watch for an **abscess** (fluctuation → Doppler). With chronic retention keep the catheter ≈3 weeks; if the examiner leads towards an SPC, accept it (easier to defend than a long-term urethral catheter); then trial without catheter.
+
+---
