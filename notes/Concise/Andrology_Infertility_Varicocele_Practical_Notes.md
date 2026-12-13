@@ -127,7 +127,7 @@
 
 ### Scrotal Doppler
 - **Not mandatory to diagnose a clinical varicocele** – examination is worth more. If asked "would you do it?" say **yes**, because: (1) **documentation/medico-legal** baseline – residual dilated veins may persist after a successful repair; (2) **testicular volume** both sides (more accurate than clinical); (3) **other pathology** – microlithiasis, tumour, epididymal cysts/dilatation (obstruction), hydrocele; (4) **subclinical varicocele** on the other side; vein diameter (>3 mm) and reflux.
-- **Do not volunteer "I will confirm the grade on sonography"** – opens a Pandora's box of hard-to-recall sonographic grading systems.
+- **Do not volunteer "I will confirm the grade on sonography"** – opens a Pandora's box of hard-to-recall sonographic grading systems. Stay with the clinical grade.
 - **Report must give:** number of veins, **maximum diameter at rest and after Valsalva** (>3 mm significant), **reflux** (and duration). "Dilated veins, grade 4 varicocele" alone is inadequate.
 - Sonographic (Sarteschi) and clinical (Dubin) grades **rarely match** – clinical III may be Sarteschi 4.
 - **Testicular size threshold for impaired spermatogenesis:** long axis <4.5–4.6 cm; volume <15 mL.
@@ -207,7 +207,7 @@
 ## 8. Azoospermia, TRUS, genetics
 
 - **First steps:** confirm with two centrifuged samples; exclude anejaculation/retrograde ejaculation (post-ejaculate urine), cryptozoospermia, exogenous testosterone.
-- **TRUS only for suspected ejaculatory duct obstruction:** fructose-negative (low-volume, acidic) azoospermia with vasa present.
+- **TRUS only for suspected ejaculatory duct obstruction (EDO):** fructose-negative (low-volume, acidic) azoospermia with vasa present.
 
 | Test | When | Significance |
 |---|---|---|
@@ -389,7 +389,7 @@
   - **Hormones:** **FSH 16 IU/L (raised)**, LH raised, **testosterone ≈400 ng/dL (normal)**.
   - **Semen:** normal volume, **fructose positive, azoospermia** (report must state pellet centrifuged and WHO edition). Repeat it.
   - **Impression:** fructose-positive azoospermia with raised FSH → **non-obstructive testicular failure**, possibly secondary to long-standing varicocele.
-  - **Intrinsic or varicocele?** Karyotype and Y microdeletion (positive = intrinsic). Klinefelter unlikely (12–14 mL testes, testosterone 400). CFTR not indicated (vas present, fructose positive).
+  - **Intrinsic or varicocele?** Non-invasive: karyotype and Y microdeletion (positive = intrinsic). Klinefelter unlikely (12–14 mL testes, testosterone 400). CFTR not indicated (vas present, fructose positive).
   - **Biopsy:** **occasional (immotile) sperm** → some chance of sperm in ejaculate after repair; frozen.
 - **Management:** low but real chance; with pain, large grade III and sperm on biopsy → **microsurgical subinguinal varicocelectomy** (left, and right if clinical), biopsy/sperm freezing in the same sitting (operated for pain anyway). IVF/ICSI in parallel (wife 30); semen at 3, 6 and up to 12 months. Patient questions answered as in section 12.
 - **Class video:** non-microscopic retroperitoneal high ligation on the left – internal spermatic vein and an external spermatic vein below it hooked, cut, distal back-flow shown, then ligated.
@@ -400,7 +400,7 @@
 ## 18. Case variants
 
 **Case 2 – 21-year-old unmarried twin, left varicocele (brother operated)**
-- Came for advice about a left scrotal swelling; **twin brother** had 2 months of pain and heaviness in both testes, bilateral varicocele, microsurgical varicocelectomy. Asymptomatic (no dragging pain). Ask duration, progression, disappearance lying; sexual history (important); P/A including hernia sites.
+- Came to the OPD for advice about a left scrotal swelling; **twin brother** had 2 months of pain and heaviness in both testes, bilateral varicocele, microsurgical varicocelectomy. Asymptomatic (no dragging pain). Ask duration, progression, disappearance lying; sexual history (important); P/A including hernia sites.
 - **Photograph:** scrotum and rugosity normal; **visible vein on the left standing**; right normal → left clinical grade III (differentials: hernia, lymph varix). Examine standing/supine, testicular size, vas, epididymis, penis.
 - Semen analysis (and testicular size): **normal**. **Plan: no surgery now** (unmarried, no pain, normal semen) – **periodic review**: examination, testicular size (USG if a difference appears), repeat semen then or when planning a family; "regular" means periodic, not frequent tests.
 - Offer types: open (inguinal, subinguinal, high retroperitoneal), laparoscopic, microscopic, embolisation; eponyms Palomo, Ivanissevich, Goldstein. Bilateral grade III with normal LH/FSH, good testicular size and deranged semen → operate.
