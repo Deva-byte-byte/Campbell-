@@ -1,0 +1,460 @@
+# Genitourinary Tuberculosis – Practical Exam Notes
+
+*Clean edition: the correct facts and management only.*
+
+---
+
+## 1. Case presentation principles
+
+- **Justify every investigation in one sentence** (e.g. CT: "to stage the disease and see its sequelae"). Each test should establish the diagnosis, support it, or change the management.
+- **Prove the diagnosis:** a past history of TB is not evidence. Give the test, the sample technique and the reason (paucibacillary disease, MGIT).
+- **Collect all the information before intervening.**
+- **Answer the question asked:** "DJ first or later?" – a one-word answer, then the reason.
+- **Tailor the plan to the patient** (adrenal cover, MDR risk), not only the textbook list.
+- **Interpret the patient's own films:** "CT detects lesions as small as 3–5 mm" is irrelevant when the whole kidney is cystic and dilated.
+- **Describe every positive finding on a film:** pelvis, calyces, ureter, bladder and the "normal" side. Knowing the normal appearance is the basis for recognising the abnormal.
+- **Read the complaint correctly:** "difficulty passing urine" is a voiding problem – stricture or bladder neck.
+- **Precise wording:** "any one of these criteria", not "all of these".
+- **Simpler option first** (conduit, ureterostomy), complex reconstruction after.
+- **Name investigations in full in an OSCE** (micturating cystourethrogram, retrograde urethrogram) and give the exact site of a stricture.
+- **Group the negative history by disease, one line each.**
+- **Simple explanation first:** stone with infection or obstruction before TB; but in a young adult with haematuria and storage LUTS place TB high.
+- **State a definite plan** ("I will …").
+
+---
+
+## 2. Pathology and clinical presentation
+
+### Spread and organ involvement
+- **Haematogenous spread** from a primary (usually pulmonary) focus to the **primary landing organs: the kidney (cortex) and the globus minor (tail) of the epididymis**.
+- **Kidney:** cortex (cortical granulomas near the glomeruli) → medulla → papilla → ruptures into the PCS → descends via the ureter to the bladder.
+- **Genital organs:** epididymis, testis, vas, prostate, seminal vesicles; urethra and penis very rarely involved.
+- The **bladder (lower tract) is commonly symptomatic** because it receives a high concentration of bacilli descending from the kidney.
+- **Latency:** GU TB usually appears **10–20 years after the pulmonary infection** (commonly 10–15 years; maximum recorded 46 years); reactivation of pulmonary TB ≈4–5 years.
+- **≈20% of GU TB patients have pulmonary TB → chest X-ray in every case.**
+- **Commonest extrapulmonary sites:** lymph nodes → GU TB → skeleton. India has ≈15–20 lakh TB patients a year.
+
+### Stages of renal TB
+| Stage | Changes |
+|---|---|
+| Early | Cortical granulomas → papillary necrosis (irregular, moth-eaten calyx) |
+| Ulcerocavernous | Infundibular stenosis → hydrocalyx; cavities; phantom (non-filling, amputated) calyx |
+| Late / end-stage | Fibrosis, **lobar calcification**, **putty kidney**, **autonephrectomy** |
+- **Two types of end-stage kidney:**
+  - **Caseo-cavernous = putty kidney:** cavities filled with caseous inflammatory exudate; parenchyma completely replaced by caseous necrosis and calcification.
+  - **Fibrotic = autonephrectomy:** small, fibrotic, calcified, non-functioning kidney destroyed by the inflammatory process.
+- **A calcified kidney is a focus of infection in 16–20%.**
+- **Ureter:** fibrosis → stiff, straight **"pipe-stem" / lead-pipe ureter**; multiple strictures with dilatation between (**corkscrew / beaded**); calcification. **VUJ is the commonest stricture site**, then PUJ, rarely mid-ureter.
+- **Pelvis:** fibrosis contracts and pulls it up = **"hiked-up" pelvis / Kerr's kink**; contracted or non-existent pelvis.
+- **Bladder:** oedema and tubercles around the ureteric orifice → ulceration → fibrosis → **small-capacity "thimble" bladder**; **golf-hole ureteric orifice** (retracted, fixed, open) = late fibrotic stage, with VUR through it.
+- **Posterior urethra:** often dilated (above a stricture or bladder-neck fibrosis); prostatic cavitation can occur.
+
+### Clinical presentation
+- **Storage symptoms are the most prominent (≈75%):** severe frequency (especially nocturnal), urgency, urge incontinence, dysuria, with UTI-like symptoms and **gross or microscopic haematuria**. LUTS as the chief complaint in ≈50%.
+- **Sterile pyuria** (pus cells, negative routine culture); superadded bacterial infection can mask it.
+- **Flank pain** (obstruction, infected or bleeding cyst); renal colic ≈10%; evening rise of temperature, weight loss, loss of appetite.
+- **Hypertension; stones in ≈7–15%.**
+- **Genital:** scrotal swelling, **chronic scrotal sinus**, beaded vas, infertility, haematospermia; females – menstrual irregularity (common), infertility.
+- **Causes of renal failure in GU TB:** (1) obstruction, (2) autonephrectomy, (3) end-arteritis, (4) amyloidosis.
+- **Causes of recurrence/persistent disease:** (1) resistance, (2) poor compliance, (3) incomplete treatment; progression with (4) immunocompromise, (5) high bacterial load, (6) miliary TB.
+- **Retention or dribbling in a small TB bladder** even without obstruction: poor compliance and contractility; in retention the bladder may hold 250–300 mL, more than its capacity at cystoscopy. Also rule out a **urethral stricture**.
+
+---
+
+## 3. History and examination
+
+### History
+- **Opening:** *"Mr/Mrs [name], [age]-year-old male/female patient, a [occupation] by occupation, from [place], with chief complaints of …"*
+- **Typical chief complaints:** (i) flank pain, mass, haematuria; (ii) LUTS (≈50%); (iii) scrotal mass, haematospermia; (iv) infertility, constitutional symptoms; discharging sinus; retention.
+- **HOPI by organ:**
+  - Kidney and ureter: flank pain (onset, site, character, radiation, aggravating and relieving factors, positional variation; fever; GI symptoms; trauma), mass, haematuria (initial, terminal, total; clots), clot colic, pyuria, non-functioning kidney (HTN/CKD).
+  - Bladder: LUTS, predominantly storage (**fixed volume**) – day frequency (interval), nocturia (number), urgency, urge incontinence (thimble bladder), dysuria, strangury; voiding – poor stream, straining, hesitancy, intermittency. **IPSS, sexual history and quality of life in every LUTS history.**
+  - Retention: number of episodes; catheterised? volume drained, difficulty, guide wire needed, catheter size; TWOC attempts and failures; current catheter and when last changed.
+  - Prostate: haematospermia (in detail), chronic pelvic pain, prostatic abscess (fever, chills, dysuria, UTI). Urethra: stricture.
+  - Epididymis: haematospermia, mass, pain, infertility. Testis: mass, pain, scrotal sinus. Penis: ulcer, nodules.
+  - Adrenal: Addison's. Female: PID, infertility, VVF, altered menstruation, amenorrhoea.
+- **General history:** fever (evening rise), night sweats, cough, expectoration; weight loss, loss of appetite, anorexia; renal failure (pedal oedema, facial puffiness); UTI; non-healing wound/sinus, nephrocutaneous fistula.
+- **Negative history – grouped by disease, one line each:**
+  - Active pulmonary/systemic TB: cough, haemoptysis, evening fever, night sweats, weight or appetite loss – asked together with frequency/urgency and past TB.
+  - Stone disease: colicky pain, stone passage (lithuria).
+  - Malignancy (CIS, urothelial cancer): painless total haematuria, smoking, dye/rubber-industry exposure.
+  - Renal failure: facial puffiness, pedal oedema, oliguria, breathlessness, nausea, pruritus.
+  - Stricture: previous instrumentation, urethritis, perineal trauma.
+  - Neurogenic bladder: back injury or surgery, diabetes, lower-limb weakness, bowel symptoms.
+  - Interstitial cystitis: suprapubic pain relieved by voiding.
+- **History of TB in detail:** when; pulmonary TB; other organs (lungs, spine, lymph nodes, adrenal); severity; AKT drugs, duration, **compliance, default (= suspect MDR)**; declared cured or not; improvement; **interval between the pulmonary TB and the present symptoms**.
+- **Past history:** previous cystoscopy, biopsy, instrumentation, surgery, tubes; **BCG instillations** for bladder cancer; HIV, DM, CKD, malignancy, immunosuppression, transplant (flare-up of TB); **steroid use** (e.g. adrenal insufficiency on prednisolone and fludrocortisone); hypertension; drug allergies (e.g. sulfa).
+- **Family / contact history of Koch's;** infertility. **Personal:** diet, sleep, bladder and bowel habit, smoking, alcohol; females – menstrual history (altered menstruation, amenorrhoea).
+- **Summarise** the history.
+
+### Examination
+- **General:** conscious, oriented (time, place, person), cooperative; build and nourishment (**cachexia**), **BMI, malnutrition**; temperature, pulse, BP, RR; **pallor/anaemia**, cyanosis, jaundice, **lymphadenopathy (cervical especially, also axillary, inguinal)**, pedal oedema, **signs of CKD** (oedema, uraemic look); **spine (gibbus, cold abscess)**; **pigmentation or postural hypotension (adrenal insufficiency)**.
+- **Systemic:** CVS; **RS**; CNS.
+- **Abdomen:** flank mass (enlarged hydronephrotic kidney) or renal-angle tenderness, in detail; suprapubic fullness / palpable bladder; **scars and sinuses** – loin, scrotum, perineum ("watering-can perineum" can be TB as well as stricture).
+- **Renal angle:** between the 12th rib above and the lateral border of the erector spinae.
+- **Male external genitalia:** penis – ulcer, meatus (**beefy red meatus**), nodules (palpate the shaft), chordee, disfigurement, fistula; palpate the urethra along its length for stricture, induration and sinuses. Scrotum – testes in full detail (consistency); **epididymis thickened or craggy (globus minor first)**; **vas beaded**; scrotal sinus/fistula (usually posterior).
+- **Female:** VVF; PID (tenderness); rectovaginal/urethral fistula.
+- **DRE:** prostate **hard (granulomatous prostatitis)**, nodular, indurated or boggy; tenderness; prostatic abscess; dilated or thickened seminal vesicles may be palpable; anal tone and perianal sensation.
+- **Back and spine.**
+
+---
+
+## 4. Differential diagnosis
+
+### Where to place TB
+- **Young adult with haematuria + storage LUTS (± strangury), in India:** GU TB first, before bladder stone or tumour. In an elderly man with LUTS keep it lower (BPH first).
+- **Young man with flank pain plus storage LUTS:** stone, PUJO, cystic disease, then **TB (last but on the list)**; storage symptoms point to the bladder.
+- **Elderly man with flank pain, fever and frequency:** obstruction + infection (stone with infection above it) first; TB and malignancy at the end.
+- **Flank pain in an older patient:** renal and non-renal causes; renal – obstructive uropathy (stone, inflammation, TB, PUJO, stricture), mass lesion, rarely infection. **A ureteric stricture without instrumentation or stone disease suggests TB.**
+- **Palpable kidney with haematuria, older patient:** renal malignancy first; stone, cystic disease, UTUC; renal TB last.
+- **Child:** GU TB appears ≈10–15 years after primary infection, so it is rare in children (mostly older children; case reports exist); evening fever is not a routine question in a young child.
+- **Bilateral stones with a thick, large-capacity bladder,** long catheterisation, no pulmonary history: TB unlikely (send urine AFB if in doubt); outlet obstruction or a dysfunctional bladder first.
+- **Past TB in a BPH case** (especially incomplete ATT): GU TB on the list after prostate, stone and tumour; chest X-ray.
+- **Differentials of GU TB itself:** chronic (complicated) bacterial cystitis, stone disease, CIS / urothelial carcinoma, interstitial cystitis, neurogenic bladder, schistosomiasis (endemic areas), XGP (for the kidney).
+
+### Flank pain in a young adult (priority order)
+1. Stone disease (renal or ureteric calculus) – commonest.
+2. PUJ obstruction (congenital).
+3. Cystic disease: infected or bleeding cyst, polycystic kidneys.
+4. Infection/inflammation: pyelonephritis (acute, chronic, acute-on-chronic), XGP.
+5. Malignancy (benign or malignant obstruction of PUJ or ureter).
+6. Tuberculosis, which can mimic anything.
+- Also GI and musculoskeletal causes. For "only flank pain": (1) stone, (2) renal cystic disease, (3) PUJO, (4) RCC, (5) any benign/malignant upper-tract obstruction, (6) non-urological – muscle sprain, GI causes.
+
+### Sterile pyuria
+- **Infective:** TB; partially treated UTI (antibiotics already taken); *Chlamydia trachomatis*; mycoplasma; viral; parasitic; fastidious organisms.
+- **Non-infective:** stones (non-obstructing, non-infected); chemical or interstitial cystitis; foreign body or catheter; urothelial tumour; prostatitis; interstitial nephritis; analgesic nephropathy; contamination (urethra; cervix or vagina in females; epithelial cells in the report suggest a poorly collected sample).
+- **Drugs:** regular NSAIDs, ongoing antibiotic therapy, drugs causing interstitial nephritis.
+- **Bleeding growth:** blood contains white cells, so a bleeding tumour gives "pus cells" with a sterile culture.
+- **Complete obstruction:** fever, raised TLC and a normal urine routine (3–5 pus cells) after 5 days of antibiotics = most likely a **completely obstructed infected kidney above a stone** (infected urine not reaching the bladder). This comes before TB.
+- Distinguish **WBC from pus cells** in the report; the urine routine, the cheapest test, gives much information if read carefully.
+
+### TB versus XGP on imaging
+| Feature | XGP | GU TB |
+|---|---|---|
+| Calculus | Usually (often staghorn) | Calcification common; stone in 7–15% |
+| Kidney | Enlarged, non-functioning; dilated calyces with a small contracted pelvis; **bear-paw sign** | Moth-eaten or phantom calyces, infundibular stenosis, lobar calcification, putty kidney |
+| Ureter / bladder | Usually normal | Stiff pipe-stem ureter, strictures, **thimble bladder** |
+| Types | **Diffuse or focal** (not "segmental") | — |
+- The kidney alone (calculus, disproportionate calyceal dilatation, small pelvis, thin parenchyma, bear-paw sign) can look like classical XGP; **a thimble bladder and stiff, thickened ureter make TB the first diagnosis.**
+- **Air foci on CT** in the collecting system may be from a recent RGP.
+
+### Hydrocalyx versus renal cyst
+| Hydrocalyx | Cyst |
+|---|---|
+| **Communicates** with the collecting system and other calyces | Separate, **does not communicate** |
+| Usually with a dilated pelvis or ureter (stricture, stone) | Well circumscribed, away from the calyces |
+| Calyces dilated | Not all calyces dilated |
+- **Assessing any cyst on USG:** simple or complex (septations, internal echoes, calcification, vascularity – classify on CT (Bosniak) or MRI)? Compressing the PCS (a peripheral cyst will not)? Painful cyst: (1) bleeding, (2) infection, (3) enlarging cyst stretching the renal capsule.
+
+---
+
+## 5. Investigations: laboratory and microbiology
+
+### Basic tests (every case)
+- **Urine routine and microscopy, urine culture and sensitivity, CBC, RFT (creatinine, BUN), electrolytes, LFT, ESR and CRP, USG KUB;** PSA if over 50; chest X-ray. Order after examination: urine R/M, urine C/S, CBC, RFT, then the rest.
+- Renal function can be **deranged even with "only flank pain"**.
+- Extend the work-up only when there is a lead (e.g. hard prostate nodule → PSA, MRI).
+- Bladder diary and uroflow with PVR are useful for storage LUTS, but not while catheterised.
+- **Positive culture in a catheterised patient:** *Morganella morganii* (or similar) in a long-term catheter = a genuine **complicated, catheter-associated (hospital-acquired) UTI**, not a contaminant; often **multidrug-resistant**, so treat seriously.
+
+### TB-specific tests
+| Test | Key facts |
+|---|---|
+| **Urine AFB smear (ZN stain)** | Low sensitivity (paucibacillary); now less useful than GeneXpert. Not diagnostic alone: *M. smegmatis* (urethral commensal) is also ZN-positive but does not grow on TB culture |
+| **GeneXpert / CBNAAT** (cartridge-based nucleic acid amplification test) | **First test for suspected GU TB.** Detects TB DNA plus **rifampicin-resistance mutations**; high sensitivity and specificity; sensitivity ≈85–90%. The cartridge run takes ≈2 hours; usual laboratory turnaround ≈24–48 h. Can stay positive after previous infection; "silent mutations" can falsely call resistance |
+| **TB PCR (with hybridisation), line probe assay; NAAT/PCR** | Molecular, rapid; detects DNA plus mutations that predict drug sensitivity. Specify "DNA PCR / CBNAAT", not just "PCR" |
+| **TB culture, solid (LJ, Löwenstein–Jensen)** | **6–8 weeks**; green medium |
+| **TB culture, liquid (MGIT 960 = Mycobacterial Growth Indicator Tube; BACTEC)** | Rapid culture (≈1–3 weeks); preferred |
+| Culture (any) | **Gold standard** (with histopathology); needed for full **drug-sensitivity testing**. Always sent with GeneXpert, never only one; **one solid and one liquid culture simultaneously** |
+| **Histopathology** | Caseating granuloma, **Langhans giant cells**, epithelioid cells. **Caseation can be shown only on histopathology, never on CT** |
+| Urine cytology | When malignancy is a differential |
+
+### Sample technique
+- **Early-morning first-void urine, 3–5 consecutive days** (2 days may suffice with GeneXpert), **whole first void (≈25–50 mL, not 10 mL)**: GU TB is paucibacillary (detection needs at least 10,000 bacilli/mL), so maximise concentration. A 24-hour pooled urine is not recommended, even with severe frequency/nocturia.
+- **GeneXpert sites:** urine, sputum, pus, any body fluid or tissue. **Not blood:** bacilli are rarely shed into blood except in severe disseminated disease, and the large volume dilutes the few bacilli.
+- **Upper-tract urine:** at cystoscopy a ureteric catheter collects renal pelvic urine from the affected side (ureteric wash) for AFB culture or GeneXpert, improving the yield.
+- **If CT suggests GU TB:** chest X-ray, urine AFB, urine MTB culture, GeneXpert, ureteric wash if indicated.
+- **Renal abscess:** aspirate → AFB, culture, CBNAAT/GeneXpert.
+- **GeneXpert negative but high suspicion:** rapid culture (MGIT/BACTEC), then tissue (bladder biopsy).
+- **Chest X-ray ± sputum in every suspected case** (NTEP, formerly RNTCP): old healed or active lesions; active pulmonary disease is uncommon.
+- **Persistent disease after completing first-line treatment:** send a sample (in saline) for drug-susceptibility testing; treatment is guided by upfront drug-susceptibility testing (NTEP no longer uses the old Cat I / Cat II categories) – drug-sensitive → first-line regimen for 6 months; resistance → MDR regimen.
+- **After intravesical BCG, urine AFB culture is unreliable:** shed BCG organisms give a false-positive culture; a bladder biopsy (granulomas) is needed to diagnose BCG/TB cystitis.
+
+---
+
+## 6. Diagnostic criteria
+
+- **Diagnosis needs 1 major + 2 minor criteria** (2 major and 4 minor criteria in all).
+
+| Major | Minor |
+|---|---|
+| Positive urine (or tissue) **AFB culture**, **GeneXpert/CBNAAT or TB PCR** | **Past history of TB** / Koch's contact |
+| **Histopathology**: caseating granuloma, Langhans giant cells | **Radiological changes** (IVP/CT) typical of TB – supportive only; proof needs microbiology or histology |
+| | **Chest X-ray** changes (fibrosis, healed or active lesion) |
+| | **Sterile pyuria**, raised ESR, haematuria |
+- **A past history of TB alone does not prove GU TB:** laboratory, molecular or tissue evidence is needed.
+- **Confirming the diagnosis, in order:** (1) clinical features; (2) radiology (IVU/CT urography); (3) urine AFB smear and culture on at least 3 early-morning samples, and urine DNA PCR/CBNAAT; (4) biopsy (histopathology) for the final diagnosis.
+
+---
+
+## 7. Imaging
+
+### Why CT urography
+- "To **stage the disease and see its sequelae**: the extent (renal, ureteric, bladder; genitourinary or extra-genitourinary), what is salvageable, what needs decompression, and what needs reconstruction."
+- If the creatinine is raised: **non-contrast CT KUB** (cause of the dilatation, peri-ureteric pathology, characterise cysts).
+
+### What CT adds over USG and IVP
+- **CT-IVU over conventional IVP:** extrarenal involvement; length of ureteric involvement; other solid-organ involvement; better anatomical assessment; a non-functioning kidney is not seen at all on IVP but CT still shows it. Conventional IVP shows only the PCS and nothing outside it.
+- Findings of GU TB on X-ray, IVP and CT: see the table below.
+- CT planes: axial (transverse), coronal, sagittal.
+- Function and anatomy of each kidney (enhancement, excretion); parenchymal thickness.
+- Calcification: renal, ureteric, adrenal, **lymph-node**.
+- Lymph nodes; solid organs (**splenomegaly**; **bilateral atrophic, calcified adrenals** in adrenal TB); spine; **psoas abscess**.
+- Ureteric wall thickening, strictures, **perinephric and peri-ureteric fat stranding**, urothelial thickening, thickened Gerota's and Zuckerkandl's fascia.
+- Bladder: capacity, wall thickening (thimble bladder), calcification, diverticula; excludes other causes of haematuria (e.g. a bladder mass).
+
+### TB signs by level (IVP, CT urography, RGP)
+| Level | Signs |
+|---|---|
+| **Scout / plain X-ray KUB** | Calcification: renal (**lobar**, putty kidney), along the ureters, paravertebral (spine), bladder; calcified lymph nodes; phleboliths (differential) |
+| **Kidney** | Size (enlarged or small); non-function (no uptake); cortical scarring, thinning; **papillary necrosis**; **moth-eaten calyces** (earliest); **infundibular stenosis**; **hydrocalycosis**; **phantom calyx** (amputated, non-filling); cavities; **lobar calcification**; **putty kidney**; **autonephrectomy** |
+| **Pelvis** | Contracted or non-existent pelvis; **hiked-up pelvis, Kerr's kink** |
+| **Ureter** | **Pipe-stem / lead-pipe** (rigid, straight, aperistaltic); **corkscrew / beaded** (alternate strictures and dilatation); **VUJ stricture** (commonest); calcification; dilated distal ureter above a small bladder |
+| **Bladder** | **Thimble bladder** (small, contracted, thick-walled); trabeculation; diverticula; hour-glass deformity; VUR via a golf-hole orifice. Bladder-wall calcification is rare in TB and suggests **schistosomiasis**; TB gives mucosal/ureteric and renal calcification |
+| **Posterior urethra** | Often **dilated**; prostatic cavitation |
+- **Classical RGP:** non-existent or very contracted renal pelvis, long narrow infundibula, moth-eaten calyces, a few dilated spaces (cavities).
+- **Nephrostogram (antegrade study through a PCN):** confirms the tube is in the system; antegrade evaluation of the collecting system and anatomy; shows **which calyces communicate**; gives the **proximal extent and length of a stricture**.
+
+### MR urography
+- Better characterisation of cysts; no iodinated contrast; better anatomical assessment when the creatinine is high. Does not replace CT for calcification.
+
+### Nuclear scan (DTPA / MAG3)
+- **Split function;** decides salvage versus nephrectomy. Poorly functioning kidney / raised creatinine → DTPA/MAG3.
+- Uses an **isotope (radionuclide), not "contrast"**.
+- The creatinine **does not have to be normal** first: decompress, let the creatinine settle to its nadir, then scan. True function is best assessed in a decompressed system; if a kidney that looked good on CT shows poor function on the EC/DTPA scan, repeat the scan after some time.
+- Also the **baseline** (medicolegal, comparison at follow-up).
+- Reading: perfusion-phase uptake, parenchymal phase, excretion (delayed or absent); no uptake = non-functioning kidney.
+
+### The reflux rule
+- **VUR cannot be diagnosed on a static study (CT or a static renogram).** Reflux is dynamic: an **MCU**, or a renogram showing a full bladder followed by a rise in upper-tract counts after voiding. A dilated lower ureter may simply be due to a small, high-pressure bladder.
+- Report on each test only what it is meant to show (e.g. an MCU for the urethra and reflux).
+
+### RGU + MCU
+- **Indications:** voiding symptoms (LUTS → MCU), poor stream, retention, difficult catheterisation, before augmentation.
+- **Report:** stricture site, length and **degree of narrowing** (e.g. 80–90% at the bulb); bladder capacity and contour (thimble, trabeculated); **bladder neck** (open or stenosed); posterior urethra (dilated, cavitation, non-visualised); VUR; PVR.
+- **Uroflowmetry:** plateau-shaped, low flow → stricture.
+- **Radiological features of TB prostate:** (1) calcifications, (2) dilated prostatic urethra, (3) contrast extravasation into prostatic ducts – **"flower-like" appearance**, (4) completely destroyed prostate with a hugely dilated prostatic urethra.
+
+---
+
+## 8. Cystoscopy and bladder biopsy
+
+- **The easiest way to get a tissue diagnosis.**
+- **Technique:** minimal irrigation, gentle filling (a small TB bladder can **perforate**); introduce the sheath with minimal fluid.
+- **Look for:** tubercles and hyperaemia around the ureteric orifices; mucosal oedema or ulceration; **petechial haemorrhages** (everything turns red after deflation); pale mucosa; orifice shape – **golf-hole or volcano** (fixed, retracted) = late fibrotic stage; capacity; difficulty identifying the orifices.
+- **Biopsy yield:** highest in early disease (tubercles); low or negative in the late fibrotic stage (golf-hole orifice).
+- **Site:** trigone and peri-ureteric area (also posterior wall).
+- **Cold-cup biopsy, not TUR biopsy:** TB involves the mucosa and lamina propria, so deep detrusor is not needed (unlike TURBT, where muscle invasion matters); cautery distorts the histology.
+- **Random bladder biopsies before any augmentation** to confirm no Koch's and no tumour.
+- **Same sitting:** RGP, ureteric catheter for upper-tract urine culture, DJ stent if indicated.
+- **Stricture rule:** if a **16 Fr catheter passes easily, the stricture needs no further treatment** (adequate lumen).
+
+---
+
+## 9. Sequence of work-up and decompression
+
+### Order of investigations
+1. History, examination, basic tests and USG.
+2. Urine GeneXpert + TB culture + chest X-ray (prove the diagnosis).
+3. **CT urography** (non-contrast if creatinine high) **before cystoscopy:** knowing the upper tract, the same cystoscopy can include RGP, stent and pelvic urine collection, avoiding a second procedure for a missed ureteric stricture.
+4. **Functional scan (DTPA) before an RGP or stent** in a thin-cortex, partly obstructed kidney: an RGP can cause **sepsis**, and a kidney that turns out to be non-functioning would be stented needlessly. Cover with antibiotics.
+5. **Cystoscopy ± biopsy ± RGP ± stent** per findings. Collect upper-tract urine only if the bladder gives no tissue diagnosis (may be impossible with strictures).
+
+### Decompression: PCN versus DJ
+- **Decompress only where it helps:** salvageable parenchyma with hydronephrosis. **No benefit** from a PCN or DJ for a kidney that is non-functioning, non-hydronephrotic, replaced by cysts, or has non-communicating calyces ("no salvageable tissue; decompression would be fruitless").
+- **Raised creatinine with an obstructed better kidney:** cystoscopy (if bladder capacity normal) → RGP (tightness and length of stricture) → retrograde DJ → if it fails, PCN (or antegrade stenting). Wait for the creatinine nadir, then DTPA.
+- **PCN is not routine in GU TB** (risk of a TB fistula or cutaneous sinus); use it when needed for obstruction or renal failure. A permanent PCN is not advisable.
+- **Kidney not obstructed:** no hurry for PCN or DJ; start AKT and watch with serial USG; stent only if hydronephrosis increases; **repeat cystoscopy after ≈6 weeks** (acute phase over), when the orifice may be visible and stenting possible.
+- **Early ureteritis with a visible lumen (narrowed but draining) = window of opportunity: DJ first, then AKT;** reassess with RGP after 6 weeks. AKT reduces oedema but can increase fibrosis, leading to complete obstruction and loss of the kidney.
+- Traditional practice: stent before AKT and/or add steroids to prevent stricture; a patient already on steroids needs no extra.
+- **Small-capacity bladder: avoid stents** (severe stent symptoms, poor tolerance, difficult maintenance). Decide on kidney function, degree of hydronephrosis and hydroureter, and bladder size; mild hydronephrosis with a reasonable bladder → wait and watch.
+- **No antegrade stenting until a nephrostogram shows contrast reaching the bladder:** keep the PCN, do intermittent nephrostograms, stent only when contrast goes down; endoscopic options (balloon dilatation, laser endoureterotomy) if a wire can be passed.
+
+### Low output from a nephrostomy
+1. Blocked tube (commonest).
+2. Tube outside the collecting system.
+3. Non-functioning kidney.
+4. **In TB: non-communicating calyces** – a PCN in one calyx drains only that calyx (perhaps a third of the kidney). Nephrostogram (PCN-gram if a PCN is in situ) or RGP to see which calyces communicate; **multiple PCNs** if needed (infundibular narrowing) to drain the whole kidney and preserve function.
+
+---
+
+## 10. Medical treatment
+
+### Drug-sensitive TB (HRZE)
+| Drug | Dose | 60-kg adult | Main toxicity |
+|---|---|---|---|
+| **H** – Isoniazid | **5 mg/kg** | 300 mg | Hepatitis, peripheral neuropathy (give **pyridoxine**), psychosis, sideroblastic anaemia |
+| **R** – Rifampicin | **10 mg/kg** | 600 mg | Hepatitis, enzyme induction (drug interactions), orange urine |
+| **Z** – Pyrazinamide | **25 mg/kg** | 1500 mg (750 mg BD) | Hepatitis, hyperuricaemia |
+| **E** – Ethambutol | **15 mg/kg** | ≈900 mg | **Optic neuritis** (blurring, colour vision) |
+- Mnemonic **"5, 10, 25, 15" (H, R, Z, E)**, plus pyridoxine **20 mg/day** to prevent isoniazid neuropathy.
+- **Renal failure / dialysis:** H and R at the same dose (whether on HD or not); E and Z on alternate days (thrice weekly), after dialysis on HD days.
+- **Toxicities relevant to urology:** liver (H, R, Z; not E) and vision (E). Rare: sideroblastic anaemia, INH psychosis, drug/skin reactions, interstitial nephritis, drug-induced cytopenias.
+- **Monitoring:** CBC, LFT, RFT at 15 days, then (if normal) every 2 months; ask about vision at each visit; periodic eye check.
+- **Duration:** **6 months (2 HRZE + 4 HR)** for uncomplicated drug-sensitive GU TB (WHO, EAU); India's NTEP gives **2 HRZE + 4 HRE** daily fixed-dose. Extend the continuation phase (total **9–12 months**) for complicated disease, HIV, immunosuppression, transplant, or intolerance of H or R.
+- **Response:** > 90% fall in bacterial count by 3 weeks of intensive therapy.
+
+### MDR-TB
+- **Definition:** resistance to rifampicin + isoniazid (whatever the sensitivity to E and Z).
+- **Previous default → suspect MDR:** GeneXpert and culture with sensitivity; always involve a physician (ID or pulmonology) – drugs are much more toxic and the course is long.
+- **Regimens (WHO, NTEP):** shorter, all-oral, bedaquiline-based – the 6-month BPaLM regimen or a 9–11-month shorter oral regimen; longer 18–20-month regimens (classically 5 drugs × 6–8 months, then 4 drugs × 10–12 months) are kept for extensive resistance. Always guided by culture and sensitivity, never purely empirical.
+- **Older empirical injectable-containing regimen while awaiting sensitivity – mnemonic "ACE LL" (5 drugs):** amikacin 750 mg–1 g OD; clofazimine 100 mg OD; ethionamide 250 mg TDS; **levofloxacin 750 mg OD (not 500)**; **linezolid 600 mg OD (not BD)**. Replace with E or Z if culture shows them sensitive.
+- **Others:** cycloserine, PAS, meropenem–clavulanate; bedaquiline and delamanid (through the government programme); faropenem as last resort.
+- **Toxicity:** seizures (neurotoxicity), hepatotoxicity, nephrotoxicity (amikacin), visual disturbance, neuropathy, blindness (linezolid), cytopenias, lactic acidosis. Monitor CBC, LFT and RFT monthly; sputum smear and culture monthly.
+- **Special situations:** (1) HIV, (2) transplant, (3) pregnancy.
+
+### Pregnancy
+- First-line ATT is safe in pregnancy, including rifampicin (give vitamin K to the mother/newborn). **Streptomycin is contraindicated** (ototoxic to the fetus; no longer first line).
+
+### Steroids
+- Survival benefit is proven in **TB meningitis**; in **TB pericarditis** steroids reduce constriction but did not reduce mortality (IMPI trial). **In GU TB they are controversial** (sometimes for ureteric oedema or severe bladder symptoms).
+
+### TB and renal transplant
+- Incidence of TB in Indian renal transplant recipients ≈10% (range 9.5–14%).
+- **Rifampicin is an enzyme (CYP) inducer:** lowers tacrolimus, cyclosporine and steroid levels → rejection risk. Either substitute **rifabutin**, or use rifampicin with CNI dose escalation and close level monitoring and double the steroid dose.
+- Treat for 9–12 months (immunosuppressed).
+
+### Adrenal TB / adrenal insufficiency
+- On prednisolone and fludrocortisone: **endocrine consultation; stress-dose hydrocortisone** pre-, intra- and post-operatively; watch for adrenal crisis. Rifampicin increases steroid metabolism, so doses may need to rise.
+
+---
+
+## 11. Surgery
+
+### Timing and pre-operative checklist
+- **AKT for at least 3 weeks** before any surgery (> 90% fall in bacilli); usually **6–8 weeks** (after the ≈2-month intensive phase) before reconstruction – reduces bacterial load and inflammation and settles the disease.
+- **Proceed when ANY ONE is met:** general health improved (weight gain, haemogram), symptoms improved, or culture converted. **A sterile culture is not required:** it may never be documented, and culture takes weeks.
+- **Before bowel reconstruction:** rule out bowel (ileocaecal) TB; check renal function.
+- **Patient-specific:** steroid cover; MDR advice.
+
+### Nephrectomy
+- **Asymptomatic non-functioning TB kidney: removal is debatable;** remove if symptomatic or complicated – pain not responding to treatment; hypertension (renin-mediated, uncontrolled); persistent infection, abscess, pyonephrosis, sepsis, fistula; haemorrhage; drug resistance.
+- **General NFK indications:** big kidney at risk from trivial trauma, severe hypertension, infection, stone, TB, malignancy, reflux, pain or haematuria. A small, contracted, non-obstructed, asymptomatic kidney can be observed.
+- **An obstructed, hydronephrotic, non-functioning kidney should be removed;** a non-functioning PUJO kidney may be removed even if asymptomatic.
+- **No hurry when asymptomatic:** treat the **better kidney first**; the aim of the work-up is to protect the better-functioning kidney.
+- **Nephroureterectomy rather than nephrectomy** when the ureter is diseased: remove as much diseased ureter as possible. Indications for nephroureterectomy: (1) UTUC (commonest overall), (2) GU TB, (3) reflux disease.
+
+### Partial nephrectomy and cavernotomy
+- Localised lesion confined to one pole or lobe (focal granuloma or calcification) failing medical treatment.
+- Lesion enlarging rapidly or not responding to AKT (threatens function of the rest of the kidney).
+- **Cavernotomy:** abscess cavity excised and left to heal; **polar nephrectomy is preferred** for localised polar lesions.
+
+### Calyceal and infundibular procedures (functioning kidney)
+- **Isolated phantom calyx / one stenosed infundibulum:** drain (PCN), check function; if the calyx functions → **infundibulotomy / infundibuloplasty** (endoscopic or open).
+- **Several stenosed infundibula:** open the kidney along its lateral border (bivalve, "like a book") along the avascular plane (**Brödel's line**), do infundibulotomies and **join adjacent infundibula side to side** so they stay patent; if not possible, interpose ileum (**infundibulo-ileal anastomosis / ileocalycostomy**) → ileo-ureteric anastomosis, or an ileal ureter if the ureter is involved.
+- **Intrarenal pelvis on CT:** options are **ureterocalycostomy or ileal ureter**; the **rat-tail anastomosis** is relevant here.
+
+### Ureteric strictures
+| Situation | Procedure |
+|---|---|
+| Early ureteritis, lumen visible | **DJ stent + AKT** (window of opportunity) |
+| Lower ureter / VUJ, adequate bladder | **Ureteric reimplantation** (ureteroneocystostomy) ± **psoas hitch** or **Boari flap** |
+| Long or multiple strictures, whole ureter | **Ileal ureter replacement** |
+| Upper or long defect | **Renal descensus (bringing the kidney down)**, **autotransplantation** |
+| Mid / upper short strictures | Endoscopic dilatation or incision (poor results if fibrotic) |
+| Bladder small | Reimplant into the augmented bladder |
+- **Long upper ureteric strictures, in sequence:** ureterocalycostomy → BMG ureteroplasty → ileal ureter.
+- **Distal stricture:** reimplant if bladder capacity is good; if low → augmentation + reimplantation.
+- **Renal autotransplantation in GU TB:** preferably avoided (replace the ureter with ileum); it can be done if the ileum is significantly involved by TB.
+- **Decompress first** (if function may improve), then reconstruct.
+- **No transureteroureterostomy (TUU)** for a low ureteric stricture: it risks the opposite normal kidney, and a reimplant is much simpler.
+- **Adult reimplant:** a very low stricture needs no psoas hitch; a non-refluxing tunnel is not needed in an adult, so a **Lich–Gregoir (extravesical, transplant-type) reimplant** is enough.
+
+### The small (thimble) bladder
+| Situation | Procedure |
+|---|---|
+| Small but reasonable capacity (>50 mL), normal creatinine, adequate urethra | **Augmentation (ileo)cystoplasty** ± ureteric reimplantation |
+| Very small capacity (<30–50 mL), normal creatinine, good urethra | **Supratrigonal cystectomy + substitution cystoplasty (neobladder)** |
+| **Raised creatinine / CKD** | **Cystectomy + ureterostomy or ileal conduit** (no augmentation in CKD) |
+| Thimble bladder + **stenosed bladder neck + posterior urethral or prostatic disease** | **Ileal conduit**: "minimum surgery, maximum benefit" |
+- **Augmentation contraindicated:** CKD / raised creatinine, bowel TB, unmanageable urethra. With creatinine > 2 the risk of metabolic complications is higher: (1) metabolic acidosis, (2) haematuria and deterioration of renal function.
+- Assess the bladder after catheter removal with **urodynamics or video-urodynamics** (capacity, compliance) before augmenting; try **anticholinergics** for storage symptoms first.
+- Treat any urethral stricture first (assess by cystoscopy or RGU).
+- **Augmentation first** can protect the opposite (solitary) kidney from a high-pressure bladder; **nephrectomy and augmentation can be done in one sitting**.
+- **Reimplant with augmentation for secondary reflux? Not routinely:** reflux is from a small, high-pressure bladder; increasing capacity lowers pressure and the reflux usually stops; the ureters are not obstructed. Reimplant only for **grade IV–V reflux, recurrent pyelonephritis, a large paraureteric diverticulum or a gaping (golf-hole) orifice**; the patient may be on CIC, so residual low-grade reflux matters little.
+- **Long-term complications of augmentation:** (1) metabolic (hyperchloraemic acidosis, B12 deficiency), (2) recurrent infection, (3) stones, (4) mucus (blocks catheters).
+- **Augmentation with NMIBC:** acceptable only in low-risk disease; in higher risk defer until cancer-free for 2–5 years; random biopsies first.
+- **Very small bladder with raised creatinine:** cystectomy + ureterostomy / ileal conduit is the first option; neobladder only in selected patients.
+- **Remove the thimble bladder?** Usually not: complete removal is impossible (urethra left) and cystectomy is difficult; remove only for a complication such as **pyocystitis** (uncommon).
+
+### Urethra and prostate
+- **Retention / poor flow in GU TB:** temporary **suprapubic cystostomy** first, then RGU + MCU, to decide between stricture, bladder-neck stenosis and poor bladder compliance.
+- **Posterior urethral surgery after TB is very difficult** (dense fibrosis), so a conduit is often wiser.
+- **TB prostatic abscess:** start ATT; **transurethral deroofing / drainage; never transrectal (fistula).**
+
+---
+
+## 12. GU TB in other urological situations
+
+- **Haematuria with fever:** upper-tract infection (pyelonephritis, pyonephrosis, abscess); lower-tract infection (cystitis, prostatitis, urethritis); infected obstruction (infected stone); specific infections (GU TB, schistosomiasis); glomerulonephritis; sepsis.
+- **Young man with retention and haematuria:** send GeneXpert with the urine culture (young age and haematuria).
+- **Persistent nephrostomy-tract leak after PCNL** (no stone, DJ in place, catheter draining): residual fragment or foreign body in the tract, uncontrolled infection, fungal infection, **missed renal TB**, distal obstruction (ureter or blocked infundibulum).
+- **DJ stent indications include TB** (obstruction from ureteritis or stricture), with infection, after URS/PCNL, malignant compression, ureteric injury and reconstruction (pyeloplasty, reimplant).
+- **Perineal sinuses:** stricture with periurethral abscess, TB, or foreign body.
+- **Testis "starry-sky" / snowstorm** (dense microlithiasis) = diffuse testicular microlithiasis, linked to germ-cell tumour risk. Tuberculous epididymo-orchitis usually shows an enlarged, heterogeneous hypoechoic epididymis/testis with calcification, abscess or a scrotal sinus.
+- **Prostatic nodule:** besides cancer, a prostatic calculus or a granuloma (TB or post-BCG).
+
+---
+
+## 13. ADPKD criteria (cystic kidneys are a differential of flank pain)
+
+- **Ultrasound diagnostic criteria for ADPKD – PKD1 modification of the Ravine criteria (unified criteria, at-risk family member):**
+
+| Age | Cysts needed for the diagnosis |
+|---|---|
+| 15–39 years | ≥3 cysts, unilateral or bilateral |
+| 40–59 years | ≥2 cysts in each kidney |
+| ≥60 years | ≥4 cysts in each kidney |
+
+---
+
+## 14. Model case sheet (standard GU TB template)
+
+- **Chief complaint:** [age]-year-old [man/woman] with c/o [storage LUTS: frequency day and night, urgency, dysuria] × [duration], [haematuria / flank pain / scrotal swelling or discharging sinus / retention] × [duration].
+- **HPI:** storage symptoms with IPSS, QoL and sexual history; voiding symptoms and retention (catheter details, TWOC); haematuria, pyuria, flank pain, evening fever; genital symptoms (section 3).
+- **Negative history:** grouped by disease in one line each – active TB, stone, malignancy, renal failure, stricture, neurogenic bladder, interstitial cystitis (section 3).
+- **Past / personal / family:** TB anywhere and AKT (drugs, duration, compliance, default); previous cystoscopy, biopsy, surgery, tubes; BCG instillations; diabetes, HIV, steroids, transplant; allergies; Koch's contact; habits.
+- **General examination:** BMI, malnutrition, pallor, nodes, spine (gibbus, cold abscess), signs of CKD, pigmentation/postural hypotension, vitals including BP.
+- **Local examination:** flank mass or renal-angle tenderness; palpable bladder; scars, sinuses; meatus, epididymis (globus minor first), testis, vas, scrotal sinus; DRE prostate and seminal vesicles; anal tone and perianal sensation.
+- **Provisional diagnosis:** "GU TB with [kidney / ureter / bladder / genital] involvement and [complication: obstruction, small bladder, renal failure]", followed by the differentials (section 4).
+- **Plan:** basics → prove TB (GeneXpert, culture, chest X-ray) → CTU (stage and sequelae) → DTPA before RGP/stent → cystoscopy ± cold-cup biopsy ± RGP ± stent → AKT → decompress only the salvageable side → reassess at 6 weeks → surgery after adequate AKT.
+
+---
+
+## 15. Key clinical points
+
+- **History clues:** a difficult first catheterisation needing a guide wire (with bleeding), with later easy catheterisations, suggests a **urethral stricture**. Ask about infertility in a young/newly married patient; fertility concerns may make a patient refuse nephrectomy – counsel.
+- **Absence of past TB or contact does not exclude GU TB;** a "flank pain only" patient can have bilateral disease and raised creatinine. Record BP in cystic kidneys or renal impairment.
+- **TB mimicking cystic disease:** a TB kidney can look like septated cystic lesions with coarse medullary calcification and loss of corticomedullary differentiation on USG; bilateral enlarged cystic kidneys with parenchymal calcification, calcified nodes along the ureter, splenomegaly, a calcified pipe-stem ureter, a contracted pelvis and a small bladder = classical GU Koch's, not ADPKD.
+- **"Ureteric calculus" on USG may be ureteric-wall calcification** (TB), not the cause of obstruction – confirm on CT.
+- **The "normal" side is often not normal:** check calyceal shape (cupped/concave versus convex/blunted), a tortuous dilated distal ureter without hydronephrosis, and a short stricture (e.g. at the junction of the middle and lower thirds).
+- **An apparently total obstruction on RGP may still pass a glide wire** – try before PCN; a DJ placed for early ureteritis is reassessed and removed at ≈3 months.
+- **When a guide wire will not pass retrogradely** (strictures in both ureters), decompress the salvageable side antegrade (PCN).
+- **After catheterisation for retention in a small TB bladder:** after 4–6 weeks of AKT remove the catheter and reassess symptoms, urodynamics/video-urodynamics, imaging and the urethra before deciding on augmentation.
+- **NTEP:** drug-sensitive TB, **new or previously treated**, gets 2 HRZE + 4 HRE after upfront drug-susceptibility testing (CBNAAT/line probe).
+- **Post-BCG small bladder with a ureteric stricture:** differentials – BCG cystitis (granulomatous, BCG-induced TB of the bladder), tumour recurrence at the orifice (CIS/urothelial carcinoma), GU TB unrelated to BCG, radiation or chemical cystitis. Examine the epididymis and testis (BCG epididymo-orchitis). A bladder biopsy is needed; AKT may help if granulomatous cystitis is found.
+- **Ureteric orifice stricture after TURBT:** resection near the orifice with coagulation current and no stent scars the orifice; a re-look (restaging) cystoscopy/TURBT would show a narrowing orifice that can be stented. A distal cut-off at the bladder wall is an **intramural** stricture. "Minimal lamina propria invasion" (pTa versus low-grade pT1) needs pathology review.
+- **Adequate bladder capacity (≈250 mL) with a normal opposite kidney → reimplant alone (Lich–Gregoir), no augmentation;** bladder-neck contracture after TURP can be dilated at the same cystoscopy.
+- **MCU spotter – read in order:** bladder capacity and contour; VUR side and grade; bladder neck ("shouldering", posterior urethra visualised); diverticula; urethral stricture site (bulbar, penile). Small bladder + bilateral reflux + long history = GU TB with contracted bladder, secondary VUR and urethral stricture; differentials – neurogenic (high-pressure, poorly compliant) bladder, post-radiation or chronic interstitial cystitis, schistosomiasis.
+- **Anterior urethra on a voiding cystourethrogram:** voiding films show the anterior urethra and can show an anterior stricture, but length and degree are assessed on an RGU, so obtain an RGU before describing it fully.
+
+---
+
+## 16. Viva points
+
+- Three additions to any LUTS history: IPSS, sexual history, quality of life.
+- Rapid cultures: BACTEC, MGIT 960 (liquid media).
+- Golf-hole orifice = late fibrotic stage; biopsy likely negative.
+- Low ureteric stricture in an adult: no TUU; reimplant.
+- Persistent PCN-tract leak after PCNL: consider missed TB among other causes.
