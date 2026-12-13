@@ -684,3 +684,104 @@
 - **Post-TURP epididymo-orchitis:** mainly **haematogenous**, not reflux along the vas (routine vasectomy with prostatectomy abandoned). **CRP <6 mg/L normal**; repeat at 48 h to judge response. Watch for an **abscess** (fluctuation → Doppler). With chronic retention keep the catheter ≈3 weeks; if the examiner leads towards an SPC, accept it (easier to defend than a long-term urethral catheter); then trial without catheter.
 
 ---
+
+## 25. Model case sheet (presentation template)
+
+- **Chief complaint:** age, occupation, marital status, children; painless (or dragging) swelling of the [side] hemiscrotum × duration.
+- **HPI:** onset, duration, progression, size then and now; sudden increase; reducibility/posture/cough; pain and type; loss of testicular sensation; trauma; opposite testis; swellings elsewhere and which came first; gynaecomastia; libido, erection, fertility.
+- **Negatives grouped by disease:** infection, trauma, hernia, retroperitoneal nodes/IVC, metastasis, lymphoma, TB/filaria, Leydig cell tumour, secondaries.
+- **Past:** undescended testis/orchidopexy (never miss), previous tumour, inguinal/scrotal surgery, TB, mumps, comorbidities. **Personal/family:** family complete?; testicular cancer in brother/father.
+- **Examination:** ECOG, weight, Virchow's node, gynaecomastia, hepatosplenomegaly, chest; abdomen (nine regions, retroperitoneal mass), inguinal nodes; scrotum standing and supine — get above?, testis separate?, consistency, surface, loss of testicular sensation, epididymis, cord, fluctuation, transillumination, reducibility, cough impulse, opposite testis; DRE as completion.
+- **Summary → diagnosis with two to three justified differentials.**
+- **Investigations:** AFP, β-hCG, LDH (± testosterone, LH, FSH); USG both testes with Doppler; CT chest/abdomen/pelvis; semen analysis/sperm banking; fitness (CBC, creatinine, LFT, PFT).
+- **Plan:** radical inguinal orchidectomy → HPE → markers after 4 half-lives → TNM-S → stage I risk factors or IGCCCG → treatment → follow-up and survivorship.
+
+---
+
+## 26. Case variants
+
+### Case 1 — 32M engineer, left mixed GCT, CS IIA → relapse → PC-RPLND → urinoma
+- Married 2 years, no children; painless left hemiscrotal swelling × 3 months, insidious, no sudden increase, not reducible, no cough change; no loss of sensation noticed; no skin changes. No UDT, empty scrotum or inguinal/scrotal surgery; no DM, HTN, asthma, hypothyroidism; no addictions; no family malignancy. Family not complete.
+- General normal; abdomen — all quadrants move, no lump. **Left swelling 7 × 5 cm**, skin normal and mobile; smooth, firm 7 × 4 cm testicular swelling, **non-tender (say: loss of testicular sensation)**, testis not separate, can get above, fluctuation and transillumination negative; right testis and cord normal.
+- Differentials: left GCT; tense tunica vaginalis hydrocele; chronic epididymo-orchitis; (TB orchitis — epididymal with sinuses).
+- **Hb 12, creatinine 1.02, urine normal; AFP 1.24 (normal), β-hCG 6.5 (minimally raised; normal <5), LDH 633 (raised; normal ≈100–300).**
+- **USG:** left testis replaced by an **8.5 × 5.6 cm** heterogeneous, moderately vascular solid mass with small cystic spaces and calcification; left epididymis not seen; right testis normal; grade 2–3 fatty liver; no nodes on USG.
+- **CT (outside, reviewed):** 8.2 × 6.8 cm heterogeneously enhancing left scrotal mass; few small non-calcified left para-aortic nodes, **largest 15 × 13 mm** → cN1.
+- Sperm banking counselled → left radical inguinal orchidectomy (cord clamped first; Prolene marker).
+- **HPE:** classical seminoma 70% + yolk sac 30%; rete testis not involved, no LVI, tunica intact, cord margin free → **pT1**; reviewed and confirmed → treat as NSGCT.
+- Staging: markers after ≈4 weeks; nodes ≤2 cm → **CS IIA**: S0 → surveillance with CT at 6–8 weeks or nerve-sparing RPLND; raised → 3 × BEP.
+- **Lost to follow-up; returned after 1.5 years with severe left flank pain** (nodal mass obstructing the ureter, psoas infiltration, back pain from nodes) → ask for **creatinine** first (a polite, general answer lets the examiner lead), CT chest/abdomen/pelvis, USG for hydronephrosis. CT: **1.8 × 1.7 cm** lesion near the left lower pole (collection/abscess vs nodes); **PET-CT: lower left para-aortic nodes 2.1 × 2.1 cm** abutting the left psoas.
+- **BEP** given; post-chemotherapy PET: complete metabolic response, residual necrotic left para-aortic node **2 × 1.9 cm**, stable; a small left lung-base opacity observed. Comment: NSGCT residual >1 cm with normal markers → **PC-RPLND**, not PET-based surveillance; raised/rising markers → second-line chemotherapy.
+- **Laparoscopic left modified-template PC-RPLND** — all nodes negative.
+- **Urinoma:** retroperitoneal collection with contrast extravasation from the left ureter → pigtail drain + left PCN (CT/antegrade nephrostogram), later DJ if needed.
+- Follow-up: 3-monthly exam + markers + chest X-ray in year 1, CT abdomen per guideline, then 6-monthly to 5 years.
+- Lessons: know classification, marker levels by tumour and S categories; before orchidectomy — markers, USG, CT, sperm banking and why no biopsy.
+
+### Case 2 — 35M right seminoma (rete testis, cord) with an inguinal node
+- Right hemiscrotal swelling noticed 15 days ago while bathing (on detailed questioning, with pain); painless at first, not progressive; no posture change. Ask how much it grew in 15 days. Negatives incl. nausea, vomiting, retention, STD, constipation/chronic cough, TB contact. Full-term normal delivery; **no developmental anomaly or UDT**; sexually active; family status to be asked.
+- Examined supine and standing: irregular right hemiscrotal enlargement 5 × 4 cm, median raphe displaced, left testis pushed laterally and down; single non-warm non-tender **5 × 4 × 3 cm hard, irregular** swelling fixed to the testis; not separate; non-fluctuant, non-reducible, transillumination negative; can get above; **right superficial inguinal node 0.5 cm**, mobile, non-tender; penis normal, uncircumcised; DRE normal.
+- Differentials: right testicular tumour; with pain — epididymo-orchitis and torsion (no inflammation, no fever, 15-day history → unlikely); tense hydrocele, haematocele.
+- **LDH 334; AFP, hCG normal.** **USG:** 4 × 4 cm heterogeneous vascular lower-pole lesion, cord normal, no hydrocele; report GCT vs chronic epididymo-orchitis with phlegmon; prominent venous plexus (varicocele) at the upper pole of the left testis.
+- No biopsy; the 5 mm inguinal node is likely reactive.
+- **CT:** right testis 5 × 3 × 3 cm, heterogeneous enhancing lesion with necrosis, mild right cord thickening, multiple small retroperitoneal nodes (pre-aortic, para-aortic, aortocaval).
+- Right radical inguinal orchidectomy after sperm banking. **Specimen:** globular 5 × 4 × 4 cm testis with cord, homogeneous cut surface without haemorrhage/necrosis → seminoma; identify and justify in a sentence, not five minutes.
+- **HPE: seminoma, rete testis involved, cord positive (→ pT3).**
+- If CT nodes not significant → high-risk CS I seminoma options (surveillance / carboplatin AUC 7 × 1 / RT 20 Gy para-aortic); low risk → surveillance preferred.
+
+### Case 3 — 31M married, bilateral Leydig cell tumour (infertility referral)
+- Right scrotal swelling × 1 month, referred by an endocrinologist during infertility evaluation; insidious, noticed while bathing, painless, gradually increasing. **No loss of libido or ED**; no gynaecomastia, LUTS, constitutional symptoms. Uncircumcised; secondary sexual characteristics normal.
+- **Right testis 4 × 3 cm** with a well-defined smooth firm-to-hard non-tender mass in the middle/lower pole; epididymis separate and normal; cord normal. **Left testis small (3 × 2 cm) with a small firm non-tender upper-pole nodule.**
+- Differentials: synchronous bilateral GCT; Leydig cell tumour (high testosterone, infertility); lymphoma (older); metastasis (unlikely at 31).
+- **Testosterone 1,500 (high); AFP, hCG, LDH, LH, FSH, prolactin normal.** Semen analysis part of the work-up (medico-legal, psychosocial).
+- **USG:** right **3.7 × 3.1 × 2.5 cm** hypoechoic heterogeneous lesion with calcification, markedly increased vascularity, minimal hydrocele; left rete testis region hypoechoic. **MRI** (left equivocal): right T2-hypointense enhancing lesion; left testis 2 × 2 × 2 cm with a **1.8 × 1.2 cm** enhancing lesion.
+- Options discussed: bilateral radical orchidectomy; right radical, await HPE, then left; right with frozen section and decide; right radical + left partial. Chosen: **right radical; left frozen section (Chevassu) and decide on the table**, counselled for bilateral orchidectomy, lifelong TRT, fertility (onco-TESE/sperm banking).
+- **PET-CT:** multiple subcentimetric and mildly enlarged para-aortic and aortocaval nodes with mild FDG uptake; both testes FDG avid.
+- **Done:** bilateral orchidectomy → **bilateral Leydig cell tumour**; **RPLND — nodes negative**; TRT protocol (testosterone at 1, 2, 3 months; gel or depot, then undecanoate 1 g 3-monthly). Onco-TESE would have been ideal if azoospermic.
+
+### Case 4 — 52M left testicular mass that was lymphoma
+- Painless left swelling × 1 month, gradually but rapidly increasing. Ask also axillary swellings, weakness, anaemia, bleeding gums, jaundice, gynaecomastia, past orchidopexy, occupation. Negatives incl. multiple sexual partners, facial puffiness, exertional breathlessness, leg oedema; **no swelling elsewhere**. Non-smoker, non-alcoholic; ask family complete/sexually active.
+- No gynaecomastia, lymphadenopathy or hepatosplenomegaly. **Left hemiscrotum 6 × 5 cm** (about 5 × 4–5 inches on the photo), crossing the median raphe, pushing penis and right testis to the right, rugosity maintained, no inflammation; fixed non-warm non-tender **5 × 7 × 5 cm hard irregular** swelling; transillumination negative; can get above; no inguinal nodes. **DRE: grade 1 firm smooth prostate.**
+- Differentials (commonest first): tense tunica vaginalis hydrocele; chronic epididymo-orchitis; testicular tumour (GCT; **lymphoma at this age**); old haematocele/gumma.
+- **LDH 478, β-hCG 4.78, AFP 1.28 (both normal).** **USG:** left testis 8 × 4 × 6 cm with a **5.3 × 4.8 × 4.4 cm** heterogeneous, partly ill-defined mass, reduced central and increased peripheral flow; right normal.
+- **CT:** chest normal; **left para-aortic node 2.1 × 1.9 cm** near the left renal artery origin indenting the left renal vein; left testis 7.9 × 7 × 5.8 cm with a non-enhancing area; varicocele; prominent testicular artery → cN2 (clinical stage II).
+- High inguinal orchidectomy → **DLBCL, non-GCB phenotype (Hans algorithm)** — the twist: older age, bulky nodes, normal AFP/hCG. R-CHOP ± CNS prophylaxis/contralateral testis RT with haematology.
+
+### Case 5 — 28M unmarried labourer (BMI 38.5), outside orchidectomy, rising markers, growing mass after EP
+- Left swelling 6 months, left high inguinal orchidectomy elsewhere; ask size before and after, **whether the abdominal lump or testicular swelling came first**, **whether the swelling comes and goes with straining/position** (the two most-missed questions), surgical and HPE details; **UDT/orchidopexy**; **was semen analysis/sperm banking done?**
+- Obese; healed left inguinal scar, empty left hemiscrotum; **right testis normal — no ultrasound of it had been done** (always scan the remaining testis).
+- Approach: history with surgical/HPE details → examine first → investigations; do not repeat the examiner's question aloud; think 10–20 seconds silently.
+- **HPE:** NSGCT — mature teratoma 50%, immature teratoma 30%, yolk sac 20%.
+- **Markers only 1 week post-HIO:** AFP 67, β-hCG 46.3, LDH 241 → repeat after 4 half-lives; at 1 month **rising** (AFP up, β-hCG 98) → disease elsewhere.
+- **CT:** 4.2 × 4.1 cm left para-aortic enhancing mass, 1 cm interaortocaval node, left renal vein compression; indeterminate subpleural nodule → **cN2, stage IIB, IGCCCG good risk** (S1, no visceral metastasis).
+- Fitness (CBC, creatinine, LFT, PFT), sperm banking, then **4 × EP** given (3 × BEP or 4 × EP acceptable).
+- **After chemotherapy:** markers normal; **para-aortic mass increased** — heterogeneous irregular mass from renal hilum to aortic bifurcation, anterior to the left renal vessels, 5–6 cm long, in contact with the aorta, no hydronephrosis → teratoma in the primary + growing mass with normal markers = residual teratoma/possible growing teratoma → **open full bilateral template PC-RPLND**, preserving as many nerves as possible. No PET (NSGCT).
+
+### Case 6 — 39M salesman from West Bengal, married with two children, right NSGCT intermediate risk
+- Right testicular swelling × 5 months; ask swelling elsewhere and which came first, past surgery/UDT, whether he wants more children. Non-tender right testicular mass, testis not separate; left normal.
+- Work-up: USG scrotum + abdomen, CBC, creatinine, electrolytes, urine, AFP/hCG/LDH (+ testosterone, LH, FSH, chest imaging).
+- **AFP 1,976** (non-seminomatous), **β-hCG 25, LDH 95**; 9 cm heterogeneous hypervascular right scrotal mass; USG abdomen showed a mass.
+- **CT before orchidectomy** (AFP high): lungs normal; **3 × 2 cm interaortocaval** heterogeneous enhancing nodal mass below the renal hilum, not reaching the bifurcation; no hydronephrosis.
+- Right high inguinal orchidectomy → **yolk sac 50%, EC 40%, teratoma 10%; LVI present.** Use IGCCCG (not stage I factors) → **intermediate risk (S2 AFP 1,000–10,000)** → **4 × BEP**.
+- **After 4 cycles:** markers near-normal; interaortocaval node 3.1 × 1.8 cm **and new paracaval and precaval nodes (≈5 cm) along the common iliac arteries** → progression with normal markers → teratoma/growing teratoma → **open full bilateral template PC-RPLND**; nerve sparing difficult (bilateral) — sacrifice nerves harbouring tumour.
+- Survivorship questions (anejaculation, chemotherapy and fertility, child 2–3 years later, miR-371, growing teratoma — monthly follow-up or early surgery) — answers in Sections 6, 18, 21.
+
+### Case 7 (ward) — 34M right seminoma pT2 with para-aortic nodes
+- Married, two children (family complete — still ask wishes and document cryopreservation offer); right swelling × 3 months with dragging pain, gradual increase.
+- Firm-to-hard right testicular swelling with **variegated consistency**, non-tender, **inflammatory changes in the scrotum**, transillumination negative. Differentials: malignant tumour; epididymo-orchitis (inflammatory changes); haematocele.
+- **Hb 15.1, TLC 10,800.** USG: right testis **10 × 6 × 8 cm**, complete loss of architecture, epididymis not seen, increased vascularity.
+- **AFP 4.09 (normal), β-hCG 66 (marginally raised), LDH 456 (high).** CT abdomen/pelvis: large homogeneous enhancing mass with dilated vessels; few subcentimetric non-necrotic para-aortic and paracaval nodes; small bilateral inguinal nodes; **CT chest still required**.
+- Right high inguinal orchidectomy; cut surface homogeneous mass in the lower testis. **HPE: seminoma pT2 (LVI), rete testis involved, cord margin free.**
+- Markers after 3–4 weeks then stage: nodes not significant → high-risk CS I (>4 cm, rete testis) → surveillance / carboplatin AUC 7 / RT; para-aortic nodes ≤2 cm → **IIA → RT 30 Gy para-aortic + ipsilateral iliac (modified dog-leg) or 3 × BEP / 4 × EP**. **(Correct:** the ward answer "stage I high risk → radiotherapy to the lymph nodes" mixes the two settings; for stage I the RT field is para-aortic only (20 Gy), and for stage IIA the dose is 30 Gy with the iliac field. Carboplatin alone is not used for stage II.**)**
+
+### Torsion ward cases
+- **14M, left:** pain began while playing on the ground, 6 hours; high-riding testis, absent cremasteric reflex; TLC 13,400; **Doppler diminished flow** → exploration: **intravaginal torsion**; colour returned after detorsion and warm packs → **bilateral three-point orchidopexy**. Lessons: time of onset; OT booking, Doppler and admission together; detorsion direction; fix both sides.
+- **15M:** OT, USG and admission arranged simultaneously; **manual detorsion by "opening the book"** relieved pain and flow returned on Doppler; still **fixed** on the same admission; negative exploration acceptable.
+- **17M:** operative photograph of a **720° twist**; Doppler for medico-legal reasons and doubtful cases, MRI if equivocal and time permits; no frozen section for viability; three-point fixation, not four.
+
+---
+
+## 27. Viva points and exam technique
+
+- **Prepare in writing the sequence of questions for ≈10 common exam presentations** (scrotal swelling, haematuria, flank pain…) — about ten questions per symptom — and practise them so the history comes out systematically.
+- After a complication (e.g. flank pain), give the **simple, safe first step** (creatinine, USG) and let the examiner lead.
+- **Pause 10–20 seconds to think** rather than repeating the question aloud.
