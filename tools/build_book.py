@@ -28,6 +28,8 @@ h1{page-break-before:always}
 .toc{page-break-before:always}
 .toc table td:last-child{text-align:right;width:22mm}
 """
+if CONCISE:  # sections flow on; only chapters start a new page
+    book_css += "h2{page-break-before:auto;margin-top:18px}\n"
 
 CHROME = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') + ['/opt/pw-browsers/chromium'])[0]
 
