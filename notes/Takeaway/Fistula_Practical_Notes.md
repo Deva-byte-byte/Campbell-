@@ -142,7 +142,7 @@
 ### Other bedside tests
 - **Bonney's/Marshall test** for SUI.
 - Instil coloured fluid during speculum examination and watch the vault.
-- **Fluid creatinine** of the discharge — urine creatinine far exceeds serum (ratio well above 1–2).
+- **Fluid creatinine** of the discharge — urine creatinine far exceeds serum (ratio well above 1–2). A drain fluid creatinine only slightly above serum was taken as urine in class. **(Correct: urine creatinine is usually many times serum; a drain/serum ratio close to 1–2 is equivocal — compare with simultaneous serum and repeat or confirm on imaging.)**
 
 ---
 
@@ -268,6 +268,12 @@
 - **Neoureterocystostomy:** do not go to the injury site; dissect as distally as is healthy; reimplant into a mobile bladder with psoas hitch/Boari flap as needed.
 - **Lower ureteric injury — no ureteroureterostomy** even if the distal stump is found: poor blood supply of the lower ureter, ischaemic fibrotic area, static urine column between anastomosis and VUJ → recurrence; **reimplant**. A Boari flap works well because the bladder has a rich blood supply.
 
+### Anuria after hysterectomy (bilateral ureteric obstruction)
+- **Differentials:** bilateral ureteric ligation/injury (post-renal) > pre-renal AKI, catheter block, bladder injury with intraperitoneal leak. Exclude hypovolaemia, hypotension and nephrotoxic drugs; check the catheter is patent. Early USG may show only mild bilateral pelvicalyceal fullness.
+- **Options:** **bilateral US-guided PCN** (safest at night without full facilities) or early re-exploration if confident and resourced; retrograde stenting is often impossible after ligation. **At night without proper assistance, bilateral PCN and elective repair is better than a long exploration under pressure from the operating surgeon.**
+- At re-exploration: trace the dilated ureters to the obstruction; on-table RGP shows anatomy (e.g. a duplex system — common-sheath reimplantation preferred).
+- **Post-operative urine leak into the drain/wound:** confirm with drain fluid vs simultaneous serum creatinine; CT for site; antibiotics; PCN if it persists; a stable patient whose leak and girth settle can be managed conservatively — delay drain removal, repeat USG, USG after DJ removal. Persistent dilatation may reflect initial obstruction, adhesions or the drain pressing on the ureter. Early endoscopic manipulation (searching for orifices) within 1–2 weeks of surgery is neither easy nor safe.
+
 ---
 
 ## 11. Ureteric reconstructions
@@ -311,3 +317,37 @@
 - Prevention is not always possible — aim for early recognition and repair.
 
 ---
+
+## 15. Model case sheet (presentation template)
+
+- **Chief complaint:** age, parity (P/L), menopausal status; involuntary painless leakage of urine per vaginum (duration) following the operation or delivery (type, indication, how long ago).
+- **HPI:** onset (sudden/gradual; relation to catheter removal), progression; positional variation (standing/walking vs lying); **normal micturition and sensation of bladder fullness present or absent**; pads/diapers per 24 hours; surgery details (route, duration, transfusion, intra-operative events, another surgeon called), catheter duration and removal, post-operative course.
+- **Negative history:** leak on cough/sneeze; previous LUTS; urethral discharge; flank pain, fever; weight loss, malaise, cough, jaundice, loss of appetite (malignancy/TB); radiotherapy; trauma; faecal leak.
+- **Past/obstetric:** comorbidities; menarche, menopause, postmenopausal bleeding; parity and mode of deliveries; **obtain the uterine histopathology**.
+- **General/systemic:** nutrition, pallor, oedema; abdomen — scar, renal angle, bladder.
+- **Local:** external genitalia, excoriation; vaginal mucosa (atrophic/healthy); urine leaking per vaginum; urethral opening; cystocele/rectocele; **P/S: fistula site (vault/anterior wall), size, margins (indurated or not), urine leak, bleeding**, distance from the meatus, vaginal capacity.
+- **Provisional diagnosis:** post-hysterectomy VVF (route of surgery); exclude associated UVF and SUI.
+- **Investigations:** urine routine and culture (catheter specimen; treat per sensitivity); CBC, creatinine; **CT urography with delayed images** (upper tracts, defect in the bladder wall with contrast into the vagina) — ask for urography films, sagittal/lateral images, retrograde CT cystogram if not delineated; cystoscopy/EUA; RGP only if CT equivocal or hydronephrosis.
+- **Management:** conservative trial only if ≤3–5 mm, recent, oblique tract, leak decreasing with catheter; otherwise (older, indurated) definitive repair — transabdominal (O'Conor-type) with omental interposition or transvaginal (Raz/Latzko/Webster) for a low accessible fistula; bilateral ureteric stents/catheters at repair. Discharge advice: no strenuous activity 4 weeks, no intercourse 3 months, urine examinations; pregnancy advice where relevant.
+
+---
+
+## 16. Lessons from the cases
+
+- **Imaging can mislead:** a CT read as a ureteric fistula may turn out to be a VVF — confirm at cystoscopy; identify **both ureteric orifices** before repair (if one cannot be found, stent the other and re-look; bilateral DJ stents/catheters at repair).
+- **A fistula ≈2 months old with indurated margins** is not a candidate for a conservative trial → definitive repair.
+- **Vesicouterine fistula:** CT urography with delayed images may be normal → CT/retrograde cystogram with voiding/lateral films, hysterosalpingography, or cystoscopy (supratrigonal opening; a glide wire may pass out through the cervix into the vagina). Pass a glide wire and catheter through the fistula to identify it at repair.
+- **UVF with suspected complete transection on CT** (lower ureter not seen): a wire/ureteroscope may still find the lumen and allow a DJ stent; if the leak returns after stent removal → reimplantation.
+- **UVF and small VVF together:** CT urography may show both (abrupt distal ureteric narrowing with periureteric collection plus a thin streak of contrast bladder → vagina); repair the VVF and stent the UVF at the same sitting.
+- **Not septic, small collection, contrast reaching the bladder → not a complete transection** → cystoscopy, RGP, wire, DJ stent (URS if the wire fails).
+- **Leak continuing despite a catheter without flank pain:** classical UVF clues (voiding with leak, flank pain) may be missing — keep a **large VVF** (also leaks despite catheter) vs UVF open until imaging. "Very clean surgery" does not exclude a ureteric injury. If shown only a few CT films, **ask for the delayed films**.
+- **Ureteroscopic trick when the wire keeps entering the track:** a small ureteroscope with saline under slight pressure shows the ureteric mucosa on one side; pass the wire along it to the kidney.
+- **Long-standing (years) continuous leak with normal voiding after pelvic surgery** is still a UVF until proved otherwise; work-up (urine, creatinine, USG, CT urography, cystoscopy + RGP) and reimplantation options (psoas hitch, Boari flap, contralateral mobilisation, nephropexy) are unchanged.
+
+---
+
+## 17. Viva points
+
+- Mature fistula at cystoscopy: smooth margin, distinct ostium, no bullous oedema.
+- Raz layers: bladder/fistula, perivesical fascia, flap, vaginal flap — non-overlapping.
+- Timing summary: VVF — golden period 72 h; 3 months classical; 3–6 months obstetric; 6–12+ months radiation. UVF — repair early; first try a stent.
