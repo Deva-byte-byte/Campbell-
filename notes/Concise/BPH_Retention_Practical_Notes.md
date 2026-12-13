@@ -631,7 +631,7 @@
 ### Removing the stone
 - **Transurethral cystolithotripsy (CLT):** spinal anaesthesia, IV antibiotics; 24–26 Fr sheath (size quoted in class unclear); fragment in a partially filled bladder; evacuate with the Ellik evacuator; large-bore catheter. A 3 cm single stone is easily done per urethra — say so precisely.
 - **Laser + pneumatic combination:** laser drills holes in a round hard stone (a pneumatic probe may not hold it steady), then pneumatic breaks it — faster than laser alone (laser alone for 3 cm ≈ 60–90 min sheath time).
-- **PCCL:** for large or multiple stones where transurethral time would be long. Before TURP because the suprapubic tract gives **low-pressure irrigation** (less absorption) and **better vision**, and fragments won't stick to a fresh raw resected surface. Don't say PCCL reduces bleeding (bleeding does not depend on the SPC). A 30 Fr Amplatz sheath means a 4 cm stone shouldn't take 1.5 h.
+- **PCCL:** for large or multiple stones where transurethral time would be long. Before TURP because the suprapubic tract gives **low-pressure irrigation** (less absorption) and **better vision**, and fragments won't stick to a fresh raw resected surface. Don't say PCCL reduces bleeding (bleeding does not depend on the SPC). Other reasons to give: minimally invasive, small incision, and a 30 Fr Amplatz sheath means lithotripsy of a 4 cm stone shouldn't take 1.5 h.
 - **Stone hidden behind the median lobe:** fill the bladder fully, change position (Trendelenburg/tilt), Ellik evacuator, resect part of the median lobe to make a passage, or do the prostate first.
 
 ## 18. Acute prostatitis and prostatic abscess
