@@ -8,6 +8,8 @@ import os, re, subprocess, tempfile, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
+CONCISE = os.environ.get('BOOK_CONCISE') == '1'
+SRC = os.path.join(NOTES, 'Concise') if CONCISE else NOTES
 TOOLS = os.path.join(ROOT, 'tools')
 
 ORDER = [
@@ -31,7 +33,7 @@ CHROME = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') + ['/opt
 
 
 def chapter_md(i, key):
-    s = open(os.path.join(NOTES, key + '_Practical_Notes.md')).read()
+    s = open(os.path.join(SRC, key + '_Practical_Notes.md')).read()
     first, rest = s.split('\n', 1)
     title = re.sub(r'^#\s*', '', first).replace(' – Practical Exam Notes', '').strip()
     label = 'Chapter %d: %s' % (i, title) if i else title
@@ -82,11 +84,14 @@ for i, title, body in chapters:
 def front(start_pages):
     rows = '\n'.join('<tr><td>%s</td><td>%s</td><td>%d</td></tr>' % (
         ('Chapter %d' % i) if i else '', t, sp) for (i, t, _), sp in zip(chapters, start_pages))
-    return ("<div class='title'><h1>Urology Practical Exam Notes</h1>"
+    head = ("<div class='title'><h1>Urology Practical Exam Notes – Concise Edition</h1>"
+            "<p>Every point of the full book in bullets and tables; repetition removed</p>") if CONCISE else \
+           "<div class='title'><h1>Urology Practical Exam Notes</h1>"
+    return (head +
             "<p>MCh / DNB Urology – clinical and viva preparation</p>"
             "<p>Compiled from the class case discussions and the handwritten notebooks "
             "(Practicals Cases; urology case sheets)</p>"
-            "<p>[case sheet] = point from the handwritten notebooks · (Correct: …) = the current correct answer "
+            + ("<p>" if CONCISE else "<p>[case sheet] = point from the handwritten notebooks · ") + "(Correct: …) = the current correct answer "
             "where a class or notebook point was wrong or outdated</p>"
             "<p>Chapters follow the order of Dr Pratik Shah's notes</p></div>"
             "<div class='toc'><h2 style='page-break-before:avoid'>Contents</h2><table><thead><tr><th>No.</th>"
@@ -106,7 +111,7 @@ for _ in range(2):
         acc += c
 
 body = front(start) + ''.join(b for _, _, b in chapters)
-out_pdf = os.path.join(NOTES, 'Urology_Practical_Book.pdf')
+out_pdf = os.path.join(NOTES, 'Urology_Practical_Book_Concise.pdf' if CONCISE else 'Urology_Practical_Book.pdf')
 html_to_pdf(body, out_pdf)
 total = pages(out_pdf)
 print('book: %d pages (front %d + chapters %d)' % (total, fp, sum(counts)))
