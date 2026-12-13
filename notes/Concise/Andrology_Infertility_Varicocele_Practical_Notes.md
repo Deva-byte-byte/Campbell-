@@ -113,3 +113,138 @@
 
 - **Lymph varix** is easily mistaken for varicocele unless clinically diligent and properly reported. **Varicocele only if the channels contain blood, measure >3 mm and reflux on Valsalva.**
 
+---
+
+## 5. Investigations
+
+- **Basic:** urine routine/microscopy (and culture), CBC, creatinine/RFT, random blood sugar.
+- **Semen analysis – at least two samples** (always order a second) – the key test.
+- **Hormones:** FSH, LH, total testosterone ± prolactin, TSH.
+- **USG abdomen and pelvis – always:** pain blamed on a varicocele may be a **missed lower ureteric stone** (especially a clinically low-grade varicocele with testicular pain); detects renal/retroperitoneal masses causing a secondary varicocele and renal agenesis (with absent vas).
+- **Scrotal (both inguinoscrotal regions) USG with colour Doppler.**
+- **Depending on semen:** fructose and post-ejaculate urine (low volume); genetic tests (azoospermia/severe oligozoospermia); TRUS (low-volume, fructose-negative, acidic ejaculate with palpable vasa); testicular biopsy; sperm DNA fragmentation (role in varicocele).
+- **No role for MRI** in predicting infertility outcomes (investigational).
+
+### Scrotal Doppler
+- **Not mandatory to diagnose a clinical varicocele** – examination is worth more. If asked "would you do it?" say **yes**, because: (1) **documentation/medico-legal** baseline – residual dilated veins may persist after a successful repair; (2) **testicular volume** both sides (more accurate than clinical); (3) **other pathology** – microlithiasis, tumour, epididymal cysts/dilatation (obstruction), hydrocele; (4) **subclinical varicocele** on the other side; vein diameter (>3 mm) and reflux.
+- **Do not volunteer "I will confirm the grade on sonography"** – opens a Pandora's box of hard-to-recall sonographic grading systems.
+- **Report must give:** number of veins, **maximum diameter at rest and after Valsalva** (>3 mm significant), **reflux** (and duration). "Dilated veins, grade 4 varicocele" alone is inadequate.
+- Sonographic (Sarteschi) and clinical (Dubin) grades **rarely match** – clinical III may be Sarteschi 4.
+- **Testicular size threshold for impaired spermatogenesis:** long axis <4.5–4.6 cm; volume <15 mL.
+
+---
+
+## 6. Semen analysis
+
+| Parameter | WHO 5th (2010) | WHO 6th (2021) lower reference limit |
+|---|---|---|
+| Volume | 1.5 mL | 1.4 mL |
+| Concentration | 15 million/mL | 16 million/mL |
+| Total sperm number | 39 million/ejaculate | 39 million/ejaculate |
+| Total motility (PR + NP) | 40% | 42% |
+| Progressive motility | 32% | 30% |
+| Vitality (live) | 58% | 54% |
+| Normal morphology (strict/Kruger) | 4% | 4% |
+| pH | ≥7.2 | ≥7.2 |
+| Leucocytes (peroxidase-positive) | <1 million/mL | <1 million/mL |
+| Liquefaction | Within 60 min (usually 15–30) | Within 60 min |
+
+- **(Correct:** the class quoted total motility >40% and progressive >32% – WHO 5th figures; WHO 6th gives 42% and 30%. A "normal" of "20 million/mL, 30% motility, 2 mL" is from older editions. The report must state the WHO edition.**)** Notebook (WHO 5th): grade A (progressive) >32%, grade B (non-progressive) >8%, total motility >40%, morphology >4%.
+- WHO 6th: these are 5th centiles of fertile men, **not fertile/infertile cut-offs**.
+
+### Reading the report
+- **Volume:** low (<1.4–1.5 mL) → **fructose** and **pH**. **Low volume + fructose negative + acidic pH** = no seminal vesicle fluid → **CBAVD (vasa absent)** or **ejaculatory duct obstruction (vasa present)**; also seminal vesicle hypoplasia. Low volume, normal fructose → incomplete collection, short abstinence, **retrograde ejaculation** (post-ejaculate urine), hypogonadism.
+- **pH:** normal 7.2–8.0 (alkaline seminal vesicle fluid); acidic → absent/obstructed seminal vesicle contribution.
+- **Liquefaction:** coagulates (seminal vesicle proteins), liquefies in 15–30 min (prostatic enzymes). **Prolonged/high viscosity → male accessory gland infection (MAGI)** – prostatitis, seminal vesiculitis, epididymitis/epididymo-orchitis; also agglutination (antisperm antibodies). Arrives already liquefied (early liquefaction) = late delivery/processing.
+- **Colour:** white-opalescent; red/brown = haematospermia; yellow = jaundice, vitamins, long abstinence.
+- **Concentration/count:** no sperm → **centrifuge (3,000 g × 15 min), examine the pellet**; sperm in pellet = **cryptozoospermia** – better prognosis, management changes (freeze for ICSI). Azoospermia only after centrifuged pellets on ≥2 samples.
+
+| Older WHO grade (notebook) | WHO 6th category | Description |
+|---|---|---|
+| a (I, rapidly progressive) | Rapid progressive | ≥25 µm/s, actively forwards |
+| b (II, sluggishly progressive) | Slow progressive | 5–25 µm/s |
+| c (III) | Non-progressive | Tail beats, "twitching", no progression |
+| d (IV) | Immotile | No movement |
+
+- WHO 5th merged a + b as "progressive"; WHO 6th reintroduced rapid/slow.
+- **Morphology:** strict (Tygerberg/Kruger), **≥4% normal forms**; subjective – if the only abnormality, **repeat in another laboratory**.
+- **Vitality:** eosin–nigrosin or hypo-osmotic swelling test – when motility is very low (live immotile sperm usable for ICSI).
+- **Leucocytes:** >1 million/mL (peroxidase-positive) = leucocytospermia → infection, culture.
+- **Agglutination** → antisperm antibodies (MAR or immunobead; positive if ≥50% bound) – rarely tested now.
+
+| Term | Meaning |
+|---|---|
+| Aspermia | No (antegrade) ejaculate |
+| Hypospermia | Volume below reference |
+| Azoospermia | No sperm, including centrifuged pellet |
+| Cryptozoospermia | No sperm in fresh preparation, sperm in pellet |
+| Oligozoospermia | Concentration/total count below reference |
+| Asthenozoospermia | Progressive motility below reference |
+| Teratozoospermia | Normal forms below reference |
+| Necrozoospermia | Low vitality, many dead sperm |
+| Leucocytospermia | >1 million leucocytes/mL |
+| OAT | Oligo-astheno-teratozoospermia |
+
+---
+
+## 7. Hormones and endocrine patterns
+
+| Pattern | FSH | LH | Testosterone | Meaning |
+|---|---|---|---|---|
+| Normal spermatogenesis / obstruction | Normal | Normal | Normal | Obstructive azoospermia if azoospermic with normal-sized testes |
+| Primary testicular failure (hypergonadotropic hypogonadism) | High | Normal/high | Low/normal | NOA, Klinefelter, post-orchitis, cryptorchidism, varicocele damage |
+| Hypogonadotropic hypogonadism | Low | Low | Low | Kallmann, pituitary tumour, **exogenous testosterone/anabolic steroids**, opioids |
+| Hyperprolactinaemia | Low/normal | Low/normal | Low | Prolactinoma, drugs – low libido, ED |
+| Androgen excess | Low | Low | High | Leydig cell tumour, CAH, anabolic steroids |
+| Isolated FSH rise | High | Normal | Normal | Isolated germinal epithelial failure (Sertoli-cell-only pattern) |
+
+- **Marginally raised FSH** is compatible with benefit from repair; **very high FSH** = intrinsic testicular defect, repair unlikely to help.
+- **Why FSH is raised with varicocele and azoospermia:** long-standing heat/oxidative stress damages the germinal epithelium (Sertoli dysfunction, loss of inhibin) – secondary testicular failure. Intrinsic vs varicocele-induced is decided by **genetics** (karyotype, Y microdeletion – positive = intrinsic) and **biopsy histology**.
+- Testosterone is measured because long-standing varicocele lowers it (Leydig dysfunction) – hypogonadism is an accepted relative indication for repair.
+
+---
+
+## 8. Azoospermia, TRUS, genetics
+
+- **First steps:** confirm with two centrifuged samples; exclude anejaculation/retrograde ejaculation (post-ejaculate urine), cryptozoospermia, exogenous testosterone.
+- **TRUS only for suspected ejaculatory duct obstruction:** fructose-negative (low-volume, acidic) azoospermia with vasa present.
+
+| Test | When | Significance |
+|---|---|---|
+| **Karyotype (G-band)** | NOA, severe oligozoospermia (<5 million/mL), primary testicular failure, recurrent pregnancy loss | Klinefelter (47,XXY – commonest), translocations, Y abnormalities |
+| **Y microdeletion (AZFa, b, c – know details)** | NOA, severe oligozoospermia (<1–5 million/mL) | **Retrieval prognosis:** complete AZFa or AZFb → retrieval almost never succeeds, avoid TESE; AZFc → retrieval possible (≈50–70%); sons inherit the deletion |
+| **CFTR mutation** | **Absent vas (CBAVD)**, low-volume fructose-negative azoospermia | Test the female partner too before ICSI (cystic fibrosis risk); CUAVD → check the kidney (renal agenesis, Wolffian anomaly) |
+| Kallmann genes | Hypogonadotropic hypogonadism with anosmia | Counselling |
+
+- **Kartagener syndrome (primary ciliary dyskinesia):** distinct from CFTR/CBAVD – **normal or near-normal count with total asthenozoospermia (completely immotile)** from defective axonemal dynein arms; recurrent sinus/chest infections, bronchiectasis, situs inversus; live immotile sperm (vitality test) for ICSI. **(Correct:** linking Kartagener with CFTR testing or with "absent sperm tails" is wrong – CFTR testing is for the absent vas; in Kartagener the tails are present but immotile, and the count is usually normal.**)**
+- **Klinefelter:** tall, eunuchoid, gynaecomastia, poor secondary sexual characters, low(-normal) testosterone, very high FSH/LH, **very small firm testes – typically <4 mL (often 1–3 mL)**; notebook gives <5–6 cc. A man with 12–14 mL testes and testosterone 400 ng/dL is unlikely to have it. **(Correct:** the class figure was unclear; the standard is <4 mL.**)**
+
+---
+
+## 9. Testicular biopsy and sperm retrieval
+
+- **Purpose:** (1) **diagnosis** – OA vs NOA when equivocal; (2) **prognosis** – whether repair can bring sperm into the ejaculate; (3) **sperm retrieval and cryopreservation** for ICSI/IVF (therapeutic). Best retrieval method in NOA: **micro-TESE**.
+- **Not always done in azoospermia with varicocele.** Reasonable when testicular volume is fair, FSH only marginally raised, LH normal, vas present – repair may convert azoospermia to oligozoospermia and raises retrieval chances. Notebook: not compulsory – high-grade bilateral varicocele has a 30–50% (figure queried) chance of improved parameters after surgery. **(Correct:** the class figure of "about 15% improve" is low. Meta-analyses report motile sperm returning to the ejaculate in about 40% of azoospermic men after repair, usually at low counts. Natural pregnancy is uncommon, so the realistic goal is better sperm retrieval and ART outcomes.**)**
+
+| Histology | Prognosis after repair |
+|---|---|
+| Normal spermatogenesis | Suggests obstruction |
+| Hypospermatogenesis (all stages, reduced) | Best – sperm may appear in ejaculate |
+| Late maturation arrest (spermatid; "secondary") | Fair – better chance with varicocelectomy |
+| Early maturation arrest (primary spermatocyte) | Poor – do not correct the varicocele *for fertility* |
+| Sertoli-cell-only (germ cell aplasia, with hyalinised tubules) | Very poor (focal spermatogenesis may still allow micro-TESE) |
+| Tubular sclerosis/hyalinisation (end-stage) | No benefit |
+
+- **Sperm in the biopsy = chance of sperm in the ejaculate after repair** (higher success).
+- "Focal spermatogenesis" describes where sperm are found – not a histological diagnosis.
+- **Timing:** for prognostication, biopsy before deciding on varicocelectomy. **If varicocelectomy is being done for pain anyway**, biopsy (with freezing) in the **same sitting – biopsy first, then varicocelectomy**. With IVF available, retrieved sperm go to ICSI immediately while the varicocele is corrected in parallel; if the first ICSI fails, sperm may appear in the ejaculate 3–6 months (up to 1 year) after repair.
+
+---
+
+## 10. Abnormal semen without azoospermia
+
+- **Prolonged liquefaction/leucocytospermia (MAGI):** look for epididymo-orchitis, prostatitis, vesiculitis; **symptomatic → antibiotics; asymptomatic → empirical antibiotics or semen culture**, then repeat. Pus cells correlate with prolonged liquefaction.
+- **Oligozoospermia only (no varicocele):** hormonal profile → **antioxidants**.
+- **Isolated asthenozoospermia:** generally poor prognosis; antioxidants can be tried; exclude artefacts (lubricant, prolonged abstinence, transport delay), infection, varicocele. **Total asthenozoospermia (0%)** = flagellar defect (PCD or other axonemal) – no response to antioxidants; vitality test and ICSI.
+- **Isolated teratozoospermia:** repeat in another lab; commonest cause idiopathic (fever, varicocele, stress, infection contribute); persistent and severe → ICSI or donor.
+

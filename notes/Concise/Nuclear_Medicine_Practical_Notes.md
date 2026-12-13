@@ -176,7 +176,7 @@
 | Normal graft | Good | Prompt | Prompt into bladder | – |
 | **ATN** | **Preserved / good** | Progressive cortical accumulation (rising curve), cortical retention | Delayed / absent | First days (deceased donor, long cold ischaemia); improves over 1–3 weeks |
 | **Acute rejection** | **Reduced** | Reduced uptake, flat curve | Delayed | After the first week to 3 months |
-| CNI toxicity | Usually preserved | Reduced function | Delayed | Later; overlaps ATN |
+| Calcineurin inhibitor (CNI) toxicity | Usually preserved | Reduced function | Delayed | Later; overlaps ATN |
 | Obstruction | Normal | Normal | PCS retention, no improvement on standing / diuretic | Any time (lymphocele, ureteric stenosis) |
 | Urine leak | Normal | Normal | Tracer outside the urinary tract, increasing (SPECT-CT) | Early (days) |
 | Vascular thrombosis / infarct | Absent ("photopenic graft") | Absent | Absent | Early |
