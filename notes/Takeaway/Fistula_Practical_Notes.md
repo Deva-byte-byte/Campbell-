@@ -275,7 +275,7 @@
 - **Psoas hitch:** mobilise the bladder (divide contralateral superior vesical pedicle and peritoneal attachments; contralateral bladder mobilisation), fix the dome to the psoas minor tendon/psoas fascia above the iliac vessels with non-absorbable sutures (avoid genitofemoral and femoral nerves), reimplant tunnelled, non-refluxing where possible. Needs a good-capacity, compliant bladder.
 - **Boari flap:** anterior bladder wall flap based posterolaterally on the ipsilateral side (flap length/width matter), rolled into a tube to bridge longer defects (up to 10–15 cm, reaching the mid ureter); with psoas hitch; ureter tunnelled into the flap. Contraindicated in a small, irradiated or neurogenic bladder.
 - **Others:** ureteroureterostomy (upper/mid ureter, short defect), transureteroureterostomy (avoid in stone formers/urothelial cancer), ureterocalycostomy, **downward nephropexy (adds 4–5 cm)**, ileal ureter (long defects), autotransplantation, appendiceal interposition (right side). Open, laparoscopic or robotic.
-- **Duplex system injury: common-sheath reimplantation**; separating the two ureters (needs 4–5 cm separation for an end-to-side plus reimplant) devascularises them and leaks (Case 4).
+- **Duplex system injury: common-sheath reimplantation**; separating the two ureters (needs 4–5 cm separation for an end-to-side plus reimplant) devascularises them and leaks. If an end-to-side (upper- to lower-moiety) anastomosis is done, the stent must cross both anastomoses: bladder → lower moiety → across the uretero-ureteric anastomosis into the upper moiety. Warn of **stricture and upper-moiety dilatation/loss**.
 
 ---
 
@@ -292,7 +292,12 @@
 
 ## 13. Recto-urethral fistula
 
-- Class cause: radical cystectomy with an unrecognised or repaired rectal injury; presents as **faecal discharge per urethra** when the urethral stump is retained (Case 9).
+- Class cause: radical cystectomy with an unrecognised or repaired rectal injury; presents as **faecal discharge per urethra** when the urethral stump is retained.
+- **Clinical picture:** progressive lower abdominal pain, gross scrotal and penile oedema, **faecal discharge per urethra (on squeezing the penis)** in the second/third post-operative week; fever, distension; raised TLC, CRP, procalcitonin; check conduit output.
+- **Diagnosis:** rectal leak with recto-urethral fistula and pelvic faecal collection (faecal peritonitis); differentials: colo-urethral fistula, ileo-ileal anastomotic leak.
+- **Contrast CT** (oral contrast if tolerated; confirm single or multiple leak sites): pelvic collection; the leak site may not be seen.
+- **Management:** **laparotomy, washout, drain the collection, faecal diversion** — proximal loop **ileostomy** preferred over colostomy (protects the ileo-ileal anastomosis; a colostomy with possible ileal leak or ileus may not function); decide on the table. Re-operating at ≈2 weeks with two anastomoses and faecal contamination is difficult — stoma, drainage, later fistula repair are the safe steps.
+- **Rectal injury at cystectomy:** primary three-layer repair of a fresh clean cut with a rectal tube is acceptable; some would divert on the table.
 
 ---
 
