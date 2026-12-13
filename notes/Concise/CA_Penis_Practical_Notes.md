@@ -54,7 +54,7 @@
 
 ### General and systemic
 - Conscious, oriented (time, place, person), cooperative; built, nourishment, weight; **performance status — mention ECOG/KPS in all cases**; temperature, pulse, BP, RR; pallor, icterus, cyanosis, lymphadenopathy (supraclavicular — **Troisier's sign on the left**), pedal oedema, facial puffiness. Inguinal nodes are described in the local examination.
-- Abdomen: shape, umbilicus, fullness, scars, sinuses, **suprapubic fullness** (retention), quadrant movement, tenderness, liver/spleen, pelvic/abdominal masses (iliac nodes); percussion, auscultation. Chest, CVS, CNS; back and spine.
+- Abdomen: shape, umbilicus, fullness, scars, sinuses, **suprapubic fullness** (retention), quadrant movement, tenderness, liver/spleen, pelvic/abdominal masses (iliac nodes); percussion, auscultation normal. Chest, CVS, CNS — NAD; back and spine normal.
 
 ### Local — inspection
 - **Always start with exactly where the lesion is** (glans, corona, coronal sulcus, prepuce, shaft); its **relation to the corona** decides glansectomy vs partial penectomy.
@@ -258,7 +258,7 @@
 3. Divide (transfix) the corpora at the crura.
 4. Inverted-U (lambda/∩) perineal incision; pass a clamp from the perineal wound to the base incision, catch a marking suture on the urethra and **bring the urethra out through the perineum**.
 5. **Urethral length:** neither too short nor too long — **straight without angulation** from the bulb to the perineal opening (angulation makes catheterisation difficult without a scope/guidewire); **without tension**, leave 1–2 cm beyond the skin then cut — spare length is a reserve if sutures give way or the stoma gets infected.
-- Counsel: loss of the penis, perineal urethrostomy, sitting to void, groin surgery and its morbidity.
+- Counsel: natural history, staging, the operation — loss of the penis, perineal urethrostomy, sitting to void, groin surgery and its morbidity.
 
 ---
 
@@ -325,7 +325,7 @@
 
 - **Neoadjuvant TIP:** paclitaxel 175 mg/m² day 1, ifosfamide 1,200 mg/m² days 1–3, cisplatin 25 mg/m² days 1–3, every 3–4 weeks × 4 (Pagliaro; objective response ≈50%). Older: cisplatin + 5-FU. **(Correct:** "PIP" in class — the regimen is **TIP**.**)** Responders/stable → consolidative ILND ± pelvic LND; progression → RT/CRT/palliation/trials. Second line limited (immunotherapy, EGFR inhibitors in trials).
 - **Adjuvant after ILND — indications pN2/pN3** (≥3 nodes, bilateral, **ENE**, pelvic). **Adjuvant chemotherapy** (TIP × 3–4) recommended by EAU; **adjuvant chemoradiation** (groin ± pelvis RT with concurrent radiosensitising cisplatin) accepted by **NCCN** for ENE/pN3.
-- Indian data (Tata Memorial Hospital, Rajiv Gandhi Cancer Institute) in pN3 (ENE/pelvic): **adjuvant CRT gave better survival than chemotherapy alone** (5-year OS ≈30% vs worse); NCCN cites this. EAU 2023 gives only weak support for RT/CRT (non-resectable advanced primary or locally advanced disease refusing surgery).
+- Indian data (Tata Memorial Hospital — TMH, Rajiv Gandhi Cancer Institute — RGCI) in pN3 (ENE/pelvic): **adjuvant CRT gave better survival than chemotherapy alone** (5-year OS ≈30% vs worse); NCCN cites this. EAU 2023 gives only weak support for RT/CRT (non-resectable advanced primary or locally advanced disease refusing surgery).
 - Surgeons' reluctance about groin RT: lymphoedema, wound breakdown, femoral vessel damage, lack of strong randomised evidence. RT is primary treatment in cervical cancer, but in penile cancer mainly used in trials or for palliation (bleeding, bone pain).
 
 ---
@@ -361,7 +361,7 @@
 **Case B — 46M, post-condyloma T4 tumour, left groin FNAC positive**
 - Ulceroproliferative lesion × 3 months; ask onset (incidental/trauma), progression, exact site, other shaft lesions; no discharge, bleeding, pain or groin swelling. **Circumcision in 2019 — prepuce showed condyloma acuminatum**; dermatology follow-up lost; **podophyllin** for the current lesion; biopsy at a local hospital. Negatives: no phimosis (circumcised), fever, TB, constitutional/metastatic symptoms. Ask diabetes, partners, tobacco, marital status.
 - Exam: growth covering the glans and **whole shaft to the root and onto the scrotum**; meatus not seen separately; induration up to the root; palpable groin nodes. Differentials: carcinoma penis (T4) in a previous condyloma; Buschke–Löwenstein (verrucous carcinoma).
-- Biopsy (slides reviewed): moderately differentiated SCC. Groin USG largest nodes left 20 × 9 mm, right 19 × 19 mm. **PET-CT** (pre-referral): primary SUVmax 21.05; left inguinal SUVmax 3.67 and 3.61. **USG-guided FNAC: left positive.**
+- Biopsy (slides reviewed): moderately differentiated SCC. Groin USG largest nodes left 20 × 9 mm, right 19 × 19 mm. **PET-CT** (pre-referral): primary SUVmax 21.05; left inguinal SUVmax 3.67 and 3.61 (≈3.6). **USG-guided FNAC: left positive.**
 - Management: **total penectomy with perineal urethrostomy** (pT4); **left radical ILND ± ipsilateral pelvic LND** (≥2 positive/ENE on frozen/final); **right mILND** with frozen section (or DSNB); adjuvant chemotherapy if pN2/pN3. Primary infected with discharge and slough → nodal dissection deferred 2–3 weeks after antibiotics.
 - Final: pT4, margins negative; on review the **FNAC slide showed no definite tumour** — the pathologist must review both FNAC and final specimen. Postoperative seroma (section 12). Follow-up 3-monthly × 2 years then 6-monthly to 5 years.
 
@@ -396,7 +396,7 @@
 - Differentials: corporal abscess after shunt for priapism in CML with urethral communication; Fournier's gangrene; infected periurethral abscess.
 - Hb 9.6, **TLC 3,900** (immunocompromised), creatinine 0.9; sugar, blood and **pus cultures**. **USG penis:** multiple echogenic shadowing foci (**gas**) throughout both corpora, **tunica albuginea breach**, spongiosum involved → infective (air can also come from instrumentation/aspiration — depth in the corpora, not subcutaneous, matters). **MRI pelvis/perineum** to map extent and plan incisions. Corporal infection is very rare (rich blood supply, continuous flow).
 - **I&D principle:** do not let the cavity close before it heals from inside — packing, drain or **continuous irrigation** (same reason a perianal abscess gets a cruciate incision with edges excised, not a slit).
-- **Bilateral corporotomy** (corpora communicate, thick pus, necrotic tissue); debridement and wash; **irrigation tubes in both corpora placed proximally (towards the symphysis), not distally**, because irrigant came out through the urethra (large corporospongiosal/urethral communication).
+- **Bilateral corporotomy** (corpora communicate, thick pus, necrotic tissue); thorough debridement and wash; **irrigation tubes in both corpora placed proximally (towards the symphysis), not distally**, because irrigant came out through the urethra (large corporospongiosal/urethral communication).
 - **Per-urethral Foley** (urethra heals over a stent, compression; SPC alternative) for **≥4–6 weeks** as after urethroplasty in an infected field; then **RGU + MCU (pericatheter study)** before removal; persistent communication → reinsert catheter, plan definitive repair. Culture-directed antibiotics; CML control with the haematologist.
 - Outcome: healed, home with catheter, voiding well after removal.
 - **Afterwards:** corporal fibrosis → ED expected; prosthesis in fibrotic corpora is difficult (urethral perforation, false subcutaneous passage) — first a **vacuum erection device for 6–12 months** to stretch the corpora; implant success then much higher.

@@ -156,7 +156,7 @@
 - **Investigation order (notebook):** urine, blood, serum PSA, **uroflowmetry (UFR) with PVR**, USG KUB. Ask in one sentence: *"CBC, creatinine, urine routine/culture, PSA, USG KUB with PVR and uroflowmetry."*
 - **USG KUB with pre- and post-void volume, even when PSA is high**, justified as an extension of the examination: residual urine, IPP, bladder stone, upper tracts (hydronephrosis), large pelvic nodes, liver metastases, and the answer if the gland turns out benign.
 - **Read systematically:** solid organs (liver, nodes) → kidneys → ureters → bladder → prostate; comment on relevant organs only (mentioning the liver makes it an abdominal scan, not KUB). Don't call normal kidneys "hydronephrotic".
-- **IPP, not "median lobe":** grade 1 <5 mm, 2 5–10 mm, 3 >10 mm; **medical therapy less likely to work, higher TWOC failure**.
+- **IPP (intravesical prostatic protrusion), not "median lobe":** grade 1 <5 mm, 2 5–10 mm, 3 >10 mm; **medical therapy less likely to work, higher TWOC failure**.
 - **Bladder filling** optimum 150–300 mL; **overfilled (>400–450 mL) underestimates** prostate size; underfilled can't assess prostate or bladder wall (don't judge wall thickness in an empty bladder).
 - **Don't call a scan suboptimal unless you can defend it**; if you can see the prostate, comment on it.
 - TRUS: most cancers **hypoechoic**, ≈**40% isoechoic** and invisible; low sensitivity, not a screening test.
@@ -283,7 +283,7 @@
 - **RP after TURP:** ≈**3 months** (some say 4–12 weeks); **MRI first** (if TURP left only a capsule, RP is very difficult: fibrosis, piecemeal removal, retained SV); if TURP was recent, **cystoscopy on the table** to see how close the ureteric orifices are to the wide bladder neck (risk of suturing them in bladder-neck reconstruction).
 
 ### Atypia and PIN
-- **ASAP:** repeat biopsy within **3–6 months** (notebook: ≈40% risk of malignancy, repeat after 3 months); ≈30–40% show cancer on rebiopsy. (Correct: a student said 1 year.)
+- **ASAP (atypical small acinar proliferation):** repeat biopsy within **3–6 months** (notebook: ≈40% risk of malignancy, repeat after 3 months); ≈30–40% show cancer on rebiopsy. (Correct: a student said 1 year.)
 - **HGPIN:** rebiopsy only if **multifocal (≥3 cores)**, within ≈6 months; unifocal needs none.
 
 ---
@@ -401,7 +401,7 @@
 - **Nodes:** SUV = tracer uptake unit (notebook: SUVmax >2 suggests malignancy). Judge by **size, shape and SUV together**: round node >8 mm–1 cm suspicious even with low SUV (e.g. 2.9); subcentimetric low-SUV node not convincing. Negative PSMA doesn't exclude nodes at surgery → nomograms (Briganti, MSKCC) for PLND.
 
 ### If PSMA is unavailable
-- **CECT chest, abdomen, pelvis + bone scan** (or pelvic MRI + CT chest/abdomen + bone scan). Name it: **Technetium-99m methylene diphosphonate (Tc-99m MDP) bone scan**. Alternatives: **NaF PET** (more sensitive than MDP), **whole-body MRI**. **Choline PET** older, less sensitive than PSMA.
+- **CECT chest, abdomen, pelvis + bone scan** (or pelvic MRI + CT chest/abdomen + bone scan). Name it: **Technetium-99m methylene diphosphonate (Tc-99m MDP) bone scan**. Alternatives: **sodium fluoride (NaF) PET** (more sensitive than MDP), **whole-body MRI**. **Choline PET** older, less sensitive than PSMA.
 
 ### Bone scan
 - **MDP is a bisphosphonate/hydroxyapatite analogue** incorporated into hydroxyapatite crystals and collagen matrix at **osteoblastic activity**; imaging **≈2.5–3 hours after injection** (MDP fixes, soft-tissue background clears; compare DMSA ≈2 hours); anterior and posterior whole-body images.
@@ -659,7 +659,7 @@
 ### Diagnosis
 - **Biopsy all patients** (proof and type; limited cores for (1) diagnosis and (2) a neuroendocrine component), usually a **limited biopsy** or a metastatic site. **No pre-biopsy MRI** with PSA in hundreds and a clinically malignant gland. **Biopsy first, then PSMA PET.**
 - Ask investigations in one sentence: *"biopsy for diagnosis plus PSMA PET for staging plus fitness work-up."*
-- **Fitness work-up:** CBC, RFT, LFT, sugar, lipids, ECG, 2D-echo, testosterone; in the elderly **CGA**/G8/mini-COG (mostly medical oncology).
+- **Fitness work-up:** CBC, RFT, LFT, sugar, lipids, ECG, 2D-echo, testosterone; in the elderly **comprehensive geriatric assessment (CGA)**/G8/mini-COG (mostly medical oncology).
 
 ### Volume: CHAARTED (the one to use)
 - **High volume:** **≥4 bone metastases with ≥1 outside the vertebral column and pelvis (appendicular), and/or visceral metastases** (lung, liver; even one visceral).
@@ -745,7 +745,7 @@
 
 ### Abiraterone acetate
 - **CYP17 inhibitor (17α-hydroxylase and 17,20-lyase)** → blocks testosterone synthesis in **adrenals and tumour** (the remaining 5% + intratumoral).
-- Blocking 17α-hydroxylase cuts **cortisol** → ACTH rises → **mineralocorticoid excess** → **hypertension, fluid retention/oedema, hypokalaemia**; hence **prednisolone 5 mg daily** (replaces cortisol, suppresses ACTH). Notebook: **abiraterone alone → prednisolone 5 mg OD; with docetaxel → 5 mg BD**. (Correct: one answer said prednisolone "suppresses the pituitary FSH/LH axis".)
+- Blocking 17α-hydroxylase cuts **cortisol** → ACTH rises → **mineralocorticoids (aldosterone precursors) accumulate** → **hypertension, fluid retention/oedema, hypokalaemia**; hence **prednisolone 5 mg daily** (replaces cortisol, suppresses ACTH). Notebook: **abiraterone alone → prednisolone 5 mg OD; with docetaxel → 5 mg BD**. (Correct: one answer said prednisolone "suppresses the pituitary FSH/LH axis".)
 - **Dose: 1000 mg (4 × 250 mg) once daily on an empty stomach** (1 hour before or 2 hours after food; morning) + prednisolone 5 mg. **Food increases absorption** several-fold → **250 mg with a low-fat meal** tried for cost (phase 2). (Correct: a student said food decreases absorption.)
 - **Trials: LATITUDE (high-risk mHSPC), STAMPEDE**; benefit in low and high volume.
 - **Side effects:** hypertension, oedema, hypokalaemia, **hyperglycaemia** (prednisolone; Correct: lecturer said "hypoglycaemia"), **LFT derangement**, lipid disturbance, **cardiac events** (a class case developed LV dysfunction after a year → enzalutamide).
@@ -860,7 +860,7 @@
 
 ### Retention/severe LUTS in metastatic disease
 - **Alpha-blocker** (may work less well but try) + **immediate castration**.
-- **No 5-ARIs**: they block testosterone → DHT; after castration nothing to convert.
+- **No 5-ARIs (dutasteride/finasteride)**: they block testosterone → DHT; after castration nothing to convert.
 - **TWOC ≈3–4 weeks after ADT** (notebook 4 weeks); ≈50% void with ADT alone; success → continue alpha-blocker; failure → **channel TURP** (in high volume, after chemotherapy cycles). No fixed timeline; same indications as BPH.
 - **Don't TURP routinely at the same sitting as orchiectomy** (give ADT a month). **Exceptions:** **tumour haematuria**, a **complication** (failed catheterisation, infection), or a patient unlikely to return (practical, not for the exam).
 
@@ -1020,7 +1020,7 @@
 |---|---|---|
 | **1.** 71 M, voiding LUTS → catheterised for retention 2 weeks ago; no comorbidity, no family history; ECOG 1; DRE grade 3, hard, nodular, median sulcus obliterated | Routine bloods normal; **PSA 254**; limited biopsy **4+5**; PSMA: pelvic nodes (N1) + retroperitoneal nodes (M1a), no bone/visceral → **low volume** | No pre-biopsy MRI (can't avoid or guide biopsy; local staging irrelevant); **bilateral orchiectomy + abiraterone/prednisolone**; prostate RT at 3–6 months (STAMPEDE H); alpha-blocker, TWOC 3–4 weeks after ADT, channel TURP only if it fails; DEXA, Ca/vit D; genetic testing. **Variant: many bone mets → high volume → triplet (docetaxel + abiraterone or darolutamide) if fit; no prostate RT.** Lessons: biopsy then PSMA; nodes never count; state ECOG, comorbidity and family history even in a short case (they decide intensity and genetic testing) |
 | **2.** 64 M, LUTS, PSA **13.3 → 10.1** on repeat (UTI excluded) | f/t 0.16 (grey-zone use only); USG 42 cc with IPP; MRI **bilateral PZ apical PI-RADS 4**; targeted + systematic: **4+3 right, >60% cores** | EAU intermediate / NCCN unfavourable intermediate; PSMA node **SUV 2.9** judged by size and shape; RP and RT (+ 4–6 months ADT) presented equally; chose **RARP**: SHIM, Kegel, nerve sparing by MRI EPE and PNI side; PSA at 6 weeks; margins, adjuvant vs early salvage (RAVES/RADICALS) |
-| **3.** 74 M, LUTS, PSA 31; DRE hard nodular both lobes, mucosa free | **4+5**; PSMA lung nodules **not avid**; right HUN on imaging | Debate MRI then biopsy (defensible at PSA 31: may be localised; staging, targeting) vs biopsy first; **no PSMA before biopsy**; review CT with radiologist, reassess nodules after 3 months ADT; HUN → castration first, PCN/DJ if creatinine rises or infection; high-risk locally advanced → ADT + abiraterone + RT, or selected RP (multimodal) |
+| **3.** 74 M, LUTS, PSA 31; DRE hard nodular both lobes, mucosa free | **4+5**; PSMA lung nodules **not avid**; right HUN on imaging | Right hydroureteronephrosis (HUN) found on imaging later. Debate MRI then biopsy (defensible at PSA 31: may be localised; staging, targeting) vs biopsy first; **no PSMA before biopsy**; review CT with radiologist, reassess nodules after 3 months ADT; HUN → castration first, PCN/DJ if creatinine rises or infection; high-risk locally advanced → ADT + abiraterone + RT, or selected RP (multimodal) |
 | **4.** 72–75 M, recurrent LUTS, **TURP 10 years ago (benign)**, PSA 34, hard left nodule | MRI **PI-RADS 5, left SV invasion (T3b)**; biopsy **4+4 left** | NCCN very high (T3b); DD post-TURP fibrosis, calculi, granulomatous prostatitis; MRI for local staging, not to decide biopsy; fusion biopsy not needed; RP (multimodal) vs RT + long ADT (+ abiraterone); obstructed + RT → alpha-blocker + ADT → uroflow → channel TURP (cystoscopy to exclude stricture) → wait 8 weeks → RT; SPCG-15 |
 | **5.** 68 M, back and hip pain + LUTS, **diabetic**, PSA 25; spine/hip tenderness, **no neurological deficit (state it)**; hard right nodule | MRI PI-RADS 5 with NVB and SV; **4+4 with PNI**; PSMA **acetabulum and pubis** | DD degenerative spine/hip with benign prostate; **M1b low volume**; ADT (offer all three) + ARPI — **enzalutamide preferred in a diabetic** (no prednisolone); prostate RT; palliative RT only if analgesics fail; DEXA, Ca/vit D |
 | **6.** 78 M, LUTS, PSA 21, **WBCs in urine** (treat UTI, repeat PSA if needed); hard gland | MRI EPE with **bilateral SV** ("T3c" said — no T3c; **cT3b**); **4+3 / 5+3**; PSMA subcentimetric pelvic and mesorectal nodes | **cT3b N1 M0 very high risk**; life expectancy >5 yr → ADT 18–36 months + EBRT ± brachy boost ± abiraterone, or multimodal RP if selected fit; <5 yr → observation, ADT or RT; **at 78 favour ADT + RT**; know WW definition |
