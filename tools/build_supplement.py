@@ -9,14 +9,20 @@ import os, re, sys, subprocess, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'notes')
-CLEAN = os.environ.get('PS_CLEAN') == '1'
-MD = os.path.join(NOTES, 'Pratik_Shah_Clean.md' if CLEAN else 'Pratik_Shah_Supplement.md')
-PDF = os.path.join(NOTES, 'Pratik_Shah_Clean.pdf' if CLEAN else 'Pratik_Shah_Supplement.pdf')
+TIGHT = os.environ.get('PS_TIGHT') == '1'
+CLEAN = TIGHT or os.environ.get('PS_CLEAN') == '1'
+NAME = 'Pratik_Shah_Tight' if TIGHT else 'Pratik_Shah_Clean' if CLEAN else 'Pratik_Shah_Supplement'
+MD = os.path.join(NOTES, NAME + '.md')
+PDF = os.path.join(NOTES, NAME + '.pdf')
 
 # reuse the helpers without running build_book's main code
 src = open(os.path.join(ROOT, 'tools', 'build_book.py')).read().split('\nchapters = []')[0]
 ns = {'__file__': os.path.join(ROOT, 'tools', 'build_book.py')}
 exec(src, ns)
+if TIGHT:
+    ns['book_css'] = ns['book_css'].replace('margin:15mm 18mm 16mm 18mm', 'margin:10mm 11mm 12mm 11mm') + (
+        "body{font-size:9.6pt;line-height:1.28} p{margin:2px 0} ul,ol{margin:1px 0 1px 15px} li{margin:0}"
+        "h3{font-size:10.8pt;margin:7px 0 2px} h4{font-size:10pt;margin:5px 0 1px} table{font-size:8.8pt;margin:4px 0} th,td{padding:2px 4px}")
 md_to_html_body, html_to_pdf, pages = ns['md_to_html_body'], ns['html_to_pdf'], ns['pages']
 
 if len(sys.argv) > 1:
@@ -43,7 +49,7 @@ for n, t, body in chapters:
 def front(start):
     rows = '\n'.join('<tr><td>Chapter %d</td><td>%s</td><td>%d</td></tr>' % (n, t, sp)
                      for (n, t, _), sp in zip(chapters, start))
-    head = ("<div class='title'><h1>Dr Pratik Shah's Notes – Clean Supplement</h1>"
+    head = ("<div class='title'><h1>Dr Pratik Shah's Notes – " + ("Tight" if TIGHT else "Clean") + " Supplement</h1>"
             "<p>MCh / DNB Urology practical exam</p>"
             "<p>Concise: every point kept in bullets and tables, repetition removed, only the correct facts</p>"
             "<p>The Pratik Shah points that are not in the Clean book. Under each chapter title: the matching Clean book pages and Dr Pratik Shah's own book pages</p></div>") if CLEAN else None
