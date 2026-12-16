@@ -47,7 +47,11 @@ for n, t, body in chapters:
 
 
 def front(start):
-    rows = '\n'.join('<tr><td>Chapter %d</td><td>%s</td><td>%d</td></tr>' % (n, t, sp)
+    if TIGHT:
+        rows = '\n'.join("<tr><td><a href='#ch%d'>Chapter %d</a></td><td><a href='#ch%d'>%s</a></td><td><a href='#ch%d'>%d</a></td></tr>" % (n, n, n, t, n, sp)
+                          for (n, t, _), sp in zip(chapters, start))
+    else:
+        rows = '\n'.join('<tr><td>Chapter %d</td><td>%s</td><td>%d</td></tr>' % (n, t, sp)
                      for (n, t, _), sp in zip(chapters, start))
     head = ("<div class='title'><h1>Dr Pratik Shah's Notes – " + ("Tight" if TIGHT else "Clean") + " Supplement</h1>"
             "<p>MCh / DNB Urology practical exam</p>"
@@ -77,7 +81,24 @@ for _ in range(2):
         start.append(acc)
         acc += c
 
-html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+if TIGHT:
+    ns['book_css'] += " a{color:inherit;text-decoration:none} .toc a{color:#1a4f8b} .back{float:right;font-size:8pt;color:#1a4f8b}"
+
+
+def build_final():
+    if TIGHT:
+        # clickable contents: anchors per chapter, a link back to contents, and a PDF outline (bookmarks) from headings
+        body = front(start).replace("<div class='toc'>", "<div class='toc' id='contents'>") + ''.join(
+            "<div id='ch%d'><a class='back' href='#contents'>↑ Contents</a>%s</div>" % (n, b) for n, _, b in chapters)
+        html = "<!doctype html><html><head><meta charset='utf-8'><style>%s</style></head><body>%s</body></html>" % (ns['book_css'], body)
+        hf = os.path.join(tmp, 'final.html'); open(hf, 'w').write(html)
+        subprocess.run([ns['CHROME'], '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
+                        '--generate-pdf-document-outline', '--print-to-pdf=' + PDF, 'file://' + hf], check=True, stderr=subprocess.DEVNULL)
+    else:
+        html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+
+
+build_final()
 
 
 def actual_starts(pdf):
@@ -97,7 +118,7 @@ for _ in range(2):
     if real == start:
         break
     start = real
-    html_to_pdf(front(start) + ''.join(b for _, _, b in chapters), PDF)
+    build_final()
 counts = [b - a for a, b in zip(start, start[1:] + [pages(PDF) + 1])]
 print('supplement: %d pages (front %d + chapters %d)' % (pages(PDF), fp, sum(counts)))
 for (n, t, _), sp, c in zip(chapters, start, counts):
